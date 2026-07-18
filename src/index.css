@@ -1,0 +1,65 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Fraunces", "Iowan Old Style", Georgia, serif;
+
+  --color-bg: #17121d;
+  --color-surface: #221a2a;
+  --color-surface-alt: #2c2233;
+  --color-ink: #f4ede7;
+  --color-ink-soft: #a99cb0;
+
+  --color-accent: #d8a657;
+  --color-accent-ink: #1c1510;
+
+  --color-phase-menstruation: #cc6478;
+  --color-phase-menstruation-soft: rgba(204, 100, 120, 0.16);
+  --color-phase-follikel: #74ad86;
+  --color-phase-follikel-soft: rgba(116, 173, 134, 0.16);
+  --color-phase-ovulation: #e0a84d;
+  --color-phase-ovulation-soft: rgba(224, 168, 77, 0.16);
+  --color-phase-luteal: #a084cf;
+  --color-phase-luteal-soft: rgba(160, 132, 207, 0.16);
+}
+
+/* Helle Version — weißer Hintergrund, goldene Wortmarke, pastellfarbene Zyklusphasen. */
+:root[data-theme="light"] {
+  --color-bg: #fdfaf5;
+  --color-surface: #ffffff;
+  --color-surface-alt: #f6efe2;
+  --color-ink: #2b2119;
+  --color-ink-soft: #8c7d6f;
+
+  --color-accent: #c9973e;
+  --color-accent-ink: #2b1d09;
+
+  --color-phase-menstruation: #e9a9b6;
+  --color-phase-menstruation-soft: rgba(233, 169, 182, 0.28);
+  --color-phase-follikel: #a3d2b3;
+  --color-phase-follikel-soft: rgba(163, 210, 179, 0.28);
+  --color-phase-ovulation: #f1cf8c;
+  --color-phase-ovulation-soft: rgba(241, 207, 140, 0.32);
+  --color-phase-luteal: #c9b6e8;
+  --color-phase-luteal-soft: rgba(201, 182, 232, 0.3);
+}
+
+/* Wortmarke „Rhythmus" in Gold — in der hellen Version, um sie vom dunklen Fließtext abzuheben. */
+:root[data-theme="light"] .wordmark {
+  color: var(--color-accent);
+}
+
+html,
+body,
+#root {
+  height: 100%;
+  margin: 0;
+}
+
+body {
+  background-color: var(--color-bg);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+  -webkit-tap-highlight-color: transparent;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
