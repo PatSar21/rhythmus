@@ -1,0 +1,16 @@
+{
+  "projectId": "2de5dae9-0bae-4ac1-8871-96cba6762eee",
+  "shape": "package",
+  "pkg": "rhythmus-app",
+  "globalName": "RhythmusDS",
+  "srcDir": "src/components",
+  "componentSrcMap": { "BottomNav": null },
+  "cssEntry": ".design-sync/.cache/compiled-tailwind.css",
+  "tsconfig": "tsconfig.app.json",
+  "runtimeFontPrefixes": ["Inter", "Fraunces", "Iowan Old Style"],
+  "readmeHeader": ".design-sync/conventions.md",
+  "entry": "./.design-sync/.nonexistent-entry.js",
+  "libOverrides": {
+    "source-kit.mjs": "synth-entry mode bundles every .tsx under srcDir into the entry regardless of componentSrcMap; BottomNav.tsx's import chain (AppState -> supabaseClient createClient()) crashes the whole IIFE at load. Fork excludes componentSrcMap:null files from entry synthesis too."
+  }
+}
