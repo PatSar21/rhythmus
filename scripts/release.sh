@@ -81,6 +81,27 @@ if [ -n "$VERSION" ]; then
   echo "$VERSION" | grep -Eq '^[0-9]+\.[0-9]+\.[0-9]+$' || {
     echo "FEHLER: '$VERSION' ist keine Version der Form 1.2.3."; exit 1; }
 
+  # Keine Version darf rueckwaerts laufen. Anlass: Am 05.09.2026 standen iOS auf
+  # 1.0.1 und Android auf 1.3.3 — dieselbe Zahl fuer beide zu setzen haette
+  # Android um zwei Minorversionen zurueckgeworfen. Der Play Store nimmt das
+  # klaglos an (nur der versionCode muss steigen) und zeigt Nutzerinnen dann
+  # eine aeltere Nummer fuer eine neuere App.
+  kleiner_als() {
+    [ "$1" = "$2" ] && return 1
+    [ "$(printf '%s\n%s\n' "$1" "$2" | sort -t. -k1,1n -k2,2n -k3,3n | head -1)" = "$1" ]
+  }
+  ANDROID_ALT=$(grep -o 'versionName "[^"]*"' "$GRADLE" | head -1 | cut -d'"' -f2)
+  IOS_ALT=$(grep -o 'MARKETING_VERSION = [^;]*' "$PBXPROJ" | head -1 | cut -d' ' -f3)
+  for paar in "Android:$ANDROID_ALT" "iOS:$IOS_ALT"; do
+    plattform=${paar%%:*}
+    alt=${paar#*:}
+    if kleiner_als "$VERSION" "$alt"; then
+      echo "ABBRUCH: $VERSION liegt unter der aktuellen $plattform-Version $alt."
+      echo "Eine veroeffentlichte Versionsnummer darf nicht zurueckgehen."
+      exit 1
+    fi
+  done
+
   echo "--- Versionen setzen ------------------------"
   ANDROID_CODE=$(( $(grep -o 'versionCode [0-9]*' "$GRADLE" | head -1 | awk '{print $2}') + 1 ))
   IOS_BUILD=$(( $(grep -o 'CURRENT_PROJECT_VERSION = [0-9]*' "$PBXPROJ" | head -1 | awk '{print $3}') + 1 ))
