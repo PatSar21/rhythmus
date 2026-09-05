@@ -1537,6 +1537,26 @@ const DE_EN: Record<string, string> = {
     "In brackets: days with an energy entry in this phase. Below",
   "Tagen steht nur die Anzahl — für eine Einordnung ist das zu wenig.":
     "days only the count is shown — too little to draw a conclusion from.",
+  "Schritt":
+    "Step",
+  "Ohne dieses Datum kann Rhythmus deine Zyklusphase nicht berechnen — und genau daran hängt alles Weitere. Ungefähr genügt, du kannst es jederzeit korrigieren.":
+    "Without this date Rhythmus cannot work out your cycle phase — and everything else depends on it. A rough date is enough, you can correct it any time.",
+  "Trainingsfokus":
+    "Training focus",
+  "Nur wenn das gerade auf dich zutrifft":
+    "Only if this applies to you right now",
+  "Ohne Kinderwunsch":
+    "Not trying to conceive",
+  "Ohne Schwangerschaft/Stillzeit":
+    "Not pregnant or breastfeeding",
+  "Kinderwunsch/Schwangerschaft":
+    "Trying to conceive / pregnancy",
+  "Schwangerschaft":
+    "Pregnancy",
+  "Postpartum":
+    "Postpartum",
+  "Stillzeit":
+    "Breastfeeding",
 };
 
 /** Deutsch → Spanisch. Aufbau wie DE_EN; fehlt ein Eintrag, bleibt der deutsche Text stehen. */
@@ -3182,6 +3202,26 @@ const DE_ES: Record<string, string> = {
     "Entre paréntesis: días con registro de energía en esta fase. Por debajo de",
   "Tagen steht nur die Anzahl — für eine Einordnung ist das zu wenig.":
     "días solo se muestra el número: es demasiado poco para sacar conclusiones.",
+  "Schritt":
+    "Paso",
+  "Ohne dieses Datum kann Rhythmus deine Zyklusphase nicht berechnen — und genau daran hängt alles Weitere. Ungefähr genügt, du kannst es jederzeit korrigieren.":
+    "Sin esta fecha Rhythmus no puede calcular tu fase del ciclo, y todo lo demás depende de ella. Basta con una fecha aproximada, puedes corregirla cuando quieras.",
+  "Trainingsfokus":
+    "Enfoque del entrenamiento",
+  "Nur wenn das gerade auf dich zutrifft":
+    "Solo si esto te aplica ahora mismo",
+  "Ohne Kinderwunsch":
+    "Sin deseo de embarazo",
+  "Ohne Schwangerschaft/Stillzeit":
+    "Sin embarazo ni lactancia",
+  "Kinderwunsch/Schwangerschaft":
+    "Deseo de embarazo / embarazo",
+  "Schwangerschaft":
+    "Embarazo",
+  "Postpartum":
+    "Posparto",
+  "Stillzeit":
+    "Lactancia",
 };
 
 const UNIT_EN: Record<string, string> = {

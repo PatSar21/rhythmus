@@ -1185,6 +1185,144 @@ h2.sec {
   line-height: 1.4;
 }
 
+/* Hinweise, die nur in bestimmten Faellen gelten (siehe components/FocusList). */
+.condwrap {
+  margin-top: 12px;
+  padding-top: 12px;
+  border-top: 1px dashed var(--line);
+}
+.condhead {
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.4px;
+  text-transform: uppercase;
+  color: var(--muted);
+  margin-bottom: 8px;
+}
+.condtag {
+  display: inline-block;
+  background: var(--pill-bg);
+  color: var(--purple);
+  border-radius: 6px;
+  padding: 2px 7px;
+  font-size: 10px;
+  font-weight: 700;
+  margin-bottom: 4px;
+}
+.condwrap .row .t span:not(.condtag) {
+  display: block;
+  font-size: 12px;
+  color: var(--ink);
+}
+
+/* Willkommensbildschirm der installierten App (siehe pages/NativeWelcome). */
+.nwelcome {
+  display: flex;
+  flex-direction: column;
+  min-height: 100%;
+  padding: 18px 20px 28px;
+  background: var(--cream);
+}
+.nw-langs {
+  display: flex;
+  gap: 6px;
+  justify-content: flex-end;
+}
+.nw-brand {
+  margin: auto 0 22px;
+  text-align: center;
+}
+.nw-brand img {
+  width: 76px;
+  height: 76px;
+  border-radius: 20px;
+  margin-bottom: 18px;
+}
+.nw-brand h1 {
+  font-size: 27px;
+  line-height: 1.2;
+  font-weight: 700;
+  color: var(--darkpurple);
+  margin: 0 0 10px;
+}
+.nw-brand p {
+  font-size: 14px;
+  line-height: 1.5;
+  color: var(--muted);
+  margin: 0;
+}
+.nw-consent {
+  display: flex;
+  gap: 11px;
+  align-items: flex-start;
+  background: var(--card);
+  border: 1.5px solid var(--line);
+  border-radius: 13px;
+  padding: 14px;
+  font-size: 12px;
+  line-height: 1.45;
+  color: var(--ink);
+}
+.nw-consent input {
+  width: 21px;
+  height: 21px;
+  flex-shrink: 0;
+  accent-color: var(--coral);
+  margin-top: 1px;
+}
+.nw-consent a {
+  color: var(--coral);
+  font-weight: 600;
+}
+.nw-note {
+  font-size: 12px;
+  color: var(--muted);
+  text-align: center;
+  margin: 12px 0 0;
+}
+.nw-recover {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  align-items: center;
+  margin-top: 22px;
+}
+.nw-recover a,
+.nw-recover button {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--purple);
+  text-decoration: underline;
+  background: none;
+  border: none;
+  font-family: inherit;
+  cursor: pointer;
+  padding: 0;
+}
+
+/* Fortschritt im Onboarding: fuenf Striche plus Text. */
+.stepbar {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  padding: 2px 0 0;
+}
+.stepbar i {
+  height: 3px;
+  width: 20px;
+  border-radius: 100px;
+  background: var(--sand);
+  display: block;
+}
+.stepbar i.on {
+  background: linear-gradient(90deg, var(--coral), var(--orange));
+}
+.stepbar span {
+  margin-left: 6px;
+  font-size: 11px;
+  color: var(--muted);
+}
+
 /* Zykluslaengen im Verlauf: Datum, Balken, Wert. */
 .histrow {
   display: flex;
@@ -1263,6 +1401,14 @@ h2.sec {
   background: linear-gradient(135deg, var(--coral), var(--orange));
   cursor: pointer;
   margin: 10px 0 4px;
+}
+/* Ein gesperrter Knopf muss gesperrt aussehen. Vorher trug ".savebig" auch im
+   Zustand `disabled` den vollen Farbverlauf: Man tippte, nichts geschah, und
+   nichts erklaerte warum. Das ist schlimmer als ein sichtbar grauer Knopf. */
+.savebig:disabled {
+  background: var(--sand);
+  color: var(--muted);
+  cursor: not-allowed;
 }
 .hr {
   height: 1px;
@@ -2113,6 +2259,10 @@ h2.sec {
 }
 .lp .topbar {
   padding-top: calc(9px + env(safe-area-inset-top));
+}
+.nwelcome {
+  padding-top: calc(18px + env(safe-area-inset-top));
+  padding-bottom: calc(28px + env(safe-area-inset-bottom));
 }
 
 /* ---------- Rundgang für neue Nutzerinnen ---------- */

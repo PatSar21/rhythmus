@@ -13,6 +13,7 @@ import {
 import { downloadTextFile, formatWorkoutPlanExport } from "../lib/download";
 import { ExerciseLogRow } from "../components/ExerciseLogRow";
 import { AppScreen } from "../components/AppScreen";
+import { FocusList } from "../components/FocusList";
 import { t } from "../lib/i18n";
 import type { Exercise } from "../lib/types";
 import { SourceNote } from "../components/Sources";
@@ -103,16 +104,11 @@ export default function SportPage() {
 
       <div className="card">
         <div className="card-h">
-          {t("Dein Trainingsfokus in", lang)} {lifeStage.label}
+          {/* Vorher "Dein Trainingsfokus in Kernjahre" — grammatisch schief bei
+              jedem der vier Labels. Der Doppelpunkt loest das ohne Beugung. */}
+          {t("Trainingsfokus", lang)}: {lifeStage.label}
         </div>
-        {lifeStage.sport.map((item, i) => (
-          <div key={item} className="row">
-            <div className={`dot ${TINTS[i % TINTS.length]}`}>🎯</div>
-            <div className="t">
-              <b style={{ fontWeight: 500, lineHeight: 1.45 }}>{item}</b>
-            </div>
-          </div>
-        ))}
+        <FocusList items={lifeStage.sport} icon="🎯" lang={lang} />
       </div>
 
       <div className="card">

@@ -29,6 +29,18 @@ function Shell() {
   const location = useLocation();
   const [showTour, setShowTour] = useState(!walkthroughSeen());
 
+  /**
+   * Der Merker wird beim Mounten gelesen — da laeuft aber noch das Onboarding,
+   * und das setzt ihn erst an seinem Ende. Ohne dieses erneute Lesen erschiene
+   * der Rundgang trotzdem, direkt nach "Alles bereit, dein Plan ist da".
+   *
+   * "Rundgang erneut ansehen" in den Einstellungen laedt die Seite komplett neu
+   * und trifft damit ohnehin den Zustand beim Mounten.
+   */
+  useEffect(() => {
+    if (profile.onboardingComplete) setShowTour(!walkthroughSeen());
+  }, [profile.onboardingComplete]);
+
   // Titel und Beschreibung an die Route haengen. Ohne das traegt jede Seite
   // den Titel aus index.html, weil der Server ueberall dieselbe Datei liefert.
   useEffect(() => {

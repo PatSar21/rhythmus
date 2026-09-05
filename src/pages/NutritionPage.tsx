@@ -20,6 +20,7 @@ import {
 } from "../lib/nutrition";
 import { EditableShoppingList } from "../components/EditableShoppingList";
 import { AppScreen } from "../components/AppScreen";
+import { FocusList } from "../components/FocusList";
 import { t } from "../lib/i18n";
 import type { MealType } from "../lib/types";
 import { SourceNote } from "../components/Sources";
@@ -293,14 +294,7 @@ export default function NutritionPage() {
             <div className="card-h">
               {t("Grundsätze für", lang)} {lifeStage.label}
             </div>
-            {lifeStage.ernaehrung.map((item) => (
-              <div key={item} className="row">
-                <div className="dot ic-purple">🥗</div>
-                <div className="t">
-                  <b style={{ fontWeight: 500, lineHeight: 1.45 }}>{item}</b>
-                </div>
-              </div>
-            ))}
+            <FocusList items={lifeStage.ernaehrung} icon="🥗" lang={lang} />
           </div>
 
           <div className="card">
@@ -310,14 +304,7 @@ export default function NutritionPage() {
                 {t("Alle ansehen", lang)}
               </Link>
             </div>
-            {lifeStage.supplements.map((item) => (
-              <div key={item} className="row">
-                <div className="dot ic-blue">🌿</div>
-                <div className="t">
-                  <b style={{ fontWeight: 500, lineHeight: 1.45 }}>{item}</b>
-                </div>
-              </div>
-            ))}
+            <FocusList items={lifeStage.supplements} icon="🌿" lang={lang} />
             <div className="infobox">
               {t("Vor der Einnahme mit Ärztin oder Arzt absprechen, idealerweise nach Blutbild.", lang)}
             </div>

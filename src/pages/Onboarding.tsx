@@ -2,13 +2,18 @@ import { useState } from "react";
 import { useNavigate } from "react-router-dom";
 import { useAppState } from "../context/AppState";
 import Landing from "./Landing";
+import NativeWelcome from "./NativeWelcome";
+import { Capacitor } from "@capacitor/core";
 import { LIFE_STAGES } from "../lib/content";
 import { t } from "../lib/i18n";
 import { dietLabel, getActivityFactor } from "../lib/nutrition";
 import { toLocalDateKey } from "../lib/cycle";
+import { markWalkthroughSeen } from "../components/Walkthrough";
 import type { DietType, LifeStageId, TrainingIntensity } from "../lib/types";
 
 const STEPS = ["welcome", "name", "lifestage", "cycle", "body", "diet", "done"] as const;
+/** Schritte mit Eingabe — Willkommen und Abschluss zaehlen nicht mit. */
+const TOTAL_STEPS = 5;
 type Step = (typeof STEPS)[number];
 
 const DIET_OPTIONS: { id: DietType; hint: string }[] = [
@@ -29,7 +34,19 @@ export default function Onboarding() {
 
   const [name, setName] = useState(profile.name);
   const [lifeStage, setLifeStage] = useState<LifeStageId>(profile.lifeStage);
-  const [lastPeriodStart, setLastPeriodStart] = useState(profile.lastPeriodStart);
+  /**
+   * Bewusst LEER, nicht mit `profile.lastPeriodStart` vorbelegt.
+   *
+   * Das Profil traegt als Startwert das heutige Datum. Wer den Schritt
+   * durchtippte — und das Feld sah ja ausgefuellt aus —, sagte der App damit,
+   * ihre Periode habe heute begonnen. Auf der Startseite stand danach
+   * gleichzeitig "Zyklustag 1 - Menstruation", "28 Tage bis Periode" und ein
+   * Knopf "Periode beginnt heute". Drei Aussagen, die sich widersprechen, und
+   * die Phasenrechnung der ganzen App daneben.
+   *
+   * Ohne Auswahl geht es hier nicht weiter.
+   */
+  const [lastPeriodStart, setLastPeriodStart] = useState("");
   const [cycleLength, setCycleLength] = useState(profile.cycleLength);
   const [weightKg, setWeightKg] = useState(profile.weightKg);
   const [heightCm, setHeightCm] = useState(profile.heightCm);
@@ -44,8 +61,15 @@ export default function Onboarding() {
   }
 
   async function handleStart() {
-    // Ist das Onboarding bereits abgeschlossen, wechselt die Shell direkt in die App;
-    // andernfalls geht es hier mit dem ersten Schritt weiter.
+    // Der Rundgang wird gleich hier als gesehen markiert, nicht erst am Ende.
+    //
+    // Am Ende war zu spaet: `saveProfile` ist asynchron, die Shell hatte ihren
+    // Zustand da laengst gelesen, und der Rundgang legte sich trotzdem ueber
+    // die Startseite — direkt nach "Alles bereit, dein Plan fuer heute ist da".
+    // Wer die Einrichtung durchlaeuft, braucht danach keine Fuehrung durch
+    // dieselben Seiten; ueber "Rundgang erneut ansehen" in den Einstellungen
+    // bleibt er erreichbar.
+    markWalkthroughSeen();
     await startLocalSession();
     setStep("name");
   }
@@ -54,7 +78,9 @@ export default function Onboarding() {
     await saveProfile({
       name,
       lifeStage,
-      lastPeriodStart,
+      // Kann nach dem Pflichtfeld eigentlich nicht leer sein — aber ein leerer
+      // Datumsschluessel wuerde jede Phasenrechnung sprengen.
+      lastPeriodStart: lastPeriodStart || toLocalDateKey(new Date()),
       cycleLength,
       weightKg,
       heightCm,
@@ -75,7 +101,11 @@ export default function Onboarding() {
   }
 
   if (step === "welcome") {
-    return <Landing consentGiven={consentGiven} onConsentChange={setConsentGiven} onStart={handleStart} />;
+    // In der installierten App der schlanke Willkommensbildschirm; im Browser
+    // bleibt die Landingpage die Startseite. Store-Knoepfe und Website-Footer
+    // haben in der App nichts verloren.
+    const Welcome = Capacitor.isNativePlatform() ? NativeWelcome : Landing;
+    return <Welcome consentGiven={consentGiven} onConsentChange={setConsentGiven} onStart={handleStart} />;
   }
 
   return (
@@ -89,6 +119,7 @@ export default function Onboarding() {
             nextDisabled={false}
             nextLabel={t("Weiter", lang)}
             backLabel={t("← Zurück", lang)}
+            stepIndex={1}
           >
             <input
               autoFocus
@@ -108,6 +139,7 @@ export default function Onboarding() {
             onNext={() => goTo("cycle")}
             nextLabel={t("Weiter", lang)}
             backLabel={t("← Zurück", lang)}
+            stepIndex={2}
           >
             <div className="flex flex-col gap-3">
               {LIFE_STAGES.map((s) => (
@@ -133,8 +165,10 @@ export default function Onboarding() {
             subtitle={t("Damit wir wissen, in welcher Zyklusphase du heute bist. Du kannst das jederzeit ändern.", lang)}
             onBack={() => goTo("lifestage")}
             onNext={() => goTo("body")}
+            nextDisabled={!lastPeriodStart}
             nextLabel={t("Weiter", lang)}
             backLabel={t("← Zurück", lang)}
+            stepIndex={3}
           >
             <div className="flex flex-col gap-5">
               <label className="block">
@@ -180,6 +214,14 @@ export default function Onboarding() {
                   </button>
                 </div>
               </label>
+              {!lastPeriodStart && (
+                <p className="rounded-lg border border-ink/10 px-3.5 py-2.5 text-xs text-ink-soft">
+                  {t(
+                    "Ohne dieses Datum kann Rhythmus deine Zyklusphase nicht berechnen — und genau daran hängt alles Weitere. Ungefähr genügt, du kannst es jederzeit korrigieren.",
+                    lang,
+                  )}
+                </p>
+              )}
               {lifeStage === "perimenopause" && (
                 <p className="rounded-lg border border-ink/10 px-3.5 py-2.5 text-xs text-ink-soft" style={{ backgroundColor: "var(--color-phase-luteal-soft)" }}>
                   {t(
@@ -200,6 +242,7 @@ export default function Onboarding() {
             onNext={() => goTo("diet")}
             nextLabel={t("Weiter", lang)}
             backLabel={t("← Zurück", lang)}
+            stepIndex={4}
           >
             <div className="flex flex-col gap-5">
               <div className="grid grid-cols-2 gap-3">
@@ -329,6 +372,7 @@ export default function Onboarding() {
             onNext={() => goTo("done")}
             nextLabel={t("Weiter", lang)}
             backLabel={t("← Zurück", lang)}
+            stepIndex={5}
           >
             <div className="flex flex-col gap-3">
               {DIET_OPTIONS.map((d) => (
@@ -371,6 +415,7 @@ function StepShell({
   nextDisabled,
   nextLabel,
   backLabel,
+  stepIndex,
   children,
 }: {
   title: string;
@@ -380,6 +425,8 @@ function StepShell({
   nextDisabled?: boolean;
   nextLabel: string;
   backLabel: string;
+  /** 1-basiert; zeigt "Schritt N von 5". Ohne Angabe bleibt die Zeile weg. */
+  stepIndex?: number;
   children: React.ReactNode;
 }) {
   const { profile, saveProfile } = useAppState();
@@ -404,6 +451,18 @@ function StepShell({
         </div>
         <img className="blogo" src="/logo-mark.png" alt="" style={{ marginLeft: 10 }} />
       </div>
+      {stepIndex !== undefined && (
+        // Die Einrichtung hatte keine Fortschrittsanzeige, der Rundgang danach
+        // schon — genau andersherum war es sinnvoll.
+        <div className="stepbar" aria-label={`${t("Schritt", profile.language)} ${stepIndex} ${t("von", profile.language)} ${TOTAL_STEPS}`}>
+          {Array.from({ length: TOTAL_STEPS }, (_, i) => (
+            <i key={i} className={i < stepIndex ? "on" : ""} />
+          ))}
+          <span>
+            {t("Schritt", profile.language)} {stepIndex} {t("von", profile.language)} {TOTAL_STEPS}
+          </span>
+        </div>
+      )}
       <div className="setttl" style={{ padding: "6px 0 6px" }}>
         {title}
       </div>
