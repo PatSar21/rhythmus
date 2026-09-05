@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Zyklus-App ohne Konto, ohne Abo, ohne Werbung — Rhythmus</title>
+<meta name="description" content="Zyklus-App ohne Registrierung, ohne Abo, ohne Werbung und ohne Datenweitergabe: Alles bleibt lokal auf deinem Gerät. Kostenlos, und so gemeint.">
+<link rel="canonical" href="https://rhythmus.app/zyklus-app-ohne-konto/">
+<meta name="theme-color" content="#faf3ec">
+<link rel="icon" type="image/png" href="/favicon.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="stylesheet" href="/fonts/fonts.css">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Rhythmus">
+<meta property="og:locale" content="de_DE">
+<meta property="og:url" content="https://rhythmus.app/zyklus-app-ohne-konto/">
+<meta property="og:title" content="Eine Zyklus-App ohne Konto, ohne Abo, ohne Werbung">
+<meta property="og:description" content="Zyklus-App ohne Registrierung, ohne Abo, ohne Werbung und ohne Datenweitergabe: Alles bleibt lokal auf deinem Gerät. Kostenlos, und so gemeint.">
+<meta property="og:image" content="https://rhythmus.app/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Eine Zyklus-App ohne Konto, ohne Abo, ohne Werbung">
+<meta name="twitter:description" content="Zyklus-App ohne Registrierung, ohne Abo, ohne Werbung und ohne Datenweitergabe: Alles bleibt lokal auf deinem Gerät. Kostenlos, und so gemeint.">
+<meta name="twitter:image" content="https://rhythmus.app/og-image.png">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+:root{
+  --bg:#faf3ec; --card:#fffdfb; --ink:#4a3b5c; --soft:#8a7d97;
+  --coral:#e8768c; --orange:#f5b860; --blue:#6fa8c4; --purple:#8b7ba8;
+  --line:rgba(74,59,92,.12); --warnbg:rgba(245,184,96,.14);
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --bg:#14101a; --card:#1e1826; --ink:#f3eef7; --soft:#a99cb6;
+    --line:rgba(243,238,247,.14); --warnbg:rgba(245,184,96,.10);
+  }
+}
+html{-webkit-text-size-adjust:100%}
+body{background:var(--bg);color:var(--ink);font-family:Poppins,-apple-system,BlinkMacSystemFont,
+     "Segoe UI",sans-serif;line-height:1.65;-webkit-font-smoothing:antialiased}
+.wrap{max-width:720px;margin:0 auto;padding:0 22px}
+header{border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;
+             padding-top:16px;padding-bottom:16px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink)}
+.brand img{width:34px;height:34px;border-radius:50%}
+.brand span{font-weight:600;font-size:17px;letter-spacing:.2px}
+.cta{display:inline-block;background:var(--coral);color:#fff;text-decoration:none;
+     font-weight:500;font-size:14px;padding:9px 16px;border-radius:99px;white-space:nowrap}
+main{padding:40px 0 8px}
+.kicker{font-size:12.5px;font-weight:600;letter-spacing:.10em;text-transform:uppercase;
+        color:var(--coral);margin-bottom:12px}
+h1{font-size:clamp(27px,5.2vw,38px);line-height:1.22;font-weight:600;letter-spacing:-.4px}
+.lead{margin-top:18px;font-size:17.5px;color:var(--soft);line-height:1.6}
+article h2{font-size:21px;font-weight:600;margin-top:38px;letter-spacing:-.2px}
+article p{margin-top:15px;font-size:16.5px}
+article ul{margin-top:15px;padding-left:20px}
+article li{margin-top:9px;font-size:16.5px}
+article strong{font-weight:600}
+.warn{margin-top:22px;background:var(--warnbg);border-left:3px solid var(--orange);
+      border-radius:0 12px 12px 0;padding:15px 18px;font-size:15.5px}
+.sources{margin-top:46px;border-top:1px solid var(--line);padding-top:26px}
+.sources h2{font-size:13px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;
+            color:var(--soft);margin:0}
+.sources ol{margin-top:14px;padding-left:19px}
+.sources li{margin-top:12px;font-size:13.5px;line-height:1.55;color:var(--soft)}
+.sources a{color:var(--purple)}
+.box{margin-top:40px;background:var(--card);border:1px solid var(--line);border-radius:18px;
+     padding:24px}
+.box h2{margin:0;font-size:19px;font-weight:600}
+.box p{margin-top:10px;font-size:15.5px;color:var(--soft)}
+.box .cta{margin-top:18px}
+.cards{margin-top:34px;display:grid;gap:16px}
+.card{display:block;background:var(--card);border:1px solid var(--line);border-radius:18px;
+      padding:22px;text-decoration:none;color:inherit}
+.card h2{font-size:19px;font-weight:600;line-height:1.3}
+.card p{margin-top:9px;font-size:15px;color:var(--soft)}
+.card .more{margin-top:14px;font-size:14px;font-weight:500;color:var(--coral)}
+.back{display:inline-block;margin-top:44px;font-size:14.5px;color:var(--purple);
+      text-decoration:none}
+footer{margin-top:56px;border-top:1px solid var(--line);padding:26px 0 44px;
+       font-size:13.5px;color:var(--soft)}
+footer nav{display:flex;flex-wrap:wrap;gap:8px 18px}
+footer a{color:var(--soft)}
+footer .fine{margin-top:14px;line-height:1.55}
+a{color:var(--purple)}
+</style>
+
+</head>
+<body>
+<header><div class="wrap">
+  <a class="brand" href="/"><img src="/logo-mark.png" alt=""><span>rhythmus</span></a>
+  <a class="cta" href="/">App öffnen</a>
+</div></header>
+<main><div class="wrap">
+<div class="kicker">Rhythmus</div><h1>Eine Zyklus-App ohne Konto, ohne Abo, ohne Werbung</h1><p class="lead">Kein Konto, kein Passwort, kein Abo, keine Anzeigen — und deine Einträge verlassen dein Gerät nicht. Auf dieser Seite steht, was das genau heißt, wo die Grenzen liegen und wie du beides selbst nachprüfst.</p><article><h2>Ohne Registrierung</h2>
+<p>Du tippst auf „Los geht’s“ und bist drin. Keine E-Mail, kein Passwort, keine Bestätigungsmail, kein „Weiter mit Google“. Es gibt schlicht kein Konto — und damit auch keine Kennung, unter der sich deine Einträge irgendwo mit deinem Namen zusammenführen ließen.</p>
+<h2>Ohne Abo, ohne Bezahlschranke</h2>
+<p>Alles ist freigeschaltet. Es gibt keine Premium-Stufe, keine Testphase, die in ein Jahresabo läuft, und keine Funktion, die wir für eine spätere Bezahlfassung zurückhalten. Auch nicht die Auswertungen, die Datensicherung oder das Symptomtagebuch — genau das, was anderswo hinter dem Schloss liegt.</p>
+<h2>Ohne Werbung, ohne Tracking</h2>
+<p>Keine Anzeigen, keine Analyse-Software, keine Zählpixel. Die App lädt zur Laufzeit nichts von fremden Servern nach — selbst die Schriften liefern wir mit, statt sie von Google Fonts zu holen. Das ist nachprüfbar: Schalte das Gerät in den Flugmodus. Rhythmus läuft weiter.</p>
+<h2>Ohne Datenweitergabe</h2>
+<p>Deine Einträge liegen im lokalen Speicher deines Browsers beziehungsweise deines Geräts. Sie werden nicht an einen Server übertragen, weil es keinen gibt: Wir betreiben keine Datenbank für Nutzerinnendaten. Was wir nicht haben, können wir weder verlieren noch weitergeben — und auf Anfrage auch nicht herausgeben.</p>
+<div class="warn">⚠️ <strong>Eine Ausnahme, die dazugehört:</strong> Wer aus der alten Fassung von Rhythmus Daten übernehmen will, kann sich auf der Seite „Daten übernehmen“ einmalig beim alten Konto anmelden. Das ist ein freiwilliger, einmaliger Vorgang, den du selbst auslöst; danach meldet die App sich sofort wieder ab. Ohne diesen Schritt gibt es keine Verbindung nach außen.</div>
+<h2>Was dich das kostet</h2>
+<p>Ehrlichkeit gehört in beide Richtungen. Ohne Server bekommst du auch nicht, was Server können:</p>
+<ul><li><strong>Keine Synchronisation.</strong> Deine Daten stehen auf dem Gerät, auf dem du sie eingegeben hast — nicht auf dem Tablet daneben.</li><li><strong>Browserdaten gelöscht heißt Daten weg.</strong> Wir können nichts wiederherstellen, weil wir nie etwas hatten.</li><li><strong>Die Sicherung machst du selbst.</strong> Unter Einstellungen → Sicherung herunterladen bekommst du eine Datei mit allem darin. Leg sie irgendwo ab, wo du sie wiederfindest.</li></ul>
+<h2>Wie du das bei jeder App selbst prüfst</h2>
+<p>Du musst uns nicht glauben. Diese Punkte kannst du überall nachsehen — bei uns wie bei allen anderen:</p>
+<ul><li><strong>Store-Eintrag lesen.</strong> Apple vermerkt „In-App-Käufe“, Google zusätzlich „Enthält Werbung“. Fehlt beides, gibt es weder Abo noch Anzeigen.</li><li><strong>Datenschutz-Label aufklappen.</strong> Apples „App-Datenschutz“ und Googles „Datensicherheit“ listen auf, was erhoben und ob es geteilt wird.</li><li><strong>Flugmodus einschalten.</strong> Läuft die App weiter, liegen die Daten auf dem Gerät. Bleibt sie leer, liegen sie woanders.</li><li><strong>Den Ausgang prüfen.</strong> Kommst du wieder heraus — Daten exportieren und vollständig löschen, ohne eine Mail schreiben zu müssen?</li></ul>
+<p>Warum eine kostenlose App trotzdem selten wirklich kostenlos ist, steht ausführlich in <a href="/wissen/kostenlose-zyklus-app-ohne-werbung/">Was eine „kostenlose“ Zyklus-App wirklich kostet</a>.</p>
+<h2>Was drin ist</h2>
+<p>Zykluskalender und Periodentracking, tägliches Energie-Check-in, phasenangepasster Trainingsplan zum Abhaken, Mahlzeiten mit Einkaufsliste, Supplemente, Symptomtagebuch und Datensicherung. Auf Deutsch, Englisch und Spanisch, hell und dunkel.</p>
+<div class="warn">⚠️ Rhythmus ist kein Medizinprodukt und stellt keine Diagnosen. Die Empfehlungen sind allgemeine Hinweise und ersetzen keine ärztliche Beratung.</div></article><div class="box"><h2>Rhythmus öffnen</h2><p>Zyklus, Training und Ernährung in einer App. Kostenlos, werbefrei, ohne Konto — deine Daten bleiben auf deinem Gerät.</p><a class="cta" href="/">Jetzt starten</a></div><a class="back" href="/wissen/">← Zum Wissensbereich</a>
+</div></main>
+<footer><div class="wrap">
+  <nav>
+    <a href="/">Startseite</a>
+    <a href="/wissen/">Wissen</a>
+    <a href="/eisprung-berechnen/">Eisprung-Rechner</a>
+    <a href="/zyklus-app-ohne-konto/">Ohne Konto</a>
+    <a href="/hilfe">Hilfe &amp; FAQ</a>
+    <a href="/datenschutz">Datenschutz</a>
+    <a href="/impressum">Impressum</a>
+    <a href="mailto:contact@rhythmus.app">Kontakt</a>
+  </nav>
+  <p class="fine">Rhythmus ist kostenlos und werbefrei. Die Inhalte auf dieser Seite ersetzen
+  keine ärztliche Beratung.</p>
+</div></footer>
+</body>
+</html>

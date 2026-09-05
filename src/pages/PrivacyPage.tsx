@@ -1,43 +1,47 @@
 import { Link } from "react-router-dom";
+import { SubPage } from "../components/AppScreen";
 
 export default function PrivacyPage() {
   return (
-    <div className="mx-auto max-w-md px-5 pb-16 pt-12 text-ink">
-      <Link to="/" className="text-sm text-ink-soft">
-        ← Zurück
-      </Link>
-      <h1 className="mt-4 font-serif text-3xl">Datenschutzerklärung — Rhythmus</h1>
-      <p className="mt-1 text-xs text-ink-soft">Stand: 17.07.2026</p>
+    <SubPage backTo="/" backLabel="← Zurück" title="Datenschutzerklärung" subtitle="Stand: 17.07.2026">
 
-      <section className="mt-8">
-        <h2 className="font-serif text-xl">1. Verantwortlicher</h2>
+      <section className="card">
+        <h2 className="sec" style={{ fontSize: 15 }}>1. Verantwortlicher</h2>
         <p className="mt-2 text-sm text-ink-soft">
           Patrick Sarpen
           <br />
-          Sülzhaynerstr. 9-10
+          Sülzhaynerstr. 5-9
           <br />
           12059 Berlin
           <br />
-          E-Mail: [wird ergänzt]
+          E-Mail:{" "}
+          <a href="mailto:contact@rhythmus.app" style={{ color: "var(--purple)" }}>
+            contact@rhythmus.app
+          </a>
+        </p>
+        <p className="mt-2 text-sm text-ink-soft">
+          Vollständige Anbieterangaben stehen im{" "}
+          <Link to="/impressum" style={{ color: "var(--purple)" }}>
+            Impressum
+          </Link>
+          .
         </p>
       </section>
 
-      <section className="mt-6">
-        <h2 className="font-serif text-xl">2. Überblick</h2>
+      <section className="card">
+        <h2 className="sec" style={{ fontSize: 15 }}>2. Überblick</h2>
         <p className="mt-2 text-sm text-ink-soft">
           Rhythmus ist eine kostenlose Web-App zur Zyklus-, Ernährungs- und Trainingsbegleitung. Diese Erklärung
           beschreibt, welche personenbezogenen Daten bei der Nutzung verarbeitet werden.
         </p>
       </section>
 
-      <section className="mt-6">
-        <h2 className="font-serif text-xl">3. Welche Daten wir verarbeiten</h2>
-        <p className="mt-2 text-sm text-ink-soft">Bei der Registrierung und Nutzung werden folgende Daten gespeichert:</p>
+      <section className="card">
+        <h2 className="sec" style={{ fontSize: 15 }}>3. Welche Daten wir verarbeiten</h2>
+        <p className="mt-2 text-sm text-ink-soft">
+          Bei der Nutzung werden folgende Daten ausschließlich lokal in deinem Browser gespeichert:
+        </p>
         <ul className="mt-2 list-disc space-y-1.5 pl-5 text-sm text-ink-soft">
-          <li>
-            <strong className="text-ink">Kontodaten</strong>: E-Mail-Adresse, verschlüsseltes Passwort (bzw. bei
-            Google-Anmeldung: Name und E-Mail-Adresse aus deinem Google-Konto)
-          </li>
           <li>
             <strong className="text-ink">Profildaten</strong>: Name, Lebensphase, letzter Periodenbeginn,
             Zykluslänge, Ernährungsform, Gewicht, Zielgewicht, Größe, Alter, Sprache, Trainingstage/-intensität
@@ -54,53 +58,57 @@ export default function PrivacyPage() {
           </li>
         </ul>
         <p className="mt-2 text-sm text-ink-soft">
-          Diese Daten werden ausschließlich durch deine aktive Eingabe in der App erzeugt. Es findet kein Tracking,
-          keine Analyse-Software und kein Werbe-Cookie-Einsatz statt.
+          Diese Daten werden ausschließlich durch deine aktive Eingabe in der App erzeugt und verlassen dein Gerät
+          nicht. Es gibt kein Nutzerkonto, keine Übertragung an einen Server, kein Tracking, keine Analyse-Software
+          und keinen Werbe-Cookie-Einsatz.
         </p>
       </section>
 
-      <section className="mt-6">
-        <h2 className="font-serif text-xl">4. Rechtsgrundlage</h2>
+      <section className="card">
+        <h2 className="sec" style={{ fontSize: 15 }}>4. Rechtsgrundlage</h2>
         <p className="mt-2 text-sm text-ink-soft">
           Die Verarbeitung erfolgt auf Grundlage deiner Einwilligung (Art. 6 Abs. 1 lit. a DSGVO) sowie zur Erfüllung
           des Nutzungsvertrags (Art. 6 Abs. 1 lit. b DSGVO). Zyklus- und Gesundheitsdaten sind besondere Kategorien
           personenbezogener Daten nach Art. 9 DSGVO; ihre Verarbeitung stützt sich auf deine ausdrückliche Einwilligung
-          (Art. 9 Abs. 2 lit. a DSGVO), die du durch Anlage eines Kontos und Eingabe dieser Daten erteilst. Du kannst
-          diese Einwilligung jederzeit durch Löschung deines Kontos widerrufen.
+          (Art. 9 Abs. 2 lit. a DSGVO), die du vor der ersten Nutzung bestätigst und durch Eingabe dieser Daten
+          erteilst. Du kannst diese Einwilligung jederzeit widerrufen, indem du in den Einstellungen alle Daten
+          löschst.
         </p>
       </section>
 
-      <section className="mt-6">
-        <h2 className="font-serif text-xl">5. Hosting und Auftragsverarbeitung</h2>
+      <section className="card">
+        <h2 className="sec" style={{ fontSize: 15 }}>5. Speicherort und Hosting</h2>
         <p className="mt-2 text-sm text-ink-soft">
-          Alle Daten werden bei Supabase (Datenbank- und Authentifizierungsdienst) in der EU-Region Paris (eu-west-3)
-          gespeichert und verarbeitet. Mit dem Anbieter besteht ein Auftragsverarbeitungsvertrag nach Art. 28 DSGVO. Es
-          findet keine Datenübermittlung in Drittländer außerhalb der EU statt, soweit nicht in Abschnitt 6
-          beschrieben.
+          Alle deine Eingaben werden ausschließlich im lokalen Speicher (localStorage) deines Browsers abgelegt. Es
+          gibt keine Datenbank und keinen Server, an den diese Daten übertragen werden — entsprechend besteht auch
+          keine Auftragsverarbeitung und keine Übermittlung in Drittländer. Beim Aufruf der App werden lediglich die
+          Programmdateien vom Hosting-Anbieter ausgeliefert; dabei fallen technisch bedingt Server-Logdaten wie deine
+          IP-Adresse an, die nicht mit deinen Zyklus- oder Gesundheitsdaten zusammengeführt werden.
         </p>
       </section>
 
-      <section className="mt-6">
-        <h2 className="font-serif text-xl">6. Anmeldung mit Google</h2>
+      <section className="card">
+        <h2 className="sec" style={{ fontSize: 15 }}>6. Kein Konto, keine Anmeldung</h2>
         <p className="mt-2 text-sm text-ink-soft">
-          Wenn du dich mit deinem Google-Konto anmeldest, übermittelt Google Inc./Google Ireland Ltd. Name und
-          E-Mail-Adresse an unsere Anwendung. Es gelten zusätzlich die Datenschutzbestimmungen von Google
-          (policies.google.com/privacy). Die Nutzung der Google-Anmeldung ist optional — du kannst dich alternativ mit
-          E-Mail und Passwort registrieren.
+          Rhythmus benötigt weder Registrierung noch Anmeldung. Es werden keine Zugangsdaten erhoben und keine Daten
+          an Anmeldedienste Dritter übermittelt. Da deine Daten nur auf diesem Gerät liegen, sind sie in einem anderen
+          Browser oder auf einem anderen Gerät nicht verfügbar — und gehen verloren, wenn du die Browserdaten dieser
+          Seite löschst.
         </p>
       </section>
 
-      <section className="mt-6">
-        <h2 className="font-serif text-xl">7. Speicherdauer und Löschung</h2>
+      <section className="card">
+        <h2 className="sec" style={{ fontSize: 15 }}>7. Speicherdauer und Löschung</h2>
         <p className="mt-2 text-sm text-ink-soft">
-          Deine Daten werden gespeichert, solange dein Konto besteht. Du kannst dein Konto und alle zugehörigen Daten
-          jederzeit selbst über Einstellungen → Konto löschen entfernen, oder uns kontaktieren (siehe Abschnitt 1).
-          Nach Löschung werden die Daten unverzüglich aus der Datenbank entfernt.
+          Deine Daten bleiben so lange auf deinem Gerät gespeichert, bis du sie löschst. Du kannst sämtliche Daten
+          jederzeit selbst über Einstellungen → Alle Daten löschen entfernen; ebenso werden sie gelöscht, wenn du die
+          Browserdaten dieser Seite leerst. Eine Löschung durch uns ist weder nötig noch möglich, da uns die Daten
+          nicht vorliegen.
         </p>
       </section>
 
-      <section className="mt-6">
-        <h2 className="font-serif text-xl">8. Deine Rechte</h2>
+      <section className="card">
+        <h2 className="sec" style={{ fontSize: 15 }}>8. Deine Rechte</h2>
         <p className="mt-2 text-sm text-ink-soft">Du hast das Recht auf:</p>
         <ul className="mt-2 list-disc space-y-1 pl-5 text-sm text-ink-soft">
           <li>Auskunft über die zu deiner Person gespeicherten Daten (Art. 15 DSGVO)</li>
@@ -116,8 +124,8 @@ export default function PrivacyPage() {
         </ul>
       </section>
 
-      <section className="mt-6">
-        <h2 className="font-serif text-xl">9. Keine automatisierte Entscheidungsfindung</h2>
+      <section className="card">
+        <h2 className="sec" style={{ fontSize: 15 }}>9. Keine automatisierte Entscheidungsfindung</h2>
         <p className="mt-2 text-sm text-ink-soft">
           Es findet keine automatisierte Entscheidungsfindung oder Profilbildung im Sinne von Art. 22 DSGVO statt.
           Empfehlungen zu Ernährung, Training und Supplements innerhalb der App basieren auf von dir eingegebenen
@@ -125,13 +133,13 @@ export default function PrivacyPage() {
         </p>
       </section>
 
-      <section className="mt-6">
-        <h2 className="font-serif text-xl">10. Änderungen dieser Erklärung</h2>
+      <section className="card">
+        <h2 className="sec" style={{ fontSize: 15 }}>10. Änderungen dieser Erklärung</h2>
         <p className="mt-2 text-sm text-ink-soft">
           Diese Datenschutzerklärung kann bei Weiterentwicklung der App angepasst werden. Die jeweils aktuelle Fassung
           ist in der App abrufbar.
         </p>
       </section>
-    </div>
+    </SubPage>
   );
 }

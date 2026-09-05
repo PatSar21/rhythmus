@@ -5,10 +5,10 @@ Stand: 17.07.2026
 ## 1. Verantwortlicher
 
 Patrick Sarpen
-Sülzhaynerstr. 9-10
+Sülzhaynerstr. 5-9
 12059 Berlin
 
-E-Mail: [wird ergänzt]
+E-Mail: contact@rhythmus.app
 
 ## 2. Überblick
 

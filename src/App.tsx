@@ -1,6 +1,10 @@
-import { BrowserRouter, Navigate, Route, Routes } from "react-router-dom";
+import { useEffect, useState } from "react";
+import { BrowserRouter, Navigate, Route, Routes, useLocation } from "react-router-dom";
 import { AppStateProvider, useAppState } from "./context/AppState";
 import { BottomNav } from "./components/BottomNav";
+import { Walkthrough, walkthroughSeen } from "./components/Walkthrough";
+import { applyPageMeta, metaForPath } from "./lib/pageMeta";
+import { syncReminders } from "./lib/notifications";
 import Onboarding from "./pages/Onboarding";
 import Today from "./pages/Today";
 import CalendarPage from "./pages/CalendarPage";
@@ -8,18 +12,41 @@ import SportPage from "./pages/SportPage";
 import NutritionPage from "./pages/NutritionPage";
 import CyclePage from "./pages/CyclePage";
 import PhaseDetailPage from "./pages/PhaseDetailPage";
+import ProfilePage from "./pages/ProfilePage";
 import SettingsPage from "./pages/SettingsPage";
 import WeeklyPage from "./pages/WeeklyPage";
 import SupplementsPage from "./pages/SupplementsPage";
 import PrivacyPage from "./pages/PrivacyPage";
+import HelpPage from "./pages/HelpPage";
+import ImpressumPage from "./pages/ImpressumPage";
+import MigratePage from "./pages/MigratePage";
+
+/** Unterseiten ohne Tabbar — sie tragen eine eigene Zurück-Leiste. */
+const FULLSCREEN_PATHS = ["/einstellungen", "/hilfe", "/datenschutz", "/impressum", "/woche", "/kalender", "/uebernehmen"];
 
 function Shell() {
   const { profile, loading } = useAppState();
+  const location = useLocation();
+  const [showTour, setShowTour] = useState(!walkthroughSeen());
+
+  // Titel und Beschreibung an die Route haengen. Ohne das traegt jede Seite
+  // den Titel aus index.html, weil der Server ueberall dieselbe Datei liefert.
+  useEffect(() => {
+    applyPageMeta(metaForPath(location.pathname, profile.language));
+  }, [location.pathname, profile.language]);
+
+  // Die geplanten Benachrichtigungen folgen dem Profil: Wer einen Schalter
+  // umlegt, die Uhrzeit oder die Trainingstage aendert, soll das ohne Neustart
+  // der App merken. Auf dem Web ist das ein No-op.
+  useEffect(() => {
+    if (!profile.onboardingComplete) return;
+    void syncReminders(profile);
+  }, [profile]);
 
   if (loading) {
     return (
-      <div className="flex min-h-full items-center justify-center bg-bg">
-        <div className="h-8 w-8 animate-spin rounded-full border-2 border-accent/25 border-t-accent" />
+      <div className="flex min-h-full items-center justify-center">
+        <div className="h-8 w-8 animate-spin rounded-full border-2 border-t-transparent" style={{ borderColor: "var(--coral)", borderTopColor: "transparent" }} />
       </div>
     );
   }
@@ -28,27 +55,38 @@ function Shell() {
     return (
       <Routes>
         <Route path="/datenschutz" element={<PrivacyPage />} />
+        <Route path="/hilfe" element={<HelpPage />} />
+        <Route path="/impressum" element={<ImpressumPage />} />
+        <Route path="/uebernehmen" element={<MigratePage />} />
         <Route path="*" element={<Onboarding />} />
       </Routes>
     );
   }
 
+  const hideNav =
+    FULLSCREEN_PATHS.includes(location.pathname) || /^\/zyklus\/[^/]+$/.test(location.pathname);
+
   return (
-    <div className="min-h-full bg-bg">
+    <div className="app-shell">
+      {showTour && <Walkthrough onClose={() => setShowTour(false)} />}
       <Routes>
         <Route path="/" element={<Today />} />
-        <Route path="/kalender" element={<CalendarPage />} />
-        <Route path="/sport" element={<SportPage />} />
-        <Route path="/ernaehrung" element={<NutritionPage />} />
         <Route path="/zyklus" element={<CyclePage />} />
         <Route path="/zyklus/:phaseId" element={<PhaseDetailPage />} />
-        <Route path="/einstellungen" element={<SettingsPage />} />
-        <Route path="/datenschutz" element={<PrivacyPage />} />
-        <Route path="/woche" element={<WeeklyPage />} />
+        <Route path="/ernaehrung" element={<NutritionPage />} />
         <Route path="/supplemente" element={<SupplementsPage />} />
+        <Route path="/sport" element={<SportPage />} />
+        <Route path="/profil" element={<ProfilePage />} />
+        <Route path="/einstellungen" element={<SettingsPage />} />
+        <Route path="/kalender" element={<CalendarPage />} />
+        <Route path="/woche" element={<WeeklyPage />} />
+        <Route path="/datenschutz" element={<PrivacyPage />} />
+        <Route path="/hilfe" element={<HelpPage />} />
+        <Route path="/impressum" element={<ImpressumPage />} />
+        <Route path="/uebernehmen" element={<MigratePage />} />
         <Route path="*" element={<Navigate to="/" replace />} />
       </Routes>
-      <BottomNav />
+      {!hideNav && <BottomNav />}
     </div>
   );
 }

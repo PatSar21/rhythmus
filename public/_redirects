@@ -1,1 +1,16 @@
+# Reihenfolge zaehlt: spezielle Regeln zuerst, die SPA-Regel zuletzt.
+
+# Die geloeschte favicon.svg (lila Blitz der Vite-Vorlage) wird von Netlify
+# weiter ausgeliefert, obwohl sie nicht mehr im Deploy liegt. Das "!" macht
+# die Weiterleitung erzwingend -- ohne das Zeichen gewinnt die Datei.
+/favicon.svg      /favicon.png                301!
+
+# /wissen sind echte Dateien; ohne diese Regeln schluckt die SPA-Regel sie.
+/wissen           /wissen/index.html          200
+/wissen/*         /wissen/:splat/index.html   200
+
+# Landeseiten: ebenfalls echte Dateien.
+/zyklus-app-ohne-konto   /zyklus-app-ohne-konto/index.html   200
+/eisprung-berechnen      /eisprung-berechnen/index.html      200
+
 /*  /index.html  200

@@ -1,9 +1,52 @@
+import { Capacitor } from "@capacitor/core";
+import { Directory, Encoding, Filesystem } from "@capacitor/filesystem";
+import { Share } from "@capacitor/share";
 import type { CyclePhase, DietType, Language, Recipe, Workout } from "./types";
 import { translateWorkout } from "./content";
 import { formatIngredient, getRecipeTitle, mealLabel } from "./nutrition";
 import { t } from "./i18n";
 
-export function downloadTextFile(filename: string, content: string) {
+/**
+ * Das `download`-Attribut auf Blob-Links wird von iOS Safari unzuverlässig unterstützt
+ * (öffnet den Text oft nur im Tab statt ihn zu speichern). Wo verfügbar, nutzen wir
+ * stattdessen das native Teilen-Menü (Web Share API), das dort zuverlässig funktioniert.
+ */
+export async function downloadTextFile(filename: string, content: string) {
+  // In der nativen App (App Store / Play Store) gibt es keinen Browser-Download:
+  // Dort wird die Datei ins App-Verzeichnis geschrieben und übers System-Teilen
+  // weitergereicht, sonst ginge z. B. die Datensicherung ins Leere.
+  if (Capacitor.isNativePlatform()) {
+    try {
+      const { uri } = await Filesystem.writeFile({
+        path: filename,
+        data: content,
+        directory: Directory.Cache,
+        encoding: Encoding.UTF8,
+      });
+      await Share.share({ title: filename, url: uri });
+      return;
+    } catch {
+      // Teilen abgebrochen oder nicht möglich — unten weiter mit dem Web-Weg.
+    }
+  }
+
+  const nav = navigator as Navigator & {
+    canShare?: (data: { files: File[] }) => boolean;
+    share?: (data: { files: File[]; title?: string }) => Promise<void>;
+  };
+
+  if (nav.share && nav.canShare) {
+    try {
+      const file = new File([content], filename, { type: "text/plain;charset=utf-8" });
+      if (nav.canShare({ files: [file] })) {
+        await nav.share({ files: [file], title: filename });
+        return;
+      }
+    } catch {
+      // Nutzerin hat abgebrochen oder Teilen fehlgeschlagen — auf Blob-Download zurückfallen.
+    }
+  }
+
   const blob = new Blob([content], { type: "text/plain;charset=utf-8" });
   const url = URL.createObjectURL(blob);
   const a = document.createElement("a");

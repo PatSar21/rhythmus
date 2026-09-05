@@ -1,6 +1,6 @@
 import { Link } from "react-router-dom";
 import { addDays, format, isToday } from "date-fns";
-import { de, enUS } from "date-fns/locale";
+import { de, enUS, es } from "date-fns/locale";
 import { useAppState } from "../context/AppState";
 import { getCycleInfo, getEffectiveCycleParams, getWeekdayIndex, toLocalDateKey } from "../lib/cycle";
 import {
@@ -17,13 +17,23 @@ import { getNutritionTargets, getRecipeTitle, mealLabel } from "../lib/nutrition
 import { downloadTextFile, formatWeeklyExport } from "../lib/download";
 import { DownloadButton } from "../components/DownloadButton";
 import { EditableShoppingList } from "../components/EditableShoppingList";
-import { t } from "../lib/i18n";
-import type { CyclePhase } from "../lib/types";
+import { SubPage } from "../components/AppScreen";
+import { t, datePattern } from "../lib/i18n";
+import type { CyclePhase, MealType } from "../lib/types";
+
+const MEAL_EMOJI: Record<MealType, string> = { fruehstueck: "🥐", mittag: "🍝", abendessen: "🍽" };
 
 export default function WeeklyPage() {
-  const { profile, periodLogs, trainingLogs, customShoppingItems, addCustomShoppingItem, deleteCustomShoppingItem } = useAppState();
+  const {
+    profile,
+    periodLogs,
+    trainingLogs,
+    customShoppingItems,
+    addCustomShoppingItem,
+    deleteCustomShoppingItem,
+  } = useAppState();
   const lang = profile.language;
-  const locale = lang === "en" ? enUS : de;
+  const locale = lang === "en" ? enUS : lang === "es" ? es : de;
   const lifeStage = getLifeStage(profile.lifeStage);
   const { scaleFactor } = getNutritionTargets(profile, lifeStage);
   const cycleParams = getEffectiveCycleParams(profile.lastPeriodStart, profile.cycleLength, periodLogs);
@@ -31,10 +41,20 @@ export default function WeeklyPage() {
   const today = new Date();
   const dayInfos = Array.from({ length: 7 }, (_, i) => {
     const date = addDays(today, i);
-    const info = getCycleInfo(cycleParams.lastPeriodStart, cycleParams.cycleLength, date, cycleParams.menstruationLength);
+    const info = getCycleInfo(
+      cycleParams.lastPeriodStart,
+      cycleParams.cycleLength,
+      date,
+      cycleParams.menstruationLength,
+    );
     const rawPhase = getCyclePhase(info.phase);
     const phase = translatePhase(rawPhase, lang);
-    const rawWorkout = getWeeklyWorkout(getWeekdayIndex(date), profile.trainingDaysPerWeek, profile.customSport);
+    const rawWorkout = getWeeklyWorkout(
+      getWeekdayIndex(date),
+      profile.trainingDaysPerWeek,
+      profile.customExercisesByDay,
+      profile.customTitleByDay,
+    );
     const workout = translateWorkout(rawWorkout, lang);
     const rawRecipes = getPhaseRecipes(rawPhase, date);
     const recipes = rawRecipes.map((r) => translateRecipe(r, lang));
@@ -56,86 +76,83 @@ export default function WeeklyPage() {
 
   function handleDownload() {
     const exportDays = dayInfos.map(({ date, phase, workout, recipes }) => ({
-      label: `${isToday(date) ? t("Heute", lang) : format(date, "EEEE", { locale })}, ${format(date, "d. MMM", { locale })}`,
+      label: `${isToday(date) ? t("Heute", lang) : format(date, "EEEE", { locale })}, ${format(date, datePattern("d. MMM", lang), { locale })}`,
       phaseLabel: phase.label,
       workout,
       recipes,
     }));
     const fullShoppingList = [...weeklyShoppingList, ...customShoppingItems.map((i) => i.text)];
-    const content = formatWeeklyExport(exportDays, fullShoppingList, profile.dietType, lang);
-    downloadTextFile("rhythmus-woche.txt", content);
+    downloadTextFile("rhythmus-woche.txt", formatWeeklyExport(exportDays, fullShoppingList, profile.dietType, lang));
   }
 
   return (
-    <div className="mx-auto max-w-md px-5 pb-28 pt-12">
-      <Link to="/kalender" className="text-sm text-ink-soft">
-        {t("← Kalender", lang)}
-      </Link>
-      <div className="mt-4 flex items-center justify-between">
-        <h1 className="font-serif text-3xl text-ink">{t("Deine Woche", lang)}</h1>
-        <DownloadButton label={t("Herunterladen", lang)} onClick={handleDownload} />
-      </div>
-      <p className="mt-1 text-sm text-ink-soft">{t("Vorschau auf Training, Mahlzeiten und Einkauf für die nächsten 7 Tage.", lang)}</p>
-
-      <div className="mt-6 flex flex-col gap-3">
-        {dayInfos.map(({ date, phase, workout, recipes, loggedSetCount }) => (
-          <div
-            key={date.toISOString()}
-            className="rounded-2xl border p-4"
-            style={{
-              backgroundColor: phase.colorSoft,
-              borderColor: isToday(date) ? phase.color : "rgba(255,255,255,0.08)",
-            }}
-          >
-            <div className="flex items-center justify-between">
-              <span className="font-medium text-ink capitalize">
-                {isToday(date) ? t("Heute", lang) : format(date, "EEEE", { locale })}
-                <span className="ml-1.5 text-xs font-normal text-ink-soft">{format(date, "d. MMM", { locale })}</span>
-              </span>
-              <span
-                className="rounded-md px-2.5 py-0.5 text-xs font-semibold text-accent-ink"
-                style={{ backgroundColor: phase.color }}
-              >
-                {phase.label}
-              </span>
-            </div>
-            <p className="mt-2 text-xs text-ink-soft">
-              {t("Training:", lang)} {workout.title}
-              {loggedSetCount > 0 && (
-                <span className="text-accent"> · ✓ {loggedSetCount} {t("Sätze protokolliert", lang)}</span>
-              )}
-            </p>
-            <div className="mt-2 space-y-1">
-              {recipes.map((recipe) => (
-                <p key={recipe.title} className="text-sm text-ink">
-                  <span className="text-ink-soft">{mealLabel(recipe.mealType, lang)}: </span>
-                  {getRecipeTitle(recipe, profile.dietType)}
-                </p>
-              ))}
-            </div>
-            <Link to={`/zyklus/${phase.id}`} className="mt-2 inline-block text-sm text-accent">
-              {t("Rezepte & Übungen ansehen →", lang)}
-            </Link>
+    <SubPage
+      backTo="/ernaehrung"
+      backLabel={t("← Zurück", lang)}
+      title={t("Deine Woche", lang)}
+      subtitle={t("Vorschau auf Training, Mahlzeiten und Einkauf für die nächsten 7 Tage.", lang)}
+      action={<DownloadButton label={t("Herunterladen", lang)} onClick={handleDownload} />}
+    >
+      {dayInfos.map(({ date, phase, workout, recipes, loggedSetCount }) => (
+        <div key={date.toISOString()} className="card" style={{ background: phase.colorSoft }}>
+          <div className="card-h">
+            <span
+              className="capitalize"
+              style={{ color: "var(--darkpurple)", textTransform: "none", letterSpacing: 0, fontSize: 13 }}
+            >
+              {isToday(date) ? t("Heute", lang) : format(date, "EEEE", { locale })}
+              <span style={{ color: "var(--muted)", fontWeight: 500 }}> · {format(date, datePattern("d. MMM", lang), { locale })}</span>
+            </span>
+            <span style={{ background: phase.color, color: "#fff", borderRadius: 6, padding: "3px 8px", fontSize: 9 }}>
+              {phase.label}
+            </span>
           </div>
-        ))}
-      </div>
 
-      <section className="mt-8">
-        <h2 className="text-sm font-semibold uppercase tracking-wide text-ink-soft">{t("Einkaufsliste für die Woche", lang)}</h2>
-        <p className="mt-1 text-xs text-ink-soft">
-          {distinctPhases.length === 1 ? t("Zusammengefasst aus dieser Phase:", lang) : t("Zusammengefasst aus diesen Phasen:", lang)}{" "}
-          {distinctPhases.map((p) => translatePhase(p, lang).label).join(", ")}.
-        </p>
-        <div className="mt-2">
-          <EditableShoppingList
-            autoItems={weeklyShoppingList}
-            customItems={customShoppingItems}
-            onAddCustomItem={addCustomShoppingItem}
-            onDeleteCustomItem={deleteCustomShoppingItem}
-            lang={lang}
-          />
+          <div className="row">
+            <div className="dot ic-blue">💪</div>
+            <div className="t">
+              <b>{workout.title}</b>
+              {loggedSetCount > 0 && (
+                <span style={{ color: "var(--coral)", fontWeight: 600 }}>
+                  ✓ {loggedSetCount} {t("Sätze protokolliert", lang)}
+                </span>
+              )}
+            </div>
+          </div>
+
+          {recipes.map((recipe) => (
+            <div key={recipe.title} className="row">
+              <div className="dot ic-orange">{MEAL_EMOJI[recipe.mealType]}</div>
+              <div className="t">
+                <b>{getRecipeTitle(recipe, profile.dietType)}</b>
+                <span>{mealLabel(recipe.mealType, lang)}</span>
+              </div>
+            </div>
+          ))}
+
+          <Link
+            to={`/zyklus/${phase.id}?date=${toLocalDateKey(date)}`}
+            className="addset"
+            style={{ display: "block", textAlign: "center", textDecoration: "none" }}
+          >
+            {t("Rezepte & Übungen ansehen →", lang)}
+          </Link>
         </div>
-      </section>
-    </div>
+      ))}
+
+      <div className="shelp">
+        {distinctPhases.length === 1
+          ? t("Zusammengefasst aus dieser Phase:", lang)
+          : t("Zusammengefasst aus diesen Phasen:", lang)}{" "}
+        {distinctPhases.map((p) => translatePhase(p, lang).label).join(", ")}.
+      </div>
+      <EditableShoppingList
+        autoItems={weeklyShoppingList}
+        customItems={customShoppingItems}
+        onAddCustomItem={addCustomShoppingItem}
+        onDeleteCustomItem={deleteCustomShoppingItem}
+        lang={lang}
+      />
+    </SubPage>
   );
 }

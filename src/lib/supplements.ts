@@ -1,5 +1,5 @@
 import { t } from "./i18n";
-import type { Language } from "./types";
+import type { CyclePhaseId, Language } from "./types";
 
 export interface SupplementIngredient {
   label: string;
@@ -23,7 +23,45 @@ export interface Supplement {
   flag?: string;
   /** Nur beim Omega-3-Sonderfall: Herstellerempfehlung vs. im Rhythmus-Plan vorgesehene Dosis. */
   doseGroups?: SupplementDoseGroup[];
+  /** Zyklusphasen, zu deren Ernährungsfokus (aus dem Fitnessplan-Projekt) dieses Supplement inhaltlich passt. */
+  cyclePhases?: CyclePhaseId[];
 }
+
+/**
+ * Zyklusrelevante Erkenntnisse aus dem ursprünglichen Fitnessplan-Projekt (Phasen-Ernährungsfokus,
+ * siehe `CYCLE_PHASES` in content.ts): welche Nährstoffe pro Phase im Vordergrund stehen und ob sie
+ * im aktuellen Blueprint-Sortiment abgedeckt sind, oder als Lücke separat betrachtet werden sollten.
+ */
+export interface CyclePhaseSupplementNote {
+  phase: CyclePhaseId;
+  /** Nährstofffokus dieser Phase (aus dem Fitnessplan-Projekt). */
+  focus: string;
+  /** Im aktuellen Sortiment nicht enthaltene, aber für diese Phase relevante Nährstoffe. */
+  gaps: string;
+}
+
+export const CYCLE_SUPPLEMENT_NOTES: CyclePhaseSupplementNote[] = [
+  {
+    phase: "menstruation",
+    focus: "Eisen, Magnesium, entzündungshemmend",
+    gaps: "Eisen und Magnesium sind jetzt über den Cycle Complex Botanicals abgedeckt — ein separates Eisenpräparat lohnt sich trotzdem erst nach einem Blutbild.",
+  },
+  {
+    phase: "follikel",
+    focus: "Protein hoch, komplexe Kohlenhydrate, Fermentiertes für die Darmflora",
+    gaps: "Kein spezifisches Supplement nötig — der Fokus liegt hier auf Ernährung, nicht auf Nahrungsergänzung.",
+  },
+  {
+    phase: "ovulation",
+    focus: "Antioxidantien, Zink",
+    gaps: "Zink ist über den Cycle Complex Botanicals im Sortiment enthalten (Fokus Menstruation/Luteal) — ein eigenständiges Ovulations-Produkt gibt es dafür nicht.",
+  },
+  {
+    phase: "luteal",
+    focus: "Kalzium, Vitamin B6 gegen PMS, Magnesium",
+    gaps: "Vitamin B6 und Magnesium sind jetzt über den Cycle Complex Botanicals abgedeckt, ergänzt um Melatonin Pflanzlich für die in dieser Phase häufigen Schlafstörungen. Kalzium bleibt im aktuellen Sortiment eine Lücke.",
+  },
+];
 
 /** Datenstand der Herstellerangaben (nicht unabhängig laboranalysiert). */
 export const SUPPLEMENTS_SOURCE_DATE = "2026-07-15";
@@ -53,6 +91,7 @@ export const SUPPLEMENTS: Supplement[] = [
     contraindications: [
       "Schwangerschaft, Stillzeit, unter 18 Jahren. Medikamenteneinnahme nur unter ärztlicher Aufsicht.",
     ],
+    cyclePhases: ["menstruation"],
   },
   {
     id: "vitamin-k2-tropfen-100mcg",
@@ -73,6 +112,7 @@ export const SUPPLEMENTS: Supplement[] = [
       { label: "Lycopin", amount: 15, unit: "mg" },
       { label: "Açaí-Pulver", amount: 100, unit: "mg" },
     ],
+    cyclePhases: ["ovulation"],
   },
   {
     id: "astaxanthin-bioastin-8mg",
@@ -84,6 +124,7 @@ export const SUPPLEMENTS: Supplement[] = [
     contraindications: [
       "Säuglinge, Kinder/Jugendliche unter 14 Jahren. Nicht mit weiteren Astaxanthinester-Präparaten am selben Tag kombinieren.",
     ],
+    cyclePhases: ["ovulation"],
   },
   {
     id: "lutein-zeaxanthin",
@@ -95,6 +136,7 @@ export const SUPPLEMENTS: Supplement[] = [
       { label: "Lutein", amount: 20, unit: "mg" },
       { label: "Zeaxanthin", amount: 4.5, unit: "mg" },
     ],
+    cyclePhases: ["ovulation"],
   },
   {
     id: "glutathion-s-acetyl-100mg",
@@ -104,6 +146,7 @@ export const SUPPLEMENTS: Supplement[] = [
     vegan: true,
     ingredients: [{ label: "S-Acetyl-Glutathion", amount: 100, unit: "mg" }],
     contraindications: ["Kinder unter 7 Jahren."],
+    cyclePhases: ["ovulation"],
   },
   {
     id: "curcuma-23000-forte",
@@ -118,6 +161,7 @@ export const SUPPLEMENTS: Supplement[] = [
       { label: "Piperin", amount: "enthalten", unit: "" },
     ],
     flag: "Piperin ist ein CYP3A4-Hemmer und kann den Medikamenten-Metabolismus beeinflussen.",
+    cyclePhases: ["menstruation"],
   },
   {
     id: "ingwer-fermentiert",
@@ -127,6 +171,7 @@ export const SUPPLEMENTS: Supplement[] = [
     vegan: true,
     ingredients: [{ label: "Fermentiertes Ingwerpulver", amount: 300, unit: "mg" }],
     flag: "Fermentiert mit Koji-Pilz (Aspergillus oryzae) — kein Speise-/Vitalpilz, erscheint nicht als Zutat im Endprodukt.",
+    cyclePhases: ["menstruation"],
   },
   {
     id: "allicin-knoblauchextrakt",
@@ -165,6 +210,50 @@ export const SUPPLEMENTS: Supplement[] = [
       },
     ],
     flag: "Der Plan sieht 2 Kapseln/Tag vor — das liegt über der Herstellerempfehlung von 1 Kapsel/Tag.",
+    cyclePhases: ["luteal"],
+  },
+  {
+    id: "cycle-complex-botanicals",
+    name: "Cycle Complex Botanicals",
+    url: "https://www.sunday.de/en/cycle-complex-botanicals-capsules.html",
+    doseLabel: "1 Kapsel",
+    vegan: true,
+    ingredients: [
+      { label: "Vitamin B6 (als P-5-P)", amount: "enthalten", unit: "" },
+      { label: "Eisen (als Eisenbisglycinat)", amount: "enthalten", unit: "" },
+      { label: "Magnesium (als Magnesiummalat)", amount: "enthalten", unit: "" },
+      { label: "Zink (als Zinkpicolinat)", amount: "enthalten", unit: "" },
+      { label: "Safranextrakt", amount: "enthalten", unit: "" },
+      { label: "Frauenmantelextrakt", amount: "enthalten", unit: "" },
+      { label: "Mönchspfefferextrakt", amount: "enthalten", unit: "" },
+    ],
+    contraindications: [
+      "Schwangerschaft, Stillzeit. Mönchspfeffer kann den Hormonhaushalt beeinflussen — bei hormoneller Verhütung (z. B. der Pille) vorab ärztlich abklären.",
+    ],
+    flag: "Deckt Eisen, Magnesium, Vitamin B6 und Zink in einem Produkt ab — separate Einzelpräparate dafür sind bei Einnahme meist nicht zusätzlich nötig. Genaue mg-Angaben stehen auf der Produktseite.",
+    cyclePhases: ["menstruation", "luteal"],
+  },
+  {
+    id: "melatonin-pflanzlich-1mg",
+    name: "Melatonin Pflanzlich 1mg",
+    url: "https://www.sunday.de/en/melatonin-plant-based-1mg-capsules.html",
+    doseLabel: "1 Kapsel",
+    vegan: true,
+    ingredients: [{ label: "Melatonin (aus Johanniskraut-Extrakt)", amount: 1, unit: "mg" }],
+    contraindications: [
+      "Schwangerschaft, Stillzeit, Kinder und Jugendliche. Nur zur kurzfristigen Anwendung, abends vor dem Schlafengehen.",
+    ],
+    flag: "Johanniskraut-Extrakt ist ein starker CYP3A4-Induktor und kann die Wirkung hormoneller Verhütungsmittel (z. B. der Pille), Antidepressiva und Blutverdünnern abschwächen — vor Einnahme unbedingt ärztlich abklären.",
+    cyclePhases: ["luteal"],
+  },
+  {
+    id: "kollagen-sunglow-pure",
+    name: "Kollagen Pulver SunGlow Pure",
+    url: "https://www.sunday.de/en/collagen-powder-sunglow-pure-neutral.html",
+    doseLabel: "10 g (ca. 1 gehäufter EL)",
+    vegan: false,
+    ingredients: [{ label: "Kollagenhydrolysat (Typ I & III, 2000 Da)", amount: 10, unit: "g" }],
+    contraindications: ["Nicht vegan — aus Weiderind. Bei Fischallergie oder veganer Ernährung nicht geeignet."],
   },
 ];
 
@@ -182,4 +271,9 @@ export function translateSupplement(s: Supplement, lang: Language): Supplement {
       ingredients: g.ingredients.map((i) => ({ ...i, label: t(i.label, lang) })),
     })),
   };
+}
+
+export function translateCyclePhaseSupplementNote(note: CyclePhaseSupplementNote, lang: Language): CyclePhaseSupplementNote {
+  if (lang === "de") return note;
+  return { ...note, focus: t(note.focus, lang), gaps: t(note.gaps, lang) };
 }

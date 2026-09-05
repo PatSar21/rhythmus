@@ -1,8 +1,19 @@
 import { useState } from "react";
 import { Link } from "react-router-dom";
+import { addDays, differenceInCalendarDays, format, startOfWeek } from "date-fns";
+import { de, enUS, es } from "date-fns/locale";
 import { useAppState } from "../context/AppState";
-import { getCycleInfo, getEffectiveCycleParams, getWeekdayIndex, toLocalDateKey } from "../lib/cycle";
 import {
+  getCycleInfo,
+  getEffectiveCycleParams,
+  getOvulationPrediction,
+  getWeekdayIndex,
+  parseLocalDateKey,
+  toLocalDateKey,
+} from "../lib/cycle";
+import {
+  PHASE_FILL_GRADIENT,
+  buildWeeklyPlan,
   getCyclePhase,
   getGentleAlternativeWorkout,
   getLifeStage,
@@ -11,10 +22,13 @@ import {
   translateLifeStage,
   translateWorkout,
 } from "../lib/content";
-import { t } from "../lib/i18n";
+import { t, datePattern } from "../lib/i18n";
+import { adaptText, getNutritionTargets } from "../lib/nutrition";
 import { ENERGY_LEVELS, ENERGY_EMOJI, ENERGY_LABEL_DE, isLowEnergyStreak } from "../lib/energy";
 import { ExerciseLogRow } from "../components/ExerciseLogRow";
+import { AppScreen } from "../components/AppScreen";
 import type { EnergyCheckIn } from "../lib/types";
+import { SourceNote } from "../components/Sources";
 
 const LOW_ENERGY_STREAK_DAYS = 3;
 
@@ -31,7 +45,8 @@ export default function Today() {
     trainingLogs,
     addTrainingSet,
     removeTrainingSet,
-    signOut,
+    completedWorkouts,
+    toggleWorkoutDone,
   } = useAppState();
   const lang = profile.language;
   const cycleParams = getEffectiveCycleParams(profile.lastPeriodStart, profile.cycleLength, periodLogs);
@@ -41,15 +56,28 @@ export default function Today() {
     new Date(),
     cycleParams.menstruationLength,
   );
-  const phase = translatePhase(getCyclePhase(phaseId), lang);
+  const rawPhase = getCyclePhase(phaseId);
+  const phase = translatePhase(rawPhase, lang);
+  const { daysUntilNextPeriod } = getOvulationPrediction(
+    cycleParams.lastPeriodStart,
+    cycleParams.cycleLength,
+    new Date(),
+    cycleParams.menstruationLength,
+  );
   const activePeriodLog = periodLogs.find((l) => !l.endDate);
   const periodDayNumber = activePeriodLog
-    ? Math.max(1, Math.round((Date.now() - new Date(activePeriodLog.startDate).getTime()) / 86_400_000) + 1)
+    ? Math.max(1, differenceInCalendarDays(new Date(), parseLocalDateKey(activePeriodLog.startDate)) + 1)
     : 0;
   const lifeStage = translateLifeStage(getLifeStage(profile.lifeStage), lang);
+  const nutritionTargets = getNutritionTargets(profile, getLifeStage(profile.lifeStage));
   const now = new Date();
   const todayKey = toLocalDateKey(now);
-  const scheduledWorkout = getWeeklyWorkout(getWeekdayIndex(now), profile.trainingDaysPerWeek, profile.customSport);
+  const scheduledWorkout = getWeeklyWorkout(
+    getWeekdayIndex(now),
+    profile.trainingDaysPerWeek,
+    profile.customExercisesByDay,
+    profile.customTitleByDay,
+  );
   const gentleWorkout = getGentleAlternativeWorkout();
   const feelsLow = todaysCheckIn?.level === "niedrig";
   const isAlreadyGentle = scheduledWorkout.title === "Ruhetag" || scheduledWorkout.title === gentleWorkout.title;
@@ -59,6 +87,19 @@ export default function Today() {
   const workout = translateWorkout(rawWorkout, lang);
   const isTrainingDay = scheduledWorkout.title !== "Ruhetag";
   const showLowEnergyHint = isLowEnergyStreak(checkIns, now, LOW_ENERGY_STREAK_DAYS);
+
+  // Trainingstage diese Woche, an denen mindestens ein Satz protokolliert wurde.
+  const weekPlan = buildWeeklyPlan(profile.trainingDaysPerWeek, profile.customExercisesByDay, profile.customTitleByDay);
+  const monday = startOfWeek(now, { weekStartsOn: 1 });
+  // Gezählt wird, was ausdrücklich abgehakt wurde — nicht, wo zufällig ein Satz steht.
+  const weekDaysLogged = weekPlan.reduce(
+    (count, _rawDay, i) => (completedWorkouts.includes(toLocalDateKey(addDays(monday, i))) ? count + 1 : count),
+    0,
+  );
+  const isTodayDone = completedWorkouts.includes(todayKey);
+  const workoutPct = profile.trainingDaysPerWeek
+    ? Math.min(100, Math.round((weekDaysLogged / profile.trainingDaysPerWeek) * 100))
+    : 0;
 
   const reminders: string[] = [];
   if (profile.remindEnergyCheckin && !todaysCheckIn) {
@@ -71,176 +112,247 @@ export default function Today() {
     reminders.push(`${t("Supplement-Tipp:", lang)} ${lifeStage.supplements[0]}`);
   }
 
-  const today = now.toLocaleDateString(lang === "en" ? "en-US" : "de-DE", {
-    weekday: "long",
-    day: "numeric",
-    month: "long",
-  });
+  const todayLabel = now.toLocaleDateString(
+    lang === "en" ? "en-US" : lang === "es" ? "es-ES" : "de-DE",
+    {
+      weekday: "long",
+      day: "numeric",
+      month: "long",
+    },
+  );
 
   function checkIn(level: EnergyCheckIn["level"]) {
     addCheckIn({ date: toLocalDateKey(new Date()), level });
   }
 
   return (
-    <div className="mx-auto max-w-md px-5 pb-28 pt-12">
-      <div className="flex items-start justify-between">
-        <p className="text-sm text-ink-soft">{today}</p>
-        <div className="flex items-center gap-3">
-          <Link to="/einstellungen" className="text-xs text-ink-soft underline underline-offset-2">
-            {t("Einstellungen", lang)}
-          </Link>
-          <button onClick={() => signOut()} className="text-xs text-ink-soft underline underline-offset-2">
-            {t("Abmelden", lang)}
-          </button>
+    <AppScreen
+      title={t("Heute", lang)}
+      greeting={`${t("Hallo", lang)}${profile.name ? ` ${profile.name}` : ""} 👋`}
+    >
+      {/* Phasen-Hero */}
+      <div className="phasehero" style={{ background: PHASE_FILL_GRADIENT[phaseId] }}>
+        <div className="ring" />
+        <div className="day">
+          {t("Zyklustag", lang)} {dayOfCycle}
         </div>
-      </div>
-      <h1 className="mt-0.5 font-serif text-3xl text-ink">
-        {t("Hallo", lang)}{profile.name ? `, ${profile.name}` : ""}.
-      </h1>
-
-      <div
-        className="mt-6 rounded-2xl border border-ink/8 p-5"
-        style={{ backgroundColor: phase.colorSoft }}
-      >
-        <div className="flex items-center justify-between">
-          <span
-            className="rounded-md px-3 py-1 text-xs font-semibold tracking-wide text-accent-ink"
-            style={{ backgroundColor: phase.color }}
-          >
-            {phase.label}
-          </span>
-          <span className="text-xs text-ink-soft">{t("Tag", lang)} {dayOfCycle} · {lifeStage.label}</span>
-        </div>
-        <p className="mt-3 text-ink">{phase.trainingFokus}</p>
+        <div className="phase">{phase.label}</div>
+        <div className="desc">{phase.trainingFokus}</div>
       </div>
 
-      <section className="mt-4">
+      {/* Kennzahlen */}
+      <div className="mgrid">
+        <div className="metric">
+          <div className="ic ic-orange">⚡</div>
+          <div className="val">{todaysCheckIn ? t(ENERGY_LABEL_DE[todaysCheckIn.level], lang) : "–"}</div>
+          <div className="lbl">{t("Energielevel", lang)}</div>
+        </div>
+        <div className="metric">
+          <div className="ic ic-coral">🩸</div>
+          <div className="val">
+            {activePeriodLog ? `${t("Tag", lang)} ${periodDayNumber}` : `${daysUntilNextPeriod} ${t("Tage", lang)}`}
+          </div>
+          <div className="lbl">{activePeriodLog ? t("Periode läuft", lang) : t("bis Periode", lang)}</div>
+        </div>
+        <div className="metric">
+          <div className="ic ic-blue">💪</div>
+          <div className="val">
+            {weekDaysLogged} / {profile.trainingDaysPerWeek}
+          </div>
+          <div className="lbl">{t("Workouts diese Woche", lang)}</div>
+        </div>
+        <div className="metric">
+          <div className="ic ic-purple">🍽</div>
+          <div className="val">{nutritionTargets.calorieTarget}</div>
+          <div className="lbl">{t("kcal-Ziel", lang)}</div>
+        </div>
+      </div>
+
+      {/* Periode */}
+      <div className="card">
+        <div className="card-h">
+          {t("Deine Periode", lang)}
+          <span style={{ color: "var(--purple)", textTransform: "none", letterSpacing: 0 }}>{todayLabel}</span>
+        </div>
         {activePeriodLog ? (
-          <div className="flex items-center justify-between gap-3 rounded-2xl border border-ink/8 bg-surface p-4">
-            <p className="text-sm text-ink">
-              {t("Tag", lang)} {periodDayNumber} {t("deiner Periode", lang)}
-            </p>
-            <button
-              onClick={() => endPeriodToday()}
-              className="shrink-0 rounded-lg border border-ink/15 px-3.5 py-2 text-xs font-medium text-ink transition-colors active:opacity-80"
-            >
+          <>
+            <div className="row">
+              <div className="dot ic-coral">🩸</div>
+              <div className="t">
+                <b>
+                  {t("Tag", lang)} {periodDayNumber} {t("deiner Periode", lang)}
+                </b>
+                <span>
+                  {t("seit", lang)}{" "}
+                  {format(parseLocalDateKey(activePeriodLog.startDate), datePattern("d. MMMM", lang), {
+                    locale: lang === "en" ? enUS : lang === "es" ? es : de,
+                  })}
+                </span>
+              </div>
+            </div>
+            <button className="pbtn ghost" onClick={() => endPeriodToday()}>
               {t("Periode heute beendet", lang)}
             </button>
-          </div>
+          </>
         ) : (
-          <button
-            onClick={() => startPeriodToday()}
-            className="w-full rounded-2xl border border-ink/8 bg-surface py-3.5 text-sm font-medium text-ink transition-colors active:opacity-80"
-          >
-            {t("Periode beginnt heute", lang)}
+          <button className="pbtn" onClick={() => startPeriodToday()}>
+            🩸 {t("Periode beginnt heute", lang)}
           </button>
         )}
         {periodLogs.length > 0 && (
-          <button onClick={() => undoLastPeriodLog()} className="mt-1.5 text-xs text-ink-soft underline underline-offset-2">
+          <button className="hint" style={{ width: "100%", background: "none", border: "none", cursor: "pointer" }} onClick={() => undoLastPeriodLog()}>
             {t("Letzten Eintrag rückgängig machen", lang)}
           </button>
         )}
-      </section>
+      </div>
 
       {reminders.length > 0 && (
-        <section className="mt-4">
-          <div className="rounded-2xl border border-ink/8 bg-surface p-4">
-            <h2 className="text-xs font-semibold uppercase tracking-wide text-ink-soft">{t("Erinnerungen", lang)}</h2>
-            <ul className="mt-2 space-y-1.5 text-sm text-ink">
-              {reminders.map((r) => (
-                <li key={r}>· {r}</li>
-              ))}
-            </ul>
-          </div>
-        </section>
+        <div className="card">
+          <div className="card-h">{t("Erinnerungen", lang)}</div>
+          {reminders.map((r) => (
+            <div key={r} className="row">
+              <div className="dot ic-orange">🔔</div>
+              <div className="t">
+                <b>{r}</b>
+              </div>
+            </div>
+          ))}
+        </div>
       )}
 
-      <section className="mt-6">
-        <h2 className="text-sm font-semibold uppercase tracking-wide text-ink-soft">{t("Heutiges Training", lang)} · {workout.title}</h2>
+      {/* Energie-Check-in */}
+      <div className="card">
+        <div className="card-h">{t("Wie ist deine Energie heute?", lang)}</div>
+        <div className="chips">
+          {ENERGY_LEVELS.map((level) => (
+            <button
+              key={level}
+              className={`chip ${todaysCheckIn?.level === level ? "on" : ""}`}
+              onClick={() => checkIn(level)}
+            >
+              {ENERGY_EMOJI[level]} {t(ENERGY_LABEL_DE[level], lang)}
+            </button>
+          ))}
+        </div>
+        {showLowEnergyHint && (
+          <div className="infobox">
+            {t("Deine Energie war die letzten 3 Tage niedrig.", lang)}{" "}
+            <Link to="/einstellungen" style={{ color: "var(--coral)", fontWeight: 700 }}>
+              {t("Trainingsintensität anpassen →", lang)}
+            </Link>
+          </div>
+        )}
+      </div>
+
+      {/* Heutiges Training */}
+      <div className="card">
+        <div className="card-h">
+          {t("Heutiges Training", lang)}
+          <Link to="/sport" className="edit">
+            {t("Anpassen", lang)}
+          </Link>
+        </div>
+        <h2 className="sec">{workout.title}</h2>
 
         {usingGentleWorkout && (
-          <div className="mt-2 rounded-2xl border border-accent/30 bg-accent/10 p-3.5">
-            <p className="text-sm text-ink">
-              {t("Du fühlst dich heute schwächer — hier ein sanfterer Vorschlag.", lang)}
-            </p>
-            <button onClick={() => setShowScheduledAnyway(true)} className="mt-1.5 text-xs text-accent">
+          <div className="infobox" style={{ marginBottom: 12, marginTop: 0 }}>
+            {t("Du fühlst dich heute schwächer — hier ein sanfterer Vorschlag.", lang)}{" "}
+            <button
+              onClick={() => setShowScheduledAnyway(true)}
+              style={{ color: "var(--coral)", fontWeight: 700, background: "none", border: "none", padding: 0, cursor: "pointer", fontFamily: "inherit", fontSize: 11 }}
+            >
               {t("Trotzdem geplantes Training zeigen", lang)}
             </button>
           </div>
         )}
 
-        <div className="mt-2 rounded-2xl border border-ink/8 bg-surface p-4">
-          <div className="space-y-3">
-            {workout.exercises.map((ex, i) => {
-              const rawName = rawWorkout.exercises[i].name;
-              const entry = trainingLogs.find((l) => l.date === todayKey && l.exerciseName === rawName);
-              return (
+        {workout.exercises.length === 0 ? (
+          <p style={{ fontSize: 13, color: "var(--muted)" }}>{t("Heute ist Ruhetag — Regeneration zählt auch.", lang)}</p>
+        ) : (
+          workout.exercises.map((ex, i) => {
+            const rawName = rawWorkout.exercises[i].name;
+            const entry = trainingLogs.find((l) => l.date === todayKey && l.exerciseName === rawName);
+            return (
+              <div key={rawName} style={i > 0 ? { marginTop: 18, paddingTop: 16, borderTop: "1px solid var(--line)" } : undefined}>
                 <ExerciseLogRow
-                  key={rawName}
                   exercise={ex}
                   loggedSets={entry?.sets ?? []}
                   onAddSet={(set) => addTrainingSet(todayKey, rawName, set)}
                   onRemoveSet={(idx) => removeTrainingSet(todayKey, rawName, idx)}
                   lang={lang}
+                  note={i === 0 ? phase.intensityNote : undefined}
                 />
-              );
-            })}
-          </div>
-          <p className="mt-3 text-sm text-ink-soft">{phase.intensityNote}</p>
-        </div>
-      </section>
+              </div>
+            );
+          })
+        )}
 
-      {showLowEnergyHint && (
-        <section className="mt-4">
-          <div className="rounded-2xl border border-accent/30 bg-accent/10 p-4">
-            <p className="text-sm text-ink">
-              {t("Deine Energie war die letzten 3 Tage niedrig.", lang)}
-            </p>
-            <p className="mt-1 text-sm text-ink-soft">
-              {t("Erwäge, deine Trainingsintensität für ein paar Tage zu reduzieren.", lang)}
-            </p>
-            <Link to="/einstellungen" className="mt-2 inline-block text-sm text-accent">
-              {t("Trainingsintensität anpassen →", lang)}
-            </Link>
-          </div>
-        </section>
-      )}
+        {workout.exercises.length > 0 && (
+          <button className={`donebar ${isTodayDone ? "on" : ""}`} onClick={() => toggleWorkoutDone(todayKey)}>
+            <span className="box">✓</span>
+            {isTodayDone ? t("Training erledigt", lang) : t("Training als erledigt markieren", lang)}
+          </button>
+        )}
+      </div>
 
-      <section className="mt-4">
-        <h2 className="text-sm font-semibold uppercase tracking-wide text-ink-soft">{t("Ernährung heute", lang)}</h2>
-        <div className="mt-2 rounded-2xl border border-ink/8 bg-surface p-4">
-          <p className="text-ink">{phase.ernaehrungFokus}</p>
-          <ul className="mt-2 space-y-1 text-sm text-ink-soft">
-            {phase.lebensmittel.slice(0, 3).map((item) => (
-              <li key={item}>· {item}</li>
-            ))}
-          </ul>
-          <Link to={`/zyklus/${phase.id}`} className="mt-3 inline-block text-sm text-accent">
-            {t("Rezepte & Einkaufsliste ansehen →", lang)}
+      {/* Ernährung heute */}
+      <div className="card">
+        <div className="card-h">
+          {t("Ernährung heute", lang)}
+          <Link to="/ernaehrung" className="edit">
+            {t("Alle ansehen", lang)}
           </Link>
         </div>
-      </section>
+        <h2 className="sec">{phase.ernaehrungFokus}</h2>
+        {rawPhase.lebensmittel.slice(0, 3).map((item) => (
+          <div key={item} className="row">
+            <div className="dot ic-orange">🥗</div>
+            <div className="t">
+              <b>{t(adaptText(item, profile.dietType), lang)}</b>
+            </div>
+          </div>
+        ))}
+      </div>
 
-      <section className="mt-4">
-        <h2 className="text-sm font-semibold uppercase tracking-wide text-ink-soft">{t("Wie ist deine Energie heute?", lang)}</h2>
-        <div className="mt-2 grid grid-cols-3 gap-2">
-          {ENERGY_LEVELS.map((level) => {
-            const active = todaysCheckIn?.level === level;
-            return (
-              <button
-                key={level}
-                onClick={() => checkIn(level)}
-                className={`flex flex-col items-center gap-1 rounded-2xl border py-4 transition-colors ${
-                  active ? "border-accent bg-accent/10" : "border-ink/8 bg-surface"
-                }`}
-              >
-                <span className="text-xl">{ENERGY_EMOJI[level]}</span>
-                <span className="text-xs font-medium text-ink">{t(ENERGY_LABEL_DE[level], lang)}</span>
-              </button>
-            );
-          })}
+      {/* Tagesziele */}
+      <div className="card">
+        <div className="card-h">{t("Deine Tagesziele", lang)}</div>
+        <div className="goal">
+          <div className="gi ic-blue">💪</div>
+          <div className="gt">
+            <b>{t("Workouts diese Woche", lang)}</b>
+            <div className="gbar">
+              <i style={{ width: `${workoutPct}%`, background: "linear-gradient(90deg,#1e90ff,#5ac8ff)" }} />
+            </div>
+          </div>
+          <div className="gv">
+            {weekDaysLogged} / {profile.trainingDaysPerWeek}
+          </div>
         </div>
-      </section>
-    </div>
+        <div className="goal">
+          <div className="gi ic-orange">🍽</div>
+          <div className="gt">
+            <b>{t("Kalorien / Tag", lang)}</b>
+          </div>
+          <div className="gv">{nutritionTargets.calorieTarget} kcal</div>
+        </div>
+        <div className="goal">
+          <div className="gi ic-coral">🫘</div>
+          <div className="gt">
+            <b>{t("Protein / Tag", lang)}</b>
+          </div>
+          <div className="gv">{nutritionTargets.proteinTargetG} g</div>
+        </div>
+        <div className="goal">
+          <div className="gi ic-purple">📊</div>
+          <div className="gt">
+            <b>BMI</b>
+            <span style={{ fontSize: 11, color: "var(--muted)" }}>{nutritionTargets.bmiCategory}</span>
+          </div>
+          <div className="gv">{nutritionTargets.bmi.toFixed(1)}</div>
+        </div>
+      </div>
+      <SourceNote topic="zyklus" />
+    </AppScreen>
   );
 }

@@ -1,17 +1,47 @@
 import { useState } from "react";
-import { Link } from "react-router-dom";
+import { Link, useNavigate } from "react-router-dom";
 import { useAppState } from "../context/AppState";
 import { getCycleInfo, getEffectiveCycleParams } from "../lib/cycle";
-import { getCyclePhase, getLifeStage, getPhaseRecipes, translatePhase, translateLifeStage, translateRecipe } from "../lib/content";
-import { adaptText, dietLabel, getMealCalories, getNutritionTargets, getRecipeTitle, mealLabel } from "../lib/nutrition";
+import {
+  getCyclePhase,
+  getLifeStage,
+  getPhaseRecipes,
+  getShoppingList,
+  translatePhase,
+  translateLifeStage,
+  translateRecipe,
+} from "../lib/content";
+import {
+  adaptText,
+  getMealCalories,
+  getNutritionTargets,
+  getRecipeTitle,
+  mealLabel,
+} from "../lib/nutrition";
+import { EditableShoppingList } from "../components/EditableShoppingList";
+import { AppScreen } from "../components/AppScreen";
 import { t } from "../lib/i18n";
 import type { MealType } from "../lib/types";
+import { SourceNote } from "../components/Sources";
 
 const MEAL_TYPES: MealType[] = ["fruehstueck", "mittag", "abendessen"];
+const MEAL_EMOJI: Record<MealType, string> = { fruehstueck: "🥐", mittag: "🍝", abendessen: "🍽" };
+const MEAL_TINT: Record<MealType, string> = { fruehstueck: "ic-orange", mittag: "ic-blue", abendessen: "ic-coral" };
 
 export default function NutritionPage() {
-  const { profile, periodLogs, customRecipes, addCustomRecipe, deleteCustomRecipe, addCustomShoppingItem } = useAppState();
+  const {
+    profile,
+    periodLogs,
+    customRecipes,
+    addCustomRecipe,
+    deleteCustomRecipe,
+    customShoppingItems,
+    addCustomShoppingItem,
+    deleteCustomShoppingItem,
+  } = useAppState();
   const lang = profile.language;
+  const navigate = useNavigate();
+  const [tab, setTab] = useState<"heute" | "einkauf">("heute");
 
   const [showAddForm, setShowAddForm] = useState(false);
   const [openCustomRecipe, setOpenCustomRecipe] = useState<string | null>(null);
@@ -35,6 +65,7 @@ export default function NutritionPage() {
     setAddIngredientsToList(false);
     setShowAddForm(false);
   }
+
   const lifeStage = translateLifeStage(getLifeStage(profile.lifeStage), lang);
   const cycleParams = getEffectiveCycleParams(profile.lastPeriodStart, profile.cycleLength, periodLogs);
   const { phase: phaseId } = getCycleInfo(
@@ -46,236 +77,269 @@ export default function NutritionPage() {
   const rawPhase = getCyclePhase(phaseId);
   const phase = translatePhase(rawPhase, lang);
   const targets = getNutritionTargets(profile, getLifeStage(profile.lifeStage));
-  const recipes = getPhaseRecipes(rawPhase).map((r) => translateRecipe(r, lang));
+  const rawRecipes = getPhaseRecipes(rawPhase);
+  const recipes = rawRecipes.map((r) => translateRecipe(r, lang));
+  const shoppingList = getShoppingList(rawRecipes, profile.dietType, targets.scaleFactor, lang);
 
   return (
-    <div className="mx-auto max-w-md px-5 pb-28 pt-12">
-      <div className="flex items-start justify-between">
-        <h1 className="font-serif text-3xl text-ink">{t("Ernährung", lang)}</h1>
-        <Link to="/einstellungen" className="text-xs text-ink-soft underline underline-offset-2">
-          {dietLabel(profile.dietType, lang)} {t("ändern", lang)}
-        </Link>
-      </div>
-      <p className="mt-1 text-sm text-ink-soft">
-        {t("Abgestimmt auf", lang)} {lifeStage.label.toLowerCase()}, {t("deine Zyklusphase und deine Körperdaten.", lang)}
-      </p>
-
-      <section className="mt-5 rounded-2xl border border-ink/8 bg-surface p-4">
-        <h2 className="text-xs font-semibold uppercase tracking-wide text-ink-soft">{t("Deine Tagesziele", lang)}</h2>
-        <div className="mt-2 grid grid-cols-3 gap-2 text-center">
-          <div>
-            <p className="font-serif text-xl text-ink">{targets.calorieTarget}</p>
-            <p className="text-xs text-ink-soft">{t("kcal/Tag", lang)}</p>
-          </div>
-          <div>
-            <p className="font-serif text-xl text-ink">{targets.proteinTargetG} g</p>
-            <p className="text-xs text-ink-soft">{t("Protein/Tag", lang)}</p>
-          </div>
-          <div>
-            <p className="font-serif text-xl text-ink">{targets.bmi.toFixed(1)}</p>
-            <p className="text-xs text-ink-soft">BMI · {targets.bmiCategory}</p>
-          </div>
-        </div>
-        <p className="mt-3 text-xs text-ink-soft">
-          {t("Grobe Schätzung auf Basis deiner Angaben — kein medizinischer Rat. Rezeptmengen unten sind bereits darauf skaliert.", lang)}
-        </p>
-      </section>
-
-      <div className="mt-4 rounded-2xl border border-ink/8 p-4" style={{ backgroundColor: phase.colorSoft }}>
-        <span className="rounded-md px-2.5 py-0.5 text-xs font-semibold text-accent-ink" style={{ backgroundColor: phase.color }}>
-          {t("Heute ·", lang)} {phase.label}
-        </span>
-        <p className="mt-2 text-ink">{phase.ernaehrungFokus}</p>
-        <ul className="mt-2 space-y-1 text-sm text-ink">
-          {rawPhase.lebensmittel.map((item) => (
-            <li key={item}>· {t(adaptText(item, profile.dietType), lang)}</li>
-          ))}
-        </ul>
-        {phase.meiden.length > 0 && (
-          <p className="mt-2 text-xs text-ink-soft">{t("Heute eher meiden:", lang)} {phase.meiden.join(", ")}</p>
-        )}
-        <Link to={`/zyklus/${phase.id}`} className="mt-3 inline-block text-sm text-accent">
-          {t("Rezepte mit Zutaten & Einkaufsliste ansehen →", lang)}
-        </Link>
+    <AppScreen
+      title={t("Ernährung", lang)}
+      greeting={`${phase.label} · ${targets.calorieTarget} ${t("kcal", lang)}`}
+    >
+      <div className="seg">
+        <button className={tab === "heute" ? "on" : ""} onClick={() => setTab("heute")}>
+          {t("Heute", lang)}
+        </button>
+        <button onClick={() => navigate("/woche")}>{t("Woche", lang)}</button>
+        <button className={tab === "einkauf" ? "on" : ""} onClick={() => setTab("einkauf")}>
+          {t("Einkauf", lang)}
+        </button>
       </div>
 
-      <section className="mt-6">
-        <div className="flex items-center justify-between">
-          <h2 className="text-sm font-semibold uppercase tracking-wide text-ink-soft">{t("Beispieltag heute", lang)}</h2>
-          <Link to="/woche" className="text-xs text-accent">
-            {t("Wochenübersicht", lang)} →
-          </Link>
-        </div>
-        <p className="mt-1 text-xs text-ink-soft">
-          {t("Frühstück, Mittag und Abendessen zusammen decken dein Kalorienziel von", lang)} {targets.calorieTarget}{" "}
-          {t("kcal. Die Rezepte wechseln automatisch je nach Jahreszeit.", lang)}
-        </p>
-        <div className="mt-2 space-y-2">
-          {recipes.map((recipe) => (
-            <Link
-              key={recipe.title}
-              to={`/zyklus/${phase.id}`}
-              className="flex items-start justify-between gap-3 rounded-2xl border border-ink/8 bg-surface p-3.5"
-            >
-              <div>
-                <p className="text-xs font-semibold uppercase tracking-wide text-accent">{mealLabel(recipe.mealType, lang)}</p>
-                <p className="mt-0.5 text-sm text-ink">{getRecipeTitle(recipe, profile.dietType)}</p>
-              </div>
-              <span className="whitespace-nowrap text-xs text-ink-soft">
-                ~{getMealCalories(targets.calorieTarget, recipe)} kcal
+      {tab === "heute" && (
+        <>
+          <div className="card">
+            <div className="card-h">
+              {t("Deine Mahlzeiten heute", lang)}
+              <span style={{ color: "var(--purple)" }}>
+                {targets.calorieTarget} {t("kcal", lang)}
               </span>
-            </Link>
-          ))}
-        </div>
-      </section>
-
-      <section className="mt-6">
-        <div className="flex items-center justify-between">
-          <h2 className="text-sm font-semibold uppercase tracking-wide text-ink-soft">{t("Meine Rezepte", lang)}</h2>
-          <button onClick={() => setShowAddForm((v) => !v)} className="text-xs text-accent">
-            {showAddForm ? t("Abbrechen", lang) : t("+ Wunschgericht hinzufügen", lang)}
-          </button>
-        </div>
-        <p className="mt-1 text-xs text-ink-soft">
-          {t("Deine eigenen Rezepte — unabhängig von Phase und Jahreszeit, immer sichtbar.", lang)}
-        </p>
-
-        {showAddForm && (
-          <div className="mt-3 flex flex-col gap-2.5 rounded-2xl border border-ink/8 bg-surface p-4">
-            <input
-              type="text"
-              value={newTitle}
-              onChange={(e) => setNewTitle(e.target.value)}
-              placeholder={t("Name des Gerichts", lang)}
-              className="w-full rounded-lg border border-ink/10 bg-bg px-4 py-3 text-sm text-ink outline-none focus:border-accent"
-            />
-            <div className="flex gap-2">
-              {MEAL_TYPES.map((m) => (
-                <button
-                  key={m}
-                  onClick={() => setNewMealType(m)}
-                  className={`flex-1 rounded-lg border py-2 text-xs font-medium transition-colors ${
-                    newMealType === m ? "border-accent bg-accent/10 text-ink" : "border-ink/10 bg-bg text-ink-soft"
-                  }`}
-                >
-                  {mealLabel(m, lang)}
-                </button>
-              ))}
             </div>
-            <textarea
-              value={newIngredients}
-              onChange={(e) => setNewIngredients(e.target.value)}
-              placeholder={t("Zutaten — eine pro Zeile", lang)}
-              rows={4}
-              className="w-full rounded-lg border border-ink/10 bg-bg px-4 py-3 text-sm text-ink outline-none focus:border-accent"
-            />
-            <textarea
-              value={newSteps}
-              onChange={(e) => setNewSteps(e.target.value)}
-              placeholder={t("Zubereitung — ein Schritt pro Zeile", lang)}
-              rows={4}
-              className="w-full rounded-lg border border-ink/10 bg-bg px-4 py-3 text-sm text-ink outline-none focus:border-accent"
-            />
-            <label className="flex items-start gap-2.5 text-sm text-ink-soft">
-              <input
-                type="checkbox"
-                checked={addIngredientsToList}
-                onChange={(e) => setAddIngredientsToList(e.target.checked)}
-                className="mt-0.5 h-4 w-4 accent-accent"
-              />
-              {t("Zutaten dieses Rezepts auch zur Einkaufsliste hinzufügen", lang)}
-            </label>
-            <button
-              onClick={handleAddRecipe}
-              disabled={!newTitle.trim()}
-              className="rounded-lg bg-accent py-2.5 text-sm font-medium text-accent-ink transition-opacity active:opacity-90 disabled:opacity-40"
-            >
-              {t("Rezept speichern", lang)}
-            </button>
-          </div>
-        )}
-
-        {customRecipes.length === 0 && !showAddForm ? (
-          <p className="mt-3 text-sm text-ink-soft">{t("Noch keine eigenen Rezepte hinzugefügt.", lang)}</p>
-        ) : (
-          <div className="mt-3 flex flex-col gap-2">
-            {customRecipes.map((recipe) => {
-              const isOpen = openCustomRecipe === recipe.id;
-              return (
-                <div key={recipe.id} className="rounded-2xl border border-ink/8 bg-surface p-4">
-                  <button
-                    onClick={() => setOpenCustomRecipe(isOpen ? null : recipe.id)}
-                    className="flex w-full items-center justify-between text-left"
-                  >
-                    <div>
-                      <p className="text-xs font-semibold uppercase tracking-wide text-accent">{mealLabel(recipe.mealType, lang)}</p>
-                      <p className="mt-0.5 text-sm font-medium text-ink">{recipe.title}</p>
-                    </div>
-                    <span className="text-ink-soft">{isOpen ? "–" : "+"}</span>
-                  </button>
-                  {isOpen && (
-                    <div className="mt-3 space-y-3 text-sm">
-                      {recipe.ingredients.trim() && (
-                        <div>
-                          <p className="mb-1 text-xs font-semibold uppercase tracking-wide text-ink-soft">{t("Zutaten", lang)}</p>
-                          <ul className="space-y-1 text-ink-soft">
-                            {recipe.ingredients.split("\n").filter(Boolean).map((line) => (
-                              <li key={line}>· {line}</li>
-                            ))}
-                          </ul>
-                        </div>
-                      )}
-                      {recipe.steps.trim() && (
-                        <div>
-                          <p className="mb-1 text-xs font-semibold uppercase tracking-wide text-ink-soft">{t("Zubereitung", lang)}</p>
-                          <ol className="list-decimal space-y-1 pl-4 text-ink-soft">
-                            {recipe.steps.split("\n").filter(Boolean).map((line) => (
-                              <li key={line}>{line}</li>
-                            ))}
-                          </ol>
-                        </div>
-                      )}
-                      <button onClick={() => deleteCustomRecipe(recipe.id)} className="text-xs text-ink-soft underline underline-offset-2">
-                        {t("Rezept löschen", lang)}
-                      </button>
-                    </div>
-                  )}
+            {recipes.map((recipe) => (
+              <Link key={recipe.title} to={`/zyklus/${phase.id}`} className="row" style={{ textDecoration: "none" }}>
+                <div className={`dot ${MEAL_TINT[recipe.mealType]}`}>{MEAL_EMOJI[recipe.mealType]}</div>
+                <div className="t">
+                  <b>{getRecipeTitle(recipe, profile.dietType)}</b>
+                  <span>{mealLabel(recipe.mealType, lang)}</span>
                 </div>
-              );
-            })}
+                <div className="meta">~{getMealCalories(targets.calorieTarget, recipe)}</div>
+              </Link>
+            ))}
           </div>
-        )}
-      </section>
 
-      <section className="mt-6">
-        <h2 className="text-sm font-semibold uppercase tracking-wide text-ink-soft">
-          {t("Grundsätze für", lang)} {lifeStage.label.toLowerCase()}
-        </h2>
-        <ul className="mt-2 space-y-2">
-          {lifeStage.ernaehrung.map((item) => (
-            <li key={item} className="rounded-2xl border border-ink/8 bg-surface p-3.5 text-sm text-ink">
-              {item}
-            </li>
-          ))}
-        </ul>
-      </section>
+          <div className="card" style={{ background: phase.colorSoft }}>
+            <div className="card-h">
+              <span
+                style={{
+                  background: phase.color,
+                  color: "#fff",
+                  borderRadius: 6,
+                  padding: "4px 9px",
+                  fontSize: 9,
+                }}
+              >
+                {t("Heute ·", lang)} {phase.label}
+              </span>
+            </div>
+            <h2 className="sec">{phase.ernaehrungFokus}</h2>
+            {rawPhase.lebensmittel.map((item) => (
+              <div key={item} style={{ fontSize: 12.5, color: "var(--ink)", lineHeight: 1.8 }}>
+                · {t(adaptText(item, profile.dietType), lang)}
+              </div>
+            ))}
+            {phase.meiden.length > 0 && (
+              <div className="hint" style={{ textAlign: "left", marginTop: 10 }}>
+                {t("Heute eher meiden:", lang)} {phase.meiden.join(", ")}
+              </div>
+            )}
+            <Link to={`/zyklus/${phase.id}`} className="edit" style={{ display: "inline-block", marginTop: 12 }}>
+              {t("Rezepte mit Zutaten & Einkaufsliste ansehen →", lang)}
+            </Link>
+          </div>
 
-      <section className="mt-6">
-        <h2 className="text-sm font-semibold uppercase tracking-wide text-ink-soft">{t("Supplemente", lang)}</h2>
-        <ul className="mt-2 space-y-2">
-          {lifeStage.supplements.map((item) => (
-            <li key={item} className="rounded-2xl border border-ink/8 bg-surface p-3.5 text-sm text-ink">
-              {item}
-            </li>
-          ))}
-        </ul>
-        <p className="mt-2 text-xs text-ink-soft">
-          {t("Vor der Einnahme mit Ärztin oder Arzt absprechen, idealerweise nach Blutbild.", lang)}
-        </p>
-        <Link to="/supplemente" className="mt-3 inline-block text-sm text-accent">
-          {t("Blueprint-inspirierter Supplement-Stack ansehen →", lang)}
-        </Link>
-      </section>
-    </div>
+          <div className="card">
+            <div className="card-h">{t("Deine Tagesziele", lang)}</div>
+            <div className="goal">
+              <div className="gi ic-orange">🍽</div>
+              <div className="gt">
+                <b>{t("Kalorien / Tag", lang)}</b>
+              </div>
+              <div className="gv">{targets.calorieTarget} kcal</div>
+            </div>
+            <div className="goal">
+              <div className="gi ic-coral">🫘</div>
+              <div className="gt">
+                <b>{t("Protein / Tag", lang)}</b>
+              </div>
+              <div className="gv">{targets.proteinTargetG} g</div>
+            </div>
+            <div className="goal">
+              <div className="gi ic-blue">📊</div>
+              <div className="gt">
+                <b>{t("BMI", lang)}</b>
+                <span style={{ fontSize: 11, color: "var(--muted)" }}>{targets.bmiCategory}</span>
+              </div>
+              <div className="gv">{targets.bmi.toFixed(1)}</div>
+            </div>
+            <div className="infobox">
+              {t(
+                "Grobe Schätzung auf Basis deiner Angaben — kein medizinischer Rat. Rezeptmengen oben sind bereits darauf skaliert.",
+                lang,
+              )}
+            </div>
+          </div>
+
+          <div className="card">
+            <div className="card-h">
+              {t("Meine Rezepte", lang)}
+              <button className="edit" onClick={() => setShowAddForm((v) => !v)}>
+                {showAddForm ? t("Abbrechen", lang) : t("+ Wunschgericht", lang)}
+              </button>
+            </div>
+
+            {showAddForm && (
+              <div className="fieldwrap" style={{ marginBottom: 12 }}>
+                <input
+                  type="text"
+                  value={newTitle}
+                  onChange={(e) => setNewTitle(e.target.value)}
+                  placeholder={t("Name des Gerichts", lang)}
+                  className="tinput"
+                />
+                <div className="two" style={{ gridTemplateColumns: "1fr 1fr 1fr", gap: 8, marginTop: 10 }}>
+                  {MEAL_TYPES.map((m) => (
+                    <button
+                      key={m}
+                      className={`optbtn ${newMealType === m ? "on" : ""}`}
+                      style={{ padding: "10px 4px", fontSize: 12 }}
+                      onClick={() => setNewMealType(m)}
+                    >
+                      {mealLabel(m, lang)}
+                    </button>
+                  ))}
+                </div>
+                <textarea
+                  value={newIngredients}
+                  onChange={(e) => setNewIngredients(e.target.value)}
+                  placeholder={t("Zutaten — eine pro Zeile", lang)}
+                  rows={4}
+                  className="tinput"
+                  style={{ marginTop: 10, resize: "vertical" }}
+                />
+                <textarea
+                  value={newSteps}
+                  onChange={(e) => setNewSteps(e.target.value)}
+                  placeholder={t("Zubereitung — ein Schritt pro Zeile", lang)}
+                  rows={4}
+                  className="tinput"
+                  style={{ marginTop: 10, resize: "vertical" }}
+                />
+                <label style={{ display: "flex", gap: 10, alignItems: "flex-start", fontSize: 11, color: "var(--muted)", marginTop: 10, lineHeight: 1.5 }}>
+                  <input
+                    type="checkbox"
+                    checked={addIngredientsToList}
+                    onChange={(e) => setAddIngredientsToList(e.target.checked)}
+                    style={{ accentColor: "var(--coral)", marginTop: 2 }}
+                  />
+                  {t("Zutaten dieses Rezepts auch zur Einkaufsliste hinzufügen", lang)}
+                </label>
+                <button className="savebig" style={{ fontSize: 13, padding: 12 }} onClick={handleAddRecipe} disabled={!newTitle.trim()}>
+                  {t("Rezept speichern", lang)}
+                </button>
+              </div>
+            )}
+
+            {customRecipes.length === 0 && !showAddForm ? (
+              <p style={{ fontSize: 13, color: "var(--muted)" }}>{t("Noch keine eigenen Rezepte hinzugefügt.", lang)}</p>
+            ) : (
+              customRecipes.map((recipe) => {
+                const isOpen = openCustomRecipe === recipe.id;
+                return (
+                  <div key={recipe.id}>
+                    <button
+                      className="row"
+                      style={{ width: "100%", background: "none", border: "none", borderBottom: "1px solid var(--line)", fontFamily: "inherit", cursor: "pointer", textAlign: "left" }}
+                      onClick={() => setOpenCustomRecipe(isOpen ? null : recipe.id)}
+                    >
+                      <div className={`dot ${MEAL_TINT[recipe.mealType]}`}>{MEAL_EMOJI[recipe.mealType]}</div>
+                      <div className="t">
+                        <b>{recipe.title}</b>
+                        <span>{mealLabel(recipe.mealType, lang)}</span>
+                      </div>
+                      <div className="meta">{isOpen ? "−" : "+"}</div>
+                    </button>
+                    {isOpen && (
+                      <div style={{ padding: "10px 0 14px" }}>
+                        {recipe.ingredients.trim() && (
+                          <>
+                            <div className="card-h" style={{ marginBottom: 6 }}>{t("Zutaten", lang)}</div>
+                            {recipe.ingredients.split("\n").filter(Boolean).map((line) => (
+                              <div key={line} style={{ fontSize: 12.5, color: "var(--muted)", lineHeight: 1.7 }}>· {line}</div>
+                            ))}
+                          </>
+                        )}
+                        {recipe.steps.trim() && (
+                          <>
+                            <div className="card-h" style={{ margin: "12px 0 6px" }}>{t("Zubereitung", lang)}</div>
+                            <ol style={{ paddingLeft: 18, fontSize: 12.5, color: "var(--muted)", lineHeight: 1.7 }}>
+                              {recipe.steps.split("\n").filter(Boolean).map((line) => (
+                                <li key={line}>{line}</li>
+                              ))}
+                            </ol>
+                          </>
+                        )}
+                        <button className="danger" style={{ marginTop: 10, fontSize: 11 }} onClick={() => deleteCustomRecipe(recipe.id)}>
+                          {t("Rezept löschen", lang)}
+                        </button>
+                      </div>
+                    )}
+                  </div>
+                );
+              })
+            )}
+          </div>
+
+          <div className="card">
+            <div className="card-h">
+              {t("Grundsätze für", lang)} {lifeStage.label}
+            </div>
+            {lifeStage.ernaehrung.map((item) => (
+              <div key={item} className="row">
+                <div className="dot ic-purple">🥗</div>
+                <div className="t">
+                  <b style={{ fontWeight: 500, lineHeight: 1.45 }}>{item}</b>
+                </div>
+              </div>
+            ))}
+          </div>
+
+          <div className="card">
+            <div className="card-h">
+              {t("Supplemente", lang)}
+              <Link to="/supplemente" className="edit">
+                {t("Alle ansehen", lang)}
+              </Link>
+            </div>
+            {lifeStage.supplements.map((item) => (
+              <div key={item} className="row">
+                <div className="dot ic-blue">🌿</div>
+                <div className="t">
+                  <b style={{ fontWeight: 500, lineHeight: 1.45 }}>{item}</b>
+                </div>
+              </div>
+            ))}
+            <div className="infobox">
+              {t("Vor der Einnahme mit Ärztin oder Arzt absprechen, idealerweise nach Blutbild.", lang)}
+            </div>
+          </div>
+        </>
+      )}
+
+      {tab === "einkauf" && (
+        <>
+          <div className="shelp" style={{ marginTop: 0 }}>
+            {t("Zutaten für deine heutigen Empfehlungen, automatisch zusammengestellt.", lang)}
+          </div>
+          <EditableShoppingList
+            autoItems={shoppingList}
+            customItems={customShoppingItems}
+            onAddCustomItem={addCustomShoppingItem}
+            onDeleteCustomItem={deleteCustomShoppingItem}
+            lang={lang}
+          />
+        </>
+      )}
+      <SourceNote topic="ernaehrung" />
+    </AppScreen>
   );
 }

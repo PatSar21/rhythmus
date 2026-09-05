@@ -1,128 +1,142 @@
 import { useState } from "react";
-import { Link, useParams } from "react-router-dom";
+import { Link, useParams, useSearchParams } from "react-router-dom";
 import { useAppState } from "../context/AppState";
-import { getCyclePhase, getLifeStage, getPhaseRecipes, getShoppingList, translatePhase, translateRecipe } from "../lib/content";
-import { getSeason } from "../lib/cycle";
+import {
+  PHASE_FILL_GRADIENT,
+  getCyclePhase,
+  getLifeStage,
+  getPhaseRecipes,
+  getShoppingList,
+  translatePhase,
+  translateRecipe,
+} from "../lib/content";
+import { getSeason, parseLocalDateKey } from "../lib/cycle";
 import { formatIngredient, getMealCalories, getNutritionTargets, getRecipeTitle, mealLabel } from "../lib/nutrition";
 import { downloadTextFile, formatPhaseExport } from "../lib/download";
 import { DownloadButton } from "../components/DownloadButton";
 import { EditableShoppingList } from "../components/EditableShoppingList";
+import { SubPage } from "../components/AppScreen";
 import { t } from "../lib/i18n";
+import type { MealType } from "../lib/types";
+import { SourceNote } from "../components/Sources";
+
+const MEAL_EMOJI: Record<MealType, string> = { fruehstueck: "🥐", mittag: "🍝", abendessen: "🍽" };
+const MEAL_TINT: Record<MealType, string> = { fruehstueck: "ic-orange", mittag: "ic-blue", abendessen: "ic-coral" };
 
 export default function PhaseDetailPage() {
   const { phaseId } = useParams();
+  const [searchParams] = useSearchParams();
   const { profile, customShoppingItems, addCustomShoppingItem, deleteCustomShoppingItem } = useAppState();
   const lang = profile.language;
   const rawPhase = getCyclePhase(phaseId ?? "menstruation");
   const phase = translatePhase(rawPhase, lang);
   const lifeStage = getLifeStage(profile.lifeStage);
   const { scaleFactor, calorieTarget } = getNutritionTargets(profile, lifeStage);
-  const rawRecipes = getPhaseRecipes(rawPhase);
+  // Optionaler ?date=-Parameter (z. B. aus dem Kalender für einen vergangenen Tag) bestimmt
+  // die Saison — sonst würden vergangene Tage aus einer anderen Jahreszeit fälschlich die
+  // aktuellen Rezepte zeigen.
+  const dateParam = searchParams.get("date");
+  const referenceDate = dateParam ? parseLocalDateKey(dateParam) : new Date();
+  const rawRecipes = getPhaseRecipes(rawPhase, referenceDate);
   const recipes = rawRecipes.map((r) => translateRecipe(r, lang));
   const shoppingList = getShoppingList(rawRecipes, profile.dietType, scaleFactor, lang);
-  const season = getSeason(new Date());
+  const season = getSeason(referenceDate);
   const seasonLabel = t(season === "sommer" ? "Sommer" : "Winter", lang);
 
   const [openRecipe, setOpenRecipe] = useState<string | null>(null);
 
   function handleDownload() {
     const fullShoppingList = [...shoppingList, ...customShoppingItems.map((i) => i.text)];
-    const content = formatPhaseExport(phase, recipes, fullShoppingList, profile.dietType, scaleFactor, seasonLabel, lang);
-    downloadTextFile(`rhythmus-${phase.id}.txt`, content);
+    downloadTextFile(
+      `rhythmus-${phase.id}.txt`,
+      formatPhaseExport(phase, recipes, fullShoppingList, profile.dietType, scaleFactor, seasonLabel, lang),
+    );
   }
 
   return (
-    <div className="mx-auto max-w-md px-5 pb-28 pt-12">
-      <Link to="/zyklus" className="text-sm text-ink-soft">
-        {t("← Alle Phasen", lang)}
-      </Link>
-
-      <div className="mt-4 flex items-center justify-between">
-        <div className="flex items-center gap-2.5">
-          <span className="h-3 w-3 rounded-full" style={{ backgroundColor: phase.color }} />
-          <h1 className="font-serif text-3xl text-ink">{phase.label}</h1>
-        </div>
-        <DownloadButton label={t("Herunterladen", lang)} onClick={handleDownload} />
+    <SubPage
+      backTo="/zyklus"
+      backLabel={t("← Alle Phasen", lang)}
+      title={phase.label}
+      action={<DownloadButton label={t("Herunterladen", lang)} onClick={handleDownload} />}
+    >
+      <div className="phasehero" style={{ background: PHASE_FILL_GRADIENT[phase.id] }}>
+        <div className="ring" />
+        <div className="day">{t("Zyklusphase", lang)}</div>
+        <div className="phase">{phase.label}</div>
+        <div className="desc">{phase.trainingFokus}</div>
       </div>
-      <p className="mt-2 text-sm text-ink-soft">{phase.trainingFokus}</p>
 
-      <section className="mt-8">
-        <h2 className="text-sm font-semibold uppercase tracking-wide text-ink-soft">{t("Trainingsintensität in dieser Phase", lang)}</h2>
-        <div className="mt-2 rounded-2xl border border-ink/8 bg-surface p-4">
-          <p className="text-sm text-ink">{phase.intensityNote}</p>
-          <Link to="/sport" className="mt-3 inline-block text-sm text-accent">
-            {t("Wochenplan mit Übungen je Tag ansehen →", lang)}
+      <div className="card">
+        <div className="card-h">{t("Trainingsintensität in dieser Phase", lang)}</div>
+        <p style={{ fontSize: 12.5, lineHeight: 1.6, color: "var(--ink)" }}>{phase.intensityNote}</p>
+        <Link to="/sport" className="addset" style={{ display: "block", textAlign: "center", textDecoration: "none" }}>
+          {t("Wochenplan mit Übungen je Tag ansehen →", lang)}
+        </Link>
+      </div>
+
+      <div className="card">
+        <div className="card-h">
+          {t("Rezepte ·", lang)} {seasonLabel}
+          <Link to="/einstellungen" className="edit">
+            {t("Portionen ändern", lang)}
           </Link>
         </div>
-      </section>
-
-      <section className="mt-8">
-        <div className="flex items-center justify-between">
-          <h2 className="text-sm font-semibold uppercase tracking-wide text-ink-soft">
-            {t("Rezepte ·", lang)} {seasonLabel}
-          </h2>
-          <Link to="/einstellungen" className="text-xs text-accent">
-            {t("Portionen & Ernährungsform ändern", lang)}
-          </Link>
-        </div>
-        <div className="mt-2 flex flex-col gap-2">
-          {recipes.map((recipe) => {
-            const isOpen = openRecipe === recipe.title;
-            return (
-              <div key={recipe.title} className="rounded-2xl border border-ink/8 bg-surface p-4">
-                <button
-                  onClick={() => setOpenRecipe(isOpen ? null : recipe.title)}
-                  className="flex w-full items-center justify-between text-left"
-                >
-                  <div>
-                    <p className="text-xs font-semibold uppercase tracking-wide text-accent">{mealLabel(recipe.mealType, lang)}</p>
-                    <p className="mt-0.5 text-sm font-medium text-ink">{getRecipeTitle(recipe, profile.dietType)}</p>
-                  </div>
-                  <div className="flex items-center gap-2.5">
-                    <span className="whitespace-nowrap text-xs text-ink-soft">
-                      ~{getMealCalories(calorieTarget, recipe)} kcal
-                    </span>
-                    <span className="text-ink-soft">{isOpen ? "–" : "+"}</span>
-                  </div>
-                </button>
-                {isOpen && (
-                  <div className="mt-3 space-y-3 text-sm">
-                    <div>
-                      <p className="mb-1 text-xs font-semibold uppercase tracking-wide text-ink-soft">{t("Zutaten", lang)}</p>
-                      <ul className="space-y-1 text-ink-soft">
-                        {recipe.ingredients.map((ing) => (
-                          <li key={ing.name}>· {formatIngredient(ing, profile.dietType, scaleFactor)}</li>
-                        ))}
-                      </ul>
+        {recipes.map((recipe) => {
+          const isOpen = openRecipe === recipe.title;
+          return (
+            <div key={recipe.title}>
+              <button
+                className="row"
+                style={{
+                  width: "100%",
+                  background: "none",
+                  border: "none",
+                  borderBottom: "1px solid var(--line)",
+                  fontFamily: "inherit",
+                  cursor: "pointer",
+                  textAlign: "left",
+                }}
+                onClick={() => setOpenRecipe(isOpen ? null : recipe.title)}
+              >
+                <div className={`dot ${MEAL_TINT[recipe.mealType]}`}>{MEAL_EMOJI[recipe.mealType]}</div>
+                <div className="t">
+                  <b>{getRecipeTitle(recipe, profile.dietType)}</b>
+                  <span>{mealLabel(recipe.mealType, lang)}</span>
+                </div>
+                <div className="meta">
+                  ~{getMealCalories(calorieTarget, recipe)} · {isOpen ? "−" : "+"}
+                </div>
+              </button>
+              {isOpen && (
+                <div style={{ padding: "10px 0 16px" }}>
+                  <div className="card-h" style={{ marginBottom: 6 }}>{t("Zutaten", lang)}</div>
+                  {recipe.ingredients.map((ing) => (
+                    <div key={ing.name} style={{ fontSize: 12.5, color: "var(--muted)", lineHeight: 1.7 }}>
+                      · {formatIngredient(ing, profile.dietType, scaleFactor)}
                     </div>
-                    <div>
-                      <p className="mb-1 text-xs font-semibold uppercase tracking-wide text-ink-soft">{t("Zubereitung", lang)}</p>
-                      <ol className="list-decimal space-y-1 pl-4 text-ink-soft">
-                        {recipe.steps.map((step) => (
-                          <li key={step}>{step}</li>
-                        ))}
-                      </ol>
-                    </div>
-                  </div>
-                )}
-              </div>
-            );
-          })}
-        </div>
-      </section>
+                  ))}
+                  <div className="card-h" style={{ margin: "12px 0 6px" }}>{t("Zubereitung", lang)}</div>
+                  <ol style={{ paddingLeft: 18, fontSize: 12.5, color: "var(--muted)", lineHeight: 1.7 }}>
+                    {recipe.steps.map((step) => (
+                      <li key={step}>{step}</li>
+                    ))}
+                  </ol>
+                </div>
+              )}
+            </div>
+          );
+        })}
+      </div>
 
-      <section className="mt-8">
-        <h2 className="text-sm font-semibold uppercase tracking-wide text-ink-soft">{t("Einkaufsliste", lang)}</h2>
-        <div className="mt-2">
-          <EditableShoppingList
-            autoItems={shoppingList}
-            customItems={customShoppingItems}
-            onAddCustomItem={addCustomShoppingItem}
-            onDeleteCustomItem={deleteCustomShoppingItem}
-            lang={lang}
-          />
-        </div>
-      </section>
-    </div>
+      <EditableShoppingList
+        autoItems={shoppingList}
+        customItems={customShoppingItems}
+        onAddCustomItem={addCustomShoppingItem}
+        onDeleteCustomItem={deleteCustomShoppingItem}
+        lang={lang}
+      />
+      <SourceNote topic="zyklus" />
+    </SubPage>
   );
 }

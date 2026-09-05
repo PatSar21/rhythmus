@@ -1,27 +1,35 @@
-import { createContext, useContext, useEffect, useState, type ReactNode } from "react";
+import { createContext, useContext, useState, type ReactNode } from "react";
 import { addDays } from "date-fns";
-import type { Session } from "@supabase/supabase-js";
-import { supabase } from "../lib/supabaseClient";
 import { toLocalDateKey } from "../lib/cycle";
+import { cancelAllReminders } from "../lib/notifications";
 import type {
   UserProfile,
   EnergyCheckIn,
-  LifeStageId,
-  DietType,
-  Language,
-  TrainingIntensity,
   CustomRecipe,
   CustomShoppingItem,
-  MealType,
   PeriodLog,
   TrainingLogEntry,
   TrainingSet,
+  SymptomLog,
+  SymptomId,
+  SupplementIntakeLog,
+  CustomSupplement,
 } from "../lib/types";
+
+/** Lokale Sitzung — kein Konto, alle Daten bleiben auf diesem Gerät. */
+export interface LocalSession {
+  user: {
+    email: string | null;
+    created_at: string;
+    identities?: { provider: string }[];
+    user_metadata?: Record<string, unknown>;
+  };
+}
 
 const EMPTY_PROFILE: UserProfile = {
   name: "",
   lifeStage: "aufbau",
-  lastPeriodStart: new Date().toISOString().slice(0, 10),
+  lastPeriodStart: toLocalDateKey(new Date()),
   cycleLength: 28,
   dietType: "omnivor",
   weightKg: 65,
@@ -31,7 +39,8 @@ const EMPTY_PROFILE: UserProfile = {
   language: "de",
   trainingDaysPerWeek: 4,
   trainingIntensity: "moderat",
-  customSport: "",
+  customExercisesByDay: [[], [], [], [], [], [], []],
+  customTitleByDay: ["", "", "", "", "", "", ""],
   remindEnergyCheckin: false,
   remindTrainingDay: false,
   remindSupplements: false,
@@ -40,7 +49,7 @@ const EMPTY_PROFILE: UserProfile = {
 
 interface AppStateValue {
   loading: boolean;
-  session: Session | null;
+  session: LocalSession | null;
   profile: UserProfile;
   saveProfile: (profile: UserProfile) => Promise<void>;
   checkIns: EnergyCheckIn[];
@@ -56,377 +65,327 @@ interface AppStateValue {
   startPeriodToday: () => Promise<void>;
   endPeriodToday: () => Promise<void>;
   undoLastPeriodLog: () => Promise<void>;
+  addPeriodLog: (startDate: string, endDate: string | null) => Promise<void>;
+  updatePeriodLog: (id: string, updates: { startDate: string; endDate: string | null }) => Promise<void>;
+  deletePeriodLog: (id: string) => Promise<void>;
   trainingLogs: TrainingLogEntry[];
   addTrainingSet: (date: string, exerciseName: string, set: TrainingSet) => Promise<void>;
   removeTrainingSet: (date: string, exerciseName: string, index: number) => Promise<void>;
-  signInWithGoogle: () => Promise<void>;
-  signUpWithEmail: (email: string, password: string) => Promise<{ error: string | null; needsConfirmation: boolean }>;
-  signInWithEmail: (email: string, password: string) => Promise<{ error: string | null }>;
-  resendConfirmation: (email: string) => Promise<{ error: string | null }>;
-  linkEmail: (email: string, password: string) => Promise<{ error: string | null }>;
+  symptomLogs: SymptomLog[];
+  toggleSymptom: (date: string, symptomId: SymptomId) => Promise<void>;
+  supplementIntakeLogs: SupplementIntakeLog[];
+  toggleSupplementIntake: (date: string, supplementId: string) => Promise<void>;
+  /** Datumsschlüssel der Tage, an denen das Training abgehakt wurde. */
+  completedWorkouts: string[];
+  toggleWorkoutDone: (date: string) => Promise<void>;
+  customSupplements: CustomSupplement[];
+  addCustomSupplement: (name: string) => Promise<void>;
+  deleteCustomSupplement: (id: string) => Promise<void>;
+  startLocalSession: () => Promise<void>;
   signOut: () => Promise<void>;
   deleteAccount: () => Promise<{ error: string | null }>;
 }
 
 const AppStateContext = createContext<AppStateValue | null>(null);
 
-interface ProfileRow {
-  id: string;
-  name: string | null;
-  life_stage: LifeStageId;
-  last_period_start: string;
-  cycle_length: number;
-  diet_type: DietType | null;
-  weight_kg: number | null;
-  height_cm: number | null;
-  age: number | null;
-  target_weight_kg: number | null;
-  language: Language | null;
-  training_days_per_week: number | null;
-  training_intensity: TrainingIntensity | null;
-  custom_sport: string | null;
-  remind_energy_checkin: boolean | null;
-  remind_training_day: boolean | null;
-  remind_supplements: boolean | null;
-  onboarding_complete: boolean;
+const PREFIX = "rhythmus:";
+
+const KEYS = {
+  session: `${PREFIX}session`,
+  profile: `${PREFIX}profile`,
+  checkIns: `${PREFIX}checkIns`,
+  customRecipes: `${PREFIX}customRecipes`,
+  customShoppingItems: `${PREFIX}customShoppingItems`,
+  periodLogs: `${PREFIX}periodLogs`,
+  trainingLogs: `${PREFIX}trainingLogs`,
+  symptomLogs: `${PREFIX}symptomLogs`,
+  supplementIntakeLogs: `${PREFIX}supplementIntakeLogs`,
+  customSupplements: `${PREFIX}customSupplements`,
+  completedWorkouts: `${PREFIX}completedWorkouts`,
+} as const;
+
+function readStored<T>(key: string, fallback: T): T {
+  try {
+    const raw = localStorage.getItem(key);
+    if (raw === null) return fallback;
+    return JSON.parse(raw) as T;
+  } catch {
+    return fallback;
+  }
 }
 
-interface CustomRecipeRow {
-  id: string;
-  meal_type: MealType;
-  title: string;
-  ingredients: string;
-  steps: string;
+function writeStored(key: string, value: unknown) {
+  try {
+    localStorage.setItem(key, JSON.stringify(value));
+  } catch {
+    // Speicher voll oder blockiert — In-Memory-Zustand bleibt trotzdem konsistent.
+  }
 }
 
-function rowToCustomRecipe(row: CustomRecipeRow): CustomRecipe {
-  return { id: row.id, mealType: row.meal_type, title: row.title, ingredients: row.ingredients, steps: row.steps };
+function readSession(): LocalSession | null {
+  const startedAt = readStored<string | null>(KEYS.session, null);
+  if (!startedAt) return null;
+  return { user: { email: null, created_at: startedAt, identities: [{ provider: "local" }] } };
 }
 
-interface CustomShoppingItemRow {
-  id: string;
-  text: string;
-}
-
-interface PeriodLogRow {
-  id: string;
-  start_date: string;
-  end_date: string | null;
-}
-
-function rowToPeriodLog(row: PeriodLogRow): PeriodLog {
-  return { id: row.id, startDate: row.start_date, endDate: row.end_date };
-}
-
-interface TrainingLogRow {
-  date: string;
-  exercise_name: string;
-  sets: TrainingSet[];
-}
-
-function rowToTrainingLog(row: TrainingLogRow): TrainingLogEntry {
-  return { date: row.date, exerciseName: row.exercise_name, sets: row.sets };
-}
-
-function rowToProfile(row: ProfileRow): UserProfile {
-  return {
-    name: row.name ?? "",
-    lifeStage: row.life_stage,
-    lastPeriodStart: row.last_period_start,
-    cycleLength: row.cycle_length,
-    dietType: row.diet_type ?? EMPTY_PROFILE.dietType,
-    weightKg: row.weight_kg ?? EMPTY_PROFILE.weightKg,
-    heightCm: row.height_cm ?? EMPTY_PROFILE.heightCm,
-    age: row.age ?? EMPTY_PROFILE.age,
-    targetWeightKg: row.target_weight_kg ?? EMPTY_PROFILE.targetWeightKg,
-    language: row.language ?? EMPTY_PROFILE.language,
-    trainingDaysPerWeek: row.training_days_per_week ?? EMPTY_PROFILE.trainingDaysPerWeek,
-    trainingIntensity: row.training_intensity ?? EMPTY_PROFILE.trainingIntensity,
-    customSport: row.custom_sport ?? EMPTY_PROFILE.customSport,
-    remindEnergyCheckin: row.remind_energy_checkin ?? EMPTY_PROFILE.remindEnergyCheckin,
-    remindTrainingDay: row.remind_training_day ?? EMPTY_PROFILE.remindTrainingDay,
-    remindSupplements: row.remind_supplements ?? EMPTY_PROFILE.remindSupplements,
-    onboardingComplete: row.onboarding_complete,
-  };
+function newId(): string {
+  try {
+    return crypto.randomUUID();
+  } catch {
+    return `id-${Date.now()}-${Math.random().toString(36).slice(2, 10)}`;
+  }
 }
 
 export function AppStateProvider({ children }: { children: ReactNode }) {
-  const [loading, setLoading] = useState(true);
-  const [session, setSession] = useState<Session | null>(null);
-  const [profile, setProfileState] = useState<UserProfile>(EMPTY_PROFILE);
-  const [checkIns, setCheckIns] = useState<EnergyCheckIn[]>([]);
-  const [customRecipes, setCustomRecipes] = useState<CustomRecipe[]>([]);
-  const [customShoppingItems, setCustomShoppingItems] = useState<CustomShoppingItem[]>([]);
-  const [periodLogs, setPeriodLogs] = useState<PeriodLog[]>([]);
-  const [trainingLogs, setTrainingLogs] = useState<TrainingLogEntry[]>([]);
-
-  useEffect(() => {
-    supabase.auth.getSession().then(({ data }) => {
-      setSession(data.session);
-      if (!data.session) setLoading(false);
-    });
-
-    const { data: sub } = supabase.auth.onAuthStateChange((_event, newSession) => {
-      setSession(newSession);
-    });
-
-    return () => sub.subscription.unsubscribe();
-  }, []);
-
-  useEffect(() => {
-    if (!session) {
-      setProfileState(EMPTY_PROFILE);
-      setCheckIns([]);
-      setCustomRecipes([]);
-      setCustomShoppingItems([]);
-      setPeriodLogs([]);
-      setTrainingLogs([]);
-      return;
-    }
-
-    let cancelled = false;
-    setLoading(true);
-
-    async function load() {
-      const [
-        { data: profileRow },
-        { data: checkinRows },
-        { data: recipeRows },
-        { data: itemRows },
-        { data: periodRows },
-        { data: trainingRows },
-      ] = await Promise.all([
-        supabase.from("profiles").select("*").eq("id", session!.user.id).maybeSingle(),
-        supabase.from("energy_checkins").select("date, level").eq("user_id", session!.user.id),
-        supabase
-          .from("custom_recipes")
-          .select("id, meal_type, title, ingredients, steps")
-          .eq("user_id", session!.user.id)
-          .order("created_at", { ascending: true }),
-        supabase
-          .from("custom_shopping_items")
-          .select("id, text")
-          .eq("user_id", session!.user.id)
-          .order("created_at", { ascending: true }),
-        supabase
-          .from("period_logs")
-          .select("id, start_date, end_date")
-          .eq("user_id", session!.user.id)
-          .order("start_date", { ascending: true }),
-        supabase.from("training_logs").select("date, exercise_name, sets").eq("user_id", session!.user.id),
-      ]);
-
-      if (cancelled) return;
-
-      if (profileRow) {
-        setProfileState(rowToProfile(profileRow as ProfileRow));
-      } else {
-        const fullName = (session!.user.user_metadata?.full_name as string | undefined) ?? "";
-        setProfileState({ ...EMPTY_PROFILE, name: fullName.split(" ")[0] ?? "" });
-      }
-      setCheckIns((checkinRows as EnergyCheckIn[]) ?? []);
-      setCustomRecipes(((recipeRows as CustomRecipeRow[]) ?? []).map(rowToCustomRecipe));
-      setCustomShoppingItems((itemRows as CustomShoppingItemRow[]) ?? []);
-      setPeriodLogs(((periodRows as PeriodLogRow[]) ?? []).map(rowToPeriodLog));
-      setTrainingLogs(((trainingRows as TrainingLogRow[]) ?? []).map(rowToTrainingLog));
-      setLoading(false);
-    }
-
-    load();
-    return () => {
-      cancelled = true;
-    };
-  }, [session]);
+  const [session, setSession] = useState<LocalSession | null>(() => readSession());
+  const [profile, setProfileState] = useState<UserProfile>(() =>
+    readSession() ? { ...EMPTY_PROFILE, ...readStored<Partial<UserProfile>>(KEYS.profile, {}) } : EMPTY_PROFILE,
+  );
+  const [checkIns, setCheckIns] = useState<EnergyCheckIn[]>(() => readStored(KEYS.checkIns, []));
+  const [customRecipes, setCustomRecipes] = useState<CustomRecipe[]>(() => readStored(KEYS.customRecipes, []));
+  const [customShoppingItems, setCustomShoppingItems] = useState<CustomShoppingItem[]>(() =>
+    readStored(KEYS.customShoppingItems, []),
+  );
+  const [periodLogs, setPeriodLogs] = useState<PeriodLog[]>(() => readStored(KEYS.periodLogs, []));
+  const [trainingLogs, setTrainingLogs] = useState<TrainingLogEntry[]>(() => readStored(KEYS.trainingLogs, []));
+  const [symptomLogs, setSymptomLogs] = useState<SymptomLog[]>(() => readStored(KEYS.symptomLogs, []));
+  const [supplementIntakeLogs, setSupplementIntakeLogs] = useState<SupplementIntakeLog[]>(() =>
+    readStored(KEYS.supplementIntakeLogs, []),
+  );
+  const [customSupplements, setCustomSupplements] = useState<CustomSupplement[]>(() =>
+    readStored(KEYS.customSupplements, []),
+  );
+  const [completedWorkouts, setCompletedWorkouts] = useState<string[]>(() => readStored(KEYS.completedWorkouts, []));
 
   async function saveProfile(next: UserProfile) {
     setProfileState(next);
+    // Vor dem Start (Willkommensseite) nur In-Memory — persistiert wird erst mit aktiver Sitzung.
     if (!session) return;
-    await supabase.from("profiles").upsert({
-      id: session.user.id,
-      name: next.name,
-      life_stage: next.lifeStage,
-      last_period_start: next.lastPeriodStart,
-      cycle_length: next.cycleLength,
-      diet_type: next.dietType,
-      weight_kg: next.weightKg,
-      height_cm: next.heightCm,
-      age: next.age,
-      target_weight_kg: next.targetWeightKg,
-      language: next.language,
-      training_days_per_week: next.trainingDaysPerWeek,
-      training_intensity: next.trainingIntensity,
-      custom_sport: next.customSport,
-      remind_energy_checkin: next.remindEnergyCheckin,
-      remind_training_day: next.remindTrainingDay,
-      remind_supplements: next.remindSupplements,
-      onboarding_complete: next.onboardingComplete,
-    });
+    writeStored(KEYS.profile, next);
   }
 
   async function addCheckIn(checkIn: EnergyCheckIn) {
-    setCheckIns((prev) => [...prev.filter((c) => c.date !== checkIn.date), checkIn]);
-    if (!session) return;
-    await supabase
-      .from("energy_checkins")
-      .upsert(
-        { user_id: session.user.id, date: checkIn.date, level: checkIn.level },
-        { onConflict: "user_id,date" },
-      );
+    setCheckIns((prev) => {
+      const next = [...prev.filter((c) => c.date !== checkIn.date), checkIn];
+      writeStored(KEYS.checkIns, next);
+      return next;
+    });
   }
 
   async function addCustomRecipe(recipe: Omit<CustomRecipe, "id">) {
-    if (!session) return;
-    const { data } = await supabase
-      .from("custom_recipes")
-      .insert({
-        user_id: session.user.id,
-        meal_type: recipe.mealType,
-        title: recipe.title,
-        ingredients: recipe.ingredients,
-        steps: recipe.steps,
-      })
-      .select("id, meal_type, title, ingredients, steps")
-      .single();
-    if (data) setCustomRecipes((prev) => [...prev, rowToCustomRecipe(data as CustomRecipeRow)]);
+    setCustomRecipes((prev) => {
+      const next = [...prev, { ...recipe, id: newId() }];
+      writeStored(KEYS.customRecipes, next);
+      return next;
+    });
   }
 
   async function deleteCustomRecipe(id: string) {
-    setCustomRecipes((prev) => prev.filter((r) => r.id !== id));
-    if (!session) return;
-    await supabase.from("custom_recipes").delete().eq("id", id);
+    setCustomRecipes((prev) => {
+      const next = prev.filter((r) => r.id !== id);
+      writeStored(KEYS.customRecipes, next);
+      return next;
+    });
   }
 
   async function addCustomShoppingItem(text: string) {
-    if (!session) return;
-    const { data } = await supabase
-      .from("custom_shopping_items")
-      .insert({ user_id: session.user.id, text })
-      .select("id, text")
-      .single();
-    if (data) setCustomShoppingItems((prev) => [...prev, data as CustomShoppingItemRow]);
+    setCustomShoppingItems((prev) => {
+      const next = [...prev, { id: newId(), text }];
+      writeStored(KEYS.customShoppingItems, next);
+      return next;
+    });
   }
 
   async function deleteCustomShoppingItem(id: string) {
-    setCustomShoppingItems((prev) => prev.filter((i) => i.id !== id));
-    if (!session) return;
-    await supabase.from("custom_shopping_items").delete().eq("id", id);
+    setCustomShoppingItems((prev) => {
+      const next = prev.filter((i) => i.id !== id);
+      writeStored(KEYS.customShoppingItems, next);
+      return next;
+    });
   }
 
   async function startPeriodToday() {
-    if (!session) return;
     const today = toLocalDateKey(new Date());
-    const active = periodLogs.find((l) => !l.endDate);
-
-    if (active) {
-      if (active.startDate === today) return;
-      const dayBefore = toLocalDateKey(addDays(new Date(), -1));
-      await supabase.from("period_logs").update({ end_date: dayBefore }).eq("id", active.id);
-      setPeriodLogs((prev) => prev.map((l) => (l.id === active.id ? { ...l, endDate: dayBefore } : l)));
-    }
-
-    const { data } = await supabase
-      .from("period_logs")
-      .insert({ user_id: session.user.id, start_date: today, end_date: null })
-      .select("id, start_date, end_date")
-      .single();
-    if (data) setPeriodLogs((prev) => [...prev, rowToPeriodLog(data as PeriodLogRow)]);
+    setPeriodLogs((prev) => {
+      const active = prev.find((l) => !l.endDate);
+      if (active?.startDate === today) return prev;
+      let next = prev;
+      if (active) {
+        const dayBefore = toLocalDateKey(addDays(new Date(), -1));
+        next = next.map((l) => (l.id === active.id ? { ...l, endDate: dayBefore } : l));
+      }
+      next = [...next, { id: newId(), startDate: today, endDate: null }];
+      writeStored(KEYS.periodLogs, next);
+      return next;
+    });
   }
 
   async function endPeriodToday() {
-    if (!session) return;
-    const active = periodLogs.find((l) => !l.endDate);
-    if (!active) return;
     const today = toLocalDateKey(new Date());
-    setPeriodLogs((prev) => prev.map((l) => (l.id === active.id ? { ...l, endDate: today } : l)));
-    await supabase.from("period_logs").update({ end_date: today }).eq("id", active.id);
+    setPeriodLogs((prev) => {
+      const active = prev.find((l) => !l.endDate);
+      if (!active) return prev;
+      const next = prev.map((l) => (l.id === active.id ? { ...l, endDate: today } : l));
+      writeStored(KEYS.periodLogs, next);
+      return next;
+    });
   }
 
   async function undoLastPeriodLog() {
-    const sorted = [...periodLogs].sort((a, b) => a.startDate.localeCompare(b.startDate));
-    const last = sorted[sorted.length - 1];
-    if (!last) return;
-    setPeriodLogs((prev) => prev.filter((l) => l.id !== last.id));
-    if (!session) return;
-    await supabase.from("period_logs").delete().eq("id", last.id);
+    setPeriodLogs((prev) => {
+      const sorted = [...prev].sort((a, b) => a.startDate.localeCompare(b.startDate));
+      const last = sorted[sorted.length - 1];
+      if (!last) return prev;
+      const next = prev.filter((l) => l.id !== last.id);
+      writeStored(KEYS.periodLogs, next);
+      return next;
+    });
+  }
+
+  async function addPeriodLog(startDate: string, endDate: string | null) {
+    setPeriodLogs((prev) => {
+      const next = [...prev, { id: newId(), startDate, endDate }];
+      writeStored(KEYS.periodLogs, next);
+      return next;
+    });
+  }
+
+  async function updatePeriodLog(id: string, updates: { startDate: string; endDate: string | null }) {
+    setPeriodLogs((prev) => {
+      const next = prev.map((l) =>
+        l.id === id ? { ...l, startDate: updates.startDate, endDate: updates.endDate } : l,
+      );
+      writeStored(KEYS.periodLogs, next);
+      return next;
+    });
+  }
+
+  async function deletePeriodLog(id: string) {
+    setPeriodLogs((prev) => {
+      const next = prev.filter((l) => l.id !== id);
+      writeStored(KEYS.periodLogs, next);
+      return next;
+    });
   }
 
   async function addTrainingSet(date: string, exerciseName: string, set: TrainingSet) {
-    const existing = trainingLogs.find((l) => l.date === date && l.exerciseName === exerciseName);
-    const newSets = [...(existing?.sets ?? []), set];
     setTrainingLogs((prev) => {
+      const existing = prev.find((l) => l.date === date && l.exerciseName === exerciseName);
+      const newSets = [...(existing?.sets ?? []), set];
       const withoutEntry = prev.filter((l) => !(l.date === date && l.exerciseName === exerciseName));
-      return [...withoutEntry, { date, exerciseName, sets: newSets }];
+      const next = [...withoutEntry, { date, exerciseName, sets: newSets }];
+      writeStored(KEYS.trainingLogs, next);
+      return next;
     });
-    if (!session) return;
-    await supabase
-      .from("training_logs")
-      .upsert(
-        { user_id: session.user.id, date, exercise_name: exerciseName, sets: newSets },
-        { onConflict: "user_id,date,exercise_name" },
-      );
   }
 
   async function removeTrainingSet(date: string, exerciseName: string, index: number) {
-    const existing = trainingLogs.find((l) => l.date === date && l.exerciseName === exerciseName);
-    if (!existing) return;
-    const newSets = existing.sets.filter((_, i) => i !== index);
-    setTrainingLogs((prev) =>
-      prev.map((l) => (l.date === date && l.exerciseName === exerciseName ? { ...l, sets: newSets } : l)),
-    );
-    if (!session) return;
-    await supabase
-      .from("training_logs")
-      .upsert(
-        { user_id: session.user.id, date, exercise_name: exerciseName, sets: newSets },
-        { onConflict: "user_id,date,exercise_name" },
-      );
-  }
-
-  async function signInWithGoogle() {
-    await supabase.auth.signInWithOAuth({
-      provider: "google",
-      options: { redirectTo: window.location.origin },
+    setTrainingLogs((prev) => {
+      const existing = prev.find((l) => l.date === date && l.exerciseName === exerciseName);
+      if (!existing) return prev;
+      const newSets = existing.sets.filter((_, i) => i !== index);
+      const next = prev.map((l) => (l.date === date && l.exerciseName === exerciseName ? { ...l, sets: newSets } : l));
+      writeStored(KEYS.trainingLogs, next);
+      return next;
     });
   }
 
-  async function signUpWithEmail(email: string, password: string) {
-    const { data, error } = await supabase.auth.signUp({
-      email,
-      password,
-      options: { emailRedirectTo: window.location.origin },
+  async function toggleSymptom(date: string, symptomId: SymptomId) {
+    setSymptomLogs((prev) => {
+      const existing = prev.find((l) => l.date === date);
+      const has = existing?.symptoms.includes(symptomId) ?? false;
+      const newSymptoms = has
+        ? existing!.symptoms.filter((s) => s !== symptomId)
+        : [...(existing?.symptoms ?? []), symptomId];
+      const withoutEntry = prev.filter((l) => l.date !== date);
+      const next = [...withoutEntry, { date, symptoms: newSymptoms }];
+      writeStored(KEYS.symptomLogs, next);
+      return next;
     });
-    if (error) return { error: error.message, needsConfirmation: false };
-    const needsConfirmation = !data.session;
-    return { error: null, needsConfirmation };
   }
 
-  async function signInWithEmail(email: string, password: string) {
-    const { error } = await supabase.auth.signInWithPassword({ email, password });
-    return { error: error ? error.message : null };
-  }
-
-  async function resendConfirmation(email: string) {
-    const { error } = await supabase.auth.resend({
-      type: "signup",
-      email,
-      options: { emailRedirectTo: window.location.origin },
+  async function toggleSupplementIntake(date: string, supplementId: string) {
+    setSupplementIntakeLogs((prev) => {
+      const existing = prev.find((l) => l.date === date);
+      const has = existing?.takenIds.includes(supplementId) ?? false;
+      const newTakenIds = has
+        ? existing!.takenIds.filter((id) => id !== supplementId)
+        : [...(existing?.takenIds ?? []), supplementId];
+      const withoutEntry = prev.filter((l) => l.date !== date);
+      const next = [...withoutEntry, { date, takenIds: newTakenIds }];
+      writeStored(KEYS.supplementIntakeLogs, next);
+      return next;
     });
-    return { error: error ? error.message : null };
   }
 
-  async function linkEmail(email: string, password: string) {
-    const { error } = await supabase.auth.updateUser({ email, password });
-    return { error: error ? error.message : null };
+  async function toggleWorkoutDone(date: string) {
+    setCompletedWorkouts((prev) => {
+      const next = prev.includes(date) ? prev.filter((d) => d !== date) : [...prev, date];
+      writeStored(KEYS.completedWorkouts, next);
+      return next;
+    });
+  }
+
+  async function addCustomSupplement(name: string) {
+    setCustomSupplements((prev) => {
+      const next = [...prev, { id: newId(), name }];
+      writeStored(KEYS.customSupplements, next);
+      return next;
+    });
+  }
+
+  async function deleteCustomSupplement(id: string) {
+    setCustomSupplements((prev) => {
+      const next = prev.filter((s) => s.id !== id);
+      writeStored(KEYS.customSupplements, next);
+      return next;
+    });
+  }
+
+  async function startLocalSession() {
+    const startedAt = new Date().toISOString();
+    writeStored(KEYS.session, startedAt);
+    setSession({ user: { email: null, created_at: startedAt, identities: [{ provider: "local" }] } });
+    // Auf der Willkommensseite gewählte Sprache übernehmen, sofern kein gespeichertes Profil sie überschreibt.
+    setProfileState((cur) => ({
+      ...EMPTY_PROFILE,
+      language: cur.language,
+      ...readStored<Partial<UserProfile>>(KEYS.profile, {}),
+    }));
+    setCheckIns(readStored(KEYS.checkIns, []));
+    setCustomRecipes(readStored(KEYS.customRecipes, []));
+    setCustomShoppingItems(readStored(KEYS.customShoppingItems, []));
+    setPeriodLogs(readStored(KEYS.periodLogs, []));
+    setTrainingLogs(readStored(KEYS.trainingLogs, []));
+    setSymptomLogs(readStored(KEYS.symptomLogs, []));
+    setSupplementIntakeLogs(readStored(KEYS.supplementIntakeLogs, []));
+    setCustomSupplements(readStored(KEYS.customSupplements, []));
+    setCompletedWorkouts(readStored(KEYS.completedWorkouts, []));
   }
 
   async function signOut() {
-    await supabase.auth.signOut();
+    // Sperrt die App zurück auf die Willkommensseite; die Daten bleiben auf dem Gerät erhalten.
+    localStorage.removeItem(KEYS.session);
+    setSession(null);
+    setProfileState(EMPTY_PROFILE);
   }
 
   async function deleteAccount() {
-    const { error } = await supabase.rpc("delete_own_account");
-    if (error) return { error: error.message };
-    await supabase.auth.signOut();
+    // Zuerst die geplanten Benachrichtigungen zuruecknehmen: Sonst meldet sich
+    // eine App weiter, deren Daten die Nutzerin gerade geloescht hat.
+    await cancelAllReminders();
+    for (const key of Object.values(KEYS)) localStorage.removeItem(key);
+    setSession(null);
+    setProfileState(EMPTY_PROFILE);
+    setCheckIns([]);
+    setCustomRecipes([]);
+    setCustomShoppingItems([]);
+    setPeriodLogs([]);
+    setTrainingLogs([]);
+    setSymptomLogs([]);
+    setSupplementIntakeLogs([]);
+    setCustomSupplements([]);
+    setCompletedWorkouts([]);
     return { error: null };
   }
 
@@ -436,7 +395,7 @@ export function AppStateProvider({ children }: { children: ReactNode }) {
   return (
     <AppStateContext.Provider
       value={{
-        loading,
+        loading: false,
         session,
         profile,
         saveProfile,
@@ -453,14 +412,22 @@ export function AppStateProvider({ children }: { children: ReactNode }) {
         startPeriodToday,
         endPeriodToday,
         undoLastPeriodLog,
+        addPeriodLog,
+        updatePeriodLog,
+        deletePeriodLog,
         trainingLogs,
         addTrainingSet,
         removeTrainingSet,
-        signInWithGoogle,
-        signUpWithEmail,
-        signInWithEmail,
-        resendConfirmation,
-        linkEmail,
+        symptomLogs,
+        toggleSymptom,
+        supplementIntakeLogs,
+        toggleSupplementIntake,
+        completedWorkouts,
+        toggleWorkoutDone,
+        customSupplements,
+        addCustomSupplement,
+        deleteCustomSupplement,
+        startLocalSession,
         signOut,
         deleteAccount,
       }}

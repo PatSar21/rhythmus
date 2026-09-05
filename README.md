@@ -30,3 +30,20 @@ If you are developing a production application, we recommend enabling type-aware
 ```
 
 See the [Oxlint rules documentation](https://oxc.rs/docs/guide/usage/linter/rules) for the full list of rules and categories.
+
+
+## Tests
+
+```bash
+npm test          # einmal durchlaufen
+npm run test:watch
+```
+
+Abgedeckt ist bisher `src/lib/cycle.ts` — die Zyklus- und Eisprungrechnung, an
+der jede Seite der App hängt. Die Tests prüfen Eigenschaften über den ganzen
+Eingabebereich (Zykluslänge 21–45, Periodendauer 2–9), nicht nur einzelne
+Beispielwerte: Phasensummen ergeben die Zykluslänge, keine negativen Längen, das
+Eisprungfenster rutscht nie in die Menstruation, und der Zyklustag hängt nicht
+von der Uhrzeit ab.
+
+Gegengeprüft: Mit der alten, fehlerhaften Regel schlagen drei dieser Tests fehl.

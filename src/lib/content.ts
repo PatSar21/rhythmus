@@ -1,4 +1,4 @@
-import type { LifeStage, CyclePhase, Workout, DietType, Recipe, Language, MealType } from "./types";
+import type { LifeStage, CyclePhase, Workout, Exercise, DietType, Recipe, Language, MealType } from "./types";
 import { adaptIngredientName, formatIngredient } from "./nutrition";
 import { getSeason } from "./cycle";
 import { t, translateUnit } from "./i18n";
@@ -1459,6 +1459,9 @@ export const WEEKLY_WORKOUTS: Workout[] = [
   },
 ];
 
+/** Wochentagsnamen, Index 0 = Montag ... 6 = Sonntag. */
+export const WEEKDAY_LABELS_DE = ["Montag", "Dienstag", "Mittwoch", "Donnerstag", "Freitag", "Samstag", "Sonntag"];
+
 // Wie sich N Trainingstage/Woche auf Mo–So verteilen (0 = Montag ... 6 = Sonntag).
 const TRAINING_DAY_PATTERN: Record<number, number[]> = {
   0: [],
@@ -1471,37 +1474,43 @@ const TRAINING_DAY_PATTERN: Record<number, number[]> = {
   7: [0, 1, 2, 3, 4, 5, 6],
 };
 
-function buildCustomWorkout(customSport: string): Workout {
-  return {
-    title: "Eigenes Training",
-    exercises: [{ name: customSport, sets: 1, reps: "Nach deinem eigenen Plan" }],
-  };
-}
-
 /**
  * Baut den 7-Tage-Plan (Mo–So) passend zu den tatsächlichen Trainingstagen/Woche.
- * An trainingsfreien Tagen steht automatisch der Ruhetag; ist eine eigene Sportart
- * hinterlegt, ersetzt sie an den Trainingstagen den generischen Kraft-/Cardio-Plan.
+ * An trainingsfreien Tagen steht automatisch der Ruhetag; sind für einen Tag eigene Übungen
+ * hinterlegt (`customExercisesByDay[weekdayIndex]`), ersetzen sie an genau diesem Tag die
+ * generischen Kraft-/Cardio-/Ruhetag-Übungen — unabhängig von den anderen Wochentagen.
  */
-export function buildWeeklyPlan(trainingDaysPerWeek: number, customSport?: string): Workout[] {
+export function buildWeeklyPlan(
+  trainingDaysPerWeek: number,
+  customExercisesByDay?: Exercise[][],
+  customTitleByDay?: string[],
+): Workout[] {
   const days = Math.min(7, Math.max(0, Math.round(trainingDaysPerWeek)));
   const trainingIndices = new Set(TRAINING_DAY_PATTERN[days]);
   const gymWorkouts = WEEKLY_WORKOUTS.slice(0, 6);
   const restWorkout = WEEKLY_WORKOUTS[6];
-  const sport = customSport?.trim();
 
   let gymSlot = 0;
   return Array.from({ length: 7 }, (_, weekdayIndex) => {
+    const customExercises = customExercisesByDay?.[weekdayIndex];
+    if (customExercises && customExercises.length > 0) {
+      const title = customTitleByDay?.[weekdayIndex]?.trim() || "Eigenes Training";
+      return { title, exercises: customExercises };
+    }
     if (!trainingIndices.has(weekdayIndex)) return restWorkout;
-    if (sport) return buildCustomWorkout(sport);
     const workout = gymWorkouts[gymSlot % gymWorkouts.length];
     gymSlot++;
     return workout;
   });
 }
 
-export function getWeeklyWorkout(weekdayIndex: number, trainingDaysPerWeek: number, customSport?: string): Workout {
-  const plan = buildWeeklyPlan(trainingDaysPerWeek, customSport);
+export function getWeeklyWorkout(
+  weekdayIndex: number,
+  trainingDaysPerWeek: number,
+  customExercisesByDay?: Exercise[][],
+  customTitleByDay?: string[],
+): Workout {
+  const plan = buildWeeklyPlan(trainingDaysPerWeek, customExercisesByDay, customTitleByDay);
   return plan[((weekdayIndex % 7) + 7) % 7];
 }
 
@@ -1517,6 +1526,22 @@ export function getLifeStage(id: string): LifeStage {
 export function getCyclePhase(id: string): CyclePhase {
   return CYCLE_PHASES.find((p) => p.id === id) ?? CYCLE_PHASES[0];
 }
+
+/**
+ * Weichere Verlaufsfarben je Zyklusphase — für große Flächen (Phasen-Banner, Kalendertage,
+ * Ring-Diagramm), auf denen dunkle Schrift statt weißer Schrift genutzt wird. `CYCLE_PHASES[].color`
+ * bleibt die dunklere, textlesbare Variante für Badges/kleine Schrift auf hellem Grund.
+ */
+export const PHASE_GRADIENT_STOPS: Record<string, { start: string; end: string }> = {
+  menstruation: { start: "#d4536f", end: "#e67a96" },
+  follikel: { start: "#ff9a36", end: "#ffc85c" },
+  ovulation: { start: "#a366ff", end: "#d49fff" },
+  luteal: { start: "#1e90ff", end: "#5ac8ff" },
+};
+
+export const PHASE_FILL_GRADIENT: Record<string, string> = Object.fromEntries(
+  Object.entries(PHASE_GRADIENT_STOPS).map(([id, s]) => [id, `linear-gradient(135deg, ${s.start} 0%, ${s.end} 100%)`]),
+);
 
 const MEAL_ORDER: MealType[] = ["fruehstueck", "mittag", "abendessen"];
 

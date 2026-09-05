@@ -4,14 +4,32 @@
     {
       "name": "rhythmus-dev",
       "runtimeExecutable": "npm",
-      "runtimeArgs": ["run", "dev"],
-      "port": 5173
+      "runtimeArgs": [
+        "run",
+        "dev"
+      ],
+      "port": 5173,
+      "autoPort": true
     },
     {
       "name": "rhythmus-preview",
       "runtimeExecutable": "npm",
-      "runtimeArgs": ["run", "preview"],
-      "port": 4173
+      "runtimeArgs": [
+        "run",
+        "preview"
+      ],
+      "port": 4173,
+      "autoPort": true
+    },
+    {
+      "name": "rhythmus-statisch",
+      "runtimeExecutable": "python3",
+      "runtimeArgs": [
+        "-c",
+        "import os,functools,http.server as h;h.test(HandlerClass=functools.partial(h.SimpleHTTPRequestHandler,directory='dist'),port=int(os.environ.get('PORT','4180')))"
+      ],
+      "port": 4180,
+      "autoPort": true
     }
   ]
 }

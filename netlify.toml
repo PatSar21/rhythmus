@@ -1,0 +1,43 @@
+# Es wird bereits gebaute dist hochgeladen - Netlify soll nicht neu bauen.
+# Ein Remote-Build haette keine Supabase-Variablen und wuerde die
+# Datenuebernahme brechen.
+#
+# Am 03.09.2026 beide Alternativen durchprobiert und verworfen:
+# - Umgebungsvariablen ueber die Netlify-Verbindung setzen: der Aufruf meldet
+#   Erfolg, gespeichert wird nichts (Nachlesen liefert eine leere Liste).
+# - `.env` in das hochgeladene Verzeichnis legen: der Uploader filtert
+#   Dotfiles heraus, der Build laeuft ohne die Werte.
+# In beiden Faellen kam ein Bundle ohne Supabase-Zugang heraus. Wer das aendern
+# will, traegt die zwei Variablen von Hand in der Netlify-Oberflaeche ein und
+# setzt hier `command = "npm run build"`.
+[build]
+  publish = "dist"
+
+# Die alte favicon.svg (lila Blitz aus der Vite-Vorlage) wurde am 02.09.2026
+# aus dem Projekt geloescht, wird von Netlifys Edge aber weiter ausgeliefert.
+# "force" laesst die Regel auch dann greifen, wenn dort noch eine Datei liegt --
+# ohne das Flag gewinnt die Datei gegen jede Weiterleitung.
+[[redirects]]
+  from = "/favicon.svg"
+  to = "/favicon.png"
+  status = 301
+  force = true
+
+# Der Wissensbereich sind echte Dateien unter /wissen/<slug>/index.html.
+# Ohne diese beiden Regeln faengt die SPA-Regel darunter jede Adresse OHNE
+# abschliessenden Schraegstrich ab und liefert die App statt des Artikels.
+# Am 02.09.2026 lokal nachgemessen: 3608 B App-Huelle statt 11 kB Artikel.
+[[redirects]]
+  from = "/wissen"
+  to = "/wissen/index.html"
+  status = 200
+
+[[redirects]]
+  from = "/wissen/*"
+  to = "/wissen/:splat/index.html"
+  status = 200
+
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200

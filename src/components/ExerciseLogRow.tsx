@@ -8,9 +8,11 @@ interface ExerciseLogRowProps {
   onAddSet: (set: TrainingSet) => void;
   onRemoveSet: (index: number) => void;
   lang: Language;
+  note?: string;
 }
 
-export function ExerciseLogRow({ exercise, loggedSets, onAddSet, onRemoveSet, lang }: ExerciseLogRowProps) {
+/** Satz-Logger im Design-System-Stil: Kopfzeile, Satz-Pillen, gestrichelter Hinzufügen-Button. */
+export function ExerciseLogRow({ exercise, loggedSets, onAddSet, onRemoveSet, lang, note }: ExerciseLogRowProps) {
   const [showForm, setShowForm] = useState(false);
   const [weight, setWeight] = useState("");
   const [reps, setReps] = useState("");
@@ -26,36 +28,39 @@ export function ExerciseLogRow({ exercise, loggedSets, onAddSet, onRemoveSet, la
 
   return (
     <div>
-      <div className="flex items-center justify-between gap-3">
-        <span className="text-sm text-ink">{exercise.name}</span>
-        <span className="whitespace-nowrap text-xs text-ink-soft">
-          {exercise.sets} × {exercise.reps}
+      <div className="exhead">
+        <b>{exercise.name}</b>
+        <span>
+          {exercise.sets} {t("Sätze", lang)} · {exercise.reps}
         </span>
       </div>
+      {note && <div className="exdesc">{note}</div>}
 
       {loggedSets.length > 0 && (
-        <div className="mt-1.5 flex flex-wrap gap-1.5">
+        <div className="sets">
           {loggedSets.map((s, i) => (
-            <button
-              key={i}
-              onClick={() => onRemoveSet(i)}
-              className="rounded-md bg-accent/10 px-2 py-1 text-[11px] text-ink transition-opacity active:opacity-70"
-            >
-              {s.weight > 0 ? `${s.weight} kg × ${s.reps}` : `${s.reps} ${t("Wdh.", lang)}`} <span className="text-ink-soft">×</span>
-            </button>
+            <div key={i} className="setrow">
+              <div className="n">{i + 1}</div>
+              <div className="pill">
+                {s.weight > 0 ? `${s.weight} kg × ${s.reps}` : `${s.reps} ${t("Wdh.", lang)}`}
+              </div>
+              <button className="rm" onClick={() => onRemoveSet(i)} aria-label={t("Entfernen", lang)}>
+                ×
+              </button>
+            </div>
           ))}
         </div>
       )}
 
       {showForm ? (
-        <div className="mt-1.5 flex items-center gap-1.5">
+        <div className="mt-2.5 flex items-center gap-2">
           <input
             type="number"
             inputMode="decimal"
             value={weight}
             onChange={(e) => setWeight(e.target.value)}
             placeholder={t("kg", lang)}
-            className="w-16 rounded-md border border-ink/10 bg-bg px-2 py-1.5 text-xs text-ink outline-none focus:border-accent"
+            className="tinput w-20"
           />
           <input
             type="number"
@@ -63,18 +68,23 @@ export function ExerciseLogRow({ exercise, loggedSets, onAddSet, onRemoveSet, la
             value={reps}
             onChange={(e) => setReps(e.target.value)}
             placeholder={t("Wdh.", lang)}
-            className="w-16 rounded-md border border-ink/10 bg-bg px-2 py-1.5 text-xs text-ink outline-none focus:border-accent"
+            className="tinput w-20"
+            autoFocus
           />
-          <button onClick={handleAdd} className="rounded-md bg-accent px-2.5 py-1.5 text-xs font-medium text-accent-ink">
+          <button
+            onClick={handleAdd}
+            className="shrink-0 rounded-[11px] border-none px-3.5 py-2.5 text-sm font-bold text-white"
+            style={{ background: "linear-gradient(135deg, var(--coral), var(--orange))" }}
+          >
             ✓
           </button>
-          <button onClick={() => setShowForm(false)} className="text-xs text-ink-soft">
+          <button onClick={() => setShowForm(false)} className="shrink-0 text-xs" style={{ color: "var(--muted)" }}>
             {t("Abbrechen", lang)}
           </button>
         </div>
       ) : (
-        <button onClick={() => setShowForm(true)} className="mt-1 text-xs text-accent">
-          {t("+ Satz eintragen", lang)}
+        <button className="addset" onClick={() => setShowForm(true)}>
+          {t("+ Satz protokollieren", lang)}
         </button>
       )}
     </div>

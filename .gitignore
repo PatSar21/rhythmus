@@ -33,3 +33,20 @@ ds-bundle
 .design-sync/.cache
 .design-sync/learnings
 .design-sync/node_modules
+
+# Signaturdaten - niemals einchecken
+android/keystore.properties
+android/*.jks
+
+# Zwischenschritt des OG-Bild-Renderings (Assets als base64, ~380 KB)
+seo/og-image.html
+
+# Zwischenschritte der Instagram-/Reel-Erzeugung. Die .html-Dateien tragen
+# Schriften und Bilder als base64 in sich (je ~430 KB, zusammen ~30 MB) und
+# entstehen bei jedem Lauf von build.py / reels.py neu. Die fertigen PNGs in
+# instagram/posts und instagram/stories bleiben im Repository — die sind das
+# Ergebnis, nicht der Zwischenschritt.
+instagram/src/*.html
+instagram/reels/*.html
+instagram/reels/out
+instagram/reels/encode

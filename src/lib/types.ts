@@ -4,9 +4,12 @@ export type CyclePhaseId = "menstruation" | "follikel" | "ovulation" | "luteal";
 
 export type DietType = "omnivor" | "vegetarisch" | "vegan";
 
-export type Language = "de" | "en";
+export type Language = "de" | "en" | "es";
 
 export type TrainingIntensity = "leicht" | "moderat" | "intensiv";
+
+/** Die drei Erinnerungen, die die Nutzerin einzeln an- und abschalten kann. */
+export type ReminderKey = "remindEnergyCheckin" | "remindTrainingDay" | "remindSupplements";
 
 export interface LifeStage {
   id: LifeStageId;
@@ -86,12 +89,29 @@ export interface UserProfile {
   /** Echte Trainingstage pro Woche — treibt die automatische Kalorienbedarfsberechnung. */
   trainingDaysPerWeek: number;
   trainingIntensity: TrainingIntensity;
-  /** Eigene Sportart (z. B. "Laufen"), ersetzt an Trainingstagen den generischen Kraft-/Cardio-Plan. Leer = Standardplan. */
-  customSport: string;
-  /** Erinnerungen, die die Nutzerin selbst per Button aktiviert — erscheinen als Hinweis auf der Startseite. */
+  /**
+   * Eigene Übungsliste pro Wochentag (Mo–So, Index 0–6). Ein leeres Array an Index i bedeutet
+   * "Standardplan für diesen Tag"; sonst ersetzt die hinterlegte Liste die generischen
+   * Kraft-/Cardio-/Ruhetag-Übungen für genau diesen Tag.
+   */
+  customExercisesByDay: Exercise[][];
+  /** Eigene Überschrift pro Wochentag (z. B. "Yoga"), nur wirksam wenn customExercisesByDay an dem Tag gesetzt ist. Leer = "Eigenes Training". */
+  customTitleByDay: string[];
+  /**
+   * Erinnerungen, die die Nutzerin selbst per Schalter aktiviert. Sie erscheinen
+   * als Hinweis auf der Startseite und werden in der nativen App zusätzlich als
+   * Benachrichtigung geplant (siehe `lib/reminderPlan`).
+   */
   remindEnergyCheckin: boolean;
   remindTrainingDay: boolean;
   remindSupplements: boolean;
+  /**
+   * Uhrzeit je Erinnerung im Format "HH:MM". Fehlt der Eintrag — und in jeder
+   * Installation, die vor dieser Version angelegt wurde, fehlt er —, gilt
+   * `REMINDER_DEFAULT_TIME`. Deshalb optional: Der gespeicherte Stand älterer
+   * Installationen bleibt gültig, ohne Wanderung des Datenbestands.
+   */
+  reminderTimes?: Partial<Record<ReminderKey, string>>;
   onboardingComplete: boolean;
 }
 
@@ -135,4 +155,24 @@ export interface TrainingLogEntry {
   date: string; // ISO date
   exerciseName: string;
   sets: TrainingSet[];
+}
+
+export type SymptomId = "kopfschmerz" | "muedigkeit" | "kraempfe" | "heisshunger" | "gute_laune";
+
+/** An einem Tag angekreuzte Symptome/Stimmungen — freiwillig, unabhängig vom Energie-Check-in. */
+export interface SymptomLog {
+  date: string; // ISO date
+  symptoms: SymptomId[];
+}
+
+/** An einem Tag als "genommen" markierte Supplemente — IDs aus SUPPLEMENTS oder eigene CustomSupplement-IDs. */
+export interface SupplementIntakeLog {
+  date: string; // ISO date
+  takenIds: string[];
+}
+
+/** Frei von der Nutzerin ergänztes Supplement, das im aktuellen Sortiment nicht enthalten ist. */
+export interface CustomSupplement {
+  id: string;
+  name: string;
 }

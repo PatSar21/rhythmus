@@ -1,11 +1,9 @@
 import { IconDownload } from "./icons";
 
+/** Kompakter Aktionsknopf im Design-System-Stil (Koralle, wie `.edit`). */
 export function DownloadButton({ label, onClick }: { label: string; onClick: () => void }) {
   return (
-    <button
-      onClick={onClick}
-      className="flex items-center gap-1.5 rounded-md border border-ink/10 bg-surface px-3 py-1.5 text-xs font-medium text-ink-soft transition-colors hover:text-ink"
-    >
+    <button className="edit" onClick={onClick} style={{ display: "flex", alignItems: "center", gap: 6 }}>
       <IconDownload className="h-3.5 w-3.5" />
       {label}
     </button>
