@@ -8,6 +8,7 @@ import {
   buildReminderSchedule,
   reminderTime,
   toOsWeekday,
+  toPermission,
 } from "./reminderPlan";
 import { buildWeeklyPlan } from "./content";
 import type { UserProfile } from "./types";
@@ -141,5 +142,24 @@ describe("toOsWeekday", () => {
       expect(toOsWeekday(i)).toBeGreaterThanOrEqual(1);
       expect(toOsWeekday(i)).toBeLessThanOrEqual(7);
     }
+  });
+});
+
+describe("toPermission", () => {
+  it("haelt 'noch nie gefragt' von 'abgelehnt' getrennt", () => {
+    // Der Fehler, der am 05.09.2026 im Simulator auffiel: Beides wurde als
+    // "denied" behandelt. Eine frisch installierte App forderte die Nutzerin
+    // dann auf, Benachrichtigungen in den Geraeteeinstellungen zu erlauben —
+    // wo die App noch gar nicht gelistet war, weil sie nie gefragt hatte.
+    expect(toPermission("prompt")).toBe("prompt");
+    expect(toPermission("prompt-with-rationale")).toBe("prompt");
+    expect(toPermission("denied")).toBe("denied");
+    expect(toPermission("granted")).toBe("granted");
+  });
+
+  it("behandelt Unbekanntes als 'noch nie gefragt', nicht als 'abgelehnt'", () => {
+    // Im Zweifel den Weg offen lassen, der die Nutzerin weiterbringt.
+    expect(toPermission("")).toBe("prompt");
+    expect(toPermission("irgendwas")).toBe("prompt");
   });
 });

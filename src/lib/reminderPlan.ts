@@ -49,6 +49,26 @@ export function toOsWeekday(weekdayIndexMondayFirst: number): number {
   return weekdayIndexMondayFirst === 6 ? 1 : weekdayIndexMondayFirst + 2;
 }
 
+/**
+ * Die vier Zustaende, die die Erlaubnis fuer Benachrichtigungen annehmen kann.
+ *
+ * `prompt` heisst: Es wurde noch nie gefragt — und das muss von `denied`
+ * getrennt bleiben. Am 05.09.2026 warf `checkReminderPermission` beides in
+ * einen Topf. Ergebnis im Simulator: Eine frisch installierte App begruesste
+ * die Nutzerin mit "Benachrichtigungen sind ausgeschaltet, aktiviere sie in den
+ * Geraeteeinstellungen" — wo Rhythmus zu diesem Zeitpunkt noch gar nicht
+ * auftaucht, weil es nie gefragt hatte.
+ */
+export type ReminderPermission = "granted" | "prompt" | "denied" | "unsupported";
+
+/** Uebersetzt den `display`-Wert des Plugins in unsere vier Zustaende. */
+export function toPermission(display: string): ReminderPermission {
+  if (display === "granted") return "granted";
+  if (display === "denied") return "denied";
+  // "prompt" und "prompt-with-rationale" — beides heisst: noch nicht gefragt.
+  return "prompt";
+}
+
 export interface PlannedReminder {
   id: number;
   title: string;

@@ -1,7 +1,9 @@
 import { Capacitor } from "@capacitor/core";
 import { LocalNotifications } from "@capacitor/local-notifications";
-import { REMINDER_IDS, buildReminderSchedule } from "./reminderPlan";
+import { REMINDER_IDS, buildReminderSchedule, toPermission, type ReminderPermission } from "./reminderPlan";
 import type { UserProfile } from "./types";
+
+export type { ReminderPermission };
 
 /**
  * Anbindung der Erinnerungen an das Betriebssystem.
@@ -20,13 +22,11 @@ export function remindersSupported(): boolean {
   return Capacitor.isNativePlatform() && Capacitor.isPluginAvailable("LocalNotifications");
 }
 
-export type ReminderPermission = "granted" | "denied" | "unsupported";
-
 export async function checkReminderPermission(): Promise<ReminderPermission> {
   if (!remindersSupported()) return "unsupported";
   try {
     const current = await LocalNotifications.checkPermissions();
-    return current.display === "granted" ? "granted" : "denied";
+    return toPermission(current.display);
   } catch {
     return "unsupported";
   }
@@ -44,7 +44,7 @@ export async function ensureReminderPermission(): Promise<ReminderPermission> {
     if (current.display === "granted") return "granted";
     if (current.display === "denied") return "denied";
     const asked = await LocalNotifications.requestPermissions();
-    return asked.display === "granted" ? "granted" : "denied";
+    return toPermission(asked.display);
   } catch {
     return "unsupported";
   }
