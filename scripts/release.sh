@@ -125,7 +125,57 @@ echo "--- Uebertragen (cap sync) ------------------"
 npx cap sync
 echo
 
-# ---------- 5. Was jetzt noch von Hand kommt ----------
+# ---------- 5. Sicherung auffrischen ----------
+# Der Sinn: Eine Sicherung, an die man denken muss, ist irgendwann alt. Diese
+# entsteht bei jedem Release neu. Anlass war der 05.09.2026 — da stellte sich
+# heraus, dass das Apple-Distribution-Zertifikat unbemerkt vom Rechner
+# verschwunden war. Beim Code darf das nicht passieren.
+SICHERUNG="$HOME/Dropbox/Rhythmus-Sicherung"
+if [ -d "$HOME/Dropbox" ]; then
+  echo "--- Sicherung ------------------------------"
+  mkdir -p "$SICHERUNG"
+  BUNDLE="$SICHERUNG/rhythmus-repo-$(date +%F).bundle"
+  git bundle create "$BUNDLE" --all >/dev/null 2>&1
+  if git bundle verify "$BUNDLE" >/dev/null 2>&1; then
+    echo "Vollstaendige Historie gesichert: $BUNDLE"
+    # Aeltere Bundles aufraeumen, die letzten fuenf bleiben liegen.
+    ls -1t "$SICHERUNG"/rhythmus-repo-*.bundle 2>/dev/null | tail -n +6 | while read -r alt; do
+      rm -f "$alt"
+    done
+  else
+    echo "WARNUNG: Sicherung liess sich nicht verifizieren."
+  fi
+  echo
+else
+  echo "HINWEIS: Kein Dropbox-Ordner gefunden — Sicherung uebersprungen."
+  echo
+fi
+
+# ---------- 6. Was jetzt noch von Hand kommt ----------
+cat <<'PRUEFLISTE'
+==============================================
+ Vor dem Archivieren: einmal durchklicken
+==============================================
+
+Beide Fehler, die am 05.09.2026 gefunden wurden, standen nicht im Code, sondern
+auf dem Bildschirm — und keiner der Unittests haette sie gesehen. Diese Liste
+dauert drei Minuten und deckt genau die Stellen ab, an denen die App etwas
+BEHAUPTET:
+
+  [ ] Einstellungen frisch geoeffnet: Steht dort eine rote Warnung zu
+      Benachrichtigungen, OBWOHL noch nie gefragt wurde? (darf nicht)
+  [ ] Erinnerung einschalten: Kommt die Systemabfrage? Erscheint die
+      Uhrzeit-Zeile? Bleibt sie nach "Speichern" und Neustart erhalten?
+  [ ] Zyklus -> Verlauf mit wenigen Daten: Steht irgendwo eine Bewertung
+      ("Gut", "Niedrig", ein Symptommuster) ueber weniger als fuenf Tagen?
+      (darf nicht)
+  [ ] Verlauf mit vielen Daten: Stimmen Zykluslaengen und Phasen mit dem
+      Kalender ueberein?
+  [ ] Sprache auf EN und ES umschalten: Steht irgendwo noch Deutsch?
+  [ ] Einmal ohne Netz starten (Flugmodus): laedt alles?
+
+PRUEFLISTE
+
 cat <<HINWEIS
 ==============================================
  Vorbereitet. Der Rest braucht deine Schluessel

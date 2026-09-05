@@ -21,6 +21,13 @@ bash scripts/release.sh 1.1.0 # dasselbe, zusätzlich Version setzen
    auch bei gleicher Versionsnummer: Beide Stores nehmen eine Buildnummer kein
    zweites Mal an.
 4. **`npx cap sync`** — schiebt `dist` in die nativen Projekte.
+5. **Frischt die Sicherung auf** — ein vollständiges Git-Bundle nach
+   `~/Dropbox/Rhythmus-Sicherung/`, die letzten fünf bleiben liegen. Eine
+   Sicherung, an die man denken muss, ist irgendwann alt; diese entsteht bei
+   jedem Release neu. Details in [SICHERUNG.md](SICHERUNG.md).
+6. **Druckt die Prüfliste** — drei Minuten Durchklicken vor dem Archivieren.
+   Beide Fehler, die am 05.09.2026 gefunden wurden, standen nicht im Code,
+   sondern auf dem Bildschirm; kein Unittest hätte sie gesehen.
 
 ## Was du selbst machst
 

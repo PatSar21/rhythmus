@@ -247,3 +247,72 @@ und ein Antippen der Hackney-Quelle öffnet den PubMed-Eintrag im
 System-Browserfenster.
 
 Antworttext für App Store Connect: `~/Desktop/Rhythmus-Antwort-Apple-3.txt`.
+
+---
+
+## Version 1.4.0 (Build 16) — was seit 1.0 dazugekommen ist
+
+Zwei Dinge, die ein Prüfer sehen wird und die in den Notizen stehen sollten:
+die **Berechtigungsabfrage für Benachrichtigungen** und der neue Reiter
+**Verlauf**. Beides ist neu gegenüber der veröffentlichten 1.0.
+
+### Die Berechtigungsabfrage — wann sie kommt und wann nicht
+
+Sie erscheint an genau einer Stelle: **Profil → Alle Einstellungen →
+Erinnerungen**, beim Einschalten des ersten der drei Schalter. Nicht beim
+Programmstart, nicht beim Öffnen der Einstellungen, nicht im Onboarding.
+
+Das ist Absicht und steht so im Quelltext (`toggleReminder` in
+`SettingsPage.tsx`): Wer keine Erinnerung will, soll auch nicht danach gefragt
+werden. Schaltet man alle drei wieder aus, wird nichts geplant und nichts
+erfragt.
+
+**Die App ist ohne diese Erlaubnis vollständig nutzbar.** Kein Bildschirm, kein
+Inhalt und keine Funktion hängt daran; ohne Erlaubnis entfallen ausschließlich
+die Erinnerungen selbst. Wird sie verweigert, zeigt die Einstellungsseite einen
+Hinweis auf die Systemeinstellungen — die App fragt nicht erneut, weil iOS das
+nur einmal zulässt.
+
+Es sind **lokale** Benachrichtigungen über `@capacitor/local-notifications`,
+höchstens neun geplante Einträge, alle auf dem Gerät erzeugt. Kein Push-Dienst,
+kein Server, kein Gerätetoken — die App bleibt ohne Netz vollständig
+funktionsfähig.
+
+### Der Reiter „Verlauf"
+
+Vierter Reiter unter *Zyklus*, neben Übersicht, Kalender und Symptome. Er wertet
+ausschließlich die eigenen Einträge aus: Zykluslängen, Regelmäßigkeit sowie die
+Verteilung von Energie und Symptomen über die Phasen. Für eine Aussage verlangt
+er mindestens fünf eingetragene Tage (`MIN_DAYS_FOR_INSIGHT`), und über den
+eingetragenen Zeitraum hinaus wird nichts fortgeschrieben.
+
+Bei einem frisch angelegten Profil ist der Reiter deshalb weitgehend leer und
+sagt das auch — **das ist kein Fehler**, sondern die Weigerung, aus zwei
+Kreuzchen ein Muster zu machen. Wer den Reiter gefüllt sehen will, trägt über
+den Kalender ein paar zurückliegende Perioden ein.
+
+### Textbaustein für das Feld „Notes"
+
+```
+WHAT IS NEW IN THIS VERSION
+
+1. Reminders (local notifications). The permission prompt appears in exactly
+   one place: Profile > All settings > Reminders, when the first of the three
+   switches is turned on. It does not appear at launch, during onboarding, or
+   when opening Settings.
+
+   The app is fully usable without this permission. No screen, no content and
+   no feature depends on it — declining only means the reminders themselves do
+   not fire. These are local notifications only: no push service, no server, no
+   device token. The app still works entirely offline.
+
+2. A fourth tab under "Cycle" called "History". It summarises the user's own
+   entries — cycle lengths, regularity, and how energy and symptoms are
+   distributed across phases. It requires at least five logged days before
+   stating anything, so on a fresh profile it is intentionally near-empty and
+   says so. That is expected behaviour, not a defect. To see it populated,
+   log a few past periods via the calendar.
+
+Everything else from the previous review notes still applies: no account, no
+login, no purchases, no tracking, all data stored locally on the device.
+```
