@@ -55,11 +55,21 @@ export function CycleHistory({
   symptomLogs,
   checkIns,
   lang,
+  onLogPeriod,
 }: {
   periodLogs: PeriodLog[];
   symptomLogs: SymptomLog[];
   checkIns: EnergyCheckIn[];
   lang: Language;
+  /**
+   * Fuehrt zum Kalender, wo sich Perioden eintragen UND nachtragen lassen.
+   *
+   * Ohne das war der Leerzustand eine Sackgasse: Er sagte, man solle die
+   * Periode eintragen, bot dafuer aber keinen Weg an. Wer drei vergangene
+   * Zyklen aus dem Kopf nachtraegt, hat hier sofort eine Auswertung — das ist
+   * der schnellste Weg zu etwas, das diese Seite ueberhaupt zeigen kann.
+   */
+  onLogPeriod?: () => void;
 }) {
   const locale = lang === "en" ? enUS : lang === "es" ? es : de;
   const { cycles, skipped } = buildCycleHistory(periodLogs);
@@ -84,9 +94,16 @@ export function CycleHistory({
           </p>
           <div className="infobox">
             {periodLogs.length === 0
-              ? t("Trage deine Periode auf der Startseite oder im Kalender ein — vergangene Zyklen kannst du nachtragen.", lang)
+              ? t("Trage deine Periode ein — vergangene Zyklen kannst du dabei nachtragen.", lang)
               : t("Ein Eintrag ist da. Mit dem nächsten Periodenbeginn steht dein erster Zyklus hier.", lang)}
           </div>
+          {onLogPeriod && (
+            <button className="addset" style={{ width: "100%" }} onClick={onLogPeriod}>
+              {periodLogs.length === 0
+                ? t("Zum Kalender — Periode eintragen oder nachtragen →", lang)
+                : t("Zum Kalender — weiteren Zyklus nachtragen →", lang)}
+            </button>
+          )}
         </div>
         <SourceNote topic="zyklus" />
       </>

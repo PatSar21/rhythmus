@@ -477,7 +477,13 @@ export default function CyclePage() {
       )}
 
       {tab === "verlauf" && (
-        <CycleHistory periodLogs={periodLogs} symptomLogs={symptomLogs} checkIns={checkIns} lang={lang} />
+        <CycleHistory
+          periodLogs={periodLogs}
+          symptomLogs={symptomLogs}
+          checkIns={checkIns}
+          lang={lang}
+          onLogPeriod={() => setTab("kalender")}
+        />
       )}
 
       {tab !== "verlauf" && <SourceNote topic="zyklus" />}

@@ -1,6 +1,6 @@
 // @vitest-environment happy-dom
 import { afterEach, describe, expect, it, vi } from "vitest";
-import { render, screen, cleanup } from "@testing-library/react";
+import { cleanup, fireEvent, render, screen } from "@testing-library/react";
 
 // Die Quellenangabe haengt am App-Zustand und hat mit dem Verlauf nichts zu
 // tun. Sie wird ersetzt, statt fuer jeden Test den halben Kontext aufzubauen —
@@ -75,6 +75,24 @@ describe("CycleHistory — Zurueckhaltung im Text", () => {
     render(<CycleHistory periodLogs={[]} symptomLogs={[]} checkIns={[]} lang="de" />);
     expect(screen.getByText("Noch kein Verlauf")).toBeTruthy();
     expect(screen.getByText(/Trage deine Periode/)).toBeTruthy();
+  });
+
+  it("laesst den Leerzustand keine Sackgasse sein", () => {
+    // Vorher stand dort nur, man solle die Periode eintragen — ohne einen Weg
+    // dorthin. Jetzt fuehrt ein Knopf zum Kalender, wo sich Zyklen auch
+    // nachtragen lassen.
+    const gehZumKalender = vi.fn();
+    render(
+      <CycleHistory periodLogs={[]} symptomLogs={[]} checkIns={[]} lang="de" onLogPeriod={gehZumKalender} />,
+    );
+    const knopf = screen.getByText(/Zum Kalender/);
+    fireEvent.click(knopf);
+    expect(gehZumKalender).toHaveBeenCalledOnce();
+  });
+
+  it("zeigt keinen Knopf, wenn es keinen Weg gibt", () => {
+    render(<CycleHistory periodLogs={[]} symptomLogs={[]} checkIns={[]} lang="de" />);
+    expect(screen.queryByText(/Zum Kalender/)).toBeNull();
   });
 
   it("weist bei jeder Statistik darauf hin, dass es keine Diagnose ist", () => {

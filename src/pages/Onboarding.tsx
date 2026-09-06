@@ -9,6 +9,13 @@ import { t } from "../lib/i18n";
 import { dietLabel, getActivityFactor } from "../lib/nutrition";
 import { toLocalDateKey } from "../lib/cycle";
 import { markWalkthroughSeen } from "../components/Walkthrough";
+import {
+  outOfRangeFields,
+  requiredBodyDataComplete,
+  resolveBodyData,
+  type BodyDraft,
+  type BodyValue,
+} from "../lib/bodyData";
 import type { DietType, LifeStageId, TrainingIntensity } from "../lib/types";
 
 const STEPS = ["welcome", "name", "lifestage", "cycle", "body", "diet", "done"] as const;
@@ -48,10 +55,19 @@ export default function Onboarding() {
    */
   const [lastPeriodStart, setLastPeriodStart] = useState("");
   const [cycleLength, setCycleLength] = useState(profile.cycleLength);
-  const [weightKg, setWeightKg] = useState(profile.weightKg);
-  const [heightCm, setHeightCm] = useState(profile.heightCm);
-  const [age, setAge] = useState(profile.age);
-  const [targetWeightKg, setTargetWeightKg] = useState(profile.targetWeightKg);
+  /**
+   * Auch hier bewusst LEER statt vorbelegt — dieselbe Ueberlegung wie beim
+   * Periodendatum. Vorbelegt standen 65 kg, 168 cm und 30 Jahre da; wer
+   * durchtippte, bekam Kalorienziel und BMI einer erfundenen Person. Und zwar
+   * auf genau dem Bildschirm, der verspricht, dass die Werte "zu dir passen,
+   * nicht zu einer Durchschnittsperson".
+   */
+  const [weightKg, setWeightKg] = useState<BodyValue>("");
+  const [heightCm, setHeightCm] = useState<BodyValue>("");
+  const [age, setAge] = useState<BodyValue>("");
+  const [targetWeightKg, setTargetWeightKg] = useState<BodyValue>("");
+  const bodyDraft: BodyDraft = { weightKg, heightCm, age, targetWeightKg };
+  const bodyOutOfRange = outOfRangeFields(bodyDraft);
   const [trainingDaysPerWeek, setTrainingDaysPerWeek] = useState(profile.trainingDaysPerWeek);
   const [trainingIntensity, setTrainingIntensity] = useState<TrainingIntensity>(profile.trainingIntensity);
   const [dietType, setDietType] = useState<DietType>(profile.dietType);
@@ -82,10 +98,8 @@ export default function Onboarding() {
       // Datumsschluessel wuerde jede Phasenrechnung sprengen.
       lastPeriodStart: lastPeriodStart || toLocalDateKey(new Date()),
       cycleLength,
-      weightKg,
-      heightCm,
-      age,
-      targetWeightKg,
+      // Leeres Zielgewicht heisst "Gewicht halten", nicht "keine Angabe".
+      ...resolveBodyData(bodyDraft),
       trainingDaysPerWeek,
       trainingIntensity,
       customExercisesByDay: profile.customExercisesByDay,
@@ -240,6 +254,7 @@ export default function Onboarding() {
             subtitle={t("Damit Portionsgrößen und Nährstoffziele zu dir passen, nicht zu einer Durchschnittsperson.", lang)}
             onBack={() => goTo("cycle")}
             onNext={() => goTo("diet")}
+            nextDisabled={!requiredBodyDataComplete(bodyDraft) || bodyOutOfRange.length > 0}
             nextLabel={t("Weiter", lang)}
             backLabel={t("← Zurück", lang)}
             stepIndex={4}
@@ -251,9 +266,9 @@ export default function Onboarding() {
                   <input
                     type="number"
                     value={weightKg}
-                    onChange={(e) => setWeightKg(Number(e.target.value))}
+                    onChange={(e) => setWeightKg(e.target.value === "" ? "" : Number(e.target.value))}
                     min={30}
-                    max={200}
+                    max={250}
                     className="tinput" style={{ padding: "13px 14px", fontSize: 15 }}
                   />
                 </label>
@@ -262,7 +277,7 @@ export default function Onboarding() {
                   <input
                     type="number"
                     value={heightCm}
-                    onChange={(e) => setHeightCm(Number(e.target.value))}
+                    onChange={(e) => setHeightCm(e.target.value === "" ? "" : Number(e.target.value))}
                     min={120}
                     max={220}
                     className="tinput" style={{ padding: "13px 14px", fontSize: 15 }}
@@ -275,9 +290,9 @@ export default function Onboarding() {
                   <input
                     type="number"
                     value={age}
-                    onChange={(e) => setAge(Number(e.target.value))}
-                    min={14}
-                    max={90}
+                    onChange={(e) => setAge(e.target.value === "" ? "" : Number(e.target.value))}
+                    min={12}
+                    max={99}
                     className="tinput" style={{ padding: "13px 14px", fontSize: 15 }}
                   />
                 </label>
@@ -286,16 +301,32 @@ export default function Onboarding() {
                   <input
                     type="number"
                     value={targetWeightKg}
-                    onChange={(e) => setTargetWeightKg(Number(e.target.value))}
+                    onChange={(e) => setTargetWeightKg(e.target.value === "" ? "" : Number(e.target.value))}
                     min={30}
-                    max={200}
+                    max={250}
                     className="tinput" style={{ padding: "13px 14px", fontSize: 15 }}
                   />
                 </label>
               </div>
               <p className="text-xs text-ink-soft">
-                {t("Kein Zielgewicht im Kopf? Einfach dasselbe wie dein aktuelles Gewicht eintragen.", lang)}
+                {t("Kein Zielgewicht im Kopf? Lass das Feld einfach leer — dann rechnet Rhythmus mit deinem aktuellen Gewicht.", lang)}
               </p>
+              {bodyOutOfRange.length > 0 && (
+                <p
+                  className="rounded-lg px-3.5 py-2.5 text-xs"
+                  style={{ background: "var(--tint-coral)", color: "var(--coral)" }}
+                >
+                  {t("Ein Wert liegt außerhalb des möglichen Bereichs — bitte noch einmal prüfen.", lang)}
+                </p>
+              )}
+              {!requiredBodyDataComplete(bodyDraft) && bodyOutOfRange.length === 0 && (
+                <p className="rounded-lg border border-ink/10 px-3.5 py-2.5 text-xs text-ink-soft">
+                  {t(
+                    "Gewicht, Größe und Alter braucht Rhythmus, um dein Kalorien- und Proteinziel zu berechnen. Ohne sie stünden dort Werte, die zu einer fremden Person gehören.",
+                    lang,
+                  )}
+                </p>
+              )}
               <div className="border-t border-ink/10 pt-5">
                 <span className="mb-1.5 block text-sm font-semibold uppercase tracking-wide text-ink-soft">
                   {t("Training", lang)}

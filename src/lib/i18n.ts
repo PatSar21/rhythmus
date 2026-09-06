@@ -1557,6 +1557,18 @@ const DE_EN: Record<string, string> = {
     "Postpartum",
   "Stillzeit":
     "Breastfeeding",
+  "Kein Zielgewicht im Kopf? Lass das Feld einfach leer — dann rechnet Rhythmus mit deinem aktuellen Gewicht.":
+    "No target weight in mind? Just leave the field empty — Rhythmus will use your current weight.",
+  "Ein Wert liegt außerhalb des möglichen Bereichs — bitte noch einmal prüfen.":
+    "One value is outside the possible range — please check it again.",
+  "Gewicht, Größe und Alter braucht Rhythmus, um dein Kalorien- und Proteinziel zu berechnen. Ohne sie stünden dort Werte, die zu einer fremden Person gehören.":
+    "Rhythmus needs your weight, height and age to work out your calorie and protein targets. Without them, those numbers would belong to someone else.",
+  "Trage deine Periode ein — vergangene Zyklen kannst du dabei nachtragen.":
+    "Log your period — you can add past cycles at the same time.",
+  "Zum Kalender — Periode eintragen oder nachtragen →":
+    "To the calendar — log or backfill a period →",
+  "Zum Kalender — weiteren Zyklus nachtragen →":
+    "To the calendar — add another cycle →",
 };
 
 /** Deutsch → Spanisch. Aufbau wie DE_EN; fehlt ein Eintrag, bleibt der deutsche Text stehen. */
@@ -3222,6 +3234,18 @@ const DE_ES: Record<string, string> = {
     "Posparto",
   "Stillzeit":
     "Lactancia",
+  "Kein Zielgewicht im Kopf? Lass das Feld einfach leer — dann rechnet Rhythmus mit deinem aktuellen Gewicht.":
+    "¿No tienes un peso objetivo en mente? Deja el campo vacío: Rhythmus usará tu peso actual.",
+  "Ein Wert liegt außerhalb des möglichen Bereichs — bitte noch einmal prüfen.":
+    "Un valor está fuera del rango posible; revísalo, por favor.",
+  "Gewicht, Größe und Alter braucht Rhythmus, um dein Kalorien- und Proteinziel zu berechnen. Ohne sie stünden dort Werte, die zu einer fremden Person gehören.":
+    "Rhythmus necesita tu peso, altura y edad para calcular tus objetivos de calorías y proteína. Sin ellos, esas cifras serían de otra persona.",
+  "Trage deine Periode ein — vergangene Zyklen kannst du dabei nachtragen.":
+    "Registra tu periodo; de paso puedes añadir ciclos pasados.",
+  "Zum Kalender — Periode eintragen oder nachtragen →":
+    "Al calendario: registrar o añadir un periodo →",
+  "Zum Kalender — weiteren Zyklus nachtragen →":
+    "Al calendario: añadir otro ciclo →",
 };
 
 const UNIT_EN: Record<string, string> = {
