@@ -218,6 +218,119 @@ ARTICLES = [
         ],
     },
     {
+        # Ein Artikel ueber Mitbewerber. Zwei Regeln, die hier schwerer wiegen
+        # als sonst:
+        # 1. Jede Zahl und jede Funktionsliste stammt von der Seite des
+        #    Anbieters selbst, nicht aus Testberichten. Stand im Text genannt.
+        # 2. Nichts Nachteiliges behaupten, das sich nicht belegen laesst. Eine
+        #    deutsche Meldung fuehrte "werbefreie Nutzung" als Clue-Plus-Vorteil
+        #    auf; Clue selbst schreibt, keine Werbung zu schalten. Also steht es
+        #    hier nicht drin. Im Zweifel gegen die eigene Pointe entscheiden.
+        "slug": "flo-premium-clue-plus-was-kostet-geld",
+        "title": "Was Flo Premium und Clue Plus freischalten",
+        "meta_title": "Flo Premium & Clue Plus: welche Funktionen Geld kosten",
+        "description": "Beide Apps stehen als „Gratis“ im Store. Was in der kostenlosen Fassung "
+        "steckt, was hinter der Bezahlschranke liegt und was das über Zyklus-Apps verrät.",
+        "lead": "Flo und Clue sind die beiden bekanntesten Zyklus-Apps, und beide stehen im "
+        "Store als „Gratis“. Beide verkaufen zusätzlich ein Abonnement. Wir haben "
+        "nachgesehen, wo genau die Grenze verläuft — anhand dessen, was die Anbieter "
+        "selbst auflisten.",
+        "sources": [],
+        "body": [
+            ("h2", "Flo: fünf Funktionen frei, sieben im Abo"),
+            ("p", "Flo führt auf seiner eigenen Vergleichsseite zwölf Funktionen auf und "
+                  "markiert jede als kostenlos oder Premium. Kostenlos sind:"),
+            ("ul", [
+                "Perioden- und Eisprungvorhersage",
+                "Symptome eintragen",
+                "Kalender",
+                "Zyklusverlauf",
+                "Anonymer Modus",
+            ]),
+            ("p", "Hinter der Bezahlschranke liegen:"),
+            ("ul", [
+                "<strong>Tägliche Storys zur Gesundheit</strong> — die personalisierten "
+                "Tageshinweise",
+                "<strong>Die Bibliothek</strong> mit Artikeln, Videos und Audiobeiträgen",
+                "<strong>Der Gesundheitsassistent</strong>, Flos Chatbot",
+                "<strong>Flo für Paare</strong>, das Teilen mit dem Partner",
+                "<strong>Zyklustrends</strong> — die Auswertung der eigenen Historie",
+                "<strong>Personalisiertes ärztliches Fachwissen</strong>",
+                "<strong>Detaillierte Schwangerschaftsverfolgung</strong>",
+            ]),
+            ("p", "Flo beschreibt das Vorgehen in seinem Hilfebereich ungewöhnlich offen: "
+                  "Premium-Funktionen seien durch Bezahlschranken blockiert, und Angebote "
+                  "kämen über Startbildschirme, Pop-ups und Mitteilungen. Wer sie wegtippt, "
+                  "nutzt die Gratisfassung weiter."),
+            ("h2", "Clue: das Deuten kostet"),
+            ("p", "Clue nennt für Clue Plus im Wesentlichen acht Punkte:"),
+            ("ul", [
+                "<strong>Erweiterte Zyklusprognosen</strong> — Periode, PMS und fruchtbares "
+                "Fenster bis zu zwölf Monate im Voraus",
+                "<strong>Voller Zugriff auf den Inhaltsbereich</strong>",
+                "<strong>Datenvisualisierung</strong> zur Mustererkennung",
+                "<strong>Clue Connect</strong> zum Teilen des Zyklus",
+                "<strong>Unbegrenzt eigene Tracking-Kategorien</strong>",
+                "<strong>Personalisierte Erinnerungen</strong>",
+                "<strong>Die Modi Conceive, Pregnancy und Perimenopause</strong>",
+                "Weitere Auswertungsansichten",
+            ]),
+            ("p", "Anders als oft behauptet finanziert sich Clue <em>nicht</em> über Werbung — "
+                  "das Unternehmen schreibt selbst, damit kein Geld zu verdienen. Das Abo ist "
+                  "dort tatsächlich die Einnahmequelle, nicht ein Zusatz zu Anzeigen."),
+            ("h2", "Das Muster: eintragen ist frei, verstehen kostet"),
+            ("p", "Legt man beide Listen nebeneinander, fällt dasselbe Schnittmuster auf. "
+                  "Kostenlos ist das <strong>Führen des Tagebuchs</strong> — Periode eintragen, "
+                  "Symptome ankreuzen, Kalender ansehen, eine Vorhersage bekommen. Geld kostet "
+                  "das <strong>Deuten</strong>: was die eingetragenen Daten über dich sagen."),
+            ("p", "Bei Flo heißt dieser Punkt „Zyklustrends“, bei Clue „Datenvisualisierung“ "
+                  "und „erweiterte Prognosen“. Gemeint ist beide Male die Auswertung der eigenen "
+                  "Historie. Auch personalisierte Erinnerungen stehen bei Clue im Abo."),
+            ("p", "Das ist betriebswirtschaftlich nachvollziehbar: Das Tagebuch bindet die "
+                  "Nutzerin, die Auswertung wird mit jedem Monat wertvoller — und damit ein "
+                  "guter Zeitpunkt, nach Geld zu fragen. Unangenehm ist daran nur, dass "
+                  "ausgerechnet der Teil hinter der Schranke liegt, für den man überhaupt "
+                  "eingetragen hat."),
+            ("h2", "Wo Rhythmus anders liegt"),
+            ("ul", [
+                "<strong>Der Verlauf ist bei uns im kostenlosen Teil.</strong> Zykluslängen, "
+                "Regelmäßigkeit, Energie und Symptome nach Phasen — das entspricht dem, wofür "
+                "andere ein Abo verlangen.",
+                "<strong>Erinnerungen ebenfalls.</strong> Energie-Check-in, Trainingstage, "
+                "Supplemente, mit selbst gewählter Uhrzeit.",
+                "<strong>Ernährung und Training gibt es dort gar nicht</strong> — auch nicht "
+                "im Abo. Das ist kein Preisunterschied, sondern ein anderer Zuschnitt.",
+                "<strong>Kein Konto.</strong> Deine Einträge liegen auf deinem Gerät, nicht "
+                "auf unserem Server. Wir betreiben keinen.",
+            ]),
+            ("h2", "Wo sie besser sind"),
+            ("p", "Das gehört dazu, sonst wäre dieser Text Werbung statt Vergleich. Flo und "
+                  "Clue haben Redaktionen mit Fachleuten, Schwangerschaftsbegleitung Woche für "
+                  "Woche, eigene Modi für Kinderwunsch und Perimenopause, Partner-Funktionen "
+                  "und Prognosen über viele Monate."),
+            ("warn", "Wenn du schwanger bist, es werden möchtest oder in der Perimenopause "
+                     "steckst, ersetzt Rhythmus diese Apps nicht — und behauptet es auch nicht. "
+                     "Wir sind eine App für Training und Ernährung entlang des Zyklus, keine "
+                     "Schwangerschaftsbegleitung."),
+            ("h2", "Was du selbst prüfen kannst"),
+            ("p", "Du musst uns nichts davon glauben. Der "
+                  "<a href=\"/wissen/kostenlose-zyklus-app-ohne-werbung/\">Fünf-Minuten-Test "
+                  "aus unserem Artikel über Finanzierungsmodelle</a> funktioniert für jede App: "
+                  "Store-Eintrag auf In-App-Käufe ansehen, Datenschutz-Label aufklappen, in der "
+                  "App nach Schlössern suchen, Flugmodus einschalten. Bei uns genauso wie bei "
+                  "den anderen."),
+            ("h2", "Woher diese Angaben stammen"),
+            ("p", "Alles oben stammt von den Anbietern selbst, nachgesehen am 7. September 2026: "
+                  "Flos Vergleichsseite <a href=\"https://flo.health/de/flo-premium\" "
+                  "rel=\"noopener nofollow\" target=\"_blank\">flo.health/de/flo-premium</a> "
+                  "und der Hilfebereich von Flo, sowie "
+                  "<a href=\"https://helloclue.com/clue-plus\" rel=\"noopener nofollow\" "
+                  "target=\"_blank\">helloclue.com/clue-plus</a> und der Hilfebereich von Clue. "
+                  "Preise und Funktionsumfang ändern sich; im Zweifel gilt, was dort steht, "
+                  "nicht was hier steht."),
+        ],
+    },
+    {
         "slug": "training-waehrend-der-periode",
         "title": "Training während der Periode: was geht und was du anpassen darfst",
         "meta_title": "Sport während der Periode: was geht und was du anpasst",
@@ -842,9 +955,10 @@ def render_sources(ids) -> str:
             '<a href="/impressum">Impressum</a> (Art des Angebots), '
             '<a href="/datenschutz">Datenschutzerklärung</a> (Speicherort, kein Konto, '
             'keine Weitergabe). Auf die Store-Einträge verweisen wir hier bewusst noch '
-            'nicht: Die App ist im App Store noch in Prüfung und bei Google Play erst im '
-            'geschlossenen Test — öffentlich nachschlagen lässt sich dort also nichts. '
-            'Sobald das anders ist, steht der Verweis hier.</p></div>'
+            '<a href="https://apps.apple.com/de/app/rhythmus-zyklus-training/id6804829452" '
+            'rel="noopener">der App-Store-Eintrag</a> (kein Preis, keine In-App-Käufe). '
+            'Bei Google Play läuft noch der geschlossene Test, dort lässt sich '
+            'öffentlich nichts nachschlagen.</p></div>'
         )
 
     rows = []
