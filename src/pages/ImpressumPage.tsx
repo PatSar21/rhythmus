@@ -13,12 +13,12 @@ export default function ImpressumPage() {
   const link = { color: "var(--purple)" };
 
   return (
-    <SubPage backTo="/" backLabel="← Zurück" title="Impressum" subtitle="Stand: 02.09.2026">
+    <SubPage backTo="/" backLabel="← Zurück" title="Impressum" subtitle="Stand: 07.09.2026">
 
       <section className="card">
         <h2 className="sec" style={{ fontSize: 15 }}>Angaben gemäß § 5 DDG</h2>
         <p className="mt-2 text-sm text-ink-soft">
-          Patrick Sarpen
+          Diana Sarpen
           <br />
           Sülzhaynerstr. 5-9
           <br />
@@ -48,7 +48,7 @@ export default function ImpressumPage() {
 
       <section className="card">
         <h2 className="sec" style={{ fontSize: 15 }}>Verantwortlich für den Inhalt nach § 18 Abs. 2 MStV</h2>
-        <p className="mt-2 text-sm text-ink-soft">Patrick Sarpen, Anschrift wie oben.</p>
+        <p className="mt-2 text-sm text-ink-soft">Diana Sarpen, Anschrift wie oben.</p>
       </section>
 
       <section className="card">

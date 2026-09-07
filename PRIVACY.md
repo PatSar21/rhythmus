@@ -4,7 +4,7 @@ Stand: 17.07.2026
 
 ## 1. Verantwortlicher
 
-Patrick Sarpen
+Diana Sarpen
 Sülzhaynerstr. 5-9
 12059 Berlin
 

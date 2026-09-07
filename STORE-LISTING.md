@@ -1,6 +1,6 @@
 # Einreichung: App Store & Play Store
 
-Stand: 05.09.2026 · App-ID `de.arhythmus.app` · iOS 1.4.0 (Build 16) · Android 1.4.0 (15)
+Stand: 07.09.2026 · App-ID `de.arhythmus.app` · iOS 1.4.0 (Build 17) · Android 1.4.0 (16)
 
 **Im App Store veröffentlicht am 05.09.2026** — App-ID `6804829452`,
 <https://apps.apple.com/de/app/rhythmus-zyklus-training/id6804829452>.
@@ -17,12 +17,30 @@ Dieses Dokument enthält (a) den fertigen Text für beide Store-Einträge und
 | Artefakt | Pfad | Zustand |
 | --- | --- | --- |
 | Website | <https://rhythmus.app> | **live**, eigene Domain |
-| iOS-IPA | `~/Desktop/Rhythmus-1.4.0-build16.ipa` | **signiert**, Build 16 |
+| iOS-IPA | `~/Desktop/Rhythmus-1.4.0-build17.ipa` | **signiert**, Build 17 |
 | iOS-Archiv | Xcode → Window → Organizer | bereitgelegt, direkt verteilbar |
-| Android-Bundle | `~/Desktop/Rhythmus-1.4.0-code15.aab` | **signiert**, versionCode 15 |
+| Android-Bundle | `~/Desktop/Rhythmus-1.4.0-code16.aab` | **signiert**, versionCode 16 |
 | Store-Screenshots | `store-screenshots/` | 6 Stück, 1320 × 2868 px |
 | App-Icon | Rhythmus-Signet, alle Auflösungen | fertig |
 | Deep Link | `de.rhythmus.app://uebernehmen` | unverändert, passt zur Supabase-Redirect-URL |
+
+### Zum Namen: Impressum und Signatur sind zweierlei
+
+Seit dem 07.09.2026 nennen Impressum und Datenschutzerklärung **Diana Sarpen**
+als verantwortliche Person. Die **Signaturen tragen weiterhin Patrick Sarpen** —
+und das ist richtig so, nicht vergessen:
+
+- Der Android-Upload-Schlüssel (`CN=Patrick Sarpen`) ist **unersetzlich**. Wird
+  er ausgetauscht, lässt sich die App im Play Store nie wieder aktualisieren.
+  Er bleibt, wie er ist.
+- Das Apple-Distribution-Zertifikat gehört zum Entwicklerkonto, nicht zum
+  Impressum. Ein Zertifikatsname ist keine rechtliche Angabe.
+- **Der Anbietername in den Stores ist davon getrennt** und steht weder im Code
+  noch im Repository: Bei Apple der Inhaber des Developer-Programms, bei Google
+  der Entwicklername in der Play Console. Beides lässt sich nur in den
+  jeweiligen Konten ändern, bei Apple über einen formalen Wechsel der Entität.
+  Solange das nicht geschehen ist, steht in den Stores weiterhin der alte Name —
+  unabhängig davon, was in der App steht.
 
 Die iOS-Signatur steht: `Apple Distribution: Patrick Sarpen (QGN239VM76)`, Profil
 `iOS Team Store Provisioning Profile: de.arhythmus.app`, keine Geräte eingetragen —

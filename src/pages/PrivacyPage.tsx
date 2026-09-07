@@ -3,12 +3,12 @@ import { SubPage } from "../components/AppScreen";
 
 export default function PrivacyPage() {
   return (
-    <SubPage backTo="/" backLabel="← Zurück" title="Datenschutzerklärung" subtitle="Stand: 17.07.2026">
+    <SubPage backTo="/" backLabel="← Zurück" title="Datenschutzerklärung" subtitle="Stand: 07.09.2026">
 
       <section className="card">
         <h2 className="sec" style={{ fontSize: 15 }}>1. Verantwortlicher</h2>
         <p className="mt-2 text-sm text-ink-soft">
-          Patrick Sarpen
+          Diana Sarpen
           <br />
           Sülzhaynerstr. 5-9
           <br />
