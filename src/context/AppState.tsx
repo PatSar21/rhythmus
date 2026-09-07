@@ -2,6 +2,7 @@ import { createContext, useContext, useState, type ReactNode } from "react";
 import { addDays } from "date-fns";
 import { toLocalDateKey } from "../lib/cycle";
 import { cancelAllReminders } from "../lib/notifications";
+import { frageNachBewertung } from "../lib/rate";
 import type {
   UserProfile,
   EnergyCheckIn,
@@ -320,8 +321,18 @@ export function AppStateProvider({ children }: { children: ReactNode }) {
 
   async function toggleWorkoutDone(date: string) {
     setCompletedWorkouts((prev) => {
-      const next = prev.includes(date) ? prev.filter((d) => d !== date) : [...prev, date];
+      const abgehakt = !prev.includes(date);
+      const next = abgehakt ? [...prev, date] : prev.filter((d) => d !== date);
       writeStored(KEYS.completedWorkouts, next);
+      // Der Moment, in dem jemand ein Training abhakt, ist der beste im ganzen
+      // Ablauf, um nach einer Bewertung zu fragen — etwas ist gerade gelungen.
+      // Beim Abwaehlen ausdruecklich nicht. Die Funktion prueft selbst, ob die
+      // App lange genug benutzt wird, und fragt hoechstens einmal.
+      if (abgehakt) void frageNachBewertung({
+        startedAt: session?.user.created_at,
+        abgehakteTrainings: next.length,
+        eingetragenePerioden: periodLogs.length,
+      });
       return next;
     });
   }

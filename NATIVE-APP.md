@@ -386,3 +386,34 @@ es den Organizer überhaupt nicht.
 
 **Einreichen musst du selbst:** Apple über Transporter oder den Organizer,
 Google über die Play Console. Beide Dateien liegen auf dem Schreibtisch.
+
+### In-App-Bewertung (07.09.2026)
+
+`@capacitor-community/in-app-review` zeigt den nativen Bewertungsdialog **in**
+der App, statt in den Store zu wechseln. Anlass: An diesem Tag hatte Rhythmus im
+App Store eine einzige Bewertung, Clue 98.763 und Flo 214.015 — wer die App in
+der Suche findet, sieht diese Zahl daneben.
+
+Die Entscheidung in `rate.ts`, die In-App-Review-APIs zu meiden, galt fuer einen
+Knopf in den Einstellungen und wurde hier bewusst revidiert. Der Knopf bleibt
+zusaetzlich bestehen: Beide Systeme duerfen den Dialog verweigern, dann braucht
+es weiter einen Weg auf die Store-Seite.
+
+Wann gefragt wird, steht als reine Funktion in `src/lib/reviewPrompt.ts` und ist
+getestet: fruehestens nach sieben Tagen, erst ab drei abgehakten Trainings oder
+zwei eingetragenen Perioden, und hoechstens einmal. Ausgeloest wird es in
+`toggleWorkoutDone`, also im Moment eines Erfolgs — beim Abwaehlen nicht.
+Der Merker wird VOR dem Dialogaufruf gesetzt: Schlaegt der Aufruf fehl, ist eine
+verpasste Bewertung der guenstigere Fehler als eine Frage bei jedem Training.
+
+**Das Plugin bringt einen Fehler mit, der den Android-Release-Build stoppt.**
+Sein `android/build.gradle` ruft `getDefaultProguardFile('proguard-android.txt')`
+auf — dieselbe Zeile, die AGP schon in unserem eigenen Gradle-File abgelehnt hat.
+Der Abbruch passiert beim Auswerten des Projekts, also bevor sich etwas
+ueberschreiben liesse; `afterEvaluate` hilft nicht.
+
+Repariert wird das von `scripts/fix-plugin-gradle.mjs`, eingehaengt als
+`postinstall`. Es ersetzt genau diese eine Zeichenkette und warnt laut, wenn es
+sie nicht findet — dann hat das Plugin seine Datei geaendert und die Reparatur
+gehoert angepasst. Von Hand duerfte man es nicht machen: `npm install`
+ueberschreibt `node_modules`, und der Fehler kaeme ohne Erklaerung zurueck.
