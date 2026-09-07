@@ -233,6 +233,47 @@ export function computeAverageMenstruationLength(logs: PeriodLog[], fallback: nu
   return Math.round(recent.reduce((a, b) => a + b, 0) / recent.length);
 }
 
+/**
+ * Der Periodeneintrag, der aus der Onboarding-Angabe entstehen soll.
+ *
+ * Anlass: Das Onboarding fragte nach dem letzten Periodenbeginn, legte daraus
+ * aber KEINEN Eintrag an — es schrieb nur `profile.lastPeriodStart`. Auf der
+ * Startseite stand daraufhin der Knopf "Periode beginnt heute". Wer ihn drueckte
+ * (naheliegend, wenn die Periode gerade laeuft), erzeugte einen Eintrag mit dem
+ * heutigen Datum. Und weil `getEffectiveCycleParams` dem juengsten Eintrag den
+ * Vorrang gibt, war die Angabe aus dem Onboarding damit still ueberschrieben.
+ *
+ * Eine Testerin trug "gestern" ein und las am naechsten Bildschirm "Tag 1
+ * deiner Periode" — ihre Angabe war weg, ohne dass irgendwo etwas dazu stand.
+ *
+ * Jetzt entsteht der Eintrag gleich mit. Ob er noch offen ist, wird nicht
+ * geraten, sondern am Abstand entschieden: Liegt der Beginn innerhalb der
+ * ueblichen Blutungsdauer, laeuft die Periode vermutlich noch und der Eintrag
+ * bleibt offen. Liegt er laenger zurueck, ist sie sicher vorbei und der Eintrag
+ * wird mit der Standarddauer geschlossen. Beides laesst sich im Kalender
+ * korrigieren — anders als eine Angabe, die kommentarlos verschwindet.
+ */
+export function initialPeriodLog(
+  lastPeriodStart: string,
+  today: Date = new Date(),
+  menstruationLength: number = 5,
+): { startDate: string; endDate: string | null } | null {
+  if (!/^\d{4}-\d{2}-\d{2}$/.test(lastPeriodStart)) return null;
+  const start = parseLocalDateKey(lastPeriodStart);
+  const daysSince = differenceInCalendarDays(today, start);
+  // In der Zukunft oder unplausibel weit zurueck: lieber gar kein Eintrag als
+  // ein falscher, der die Durchschnittsrechnung vergiftet.
+  if (daysSince < 0 || daysSince > 60) return null;
+
+  if (daysSince < menstruationLength) {
+    return { startDate: lastPeriodStart, endDate: null };
+  }
+  return {
+    startDate: lastPeriodStart,
+    endDate: toLocalDateKey(addDays(start, menstruationLength - 1)),
+  };
+}
+
 export interface EffectiveCycleParams {
   lastPeriodStart: string;
   cycleLength: number;

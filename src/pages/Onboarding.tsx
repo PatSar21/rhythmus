@@ -7,7 +7,7 @@ import { Capacitor } from "@capacitor/core";
 import { LIFE_STAGES } from "../lib/content";
 import { t } from "../lib/i18n";
 import { dietLabel, getActivityFactor } from "../lib/nutrition";
-import { toLocalDateKey } from "../lib/cycle";
+import { initialPeriodLog, toLocalDateKey } from "../lib/cycle";
 import { markWalkthroughSeen } from "../components/Walkthrough";
 import {
   outOfRangeFields,
@@ -33,7 +33,7 @@ const INTENSITY_OPTIONS: TrainingIntensity[] = ["leicht", "moderat", "intensiv"]
 const INTENSITY_LABEL_DE: Record<TrainingIntensity, string> = { leicht: "Leicht", moderat: "Moderat", intensiv: "Intensiv" };
 
 export default function Onboarding() {
-  const { profile, saveProfile, session, startLocalSession } = useAppState();
+  const { profile, saveProfile, session, startLocalSession, addPeriodLog } = useAppState();
   const navigate = useNavigate();
   const lang = profile.language;
   const [step, setStep] = useState<Step>(session ? "name" : "welcome");
@@ -111,6 +111,11 @@ export default function Onboarding() {
       language: profile.language,
       onboardingComplete: true,
     });
+    // Aus der Angabe wird gleich ein Eintrag. Ohne das ueberschreibt der erste
+    // Druck auf "Periode beginnt heute" die Angabe still mit dem heutigen Datum.
+    const ersterEintrag = initialPeriodLog(lastPeriodStart || toLocalDateKey(new Date()));
+    if (ersterEintrag) await addPeriodLog(ersterEintrag.startDate, ersterEintrag.endDate);
+
     navigate("/");
   }
 

@@ -15,6 +15,14 @@ import { downloadTextFile } from "../lib/download";
 import type { DietType, Language, ReminderKey, TrainingIntensity } from "../lib/types";
 import { reminderTime } from "../lib/reminderPlan";
 import {
+  BODY_LIMITS,
+  outOfRangeFields,
+  requiredBodyDataComplete,
+  resolveBodyData,
+  type BodyDraft,
+  type BodyValue,
+} from "../lib/bodyData";
+import {
   checkReminderPermission,
   ensureReminderPermission,
   remindersSupported,
@@ -63,10 +71,23 @@ const DAYS_MAX = 7;
 
 export default function SettingsPage() {
   const { profile, saveProfile, periodLogs, deleteAccount } = useAppState();
-  const [weightKg, setWeightKg] = useState(profile.weightKg);
-  const [heightCm, setHeightCm] = useState(profile.heightCm);
-  const [age, setAge] = useState(profile.age);
-  const [targetWeightKg, setTargetWeightKg] = useState(profile.targetWeightKg);
+  /**
+   * Zahlenfelder duerfen waehrend der Eingabe LEER sein.
+   *
+   * Vorher lief jede Eingabe durch `Number(e.target.value)`. Wer das Feld
+   * loeschte, um seinen eigenen Wert einzutragen, bekam eine 0 hineingeschrieben
+   * und tippte dann gegen sie an: aus "53" wurde "053", aus "168" wurde "016".
+   * Eine Testerin ist genau darueber gestolpert — bei allen vier Feldern.
+   *
+   * Die Folge stand danach auf der Startseite: ein Kalorienziel von 50 kcal,
+   * gerechnet aus 16 cm Koerpergroesse.
+   */
+  const [weightKg, setWeightKg] = useState<BodyValue>(profile.weightKg);
+  const [heightCm, setHeightCm] = useState<BodyValue>(profile.heightCm);
+  const [age, setAge] = useState<BodyValue>(profile.age);
+  const [targetWeightKg, setTargetWeightKg] = useState<BodyValue>(profile.targetWeightKg);
+  const bodyDraft: BodyDraft = { weightKg, heightCm, age, targetWeightKg };
+  const bodyUsable = requiredBodyDataComplete(bodyDraft) && outOfRangeFields(bodyDraft).length === 0;
   const [dietType, setDietType] = useState<DietType>(profile.dietType);
   const [language, setLanguage] = useState<Language>(profile.language);
   const [lastPeriodStart, setLastPeriodStart] = useState(profile.lastPeriodStart);
@@ -197,12 +218,12 @@ export default function SettingsPage() {
   }
 
   async function handleSave() {
+    // Sollte durch den gesperrten Knopf nicht vorkommen — aber ein unsinniger
+    // Koerperwert wandert sonst still in jede Naehrstoffrechnung.
+    if (!bodyUsable) return;
     await saveProfile({
       ...profile,
-      weightKg,
-      heightCm,
-      age,
-      targetWeightKg,
+      ...resolveBodyData(bodyDraft),
       dietType,
       language,
       lastPeriodStart,
@@ -334,19 +355,43 @@ export default function SettingsPage() {
         <div className="fieldgrid">
           <div className="field">
             <label>{t("Gewicht (kg)", lang)}</label>
-            <input type="number" value={weightKg} onChange={(e) => setWeightKg(Number(e.target.value))} />
+            <input
+              type="number"
+              value={weightKg}
+              min={BODY_LIMITS.weightKg.min}
+              max={BODY_LIMITS.weightKg.max}
+              onChange={(e) => setWeightKg(e.target.value === "" ? "" : Number(e.target.value))}
+            />
           </div>
           <div className="field">
             <label>{t("Größe (cm)", lang)}</label>
-            <input type="number" value={heightCm} onChange={(e) => setHeightCm(Number(e.target.value))} />
+            <input
+              type="number"
+              value={heightCm}
+              min={BODY_LIMITS.heightCm.min}
+              max={BODY_LIMITS.heightCm.max}
+              onChange={(e) => setHeightCm(e.target.value === "" ? "" : Number(e.target.value))}
+            />
           </div>
           <div className="field">
             <label>{t("Alter", lang)}</label>
-            <input type="number" value={age} onChange={(e) => setAge(Number(e.target.value))} />
+            <input
+              type="number"
+              value={age}
+              min={BODY_LIMITS.age.min}
+              max={BODY_LIMITS.age.max}
+              onChange={(e) => setAge(e.target.value === "" ? "" : Number(e.target.value))}
+            />
           </div>
           <div className="field">
             <label>{t("Zielgewicht (kg)", lang)}</label>
-            <input type="number" value={targetWeightKg} onChange={(e) => setTargetWeightKg(Number(e.target.value))} />
+            <input
+              type="number"
+              value={targetWeightKg}
+              min={BODY_LIMITS.targetWeightKg.min}
+              max={BODY_LIMITS.targetWeightKg.max}
+              onChange={(e) => setTargetWeightKg(e.target.value === "" ? "" : Number(e.target.value))}
+            />
           </div>
         </div>
 
@@ -442,7 +487,16 @@ export default function SettingsPage() {
           );
         })}
 
-        <button className="savebig" onClick={handleSave}>
+        {!bodyUsable && (
+          <div className="infobox" style={{ background: "var(--tint-coral)" }}>
+            <b style={{ color: "var(--coral)" }}>{t("Bitte Körperdaten prüfen.", lang)}</b>{" "}
+            {t(
+              "Gewicht, Größe und Alter müssen ausgefüllt und plausibel sein — sie tragen dein Kalorien- und Proteinziel.",
+              lang,
+            )}
+          </div>
+        )}
+        <button className="savebig" onClick={handleSave} disabled={!bodyUsable}>
           {saved ? t("Gespeichert ✓", lang) : t("Speichern", lang)}
         </button>
 

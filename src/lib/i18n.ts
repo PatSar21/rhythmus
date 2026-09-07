@@ -1569,6 +1569,10 @@ const DE_EN: Record<string, string> = {
     "To the calendar — log or backfill a period →",
   "Zum Kalender — weiteren Zyklus nachtragen →":
     "To the calendar — add another cycle →",
+  "Bitte Körperdaten prüfen.":
+    "Please check your body data.",
+  "Gewicht, Größe und Alter müssen ausgefüllt und plausibel sein — sie tragen dein Kalorien- und Proteinziel.":
+    "Weight, height and age need to be filled in and plausible — they carry your calorie and protein targets.",
 };
 
 /** Deutsch → Spanisch. Aufbau wie DE_EN; fehlt ein Eintrag, bleibt der deutsche Text stehen. */
@@ -3246,6 +3250,10 @@ const DE_ES: Record<string, string> = {
     "Al calendario: registrar o añadir un periodo →",
   "Zum Kalender — weiteren Zyklus nachtragen →":
     "Al calendario: añadir otro ciclo →",
+  "Bitte Körperdaten prüfen.":
+    "Revisa tus datos corporales.",
+  "Gewicht, Größe und Alter müssen ausgefüllt und plausibel sein — sie tragen dein Kalorien- und Proteinziel.":
+    "El peso, la altura y la edad deben estar completos y ser plausibles: sostienen tus objetivos de calorías y proteína.",
 };
 
 const UNIT_EN: Record<string, string> = {

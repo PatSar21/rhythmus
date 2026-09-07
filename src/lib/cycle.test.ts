@@ -4,6 +4,7 @@ import {
   getOvulationDay,
   getOvulationPrediction,
   getPhaseSegments,
+  initialPeriodLog,
   isInFertileWindow,
 } from "./cycle";
 
@@ -150,5 +151,37 @@ describe("getOvulationPrediction", () => {
       expect(p.daysUntilOvulation).toBeGreaterThanOrEqual(0);
       expect(p.daysUntilNextPeriod).toBeGreaterThan(0);
     }
+  });
+});
+
+describe("initialPeriodLog", () => {
+  const heute = new Date(2026, 8, 6, 12); // 06.09.2026
+
+  it("laesst den Eintrag offen, wenn die Periode vermutlich noch laeuft", () => {
+    // Genau der Fall der Testerin: gestern eingetragen, Periode laeuft.
+    expect(initialPeriodLog("2026-09-05", heute)).toEqual({ startDate: "2026-09-05", endDate: null });
+    expect(initialPeriodLog("2026-09-06", heute)).toEqual({ startDate: "2026-09-06", endDate: null });
+  });
+
+  it("schliesst den Eintrag, wenn die Periode sicher vorbei ist", () => {
+    // Beginn vor drei Wochen — die Blutung ist laengst beendet, sonst stuende
+    // auf der Startseite "Tag 22 deiner Periode".
+    expect(initialPeriodLog("2026-08-16", heute)).toEqual({
+      startDate: "2026-08-16",
+      endDate: "2026-08-20",
+    });
+  });
+
+  it("legt bei unplausiblen Daten lieber gar nichts an", () => {
+    expect(initialPeriodLog("2026-09-20", heute)).toBeNull(); // Zukunft
+    expect(initialPeriodLog("2026-01-01", heute)).toBeNull(); // acht Monate her
+    expect(initialPeriodLog("", heute)).toBeNull();
+    expect(initialPeriodLog("gestern", heute)).toBeNull();
+  });
+
+  it("stimmt mit der Zyklusrechnung ueberein", () => {
+    // Der Kern der Beschwerde: gestern eingetragen heisst heute Tag 2.
+    const log = initialPeriodLog("2026-09-05", heute)!;
+    expect(getCycleInfo(log.startDate, 28, heute).dayOfCycle).toBe(2);
   });
 });
