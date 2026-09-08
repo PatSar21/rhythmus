@@ -1412,16 +1412,6 @@ const DE_EN: Record<string, string> = {
   "Alle Quellen ansehen": "See all sources",
   "Rhythmus ist kein Medizinprodukt und ersetzt keine ärztliche Beratung.":
     "Rhythmus is not a medical device and does not replace medical advice.",
-  "Training pro Phase": "Training per phase",
-  "Sobald du Trainings abhakst, siehst du hier, in welcher Phase dir das leichter fällt.":
-    "Once you tick off workouts, you will see here which phase makes that easier for you.",
-  "Du trainierst in dieser Phase am häufigsten:":
-    "You train most often in this phase:",
-  "am seltensten:": "least often:",
-  "Das beschreibt deine bisherigen Einträge und erklärt sie nicht: Ob das am Zyklus liegt oder am Kalender, weiß die App nicht.":
-    "This describes your entries so far, it does not explain them: whether that is down to your cycle or your calendar, the app cannot know.",
-  "Tage mit abgehaktem Training, geteilt durch die Tage dieser Phase — sonst stünde die längere Phase immer vorn.":
-    "Days with a workout ticked off, divided by the days of that phase — otherwise the longer phase would always come out on top.",
   "Zusätzlich legt Rhythmus automatisch eine Sicherung im App-Ordner an — beim nächsten Start zum ersten Mal.":
     "Rhythmus also writes an automatic backup to the app folder — for the first time on your next start.",
   "Automatische Sicherung im App-Ordner: heute angelegt.":
@@ -3111,16 +3101,6 @@ const DE_ES: Record<string, string> = {
   "Alle Quellen ansehen": "Ver todas las fuentes",
   "Rhythmus ist kein Medizinprodukt und ersetzt keine ärztliche Beratung.":
     "Rhythmus no es un producto sanitario y no sustituye el consejo médico.",
-  "Training pro Phase": "Entrenamiento por fase",
-  "Sobald du Trainings abhakst, siehst du hier, in welcher Phase dir das leichter fällt.":
-    "En cuanto marques entrenamientos, verás aquí en qué fase te resulta más fácil.",
-  "Du trainierst in dieser Phase am häufigsten:":
-    "Entrenas más a menudo en esta fase:",
-  "am seltensten:": "menos a menudo:",
-  "Das beschreibt deine bisherigen Einträge und erklärt sie nicht: Ob das am Zyklus liegt oder am Kalender, weiß die App nicht.":
-    "Esto describe tus registros, no los explica: si se debe al ciclo o a tu agenda, la app no puede saberlo.",
-  "Tage mit abgehaktem Training, geteilt durch die Tage dieser Phase — sonst stünde die längere Phase immer vorn.":
-    "Días con entrenamiento marcado, divididos por los días de esa fase — si no, la fase más larga siempre saldría primera.",
   "Zusätzlich legt Rhythmus automatisch eine Sicherung im App-Ordner an — beim nächsten Start zum ersten Mal.":
     "Rhythmus también guarda una copia automática en la carpeta de la app — la primera vez, al próximo inicio.",
   "Automatische Sicherung im App-Ordner: heute angelegt.":

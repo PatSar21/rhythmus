@@ -42,7 +42,7 @@ describe("CycleHistory — kleine Stichproben", () => {
   it("faellt aus einem einzigen guten Tag kein Urteil", () => {
     // Ein Check-in an Zyklustag 2, also in der Menstruation.
     const checkIns: EnergyCheckIn[] = [{ date: tag(2), level: "gut" }];
-    render(<CycleHistory periodLogs={PERIODEN} symptomLogs={[]} checkIns={checkIns} completedWorkouts={[]} lang="de" />);
+    render(<CycleHistory periodLogs={PERIODEN} symptomLogs={[]} checkIns={checkIns} lang="de" />);
 
     // Die Zeile zeigt die Anzahl …
     expect(screen.getByText("1 Tag")).toBeTruthy();
@@ -57,14 +57,14 @@ describe("CycleHistory — kleine Stichproben", () => {
       date: tag(6 + i),
       level: "gut" as const,
     }));
-    render(<CycleHistory periodLogs={PERIODEN} symptomLogs={[]} checkIns={checkIns} completedWorkouts={[]} lang="de" />);
+    render(<CycleHistory periodLogs={PERIODEN} symptomLogs={[]} checkIns={checkIns} lang="de" />);
     expect(screen.getByText(/Gut \(6\)/)).toBeTruthy();
   });
 
   it("schreibt den Singular richtig", () => {
     // "1 Tage" stand da, bis es jemand las.
     const checkIns: EnergyCheckIn[] = [{ date: tag(2), level: "ok" }];
-    render(<CycleHistory periodLogs={PERIODEN} symptomLogs={[]} checkIns={checkIns} completedWorkouts={[]} lang="de" />);
+    render(<CycleHistory periodLogs={PERIODEN} symptomLogs={[]} checkIns={checkIns} lang="de" />);
     expect(screen.getByText("1 Tag")).toBeTruthy();
     expect(screen.queryByText("1 Tage")).toBeNull();
   });
@@ -72,7 +72,7 @@ describe("CycleHistory — kleine Stichproben", () => {
 
 describe("CycleHistory — Zurueckhaltung im Text", () => {
   it("nennt sich beim leeren Stand nicht Auswertung, sondern erklaert den Weg dahin", () => {
-    render(<CycleHistory periodLogs={[]} symptomLogs={[]} checkIns={[]} completedWorkouts={[]} lang="de" />);
+    render(<CycleHistory periodLogs={[]} symptomLogs={[]} checkIns={[]} lang="de" />);
     expect(screen.getByText("Noch kein Verlauf")).toBeTruthy();
     expect(screen.getByText(/Trage deine Periode/)).toBeTruthy();
   });
@@ -83,7 +83,7 @@ describe("CycleHistory — Zurueckhaltung im Text", () => {
     // nachtragen lassen.
     const gehZumKalender = vi.fn();
     render(
-      <CycleHistory periodLogs={[]} symptomLogs={[]} checkIns={[]} completedWorkouts={[]} lang="de" onLogPeriod={gehZumKalender} />,
+      <CycleHistory periodLogs={[]} symptomLogs={[]} checkIns={[]} lang="de" onLogPeriod={gehZumKalender} />,
     );
     const knopf = screen.getByText(/Zum Kalender/);
     fireEvent.click(knopf);
@@ -91,12 +91,12 @@ describe("CycleHistory — Zurueckhaltung im Text", () => {
   });
 
   it("zeigt keinen Knopf, wenn es keinen Weg gibt", () => {
-    render(<CycleHistory periodLogs={[]} symptomLogs={[]} checkIns={[]} completedWorkouts={[]} lang="de" />);
+    render(<CycleHistory periodLogs={[]} symptomLogs={[]} checkIns={[]} lang="de" />);
     expect(screen.queryByText(/Zum Kalender/)).toBeNull();
   });
 
   it("weist bei jeder Statistik darauf hin, dass es keine Diagnose ist", () => {
-    render(<CycleHistory periodLogs={PERIODEN} symptomLogs={[]} checkIns={[]} completedWorkouts={[]} lang="de" />);
+    render(<CycleHistory periodLogs={PERIODEN} symptomLogs={[]} checkIns={[]} lang="de" />);
     expect(screen.getByText(/keine Diagnose/)).toBeTruthy();
     expect(screen.getByText(/aerztlichen Termin|ärztlichen Termin/)).toBeTruthy();
   });
@@ -107,7 +107,7 @@ describe("CycleHistory — Zurueckhaltung im Text", () => {
       { date: tag(2), symptoms: ["kraempfe"] },
       { date: tag(3), symptoms: ["kraempfe"] },
     ];
-    render(<CycleHistory periodLogs={PERIODEN} symptomLogs={symptome} checkIns={[]} completedWorkouts={[]} lang="de" />);
+    render(<CycleHistory periodLogs={PERIODEN} symptomLogs={symptome} checkIns={[]} lang="de" />);
     // Die Rohzahl steht in der Tabelle …
     expect(screen.getByText(/Krämpfe 2×/)).toBeTruthy();
     // … aber oben wird daraus keine Beobachtung.
@@ -119,7 +119,7 @@ describe("CycleHistory — Zurueckhaltung im Text", () => {
       date: tag(i + 1),
       symptoms: ["kraempfe" as const],
     }));
-    render(<CycleHistory periodLogs={PERIODEN} symptomLogs={symptome} checkIns={[]} completedWorkouts={[]} lang="de" />);
+    render(<CycleHistory periodLogs={PERIODEN} symptomLogs={symptome} checkIns={[]} lang="de" />);
     expect(screen.getByText("Was auffällt")).toBeTruthy();
   });
 });

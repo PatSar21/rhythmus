@@ -106,7 +106,6 @@ export default function CyclePage() {
     symptomLogs,
     toggleSymptom,
     checkIns,
-    completedWorkouts,
   } = useAppState();
   const lang = profile.language;
   const locale = lang === "en" ? enUS : lang === "es" ? es : de;
@@ -482,7 +481,6 @@ export default function CyclePage() {
           periodLogs={periodLogs}
           symptomLogs={symptomLogs}
           checkIns={checkIns}
-          completedWorkouts={completedWorkouts}
           lang={lang}
           onLogPeriod={() => setTab("kalender")}
         />

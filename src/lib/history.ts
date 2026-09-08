@@ -1,5 +1,5 @@
-import { addDays, differenceInCalendarDays } from "date-fns";
-import { getCycleInfo, parseLocalDateKey, toLocalDateKey } from "./cycle";
+import { differenceInCalendarDays } from "date-fns";
+import { getCycleInfo, parseLocalDateKey } from "./cycle";
 import type { CyclePhaseId, EnergyCheckIn, PeriodLog, SymptomId, SymptomLog } from "./types";
 
 /**
@@ -198,94 +198,6 @@ export function energyByPhase(
     result[id] = { days: sums[id].days, average: sums[id].days ? sums[id].total / sums[id].days : null };
   }
   return result;
-}
-
-/**
- * Training nach Zyklusphase.
- *
- * Das ist die einzige Auswertung in dieser App, die Flo und Clue gar nicht
- * anbieten koennen: Beide kennen kein Training. Sie ist zugleich die, bei der
- * man sich am leichtesten verrechnet.
- *
- * Der Fehler waere, abgehakte Trainings je Phase zu ZAEHLEN. Die Lutealphase
- * dauert rund vierzehn Tage, der Eisprung drei — schon bei voellig gleichem
- * Verhalten stuende die Lutealphase dann viermal so hoch da. Gezaehlt wird
- * deshalb der ANTEIL: Tage mit Training geteilt durch Tage dieser Phase im
- * erfassten Zeitraum.
- *
- * Der Nenner sind bewusst alle Tage der Phase, nicht die geplanten
- * Trainingstage. Der Wochenplan liegt nach Wochentagen, der Zyklus nicht — eine
- * Zuordnung waere eine Rechnung mit zwei verschiedenen Kalendern, und ihr
- * Ergebnis liesse sich niemandem mehr erklaeren.
- */
-export interface TrainingTally {
-  /** Tage dieser Phase innerhalb abgeschlossener Zyklen. */
-  days: number;
-  /** Davon Tage mit abgehaktem Training. */
-  done: number;
-  /** done/days, oder null bei zu duenner Datenlage. */
-  share: number | null;
-}
-
-export function trainingByPhase(
-  completedWorkouts: string[],
-  cycles: CompletedCycle[],
-): Record<CyclePhaseId, TrainingTally> {
-  const sums = emptyByPhase(() => ({ days: 0, done: 0 }));
-  const abgehakt = new Set(completedWorkouts);
-
-  // Jeden Tag jedes abgeschlossenen Zyklus einmal anfassen. Zyklen sind auf
-  // MAX_CYCLE begrenzt, das bleibt auch nach Jahren eine kleine Zahl.
-  for (const cycle of cycles) {
-    let tag = parseLocalDateKey(cycle.startDate);
-    for (let i = 0; i < cycle.length; i++) {
-      const key = toLocalDateKey(tag);
-      const phase = phaseForDate(key, cycles);
-      if (phase) {
-        sums[phase].days++;
-        if (abgehakt.has(key)) sums[phase].done++;
-      }
-      tag = addDays(tag, 1);
-    }
-  }
-
-  const result = emptyByPhase<TrainingTally>(() => ({ days: 0, done: 0, share: null }));
-  for (const id of PHASE_IDS) {
-    const { days, done } = sums[id];
-    result[id] = { days, done, share: days >= MIN_DAYS_FOR_INSIGHT ? done / days : null };
-  }
-  return result;
-}
-
-export interface TrainingContrast {
-  hoch: CyclePhaseId;
-  niedrig: CyclePhaseId;
-  /** Unterschied in Prozentpunkten, 0…1. */
-  abstand: number;
-}
-
-/**
- * Der Vergleich zwischen der Phase mit dem hoechsten und dem niedrigsten
- * Anteil — aber nur, wenn er gross genug ist, um mehr als Rauschen zu sein.
- *
- * Zwanzig Prozentpunkte sind gegriffen, nicht hergeleitet: Bei zwei bis drei
- * Zyklen entspricht das ungefaehr zwei Trainings Unterschied. Weniger als das
- * als „Muster" auszugeben, waere genau die Sorte Behauptung, die diese App
- * nicht aufstellt.
- */
-export const MIN_TRAINING_ABSTAND = 0.2;
-
-export function trainingContrast(
-  tallies: Record<CyclePhaseId, TrainingTally>,
-): TrainingContrast | null {
-  const messbar = PHASE_IDS.filter((id) => tallies[id].share !== null);
-  if (messbar.length < 2) return null;
-
-  const sortiert = [...messbar].sort((a, b) => tallies[b].share! - tallies[a].share!);
-  const hoch = sortiert[0];
-  const niedrig = sortiert[sortiert.length - 1];
-  const abstand = tallies[hoch].share! - tallies[niedrig].share!;
-  return abstand >= MIN_TRAINING_ABSTAND ? { hoch, niedrig, abstand } : null;
 }
 
 /**
