@@ -1,13 +1,18 @@
+import { addDays } from "date-fns";
 import { describe, expect, it } from "vitest";
 import {
   MIN_DAYS_FOR_INSIGHT,
+  PHASE_IDS,
   buildCycleHistory,
   cycleStats,
   energyByPhase,
   findInsights,
   phaseForDate,
   symptomsByPhase,
+  trainingByPhase,
+  trainingContrast,
 } from "./history";
+import { parseLocalDateKey, toLocalDateKey } from "./cycle";
 import type { EnergyCheckIn, PeriodLog, SymptomLog } from "./types";
 
 /**
@@ -205,5 +210,91 @@ describe("findInsights", () => {
     expect(insight).toContainEqual(
       expect.objectContaining({ kind: "symptom_haeufung", phase: "menstruation", symptom: "kraempfe" }),
     );
+  });
+});
+
+// ---------------------------------------------------- Training je Phase ----
+
+describe("trainingByPhase", () => {
+  /** Drei Zyklen à 28 Tagen ab dem 01.01.2026 — genug für alle vier Phasen. */
+  const logs = [
+    { id: "1", startDate: "2026-01-01", endDate: "2026-01-05" },
+    { id: "2", startDate: "2026-01-29", endDate: "2026-02-02" },
+    { id: "3", startDate: "2026-02-26", endDate: "2026-03-02" },
+    { id: "4", startDate: "2026-03-26", endDate: "2026-03-30" },
+  ];
+  const cycles = buildCycleHistory(logs).cycles;
+
+  it("zählt Tage je Phase, auch ohne ein einziges Training", () => {
+    const t = trainingByPhase([], cycles);
+    expect(t.luteal.days).toBeGreaterThan(0);
+    expect(t.luteal.done).toBe(0);
+    expect(t.luteal.share).toBe(0);
+  });
+
+  it("rechnet Anteile statt Summen — sonst gewinnt immer die längste Phase", () => {
+    // An JEDEM Tag trainiert: alle Phasen müssen bei 1 landen, obwohl die
+    // Lutealphase ein Vielfaches der Tage des Eisprungs hat.
+    const alleTage: string[] = [];
+    for (const c of cycles) {
+      const start = parseLocalDateKey(c.startDate);
+      for (let i = 0; i < c.length; i++) {
+        alleTage.push(toLocalDateKey(addDays(start, i)));
+      }
+    }
+    const t = trainingByPhase(alleTage, cycles);
+    for (const id of PHASE_IDS) expect(t[id].share).toBe(1);
+    expect(t.luteal.days).toBeGreaterThan(t.ovulation.days);
+  });
+
+  it("ignoriert Trainings außerhalb erfasster Zyklen", () => {
+    const t = trainingByPhase(["2025-06-15", "2030-01-01"], cycles);
+    for (const id of PHASE_IDS) expect(t[id].done).toBe(0);
+  });
+
+  it("sagt nichts über eine Phase mit zu wenigen Tagen", () => {
+    const kurz = buildCycleHistory([
+      { id: "1", startDate: "2026-01-01", endDate: "2026-01-05" },
+      { id: "2", startDate: "2026-01-29", endDate: "2026-02-02" },
+    ]).cycles;
+    const t = trainingByPhase([], kurz);
+    // Der Eisprung dauert nur wenige Tage; bei einem einzigen Zyklus reicht das
+    // nicht für eine Aussage.
+    expect(t.ovulation.days).toBeLessThan(MIN_DAYS_FOR_INSIGHT);
+    expect(t.ovulation.share).toBe(null);
+  });
+});
+
+describe("trainingContrast", () => {
+  const leer = {
+    menstruation: { days: 0, done: 0, share: null },
+    follikel: { days: 0, done: 0, share: null },
+    ovulation: { days: 0, done: 0, share: null },
+    luteal: { days: 0, done: 0, share: null },
+  };
+
+  it("schweigt, solange nur eine Phase messbar ist", () => {
+    expect(trainingContrast({ ...leer, follikel: { days: 10, done: 6, share: 0.6 } })).toBe(null);
+  });
+
+  it("schweigt bei kleinen Unterschieden", () => {
+    const t = {
+      ...leer,
+      follikel: { days: 10, done: 5, share: 0.5 },
+      luteal: { days: 14, done: 6, share: 6 / 14 },
+    };
+    expect(trainingContrast(t)).toBe(null);
+  });
+
+  it("nennt höchste und niedrigste Phase bei deutlichem Unterschied", () => {
+    const t = {
+      ...leer,
+      follikel: { days: 10, done: 7, share: 0.7 },
+      luteal: { days: 14, done: 3, share: 3 / 14 },
+    };
+    const k = trainingContrast(t);
+    expect(k?.hoch).toBe("follikel");
+    expect(k?.niedrig).toBe("luteal");
+    expect(k!.abstand).toBeGreaterThan(0.4);
   });
 });

@@ -13,6 +13,8 @@ import {
   energyByPhase,
   findInsights,
   symptomsByPhase,
+  trainingByPhase,
+  trainingContrast,
   type Regularity,
 } from "../lib/history";
 import type { CyclePhaseId, EnergyCheckIn, Language, PeriodLog, SymptomId, SymptomLog } from "../lib/types";
@@ -54,12 +56,15 @@ export function CycleHistory({
   periodLogs,
   symptomLogs,
   checkIns,
+  completedWorkouts,
   lang,
   onLogPeriod,
 }: {
   periodLogs: PeriodLog[];
   symptomLogs: SymptomLog[];
   checkIns: EnergyCheckIn[];
+  /** Datumsschlüssel der abgehakten Trainings. */
+  completedWorkouts: string[];
   lang: Language;
   /**
    * Fuehrt zum Kalender, wo sich Perioden eintragen UND nachtragen lassen.
@@ -76,6 +81,8 @@ export function CycleHistory({
   const stats = cycleStats(cycles);
   const energy = energyByPhase(checkIns, cycles);
   const symptoms = symptomsByPhase(symptomLogs, cycles);
+  const training = trainingByPhase(completedWorkouts, cycles);
+  const kontrast = trainingContrast(training);
   const insights = findInsights(energy, symptoms);
 
   const phaseLabel = (id: CyclePhaseId) => translatePhase(getCyclePhase(id), lang).label;
@@ -242,6 +249,74 @@ export function CycleHistory({
           {t("In Klammern: Tage mit Energie-Eintrag in dieser Phase. Unter", lang)} {MIN_DAYS_FOR_INSIGHT}{" "}
           {t("Tagen steht nur die Anzahl — für eine Einordnung ist das zu wenig.", lang)}
         </div>
+      </div>
+
+      {/* Training nach Phase. Bewusst nach der Energie und vor den Symptomen:
+          Energie ist, wie es sich anfuehlte, Training ist, was tatsaechlich
+          passiert ist — die beiden gehoeren nebeneinander gelesen. */}
+      <div className="card">
+        <div className="card-h">{t("Training pro Phase", lang)}</div>
+        {PHASE_IDS.every((id) => training[id].done === 0) ? (
+          <p style={{ fontSize: 13, color: "var(--muted)" }}>
+            {t(
+              "Sobald du Trainings abhakst, siehst du hier, in welcher Phase dir das leichter fällt.",
+              lang,
+            )}
+          </p>
+        ) : (
+          <>
+            {PHASE_IDS.map((id) => {
+              const tally = training[id];
+              return (
+                <div key={id} className="goal">
+                  <div className="gi ic-coral">💪</div>
+                  <div className="gt">
+                    <b style={{ color: phaseColor(id) }}>{phaseLabel(id)}</b>
+                    <div className="gbar">
+                      <i
+                        style={{
+                          width: tally.share === null ? 0 : `${Math.round(tally.share * 100)}%`,
+                          background: "linear-gradient(90deg,#6fa8c4,#8b7ba8)",
+                        }}
+                      />
+                    </div>
+                  </div>
+                  <div
+                    className="gv"
+                    style={{
+                      fontSize: 11,
+                      color: tally.share === null ? "var(--muted)" : undefined,
+                      fontWeight: tally.share === null ? 500 : undefined,
+                    }}
+                  >
+                    {tally.days === 0
+                      ? "–"
+                      : `${tally.done}/${tally.days}`}
+                  </div>
+                </div>
+              );
+            })}
+            {kontrast && (
+              <div className="infobox" style={{ marginTop: 10 }}>
+                {t("Du trainierst in dieser Phase am häufigsten:", lang)}{" "}
+                <b style={{ color: phaseColor(kontrast.hoch) }}>{phaseLabel(kontrast.hoch)}</b>
+                {" — "}
+                {t("am seltensten:", lang)}{" "}
+                <b style={{ color: phaseColor(kontrast.niedrig) }}>{phaseLabel(kontrast.niedrig)}</b>.{" "}
+                {t(
+                  "Das beschreibt deine bisherigen Einträge und erklärt sie nicht: Ob das am Zyklus liegt oder am Kalender, weiß die App nicht.",
+                  lang,
+                )}
+              </div>
+            )}
+            <div className="hint" style={{ textAlign: "left", paddingLeft: 2 }}>
+              {t(
+                "Tage mit abgehaktem Training, geteilt durch die Tage dieser Phase — sonst stünde die längere Phase immer vorn.",
+                lang,
+              )}
+            </div>
+          </>
+        )}
       </div>
 
       <div className="card">
