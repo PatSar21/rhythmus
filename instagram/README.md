@@ -2,13 +2,13 @@
 
 Neun fertige Posts (1080×1350 PNG, 4:5) für den Einstieg des Accounts, plus Profilbild.
 Alles aus dem echten Logo (`Logo/rythmus2 - Kopie.png`) und den Design-Tokens der App
-gebaut — Poppins, coral/orange/blue/purple, Cremehintergrund.
+gebaut – Poppins, coral/orange/blue/purple, Cremehintergrund.
 
 ## Warum 4:5 und nicht quadratisch
 
 Instagram zeigt das Profilraster seit 2025 in **3:4 hochkant**. Am echten Profil
 gemessen: Zelle 315×420 px mit `object-fit: cover`. Ein quadratischer Post verliert
-darin **25 % der Breite** — bei einer Textkachel fehlt dann der erste Buchstabe jeder
+darin **25 % der Breite** – bei einer Textkachel fehlt dann der erste Buchstabe jeder
 Zeile. Bei 4:5 sind es nur 6,25 % (je 34 px), und die liegen im Rand.
 
 Faustregel für eigene Kacheln: **alles Wichtige mindestens 96 px vom linken und
@@ -24,7 +24,7 @@ beschnitten, wie das Profil sie darstellt.
 | `posts/03-logo-rechts.png` | „Dein Rhythmus." (rechtes Drittel) |
 | `posts/04-was-ist-rhythmus.png` | Was die App macht |
 | `posts/05-vier-phasen.png` | Die vier Zyklusphasen in den Markenfarben |
-| `posts/06-ohne-konto.png` | Datenschutz — kein Konto, kein Server |
+| `posts/06-ohne-konto.png` | Datenschutz – kein Konto, kein Server |
 | `posts/07-funktionen.png` | Funktionsüberblick |
 | `posts/08-ehrlich.png` | Haltung: keine Wirkversprechen |
 | `posts/09-los-gehts.png` | Call to Action |
@@ -50,46 +50,46 @@ die Zeile eine Weile halb da.
 
 ## Bildtexte
 
-**01 — Dein Zyklus.**
+**01 – Dein Zyklus.**
 > Dein Zyklus ist kein Störfaktor. Er ist Information.
 > Wir bauen daraus eine App. 🌙
 
-**02 — Logo**
+**02 – Logo**
 > Hallo. Wir sind Rhythmus.
 > Eine kostenlose App, die Training, Ernährung und Erholung an deinen Zyklus anpasst.
 > Kein Konto, keine Werbung, keine Daten auf fremden Servern.
 > Link in Bio.
 
-**03 — Dein Rhythmus.**
+**03 – Dein Rhythmus.**
 > Nicht härter. Passender.
 
-**04 — Was ist Rhythmus?**
+**04 – Was ist Rhythmus?**
 > Die meisten Trainingspläne behandeln jede Woche gleich. Dein Körper nicht.
-> Rhythmus plant Sport, Mahlzeiten und Erholung entlang deiner Zyklusphase — und passt
+> Rhythmus plant Sport, Mahlzeiten und Erholung entlang deiner Zyklusphase – und passt
 > sich an, wenn dein Energie-Check-in etwas anderes sagt als der Plan.
 
-**05 — Vier Phasen**
+**05 – Vier Phasen**
 > Menstruation, Follikelphase, Eisprung, Lutealphase.
-> Vier Phasen, vier Belastungsempfehlungen — jeweils als Vorschlag, nie als Vorschrift.
+> Vier Phasen, vier Belastungsempfehlungen – jeweils als Vorschlag, nie als Vorschrift.
 > Wie fühlt sich deine Woche gerade an?
 
-**06 — Kein Konto**
+**06 – Kein Konto**
 > Du tippst auf „Los geht's" und bist drin. Keine E-Mail, kein Passwort.
 > Alle Einträge bleiben lokal auf deinem Gerät. Sichern und löschen kannst du sie
-> jederzeit selbst — in den Einstellungen.
+> jederzeit selbst – in den Einstellungen.
 
-**07 — Funktionen**
+**07 – Funktionen**
 > Zykluskalender, Energie-Check-in, Trainingsplan, Symptomtagebuch, Mahlzeiten,
 > Einkaufsliste, Supplemente, Datensicherung. Auf Deutsch, Englisch und Spanisch.
 
-**08 — Ehrlich statt Hype**
+**08 – Ehrlich statt Hype**
 > Kurz und ehrlich: Die Studienlage zu zyklusgesteuertem Training ist dünn und
 > uneinheitlich. Wir versprechen dir deshalb keine Hormonwunder.
 > Was Rhythmus kann: Belastung nach deinem tatsächlichen Befinden steuern, sauber
 > periodisieren und dir helfen dranzubleiben. Das reicht schon weit.
 > Kein Ersatz für ärztlichen Rat.
 
-**09 — Fang heute an**
+**09 – Fang heute an**
 > Kostenlos, werbefrei, ohne Konto. Im Browser öffnen und loslegen.
 > → rhythmus.app
 
@@ -107,10 +107,10 @@ Texte und Farben stehen alle in `build.py` (Block `TILES`, Panorama darunter).
 cd "/Users/patricksarpen/Desktop/Claude Cowork/rhythmus-v2/instagram" && python3 build.py && python3 src/grid.py
 ```
 
-Braucht nur Google Chrome (headless) und Python 3 — keine Bibliotheken, kein Node.
+Braucht nur Google Chrome (headless) und Python 3 – keine Bibliotheken, kein Node.
 
 `src/` enthält die freigestellten Logoteile (`mark.png`, `mark-white.png`,
-`wordmark.png`, `tagline.png` — transparent, aus dem Original extrahiert) sowie
+`wordmark.png`, `tagline.png` – transparent, aus dem Original extrahiert) sowie
 das erzeugte HTML zur Kontrolle.
 
 ## Hinweis zum CTA
@@ -133,17 +133,17 @@ Block `CAROUSELS`, Ausgabe landet in `posts/karussells/<ordner>/`.
 | `k2-wasser` | 5 | Vor der Periode schwerer, ohne zugenommen zu haben | 2 |
 | `k3-reds` | 6 | Ausbleibende Periode als Warnsignal (RED-S) | 3 |
 | `k4-zykluslaenge` | 6 | Zykluslänge und warum Tag 14 danebenliegt | 4 |
-| `k5-eisen` | 5 | Eisenbedarf — erst Ferritin messen | 5 |
+| `k5-eisen` | 5 | Eisenbedarf – erst Ferritin messen | 5 |
 
 Alle drei folgen demselben Aufbau: **Slide 1 Hook** (das, was im Raster zu sehen ist),
 **Mitte Beleg**, **letzte Slide Abbinder** im Farbverlauf mit `rhythmus.app`.
-Hochgeladen wird in Slide-Reihenfolge — bei Karussells sortiert Instagram *nicht* rückwärts.
+Hochgeladen wird in Slide-Reihenfolge – bei Karussells sortiert Instagram *nicht* rückwärts.
 
 ## Bildunterschriften
 
 Alle drei verweisen auf den passenden Artikel unter `rhythmus.app/wissen`. Das ist
 Absicht und der eigentliche Zweck des Umbaus: Die Bildunterschrift trägt die
-Aussage, der Artikel trägt die Belege — und die stehen dort dauerhaft, auch wenn
+Aussage, der Artikel trägt die Belege – und die stehen dort dauerhaft, auch wenn
 hier später gekürzt wird. Nebenbei bringt jeder Beitrag damit Leute auf die
 Website statt nur ins Profil.
 
@@ -154,7 +154,7 @@ legen. In Stories geht der Link-Sticker.
 
 ---
 
-**K1 — Evidenz** → `rhythmus.app/wissen/zyklusbasiertes-training-evidenz/`
+**K1 – Evidenz** → `rhythmus.app/wissen/zyklusbasiertes-training-evidenz/`
 
 > „In der Follikelphase baust du mehr Muskeln auf." Hast du das auch schon zehnmal gelesen?
 >
@@ -162,7 +162,7 @@ legen. In Stories geht der Link-Sticker.
 >
 > 1. Die Übersichtsarbeiten finden keine einheitliche Wirkung der Zyklusphase auf Kraft und Leistung.
 > 2. Die gefundenen Effekte sind klein, die Stichproben meist auch.
-> 3. Die Phase wird in vielen Studien geschätzt statt gemessen — damit steht und fällt das Ergebnis.
+> 3. Die Phase wird in vielen Studien geschätzt statt gemessen – damit steht und fällt das Ergebnis.
 >
 > Was dagegen gut belegt ist: Dein Befinden schwankt über den Zyklus. Schlaf, Ruhepuls, Motivation, Schmerz.
 >
@@ -177,13 +177,13 @@ legen. In Stories geht der Link-Sticker.
 
 ---
 
-**K2 — Wasser** → `rhythmus.app/wissen/wassereinlagerungen-vor-der-periode/`
+**K2 – Wasser** → `rhythmus.app/wissen/wassereinlagerungen-vor-der-periode/`
 
 > Du trainierst seit Wochen sauber. Und dann zeigt die Waage plötzlich mehr.
 >
-> In der zweiten Zyklushälfte bindet dein Körper mehr Wasser. Dein Körperfett hat sich in dieser Woche nicht verändert — dafür wäre ein Energieüberschuss nötig, den ein paar Tage gar nicht hergeben.
+> In der zweiten Zyklushälfte bindet dein Körper mehr Wasser. Dein Körperfett hat sich in dieser Woche nicht verändert – dafür wäre ein Energieüberschuss nötig, den ein paar Tage gar nicht hergeben.
 >
-> Das Problem ist nicht das Wasser. Das Problem ist, dass genau in dieser Woche die meisten aufhören — weil sie die Zahl für ein Urteil über ihr Training halten.
+> Das Problem ist nicht das Wasser. Das Problem ist, dass genau in dieser Woche die meisten aufhören – weil sie die Zahl für ein Urteil über ihr Training halten.
 >
 > Was stattdessen hilft:
 > → Zyklus für Zyklus vergleichen, immer an derselben Stelle
@@ -193,13 +193,13 @@ legen. In Stories geht der Link-Sticker.
 > 📄 Ausführlich, mit Quellen und einer Anleitung zum sinnvollen Messen:
 > rhythmus.app/wissen/wassereinlagerungen-vor-der-periode
 >
-> ⚠️ Wie stark das ausfällt, ist sehr individuell — eine feste Zahl dafür gibt es nicht.
+> ⚠️ Wie stark das ausfällt, ist sehr individuell – eine feste Zahl dafür gibt es nicht.
 >
 > Speicher dir das für die Woche vor deiner Periode. Und schick es der Freundin, die gerade kurz davor ist hinzuschmeißen.
 
 ---
 
-**K3 — RED-S** → `rhythmus.app/wissen/periode-bleibt-aus-sport/`
+**K3 – RED-S** → `rhythmus.app/wissen/periode-bleibt-aus-sport/`
 
 > Wenn die Periode ausbleibt, hört man erschreckend oft: „Dann läuft das Training ja."
 >
@@ -216,7 +216,7 @@ legen. In Stories geht der Link-Sticker.
 > 📄 Der ganze Text, mit Quellen und den Zeichen im Detail:
 > rhythmus.app/wissen/periode-bleibt-aus-sport
 >
-> ⚠️ Das ist keine Diagnose und Rhythmus stellt keine. Bleibt deine Periode drei Monate oder länger aus, gehört das in die gynäkologische Praxis — auch wenn du dich gut fühlst.
+> ⚠️ Das ist keine Diagnose und Rhythmus stellt keine. Bleibt deine Periode drei Monate oder länger aus, gehört das in die gynäkologische Praxis – auch wenn du dich gut fühlst.
 >
 > Schick das jemandem, die das gerade als Erfolg verbucht.
 
@@ -228,14 +228,14 @@ Quellenangabe der teuerste denkbare Fehler gewesen.
 
 Seit dem 02.09.2026 steht auf der Slide **„quellen: rhythmus.app/wissen"**, und
 dort liegt der Artikel mit der vollständigen, verlinkten Belegliste. Die Zusage
-ist damit dauerhaft eingelöst — unabhängig davon, was in der Bildunterschrift
+ist damit dauerhaft eingelöst – unabhängig davon, was in der Bildunterschrift
 steht oder ob sie später gekürzt wird.
 
 ---
 
-**K4 — Zykluslänge** → `rhythmus.app/wissen/wie-lang-ist-ein-normaler-zyklus/`
+**K4 – Zykluslänge** → `rhythmus.app/wissen/wie-lang-ist-ein-normaler-zyklus/`
 
-> „Eisprung an Tag 14." Diese Regel steht in fast jeder Erklärung — und trifft auf die wenigsten zu.
+> „Eisprung an Tag 14." Diese Regel steht in fast jeder Erklärung – und trifft auf die wenigsten zu.
 >
 > Sie geht von einem festen 28-Tage-Zyklus aus. Zyklen zwischen 21 und 35 Tagen sind aber unauffällig, und auch bei derselben Person schwankt die Länge von Monat zu Monat.
 >
@@ -244,26 +244,26 @@ steht oder ob sie später gekürzt wird.
 > → Die Follikelphase (Periode bis Eisprung) ist die variable. Sie wird länger oder kürzer.
 > → Die Lutealphase danach ist über Zyklen hinweg deutlich konstanter, meist 12 bis 14 Tage.
 >
-> Deshalb rechnet man besser vom Beginn der nächsten Periode rückwärts statt von der letzten vorwärts. Bei einem 32-Tage-Zyklus liegt der Eisprung dann eher um Tag 18 — die Vorwärtsrechnung läge vier Tage daneben.
+> Deshalb rechnet man besser vom Beginn der nächsten Periode rückwärts statt von der letzten vorwärts. Bei einem 32-Tage-Zyklus liegt der Eisprung dann eher um Tag 18 – die Vorwärtsrechnung läge vier Tage daneben.
 >
 > Genau so rechnet Rhythmus.
 >
 > 📄 Ganzer Text mit Quellen:
 > rhythmus.app/wissen/wie-lang-ist-ein-normaler-zyklus
 >
-> ⚠️ Es bleibt eine Schätzung. Den tatsächlichen Zeitpunkt zeigen nur Messungen. Zur Verhütung ist keine dieser Rechnungen geeignet — auch unsere nicht.
+> ⚠️ Es bleibt eine Schätzung. Den tatsächlichen Zeitpunkt zeigen nur Messungen. Zur Verhütung ist keine dieser Rechnungen geeignet – auch unsere nicht.
 >
 > Speicher dir das, wenn du deinen Zyklus für unregelmäßig hältst. Vielleicht ist er es gar nicht.
 
 ---
 
-**K5 — Eisen** → `rhythmus.app/wissen/eisen-periode-sport/`
+**K5 – Eisen** → `rhythmus.app/wissen/eisen-periode-sport/`
 
-> Müde, blass, Leistung im Keller — und im Regal steht das Eisenpräparat. Bitte nicht.
+> Müde, blass, Leistung im Keller – und im Regal steht das Eisenpräparat. Bitte nicht.
 >
 > Der erhöhte Bedarf ist real: Über die Menstruation geht regelmäßig Eisen verloren, und mit intensivem Ausdauertraining steigt das Risiko weiter. Sportlerinnen gelten ausdrücklich als Risikogruppe.
 >
-> Trotzdem ist die Dose auf Verdacht die falsche Reihenfolge. Müdigkeit ist unspezifisch — sie kann von zu wenig Schlaf kommen, von zu wenig Energie insgesamt, von der Schilddrüse. Wer rät, behandelt womöglich das Falsche und übersieht die eigentliche Ursache.
+> Trotzdem ist die Dose auf Verdacht die falsche Reihenfolge. Müdigkeit ist unspezifisch – sie kann von zu wenig Schlaf kommen, von zu wenig Energie insgesamt, von der Schilddrüse. Wer rät, behandelt womöglich das Falsche und übersieht die eigentliche Ursache.
 >
 > Die richtige Reihenfolge:
 > → Ferritin bestimmen lassen. Das ist der Speicherwert; Hämoglobin allein fällt erst, wenn die Speicher schon leer sind.
@@ -273,7 +273,7 @@ steht oder ob sie später gekürzt wird.
 > 📄 Ausführlich, mit Quellen:
 > rhythmus.app/wissen/eisen-periode-sport
 >
-> ⚠️ Zu viel Eisen ist nicht harmlos — der Körper hat keinen wirksamen Weg, einen Überschuss loszuwerden.
+> ⚠️ Zu viel Eisen ist nicht harmlos – der Körper hat keinen wirksamen Weg, einen Überschuss loszuwerden.
 >
 > Wir empfehlen dir kein Eisen. Wir empfehlen dir einen Blutwert. Schick das jemandem, die gerade zur Drogerie will.
 
@@ -290,7 +290,7 @@ Auf dem Mac ist kein ffmpeg installiert, und `simctl` kann in dieser Xcode-Versi
 kein Video aufnehmen. Beides wird auch nicht gebraucht:
 
 1. **`reels.py`** schreibt eine Einzelseite mit einer `seek(frame)`-Funktion. Jede
-   Bewegung ist eine reine Funktion der Framenummer — keine CSS-Keyframes, keine Uhr.
+   Bewegung ist eine reine Funktion der Framenummer – keine CSS-Keyframes, keine Uhr.
    Nur so ist jeder Frame reproduzierbar.
 2. **`capture.mjs`** fährt Chrome über das DevTools-Protokoll und schießt Frame für
    Frame. Ein Browserstart für alle Frames; ein Start pro Frame würde Stunden dauern.
@@ -304,11 +304,11 @@ Neu kompilieren nach Änderungen am Encoder:
 
 `AVAssetWriter` will **nicht abgefragt, sondern bedient werden**. Eine Schleife auf
 `isReadyForMoreMediaData` läuft die ersten ~30 Bilder durch und blockiert dann für
-immer, ohne Fehlermeldung — der Writer bleibt dabei im Status `.writing`, es sieht
+immer, ohne Fehlermeldung – der Writer bleibt dabei im Status `.writing`, es sieht
 also nicht nach einem Fehler aus. Richtig ist `requestMediaDataWhenReady(on:)`.
 Damit sind 480 Frames in etwa fünf Sekunden kodiert.
 
-Die Tonspur ist absichtlich stumm. Musik legst du in Instagram drüber — das ist auch
+Die Tonspur ist absichtlich stumm. Musik legst du in Instagram drüber – das ist auch
 für die Reichweite besser, weil du dort auf laufende Audios zugreifen kannst. Ganz
 ohne Audiospur zickt der Upload aber gelegentlich, deshalb die Stille.
 
@@ -316,11 +316,11 @@ ohne Audiospur zickt der Upload aber gelegentlich, deshalb die Stille.
 
 Instagram legt seine eigene Oberfläche über das Video. Alles Wichtige liegt deshalb
 zwischen **y = 250 und y = 1470** und innerhalb **x = 80 bis 1000**. Das Telefon ist
-mit 500 × 1000 px bewusst nicht größer — mehr würde unten in die Bildunterschrift und
+mit 500 × 1000 px bewusst nicht größer – mehr würde unten in die Bildunterschrift und
 rechts in die Aktionsknöpfe laufen.
 
 Folge davon: Die Texte *in* der App sind bei dieser Größe nicht lesbar. Das ist so
-gewollt und bei Bildschirm-Reels normal — die App liefert die Wiedererkennung, die
+gewollt und bei Bildschirm-Reels normal – die App liefert die Wiedererkennung, die
 Aussage trägt die eingeblendete Zeile darunter.
 
 ## Texte und Timing ändern
@@ -330,37 +330,37 @@ Bildunterzeile), `ende`, `endtext`. Die Screens sind echte App-Screenshots aus
 `play-assets/screenshots/`.
 
 Zum Timing: Der Hook steht 1,8 s, danach je 2,7 s pro Screen, 2,9 s Abbinder. Länger
-als zwei Sekunden statischer Hook ist riskant — das ist die Stelle, an der die meisten
+als zwei Sekunden statischer Hook ist riskant – das ist die Stelle, an der die meisten
 wegwischen.
 
 ## Bildunterschrift für Reel 01
 
 > Wir haben eine Zyklus-App gebaut, die kein Konto von dir will.
 >
-> Kein Login, keine Registrierung, keine Daten auf fremden Servern. Du öffnest die Seite, tippst auf „Los geht's" und bist drin. Alles bleibt lokal auf deinem Gerät — und geht mit einem Tipp wieder raus, als Sicherungsdatei.
+> Kein Login, keine Registrierung, keine Daten auf fremden Servern. Du öffnest die Seite, tippst auf „Los geht's" und bist drin. Alles bleibt lokal auf deinem Gerät – und geht mit einem Tipp wieder raus, als Sicherungsdatei.
 >
 > Drin ist: Zykluskalender, täglicher Energie-Check-in, Trainingsplan, phasenpassende Mahlzeiten samt Einkaufsliste, Supplemente und Symptomtagebuch. In Deutsch, Englisch und Spanisch.
 >
 > Kostenlos. Werbefrei. Bleibt auch so.
 >
-> 👉 rhythmus.app — Link ist auch im Profil.
+> 👉 rhythmus.app – Link ist auch im Profil.
 >
 > Speicher dir das, wenn du gerade eine Zyklus-App suchst und keine Lust auf noch ein Konto hast.
 
 **Beim Hochladen:** Ton in Instagram hinzufügen (ein leise gestelltes, laufendes Audio),
-Titelbild auf Frame 0 setzen, und „Auch im Feed teilen" anlassen — das Reel ist
+Titelbild auf Frame 0 setzen, und „Auch im Feed teilen" anlassen – das Reel ist
 gleichzeitig Pin 1 des Profils.
 
-## Reel 02 — „Der halbe Tag"
+## Reel 02 – „Der halbe Tag"
 
 `reels/reel02.py` · 1080×1920 · 17,8 s. Eigene Datei, weil dieses Reel keine
-Screenshots zeigt, sondern eine gebaute Erklärgrafik — Schriften, Logo und Wellenform
+Screenshots zeigt, sondern eine gebaute Erklärgrafik – Schriften, Logo und Wellenform
 importiert es aus `reels.py`. So unterscheiden sich die beiden Beiträge im Raster.
 
 **Der Hook weicht bewusst vom Redaktionsplan ab.** Dort stand „Der Rechenfehler, den
 fast jede Zyklus-App macht". Das ist eine Behauptung über fremde Software, die sich
 nicht belegen lässt und als vergleichende Werbung angreifbar wäre. Der gebaute Hook
-lautet deshalb **„Unsere App zeigte den falschen Tag. Jeden Nachmittag."** — überprüfbar,
+lautet deshalb **„Unsere App zeigte den falschen Tag. Jeden Nachmittag."** – überprüfbar,
 teilbarer, und er passt zur Haltung des Kanals.
 
 Faktenlage, im Code nachgeprüft:
@@ -371,20 +371,20 @@ Faktenlage, im Code nachgeprüft:
 | neu | `rhythmus-v2/src/pages/Today.tsx:67` | `differenceInCalendarDays(new Date(), start) + 1` |
 
 Der Zyklustag daneben rechnete immer schon in Kalendertagen (`cycle.ts:48`). Ab 12:00
-rundet die alte Formel auf — und dann zeigten zwei Zahlen auf demselben Bildschirm
+rundet die alte Formel auf – und dann zeigten zwei Zahlen auf demselben Bildschirm
 verschiedene Tage.
 
 ### Bildunterschrift
 
 > Unsere eigene App hat den falschen Zyklustag angezeigt. Jeden Tag ab mittags.
 >
-> Der Grund: Auf dem Bildschirm standen zwei Zahlen nebeneinander — Zyklustag und Periodentag — und die eine zählte Kalendertage, die andere rundete Millisekunden. Ab 12:00 Uhr rundete sie auf. Ergebnis: ein Tag zu viel, jeden Nachmittag.
+> Der Grund: Auf dem Bildschirm standen zwei Zahlen nebeneinander – Zyklustag und Periodentag – und die eine zählte Kalendertage, die andere rundete Millisekunden. Ab 12:00 Uhr rundete sie auf. Ergebnis: ein Tag zu viel, jeden Nachmittag.
 >
 > Warum das nicht egal ist: Der Zyklustag steuert die Phase, und die Phase steuert Trainingsvorschlag, Erholung und Kalorienziel. Ein Tag daneben heißt an den Phasenübergängen: falscher Plan.
 >
 > Prüf deine App in 10 Sekunden:
 > 1. Morgens auf den Zyklustag schauen.
-> 2. Nachmittags noch einmal — ohne dass ein Tag vergangen ist.
+> 2. Nachmittags noch einmal – ohne dass ein Tag vergangen ist.
 >
 > Springt die Zahl, rechnet sie falsch.
 >
@@ -399,8 +399,8 @@ verschiedene Tage.
 `stories/stories.py` baut Story-Hintergründe (1080×1920). Aufruf: `python3 stories.py`,
 Ergebnis in `stories/out/`. Texte ändern: im Block `STORIES`.
 
-Es sind bewusst **Hintergründe, keine fertigen Stories**. Alles Interaktive — der
-Reel-Sticker, Umfragen, Frage- und Link-Sticker — muss in Instagram selbst gesetzt
+Es sind bewusst **Hintergründe, keine fertigen Stories**. Alles Interaktive – der
+Reel-Sticker, Umfragen, Frage- und Link-Sticker – muss in Instagram selbst gesetzt
 werden. Die Bilder lassen dafür Platz: Aussage oben, Hinweis unten, Mitte frei.
 
 **Sichere Fläche in Stories:** y 300 bis 1650. Oben sitzt die Profilzeile, unten die
@@ -412,7 +412,7 @@ Knopfspalte, die Breite ist also voll nutzbar.
 | `out/01-reel-kontext.png` | Hintergrund für den Reel-Sticker |
 | `out/02-was-ist-rhythmus.png` | Steht für sich, wandert danach ins Highlight |
 
-## Story 1 — Kontext zum Reel
+## Story 1 – Kontext zum Reel
 
 Den Reel-Sticker in die große Freifläche setzen (Sticker → „Beitrag" → das Reel).
 
@@ -420,25 +420,25 @@ Der Satz oben ist der eigentliche Zweck: Ein eigenes Reel ohne Kontext in die St
 stellen kostet Reichweite, weil die meisten nach zwei Sekunden weitertippen. Es braucht
 einen Grund zum Antippen, keine bloße Wiederholung.
 
-## Story 2 — Was ist Rhythmus
+## Story 2 – Was ist Rhythmus
 
 Steht ohne Sticker. Optional ein **Link-Sticker** auf `rhythmus.app` in die untere
 Freifläche.
 
 **Wichtiger als die Story selbst: danach als Highlight sichern**, Name `START`. Ein
-Highlight sieht jede Person, die neu aufs Profil kommt — bei einem jungen Kanal ist das
+Highlight sieht jede Person, die neu aufs Profil kommt – bei einem jungen Kanal ist das
 deutlich mehr wert als die 24 Stunden Sichtbarkeit der Story.
 
 ## Erwartungshaltung
 
 Stories werden fast nur Followern ausgespielt. Bei einem Kanal, der gerade erst
-anfängt, sehen sie also kaum Menschen — sie sind ein Bindungs-, kein
+anfängt, sehen sie also kaum Menschen – sie sind ein Bindungs-, kein
 Wachstumswerkzeug. Der Aufwand lohnt trotzdem: als Gewohnheit, und weil Story 2 als
 Highlight dauerhaft weiterarbeitet.
 
 ## Highlight-Titelbilder
 
-`stories/out/cover-*.png` — drei einfarbige Flächen mit dem Signet, gebaut von
+`stories/out/cover-*.png` – drei einfarbige Flächen mit dem Signet, gebaut von
 `stories.py` aus der Liste `HIGHLIGHTS`.
 
 | Datei | Highlight | Farbe | Inhalt |
@@ -449,7 +449,7 @@ Highlight dauerhaft weiterarbeitet.
 
 Warum einfarbig und randlos: Instagram schneidet aus dem Bild einen **Kreis aus der
 Mitte** und lässt den Ausschnitt beim Anlegen verschieben. Bei einer durchgehenden
-Fläche mit mittigem Signet sitzt jeder Beschnitt richtig — bei einem Textbild wird
+Fläche mit mittigem Signet sitzt jeder Beschnitt richtig – bei einem Textbild wird
 daraus Buchstabensalat.
 
 Das Signet ist mit 450 px etwa 44 % des Beschnittkreises. Kleiner geht nicht: Es ist
@@ -461,7 +461,7 @@ bearbeiten* → Galerie → Datei wählen.
 ### Nur drei Highlights
 
 Mehr sind bei einem jungen Kanal Ablage statt Orientierung. Ankündigungen („neues Reel
-im Feed") gehören in **kein** Highlight — sie altern schlecht und verweisen nach ein
+im Feed") gehören in **kein** Highlight – sie altern schlecht und verweisen nach ein
 paar Wochen ins Leere.
 
 ---
@@ -472,29 +472,29 @@ Rhythmus ist seit dem 05.09.2026 im App Store: **ID 6804829452**,
 <https://apps.apple.com/de/app/rhythmus-zyklus-training/id6804829452>
 
 Wichtig für die Texte: **die Store-Suche findet die App in den ersten Tagen
-noch nicht.** Ein Beitrag, der zum Suchen auffordert, läuft deshalb ins Leere —
+noch nicht.** Ein Beitrag, der zum Suchen auffordert, läuft deshalb ins Leere –
 alle Texte unten führen über den Link. Android steckt noch im geschlossenen
 Test; eine Play-Erwähnung wäre zum jetzigen Zeitpunkt falsch.
 
-### Karussell `posts/karussells/k6-appstore/` — 4 Slides
+### Karussell `posts/karussells/k6-appstore/` – 4 Slides
 
 | Slide | Inhalt |
 |---|---|
 | `k6-01-hook.png` | „Rhythmus ist im App Store." (Verlauf, Rasterkachel) |
-| `k6-02-was-bleibt.png` | Kostenlos heißt weiterhin kostenlos — vier Punkte |
+| `k6-02-was-bleibt.png` | Kostenlos heißt weiterhin kostenlos – vier Punkte |
 | `k6-03-drin.png` | Was drin ist, plus Quellen- und Medizinprodukt-Hinweis |
-| `k6-04-abbinder.png` | „Suchen bringt noch nichts" — Weg über den Link |
+| `k6-04-abbinder.png` | „Suchen bringt noch nichts" – Weg über den Link |
 
 **Bildtext zum Beitrag:**
 
 > Rhythmus ist ab heute im App Store. 🌙
 >
-> Zyklus, Training und Ernährung an einem Ort — kostenlos, ohne Konto, ohne
+> Zyklus, Training und Ernährung an einem Ort – kostenlos, ohne Konto, ohne
 > Werbung, und alles bleibt auf deinem Gerät. Genau wie im Browser, nur jetzt
 > als richtige App.
 >
 > Kleiner Haken: der Store braucht ein paar Tage, bis er neue Apps in der Suche
-> zeigt. Bis dahin führt der Link im Profil direkt hin — oder rhythmus.app.
+> zeigt. Bis dahin führt der Link im Profil direkt hin – oder rhythmus.app.
 >
 > Android ist in Vorbereitung. Im Browser läuft Rhythmus schon jetzt auf jedem
 > Gerät.
@@ -510,5 +510,5 @@ Test; eine Play-Erwähnung wäre zum jetzigen Zeitpunkt falsch.
 | `08-noch-nicht-findbar.png` | Warum die Suche nichts findet | keiner nötig |
 | `09-was-bleibt.png` | Was sich nicht ändert | optional Umfrage „Schon geladen?" |
 
-Reihenfolge: 07 → 08 → 09, am selben Tag. `07` danach ins Highlight **START** —
+Reihenfolge: 07 → 08 → 09, am selben Tag. `07` danach ins Highlight **START** –
 sie ist die erste Antwort auf „Gibt es das als App?".

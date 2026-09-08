@@ -2,7 +2,7 @@
 
 Stand: 07.09.2026 · App-ID `de.arhythmus.app` · iOS 1.4.1 (Build 18) · Android 1.4.1 (17)
 
-**Im App Store veröffentlicht am 05.09.2026** — App-ID `6804829452`,
+**Im App Store veröffentlicht am 05.09.2026** – App-ID `6804829452`,
 <https://apps.apple.com/de/app/rhythmus-zyklus-training/id6804829452>.
 Die Store-Suche zeigt neue Apps erst nach einigen Tagen; der Link funktioniert sofort.
 
@@ -27,7 +27,7 @@ Dieses Dokument enthält (a) den fertigen Text für beide Store-Einträge und
 ### Zum Namen: Impressum und Signatur sind zweierlei
 
 Seit dem 07.09.2026 nennen Impressum und Datenschutzerklärung **Diana Sarpen**
-als verantwortliche Person. Die **Signaturen tragen weiterhin Patrick Sarpen** —
+als verantwortliche Person. Die **Signaturen tragen weiterhin Patrick Sarpen** –
 und das ist richtig so, nicht vergessen:
 
 - Der Android-Upload-Schlüssel (`CN=Patrick Sarpen`) ist **unersetzlich**. Wird
@@ -39,11 +39,11 @@ und das ist richtig so, nicht vergessen:
   noch im Repository: Bei Apple der Inhaber des Developer-Programms, bei Google
   der Entwicklername in der Play Console. Beides lässt sich nur in den
   jeweiligen Konten ändern, bei Apple über einen formalen Wechsel der Entität.
-  Solange das nicht geschehen ist, steht in den Stores weiterhin der alte Name —
+  Solange das nicht geschehen ist, steht in den Stores weiterhin der alte Name –
   unabhängig davon, was in der App steht.
 
 Die iOS-Signatur steht: `Apple Distribution: Patrick Sarpen (QGN239VM76)`, Profil
-`iOS Team Store Provisioning Profile: de.arhythmus.app`, keine Geräte eingetragen —
+`iOS Team Store Provisioning Profile: de.arhythmus.app`, keine Geräte eingetragen –
 also ein echtes Store-Profil, kein Entwicklungsprofil.
 
 Android ist mit deinem Upload-Schlüssel signiert
@@ -51,7 +51,7 @@ Android ist mit deinem Upload-Schlüssel signiert
 `jarsigner -verify` meldet „JAR-Datei verifiziert“.
 
 **Der Schlüssel ist unersetzlich.** Sichere `android/rhythmus-upload.jks` und das
-Passwort an einem Ort, der einen Rechnerverlust übersteht — ohne beides lässt
+Passwort an einem Ort, der einen Rechnerverlust übersteht – ohne beides lässt
 sich die App nie wieder aktualisieren.
 
 ### Warum die App-ID `de.arhythmus.app` heißt
@@ -59,7 +59,7 @@ sich die App nie wieder aktualisieren.
 `de.rhythmus.app` ist bei Apple bereits von einem anderen Team registriert und
 ließ sich nicht anmelden. Die neue ID gilt für iOS **und** Android. Das
 URL-Schema für die Datenübernahme ist absichtlich `de.rhythmus.app` geblieben,
-damit die bei Supabase hinterlegte Redirect-URL weiter funktioniert — Schema und
+damit die bei Supabase hinterlegte Redirect-URL weiter funktioniert – Schema und
 App-ID müssen nicht übereinstimmen.
 
 ### Stand der Korrekturen vom 24.08.2026 abends
@@ -78,7 +78,7 @@ beiden Paketen verifiziert. Build 2 wurde bei Apple aus der Prüfung genommen.
 `Rhythmus – Zyklus & Training`
 
 `Rhythmus` allein ist im App Store bereits vergeben. Unter dem Icon steht
-weiterhin `Rhythmus` — das kommt aus `CFBundleDisplayName` und ist vom
+weiterhin `Rhythmus` – das kommt aus `CFBundleDisplayName` und ist vom
 Store-Namen unabhängig.
 
 Für Google Play kann der Name kurz bleiben: dort ist `Rhythmus` gegebenenfalls
@@ -87,11 +87,11 @@ noch frei, und Play prüft die Eindeutigkeit ohnehin weniger streng.
 ### Untertitel (Apple, max. 30 Zeichen)
 `Periodenkalender & Ernährung`
 
-**Geändert am 05.09.2026.** Vorher stand dort `Ohne Konto. Alles bleibt lokal` —
+**Geändert am 05.09.2026.** Vorher stand dort `Ohne Konto. Alles bleibt lokal` –
 eine Haltung, aber niemand sucht nach „Konto" oder „lokal". Damit ging das
 zweitstärkste Suchfeld des Store für null Sichtbarkeit drauf. Die Haltung steht
 weiter im Werbetext, in der Beschreibung und auf den Screenshots; dort liest sie,
-wer schon auf der Seite ist — und dort entscheidet sie über den Download.
+wer schon auf der Seite ist – und dort entscheidet sie über den Download.
 
 `Periodenkalender` muss ausgeschrieben stehen: Apple setzt keine deutschen
 Komposita zusammen. Wer danach sucht, findet die App **nicht** über „Periode"
@@ -113,7 +113,7 @@ entscheidet mit darüber, für welche Suchen die App überhaupt auftaucht.
 Vier Regeln, nach denen die Liste gebaut ist:
 
 1. **Keine Wörter aus Name und Untertitel.** „Rhythmus", „Zyklus", „Training",
-   „Konto" und „lokal" sind über diese Felder bereits indexiert — sie hier zu
+   „Konto" und „lokal" sind über diese Felder bereits indexiert – sie hier zu
    wiederholen verschenkt Zeichen.
 2. **Komma ohne Leerzeichen.** Ein Leerzeichen nach dem Komma kostet je ein
    Zeichen und bringt nichts.
@@ -128,14 +128,14 @@ Bewusst nicht drin: „kostenlos" und „gratis" (Apple wertet Preisbegriffe kau
 „App" (steht in jeder Suche ohnehin), „Follikelphase" (deutlich seltener gesucht
 als „Eisprung", und die Zeichen fehlen dann woanders).
 
-Ausweichvariante, falls du den Sport-Aspekt stärker gewichten willst — dann
+Ausweichvariante, falls du den Sport-Aspekt stärker gewichten willst – dann
 fällt „Frauen" heraus (98 Zeichen):
 
 ```
 Periode,Menstruation,Periodenkalender,Zyklustracker,Eisprung,PMS,Lutealphase,Krafttraining,Fitness
 ```
 
-Für Google Play gibt es kein solches Feld — dort zieht Play die Suchbegriffe aus
+Für Google Play gibt es kein solches Feld – dort zieht Play die Suchbegriffe aus
 Titel, Kurz- und Vollbeschreibung. Die sind in Abschnitt 2 bereits darauf
 überarbeitet.
 
@@ -155,7 +155,7 @@ Rastreador de ciclo con calendario menstrual, dieta y entrenamiento.
 
 ### Beschreibung (deutsch, 1529 / 4000)
 
-Auf Suchbegriffe hin überarbeitet — der Tester-Bericht bemängelte fehlende
+Auf Suchbegriffe hin überarbeitet – der Tester-Bericht bemängelte fehlende
 ASO-Optimierung. Die Begriffe stehen dort, wo sie auch inhaltlich hingehören:
 Zyklustracker, Periodenkalender, Zykluskalender, Ernährungsplan, Trainingsplan,
 Menstruation, Follikelphase, Ovulation, Lutealphase, Eisprung.
@@ -197,7 +197,7 @@ Handy-Abzüge ohne Aussage. Ersatz liegt in:
 
 Je sechs Stück, 1320 × 2640, mit Überschrift und Unterzeile über dem gerahmten
 Bildschirmfoto. Reihenfolge ist bereits im Dateinamen (01–06): Tagesübersicht,
-Zyklusrad, Kalender, Ernährung, Training, Supplemente — die beiden farbigsten
+Zyklusrad, Kalender, Ernährung, Training, Supplemente – die beiden farbigsten
 zuerst.
 
 Die unbeschrifteten Fassungen bleiben in `screenshots/` und `screenshots-en/`
@@ -212,14 +212,14 @@ Apple 12+ (Gesundheits-/Körperthemen) · Google USK 12 / PEGI 12
 ### Nur iPhone, kein iPad
 `TARGETED_DEVICE_FAMILY = "1"` seit Build 2. Vorher war die App für iPhone und
 iPad gebaut; Apple verlangt dann iPad-Screenshots, und die App wäre auf dem iPad
-eine schmale Telefonspalte mit leeren Rändern gewesen — ein Ablehnungsgrund nach
+eine schmale Telefonspalte mit leeren Rändern gewesen – ein Ablehnungsgrund nach
 Richtlinie 2.4.1. Prüfbar im Paket: `UIDeviceFamily = [1]`.
 
 ### Export Compliance
 Verschlüsselung: **„Keinen der oben genannten Algorithmen“**. Die App bringt
 keine eigene Krypto-Bibliothek mit; genutzt werden ausschließlich `crypto.subtle`,
 `getRandomValues` und `crypto.randomUUID` aus der Web-Crypto-API von iOS, dazu
-HTTPS über die System-Frameworks. Ab dem nächsten Build entfällt die Frage —
+HTTPS über die System-Frameworks. Ab dem nächsten Build entfällt die Frage –
 `ITSAppUsesNonExemptEncryption = false` steht in der Info.plist.
 
 ### Support-URL
@@ -238,11 +238,11 @@ HTTPS über die System-Frameworks. Ab dem nächsten Build entfällt die Frage �
 Beide Stores fragen ab, welche Daten die App erhebt. Für Rhythmus ist die
 Antwort in beiden Fällen dieselbe und angenehm kurz.
 
-**Apple — App Privacy:** „Data Not Collected“ auswählen. Die App hat keinen
+**Apple – App Privacy:** „Data Not Collected“ auswählen. Die App hat keinen
 Server, kein Konto, kein Analyse-SDK und keine Werbe-IDs. Nichts verlässt das
 Gerät.
 
-**Google — Data safety:**
+**Google – Data safety:**
 - Werden Daten erhoben oder geteilt? → **Nein**
 - Werden Daten verschlüsselt übertragen? → entfällt, es findet keine Übertragung statt
 - Können Nutzerinnen Löschung verlangen? → **Ja**, über Einstellungen → alle Daten löschen
@@ -250,7 +250,7 @@ Gerät.
 Beides ist überprüfbar: der einzige Netzwerkzugriff der App ist das Ausliefern
 der eigenen Programmdateien.
 
-**Google — zusätzliche Erklärungen:** Für Gesundheits-Apps verlangt Google eine
+**Google – zusätzliche Erklärungen:** Für Gesundheits-Apps verlangt Google eine
 Health-Apps-Deklaration. Dort angeben, dass es sich um eine Zyklus-/Wellness-App
 ohne medizinische Funktion handelt.
 
@@ -258,7 +258,7 @@ ohne medizinische Funktion handelt.
 
 ## 4. Was nur du machen kannst
 
-### Android — der verbleibende Weg
+### Android – der verbleibende Weg
 
 Schlüssel, Signatur und Bundle sind fertig, das Entwicklerkonto steht. Offen ist
 nur noch die Play Console. Reihenfolge zählt hier, siehe Punkt 3.
@@ -269,7 +269,7 @@ nur noch die Play Console. Reihenfolge zählt hier, siehe Punkt 3.
 
 2. **Play App Signing annehmen**, wenn es beim ersten Upload angeboten wird.
    Google verwahrt dann den eigentlichen Signaturschlüssel, deiner bleibt der
-   Upload-Schlüssel — und kann im Notfall zurückgesetzt werden.
+   Upload-Schlüssel – und kann im Notfall zurückgesetzt werden.
 
 3. **Zuerst geschlossener Test, nicht Produktion.** *Testen und veröffentlichen →
    Geschlossener Test → Neuen Release erstellen* → `Rhythmus-1.0-signiert.aab`.
@@ -279,7 +279,7 @@ nur noch die Play Console. Reihenfolge zählt hier, siehe Punkt 3.
    Lädst du direkt in die Produktion, wartest du zwei Wochen länger als nötig.
 
 4. **Tester eintragen.** E-Mail-Adressen der Google-Konten als Liste in der
-   Testspur. Einladen allein zählt nicht — sie müssen beitreten und installieren.
+   Testspur. Einladen allein zählt nicht – sie müssen beitreten und installieren.
 
 5. **Store-Eintrag füllen**: Kurzbeschreibung, Beschreibung (Abschnitt 2),
    `play-assets/app-icon-512.png`, `play-assets/feature-graphic-1024x500.png`,
@@ -293,7 +293,7 @@ nur noch die Play Console. Reihenfolge zählt hier, siehe Punkt 3.
    Bundle, dann zur Prüfung einreichen.
 
 Bei jedem weiteren Upload muss `versionCode` in `android/app/build.gradle`
-hochgezählt werden — Play lehnt eine bereits benutzte Nummer ab.
+hochgezählt werden – Play lehnt eine bereits benutzte Nummer ab.
 
 ### iOS
 
@@ -312,7 +312,7 @@ Offen ist nur noch:
 
 Zwei Punkte, an denen Apple bei dieser Art App gern nachfragt:
 - **Richtlinie 4.2 (Minimum Functionality):** Reine Website-Hüllen werden
-  abgelehnt. Rhythmus funktioniert vollständig offline — das im Reviewer-Hinweis
+  abgelehnt. Rhythmus funktioniert vollständig offline – das im Reviewer-Hinweis
   ausdrücklich erwähnen.
 - **Gesundheitsangaben:** Im Reviewer-Hinweis klarstellen, dass die App keine
   Verhütungs- oder Diagnosefunktion hat.
@@ -325,7 +325,7 @@ Google verlangt andere Bildformate als Apple. Alles fertig in `play-assets/`:
 
 | Datei | Format | Verwendung |
 | --- | --- | --- |
-| `app-icon-512.png` | 512 × 512 | beide Sprachen — trägt keinen Text |
+| `app-icon-512.png` | 512 × 512 | beide Sprachen – trägt keinen Text |
 | `feature-graphic-1024x500-de.png` | 1024 × 500 | deutscher Eintrag, Pflichtfeld |
 | `feature-graphic-1024x500-en.png` | 1024 × 500 | englischer Eintrag, Pflichtfeld |
 | `screenshots/*.png` | 1320 × 2640, 6 Stück | deutscher Eintrag |
@@ -340,11 +340,11 @@ treffen 2:1 exakt.
 
 | Anforderung | Stand |
 | --- | --- |
-| Ziel-API | `targetSdkVersion 36` — Play verlangt für neue Apps mindestens 35 |
+| Ziel-API | `targetSdkVersion 36` – Play verlangt für neue Apps mindestens 35 |
 | Mindest-API | `minSdkVersion 24`, also ab Android 7.0 |
 | Berechtigungen | nur `INTERNET` (dazu eine interne AndroidX-Signaturberechtigung) |
 | 16-KB-Speicherseiten | gegenstandslos, das Bundle enthält keine `.so`-Bibliotheken |
-| versionCode | `1` — bei jedem weiteren Upload hochzählen |
+| versionCode | `1` – bei jedem weiteren Upload hochzählen |
 | Doppeltipp-Fix | im Bundle enthalten (`touch-action:manipulation` im CSS) |
 
 ### Textfelder (Play)
@@ -355,7 +355,7 @@ treffen 2:1 exakt.
 | Kurzbeschreibung | siehe Abschnitt 2 | 69 / 80 |
 | Vollständige Beschreibung | siehe Abschnitt 2 | 925 / 4000 |
 
-Bei Play kann der Name kurz `Rhythmus` bleiben — der Apple-Zusatz war nur nötig,
+Bei Play kann der Name kurz `Rhythmus` bleiben – der Apple-Zusatz war nur nötig,
 weil dort der Name belegt war.
 
 ---
@@ -371,7 +371,7 @@ verlangt:
 | `store-screenshots/6.5-zoll/` | 1284 × 2778 | iPhone 6,5 Zoll |
 
 Alle Dateien sind RGB **ohne Alphakanal**. Direkt aus dem Simulator kommen PNGs
-mit Alphakanal — Apple lehnt die ab und meldet dabei irreführend „falsche Maße“.
+mit Alphakanal – Apple lehnt die ab und meldet dabei irreführend „falsche Maße“.
 Deshalb laufen alle Bilder über einen Rendering-Schritt auf undurchsichtigem
 Grund.
 
@@ -384,13 +384,13 @@ Grund.
 | `05-supplemente.png` | Supplement-Liste der aktuellen Phase |
 | `06-kalender.png` | Zykluskalender mit Phasenfarben und Energieverlauf |
 
-Reihenfolge für den Store: 01, 02, 06, 03, 04, 05 — die beiden farbigsten
+Reihenfolge für den Store: 01, 02, 06, 03, 04, 05 – die beiden farbigsten
 Bildschirme nach vorn, weil im Store nur die ersten zwei bis drei sichtbar sind,
 bevor gescrollt werden muss.
 
 ---
 
-## 8. Sprachen im App Store — falsch gesetzt, am 05.09.2026 gefunden
+## 8. Sprachen im App Store – falsch gesetzt, am 05.09.2026 gefunden
 
 Über Apples eigene Schnittstelle geprüft:
 
@@ -408,13 +408,13 @@ Name und die **deutsche** Beschreibung.
 Drei Folgen:
 
 1. Wer in den USA oder Spanien auf die Seite kommt, liest Deutsch und lädt nicht.
-2. Unter „Sprachen" steht „Englisch" — schlicht falsch.
+2. Unter „Sprachen" steht „Englisch" – schlicht falsch.
 3. Die deutschen Suchbegriffe liegen im englischen Slot. Apple indexiert je
    Sprache getrennt; im deutschen Store wirken sie damit nicht so, wie sie
    sollen.
 
 Zu tun: Primärsprache auf **Deutsch**, dann die Lokalisierungen **Deutsch**,
-**Englisch (USA)** und **Spanisch (Spanien)** anlegen — jede mit eigenem Namen,
+**Englisch (USA)** und **Spanisch (Spanien)** anlegen – jede mit eigenem Namen,
 Untertitel und eigenen Schlüsselwörtern. Alles fertig in
 `~/Desktop/Rhythmus-AppStoreConnect-Metadaten.txt`.
 
@@ -424,7 +424,7 @@ Version; Build 14 (1.0.1) liegt bereit.
 ### Was die App-Store-Suche liest
 
 Nur Name (30), Untertitel (30) und Schlüsselwörter (100), in dieser Gewichtung.
-**Die Beschreibung wird nicht indexiert** — anders als bei Google Play. Sie ist
+**Die Beschreibung wird nicht indexiert** – anders als bei Google Play. Sie ist
 reine Überzeugungsarbeit für die, die schon auf der Seite sind. Der Werbetext
 (170 Zeichen) ebenfalls nicht, dafür ist er ohne neue Version änderbar.
 
@@ -432,8 +432,8 @@ reine Überzeugungsarbeit für die, die schon auf der Seite sind. Der Werbetext
 
 | Suchbegriff | Wer dort steht |
 | --- | --- |
-| `zyklus`, `periodenkalender`, `zyklustracker` | Flo, Clue, Perioden Kalender + — Millionen Installationen, auf Jahre chancenlos |
-| `zyklus training` | Drop It, Rasa, Lunaletics, OvulaRing — eine Handvoll |
+| `zyklus`, `periodenkalender`, `zyklustracker` | Flo, Clue, Perioden Kalender + – Millionen Installationen, auf Jahre chancenlos |
+| `zyklus training` | Drop It, Rasa, Lunaletics, OvulaRing – eine Handvoll |
 | `zyklusbasiertes training` | **zwei Treffer im ganzen deutschen Store** |
 | `ernährung zyklus`, `lutealphase`, `hormone fitness frauen` | je etwa sechs, keiner davon ein Trainings- und Ernährungsplan |
 
@@ -441,7 +441,7 @@ Daraus folgt die Strategie: nicht gegen Flo antreten, sondern die Schnittmenge
 Zyklus + Training + Ernährung besetzen.
 
 **Falle für Englisch und Spanisch:** `cycle` und `ciclo` allein holen
-Fahrrad-Apps herein — bei `cycle based training` stehen TrainerRoad und Wahoo
+Fahrrad-Apps herein – bei `cycle based training` stehen TrainerRoad und Wahoo
 oben. Deshalb im Englischen `cycle syncing` (dort stehen Harmony, Phases, MyFlo)
 und im Spanischen immer `ciclo menstrual`.
 
@@ -461,7 +461,7 @@ Zyklus, Ernährung, Training, Supplemente, Kalender.
 ### Wie sie entstehen
 
 1. iPhone 17 Pro Max im Simulator starten, Debug-Build installieren.
-2. Statusleiste vereinheitlichen — sonst steht dort die echte Uhrzeit und ein
+2. Statusleiste vereinheitlichen – sonst steht dort die echte Uhrzeit und ein
    halbleerer Akku:
 
    ```
@@ -477,7 +477,7 @@ Zyklus, Ernährung, Training, Supplemente, Kalender.
 ### Warum Schritt 4 nötig ist
 
 Der Simulator schreibt PNGs **mit Alphakanal** (Farbtyp 6). App Store Connect
-lehnt die ab — und die Fehlermeldung spricht irreführend von falschen Maßen,
+lehnt die ab – und die Fehlermeldung spricht irreführend von falschen Maßen,
 obwohl die Pixelzahl stimmt. Genau daran ist die erste Einreichung gescheitert.
 `build.py` zeichnet jedes Bild in Chrome auf undurchsichtigem Grund neu, schreibt
 Farbtyp 2 und prüft das Ergebnis; jede Zeile der Ausgabe endet mit `ok` oder
@@ -485,5 +485,5 @@ einer Warnung.
 
 Die 6,5-Zoll-Größe hat ein minimal anderes Seitenverhältnis (0,4622 statt
 0,4603). Das Skript skaliert deshalb auf die Breite und schneidet unten zwölf
-Zeilen ab — den leeren Streifen um den Home-Indikator — statt das Bild zu
+Zeilen ab – den leeren Streifen um den Home-Indikator – statt das Bild zu
 stauchen.

@@ -758,7 +758,7 @@ CAROUSELS = [
             <div class="pad">{HEAD}
               <div class="body">
                 <div class="eyebrow">Was drin ist</div>
-                <div class="h2">Zyklus, Training<br>und Essen —<br>an einem Ort.</div>
+                <div class="h2">Zyklus, Training<br>und Essen –<br>an einem Ort.</div>
                 <div class="feats">
                   <div class="feat"><div class="d" style="width:17px;height:17px;
                     border-radius:50%;background:var(--coral)"></div>Zykluskalender</div>
@@ -769,7 +769,7 @@ CAROUSELS = [
                   <div class="feat"><div class="d" style="width:17px;height:17px;
                     border-radius:50%;background:var(--purple)"></div>Symptome</div>
                 </div>
-                <div class="flagbox">Jede Gesundheitsangabe steht mit Quelle in der App —
+                <div class="flagbox">Jede Gesundheitsangabe steht mit Quelle in der App –
                    anklickbar, direkt zur Studie. <b>Kein Medizinprodukt,
                    keine Verhütung.</b></div>
               </div>
@@ -783,7 +783,7 @@ CAROUSELS = [
               <div class="body">
                 <h1>Suchen bringt<br>noch <span style="color:#b9a9c9">nichts.</span></h1>
                 <div class="lead">Der Store braucht ein paar Tage, bis er neue Apps
-                   in der Suche zeigt. Bis dahin führt der Link im Profil direkt hin —
+                   in der Suche zeigt. Bis dahin führt der Link im Profil direkt hin –
                    oder rhythmus.app.</div>
                 <div class="flagbox">Android ist in Vorbereitung. Im Browser läuft
                    Rhythmus schon jetzt auf jedem Gerät.</div>

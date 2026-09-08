@@ -1,8 +1,8 @@
-# App Review Information — Rhythmus
+# App Review Information – Rhythmus
 
 Für das Feld *App Review Information → Notes* in App Store Connect, und als
 Antwort auf die Guideline-2.1-Anfrage. Auf Englisch, weil das Review-Team
-englisch liest. Punkt 1 (Bildschirmaufnahme) musst du beisteuern — siehe unten.
+englisch liest. Punkt 1 (Bildschirmaufnahme) musst du beisteuern – siehe unten.
 
 ---
 
@@ -148,21 +148,21 @@ Ablehnungsrunde auslösen. Diesen Punkt musst du beisteuern:
 
 Apple will den typischen Ablauf sehen, beginnend mit dem App-Start:
 
-1. **App vom Homescreen starten** — nicht aus dem Hintergrund holen
+1. **App vom Homescreen starten** – nicht aus dem Hintergrund holen
 2. Willkommensbildschirm, auf „Jetzt kostenlos starten"
 3. Zustimmungshaken setzen, starten
 4. Onboarding komplett: Name, Lebensphase, Zyklusdaten, Körperdaten,
-   Ernährungsform — jeweils kurz zeigen, dass die Eingaben ankommen
+   Ernährungsform – jeweils kurz zeigen, dass die Eingaben ankommen
 5. „Los geht's" → Heute-Seite
 6. Energie-Check-in antippen und zeigen, dass sich der Trainingsvorschlag ändert
 7. Durch alle sechs Tabs: Heute, Zyklus, Ernährung, Supps, Training, Profil
-8. Im Zyklus-Tab auf **Kalender** wechseln — das ist der visuell stärkste Teil
+8. Im Zyklus-Tab auf **Kalender** wechseln – das ist der visuell stärkste Teil
 9. Im Training-Tab ein Training **abhaken**
 10. Auf **DE/EN** umschalten und zeigen, dass die Oberfläche die Sprache wechselt
 
 **Nicht nötig**, weil die App das nicht hat: Registrierung, Anmeldung,
 Kontolöschung, Käufe, Abos, nutzergenerierte Inhalte, Meldefunktionen,
-Berechtigungsabfragen. Genau das solltest du in der Antwort auch erwähnen —
+Berechtigungsabfragen. Genau das solltest du in der Antwort auch erwähnen –
 Apple fragt es generisch ab.
 
 Wenn du **kein iPhone** hast: Sag es Apple in der Antwort offen und biete eine
@@ -171,7 +171,7 @@ Simulator-Aufnahme kommentarlos als Geräteaufnahme einzureichen.
 
 ---
 
-## Zweite Prüfrunde (27.08.2026) — Guideline 4.8 und 2.1
+## Zweite Prüfrunde (27.08.2026) – Guideline 4.8 und 2.1
 
 Apple prüfte Build 7 auf einem iPad Air 11″ und beanstandete zwei Dinge:
 
@@ -179,25 +179,25 @@ Apple prüfte Build 7 auf einem iPad Air 11″ und beanstandete zwei Dinge:
 gleichwertig „Sign in with Apple“ danebenzustellen. Behoben in **Build 8**: die
 Google-Anmeldung ist in der nativen App vollständig entfernt
 (`!Capacitor.isNativePlatform()` in `MigratePage.tsx`), im Web bleibt sie. Übrig
-bleibt nur E-Mail/Passwort — eine Erstanbieter-Anmeldung an der eigenen
+bleibt nur E-Mail/Passwort – eine Erstanbieter-Anmeldung an der eigenen
 Datenbank, kein Drittanbieterdienst, und es liegen keine App-Inhalte dahinter.
 Wer sich damals mit Google registriert hat, holt die Daten über die Website und
 spielt sie als Sicherung ein; die App weist auf diesem Bildschirm darauf hin.
 
 **2.1 Demo-Konto.** In App Store Connect standen Zugangsdaten, die nicht
-funktionieren konnten — die App hat gar kein Konto. Die Felder müssen geleert und
+funktionieren konnten – die App hat gar kein Konto. Die Felder müssen geleert und
 „Anmeldung erforderlich“ auf **Nein** gesetzt werden.
 
 Antworttext für App Store Connect: `~/Desktop/Rhythmus-Antwort-Apple-2.txt`.
 
 ---
 
-## Dritte Prüfrunde (02.09.2026) — Guideline 1.4.1 und 2.1(a)
+## Dritte Prüfrunde (02.09.2026) – Guideline 1.4.1 und 2.1(a)
 
 Apple prüfte **Build 11** auf einem iPad Air 11″ (M3) und beanstandete zwei
 Dinge. Beides ist in **Build 12** behoben.
 
-### 1.4.1 — Belege fehlten am Inhalt
+### 1.4.1 – Belege fehlten am Inhalt
 
 Die App führte Quellen, aber nur als Fließtext auf der Hilfe-Seite und **ohne
 einen einzigen Link**. Apple verlangt Belege, „such as links to those sources“,
@@ -207,8 +207,8 @@ Behoben:
 
 - `src/lib/sources.ts` hält alle zwölf Belege zentral, jeder mit geprüfter URL.
 - `src/components/Sources.tsx` rendert sie. `SourceNote` steht als aufklappbarer
-  Block **unter jeder Seite mit Gesundheitsinhalten** — Heute, Zyklus, Ernährung,
-  Supplemente, Training und die Phasen-Detailseite — und zeigt genau die Quellen,
+  Block **unter jeder Seite mit Gesundheitsinhalten** – Heute, Zyklus, Ernährung,
+  Supplemente, Training und die Phasen-Detailseite – und zeigt genau die Quellen,
   die die Aussagen dieser Seite tragen (drei bis fünf je Seite).
 - Die Hilfe-Seite zeigt weiterhin die vollständige Liste, jetzt verlinkt.
 - Jeder Block wiederholt den Hinweis, dass Rhythmus kein Medizinprodukt ist.
@@ -222,11 +222,11 @@ von Sportlerinnen ist Sims, nicht Kerksick. Die vage „Systematische
 Übersichtsarbeit (2025)“ und der ACE-Fitness-Blogeintrag sind durch die
 Metaanalyse von McNulty et al. (2020) ersetzt.
 
-### 2.1(a) — „unable to access all or part of the app“
+### 2.1(a) – „unable to access all or part of the app“
 
 Die App hat kein Konto. Ursache war mit hoher Wahrscheinlichkeit, dass in
 App Store Connect immer noch Demo-Zugangsdaten standen (siehe zweite Prüfrunde),
-die nirgends funktionieren können — der Prüfer probiert sie, kommt nicht weiter
+die nirgends funktionieren können – der Prüfer probiert sie, kommt nicht weiter
 und meldet fehlenden Zugang.
 
 Zwei Schritte:
@@ -250,13 +250,13 @@ Antworttext für App Store Connect: `~/Desktop/Rhythmus-Antwort-Apple-3.txt`.
 
 ---
 
-## Version 1.4.0 (Build 16) — was seit 1.0 dazugekommen ist
+## Version 1.4.0 (Build 16) – was seit 1.0 dazugekommen ist
 
 Zwei Dinge, die ein Prüfer sehen wird und die in den Notizen stehen sollten:
 die **Berechtigungsabfrage für Benachrichtigungen** und der neue Reiter
 **Verlauf**. Beides ist neu gegenüber der veröffentlichten 1.0.
 
-### Die Berechtigungsabfrage — wann sie kommt und wann nicht
+### Die Berechtigungsabfrage – wann sie kommt und wann nicht
 
 Sie erscheint an genau einer Stelle: **Profil → Alle Einstellungen →
 Erinnerungen**, beim Einschalten des ersten der drei Schalter. Nicht beim
@@ -270,12 +270,12 @@ erfragt.
 **Die App ist ohne diese Erlaubnis vollständig nutzbar.** Kein Bildschirm, kein
 Inhalt und keine Funktion hängt daran; ohne Erlaubnis entfallen ausschließlich
 die Erinnerungen selbst. Wird sie verweigert, zeigt die Einstellungsseite einen
-Hinweis auf die Systemeinstellungen — die App fragt nicht erneut, weil iOS das
+Hinweis auf die Systemeinstellungen – die App fragt nicht erneut, weil iOS das
 nur einmal zulässt.
 
 Es sind **lokale** Benachrichtigungen über `@capacitor/local-notifications`,
 höchstens neun geplante Einträge, alle auf dem Gerät erzeugt. Kein Push-Dienst,
-kein Server, kein Gerätetoken — die App bleibt ohne Netz vollständig
+kein Server, kein Gerätetoken – die App bleibt ohne Netz vollständig
 funktionsfähig.
 
 ### Der Reiter „Verlauf"
@@ -287,7 +287,7 @@ er mindestens fünf eingetragene Tage (`MIN_DAYS_FOR_INSIGHT`), und über den
 eingetragenen Zeitraum hinaus wird nichts fortgeschrieben.
 
 Bei einem frisch angelegten Profil ist der Reiter deshalb weitgehend leer und
-sagt das auch — **das ist kein Fehler**, sondern die Weigerung, aus zwei
+sagt das auch – **das ist kein Fehler**, sondern die Weigerung, aus zwei
 Kreuzchen ein Muster zu machen. Wer den Reiter gefüllt sehen will, trägt über
 den Kalender ein paar zurückliegende Perioden ein.
 

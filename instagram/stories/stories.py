@@ -135,7 +135,7 @@ STORIES = [
         <div class="pad">
           {BRANDW}
           <div class="eyebrow">Was ist das hier?</div>
-          <h1>Zyklus, Training<br>und Essen —<br><span class="soft">in einer App.</span></h1>
+          <h1>Zyklus, Training<br>und Essen –<br><span class="soft">in einer App.</span></h1>
           <div class="liste">
             <div class="li"><div class="d" style="background:#fff"></div>Zykluskalender &amp; Symptome</div>
             <div class="li"><div class="d" style="background:#fff"></div>Trainingsplan nach Befinden</div>
@@ -175,7 +175,7 @@ STORIES = [
             <div class="schritt"><div class="n">1</div>
               <div>Morgens auf den Zyklustag schauen.</div></div>
             <div class="schritt"><div class="n">2</div>
-              <div>Nachmittags noch einmal — ohne dass ein Tag vergangen ist.</div></div>
+              <div>Nachmittags noch einmal – ohne dass ein Tag vergangen ist.</div></div>
           </div>
           <div class="merksatz">Springt die Zahl,<br>rechnet sie falsch.</div>
           <div class="frei"></div>
@@ -197,7 +197,7 @@ STORIES = [
           <p>Schmierblutung davor zählt nach der üblichen
              Konvention nicht mit. Trägst du sie als Start ein,
              verschiebt sich dein ganzer Zyklus um ein bis zwei
-             Tage — und mit ihm Phase, Plan und Prognose.</p>
+             Tage – und mit ihm Phase, Plan und Prognose.</p>
           <div class="merksatz">Das kann keine App<br>für dich entscheiden.</div>
           <div class="frei"></div>
           <div class="hinweis">Gilt für Rhythmus genauso</div>
@@ -250,7 +250,7 @@ STORIES = [
             <div class="schritt"><div class="n">1</div>
               <div>Link in dieser Story oder im Profil antippen.</div></div>
             <div class="schritt"><div class="n">2</div>
-              <div>Oder rhythmus.app öffnen — von dort führt der Weg hin.</div></div>
+              <div>Oder rhythmus.app öffnen – von dort führt der Weg hin.</div></div>
           </div>
           <div class="frei"></div>
           <div class="url">rhythmus.app</div>
