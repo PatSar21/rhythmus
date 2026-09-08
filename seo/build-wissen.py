@@ -331,6 +331,132 @@ ARTICLES = [
         ],
     },
     {
+        "slug": "protein-bedarf-frauen-krafttraining",
+        "title": "Wie viel Protein brauchst du, wenn du trainierst?",
+        "meta_title": "Proteinbedarf für Frauen mit Krafttraining: die Zahlen",
+        "description": "1,2 g? 2 g? Was die Fachgesellschaft für Sporternährung tatsächlich empfiehlt, "
+        "warum die Forschung überwiegend an Männern gemacht wurde und womit Rhythmus rechnet.",
+        "lead": "Kaum eine Zahl wird so oft und so unterschiedlich genannt wie der Proteinbedarf. "
+        "Dabei gibt es dazu ein Positionspapier einer Fachgesellschaft — mit einer Spanne statt "
+        "einer Zahl, und mit einer Einschränkung, die für Frauen besonders zählt.",
+        "sources": ["jaeger2017", "sims2023", "mifflin1990"],
+        "body": [
+            ("h2", "Die Spanne, auf die sich die Fachgesellschaft festlegt"),
+            ("p", "Die International Society of Sports Nutrition nennt in ihrem Positionspapier "
+                  "zu Protein und Sport <strong>1,4 bis 2,0 Gramm pro Kilogramm Körpergewicht "
+                  "und Tag</strong> als ausreichend für die meisten Menschen, die trainieren. "
+                  "Nicht pro Mahlzeit, nicht pro Trainingstag — pro Tag und pro Kilogramm."),
+            ("p", "Bei 65 Kilogramm sind das 91 bis 130 Gramm. Die Spanne ist kein Ausweichen: "
+                  "Wer viel und schwer trainiert, liegt eher oben, wer moderat trainiert, eher "
+                  "unten. Beide Werte sind belegt, keiner ist der einzig richtige."),
+            ("h2", "Der Haken: die Forschung wurde überwiegend an Männern gemacht"),
+            ("p", "Das Positionspapier der ISSN zur Ernährung von Sportlerinnen macht genau "
+                  "darauf aufmerksam: Ein Großteil der sporternährungswissenschaftlichen "
+                  "Studien wurde mit männlichen Teilnehmern durchgeführt, und die Ergebnisse "
+                  "wurden anschließend übertragen. Wo Empfehlungen für Frauen abweichen, beruht "
+                  "das oft auf einer schmaleren Datenbasis als die Zahl vermuten lässt."),
+            ("p", "Das ist kein Grund, die Empfehlung zu verwerfen. Es ist ein Grund, sie als "
+                  "Orientierung zu lesen und nicht als Naturkonstante."),
+            ("h2", "Womit Rhythmus rechnet"),
+            ("p", "Die App rechnet mit deinem Körpergewicht und deiner Lebensphase:"),
+            ("ul", [
+                "<strong>Aufbaujahre und Kernjahre:</strong> 1,7 g pro Kilogramm",
+                "<strong>Perimenopause:</strong> 1,9 g pro Kilogramm",
+                "<strong>Menopause und danach:</strong> 2,0 g pro Kilogramm",
+            ]),
+            ("p", "Die Werte steigen mit dem Alter, weil der Körper Protein schlechter in "
+                  "Muskulatur umsetzt — dieselbe Menge bewirkt später weniger. Alle drei liegen "
+                  "innerhalb der Spanne aus dem Positionspapier, die oberen beiden am oberen "
+                  "Rand."),
+            ("p", "Das Kalorienziel daneben stammt aus der Mifflin-St-Jeor-Gleichung, dem "
+                  "gebräuchlichsten Schätzverfahren für den Grundumsatz, multipliziert mit einem "
+                  "Aktivitätsfaktor aus deinen Trainingsangaben. Auch das ist eine Schätzung: "
+                  "Die Gleichung erklärte in ihrer Ursprungsstudie etwa 71 Prozent der "
+                  "Streuung — bei rund drei von zehn Menschen liegt sie also spürbar daneben."),
+            ("h2", "Zwei Missverständnisse"),
+            ("ul", [
+                "<strong>„Pro Kilogramm“ heißt Körpergewicht, nicht Muskelmasse.</strong> Manche "
+                "Empfehlungen beziehen sich auf die fettfreie Masse; dann sind die Zahlen andere. "
+                "Wer beides vermischt, rechnet sich einen deutlich zu hohen Bedarf aus.",
+                "<strong>Mehr ist nicht besser.</strong> Oberhalb der Spanne ist kein zusätzlicher "
+                "Nutzen für den Muskelaufbau belegt. Das überschüssige Protein wird verstoffwechselt "
+                "wie andere Energie auch.",
+            ]),
+            ("warn", "Bei eingeschränkter Nierenfunktion, in der Schwangerschaft und Stillzeit "
+                     "gelten andere Empfehlungen. Diese Zahlen sind allgemeine Orientierung für "
+                     "gesunde Erwachsene und ersetzen keine ärztliche oder "
+                     "ernährungsmedizinische Beratung."),
+            ("h2", "Praktisch"),
+            ("p", "Die Menge über den Tag zu verteilen ist leichter, als sie in eine Mahlzeit zu "
+                  "packen. Rhythmus schlägt drei Mahlzeiten passend zur Zyklusphase vor und "
+                  "skaliert die Mengen auf dein Ziel — omnivor, vegetarisch oder vegan. "
+                  "Bei pflanzlicher Ernährung lohnt der Blick auf die Zusammenstellung: "
+                  "Hülsenfrüchte und Getreide ergänzen sich in ihrem Aminosäuremuster besser "
+                  "als jedes für sich."),
+        ],
+    },
+    {
+        "slug": "lutealphase-was-passiert",
+        "title": "Die Lutealphase: die zwei Wochen vor der Periode",
+        "meta_title": "Lutealphase: Dauer, was im Körper passiert, was normal ist",
+        "description": "Wann die Lutealphase beginnt, wie lange sie normalerweise dauert, was "
+        "Progesteron dabei tut — und warum ausgerechnet diese Phase die Zyklusberechnung trägt.",
+        "lead": "Die Lutealphase ist die Zeit zwischen Eisprung und nächster Periode. Sie ist die "
+        "Phase, über die am meisten geklagt wird — und zugleich die, auf der jede "
+        "Zyklusvorhersage aufbaut, auch unsere.",
+        "sources": ["clevelandLuteal", "acogCycle", "hackney2025"],
+        "body": [
+            ("h2", "Wann sie beginnt und wie lange sie dauert"),
+            ("p", "Sie beginnt direkt nach dem Eisprung und endet mit dem ersten Tag der nächsten "
+                  "Blutung. Als typisch gelten rund vierzehn Tage; die Cleveland Clinic nennt "
+                  "einen normalen Bereich von etwa zehn bis siebzehn Tagen."),
+            ("p", "Anders als die erste Zyklushälfte schwankt sie von Zyklus zu Zyklus wenig. "
+                  "Was einen Zyklus lang oder kurz macht, entscheidet sich meist vor dem "
+                  "Eisprung, nicht danach."),
+            ("h2", "Was im Körper passiert"),
+            ("p", "Aus dem Follikel, der die Eizelle freigegeben hat, wird der Gelbkörper — "
+                  "lateinisch <em>corpus luteum</em>, daher der Name der Phase. Er bildet "
+                  "Progesteron und Östrogen. Progesteron bereitet die Gebärmutterschleimhaut auf "
+                  "eine mögliche Schwangerschaft vor, sie wird dicker."),
+            ("p", "Bleibt die Befruchtung aus, bildet sich der Gelbkörper zurück, der "
+                  "Progesteronspiegel fällt — und mit diesem Abfall beginnt die Blutung. Die "
+                  "Beschwerden, über die in dieser Zeit berichtet wird, fallen in dieses "
+                  "Fenster: Stimmungsschwankungen, Spannen der Brust, Wassereinlagerungen, "
+                  "Hautveränderungen, veränderter Appetit."),
+            ("h2", "Warum diese Phase die Zyklusrechnung trägt"),
+            ("p", "Weil die Lutealphase über Zyklen hinweg vergleichsweise konstant ist, "
+                  "verankern Kalendermethoden den Eisprung von hinten: vierzehn Tage vor der "
+                  "erwarteten nächsten Periode. Das macht auch Rhythmus so, und das machen die "
+                  "anderen Zyklus-Apps genauso."),
+            ("warn", "Eine Verankerung ist keine Messung. Selbst bei einem klassischen "
+                     "28-Tage-Zyklus findet der Eisprung nur bei einem Teil der Frauen "
+                     "tatsächlich an Tag 14 statt. Je mehr eigene Periodendaten eingetragen "
+                     "sind, desto näher liegt die Rechnung an der eigenen Historie — eine "
+                     "Kalendermethode bleibt sie trotzdem, und als Verhütung taugt sie nicht."),
+            ("h2", "Training in dieser Zeit"),
+            ("p", "Hier ist die Studienlage weniger eindeutig, als der Ton vieler Beiträge "
+                  "vermuten lässt. Die Übersichtsarbeit von Hackney und Kolleginnen ordnet die "
+                  "Frage historisch ein und zeigt vor allem, wie uneinheitlich die Befunde "
+                  "sind. Wer daraus feste Regeln ableitet — schwer heben nur vorne, schonen "
+                  "nur hinten — geht über das hinaus, was die Belege hergeben."),
+            ("p", "Ausführlich haben wir das in "
+                  "<a href=\"/wissen/zyklusbasiertes-training-evidenz/\">unserem Artikel zur "
+                  "Evidenz des zyklusbasierten Trainings</a> aufgeschrieben, samt der Frage, "
+                  "was das für unsere eigene App bedeutet."),
+            ("h2", "Die häufigsten Beschwerden im Einzelnen"),
+            ("ul", [
+                "<a href=\"/wissen/heisshunger-vor-der-periode/\">Heißhunger vor der Periode</a> "
+                "— woher er kommt und was hilft",
+                "<a href=\"/wissen/wassereinlagerungen-vor-der-periode/\">Wassereinlagerungen</a> "
+                "— warum die Waage in dieser Woche schwindelt",
+            ]),
+            ("warn", "Wenn deine Lutealphase wiederholt deutlich kürzer als zehn Tage ist, wenn "
+                     "die Beschwerden deinen Alltag ernsthaft einschränken oder wenn sich etwas "
+                     "plötzlich ändert, gehört das ärztlich besprochen — besonders bei "
+                     "Kinderwunsch. Eine App kann das weder feststellen noch ausschließen."),
+        ],
+    },
+    {
         "slug": "training-waehrend-der-periode",
         "title": "Training während der Periode: was geht und was du anpassen darfst",
         "meta_title": "Sport während der Periode: was geht und was du anpasst",
