@@ -417,3 +417,30 @@ Repariert wird das von `scripts/fix-plugin-gradle.mjs`, eingehaengt als
 sie nicht findet — dann hat das Plugin seine Datei geaendert und die Reparatur
 gehoert angepasst. Von Hand duerfte man es nicht machen: `npm install`
 ueberschreibt `node_modules`, und der Fehler kaeme ohne Erklaerung zurueck.
+
+### Stille Sicherung (07.09.2026)
+
+`src/lib/autoBackup.ts` schreibt hoechstens woechentlich eine Sicherung nach
+`Directory.Documents`. Der Ordner gehoert zur Geraetesicherung von iOS und
+Android — wer ein neues Telefon aus dem Backup einrichtet, bekommt seine Daten
+zurueck. Kein Server, kein Konto, keine Uebertragung.
+
+Anlass: "Kein Konto" ist das staerkste Argument der App und zugleich ihr
+groesstes Abwanderungsrisiko. Die manuelle Sicherung gab es zwar, aber als
+Datei, an die man denken muss.
+
+Warum `Documents` und nicht `Cache` wie beim Herunterladen-Knopf: Cache wird vom
+System geleert und ist nicht Teil der Geraetesicherung. Der Knopf teilt die
+Datei sofort weiter, da ist das richtig; diese hier soll liegen bleiben.
+
+Immer derselbe Dateiname, damit EINE aktuelle Sicherung existiert statt eines
+wachsenden Haufens. Wer mehrere Staende aufheben will, nutzt den Knopf.
+
+**Die Grenze steht in den Einstellungen mit dabei:** ohne eingeschaltete
+Geraetesicherung nuetzt die Datei nichts, und auf ein fremdes Geraet kommt man
+damit nicht. Etwas, das im Hintergrund passiert und nirgends steht, ist fuer die
+Nutzerin dasselbe wie nichts.
+
+Die Faelligkeit steht als reine Funktion daneben und ist getestet, inklusive der
+beiden Faelle, in denen ein Merker sonst dauerhaft blockiert haette: unlesbarer
+Zeitstempel und eine Uhr, die zurueckgestellt wurde.

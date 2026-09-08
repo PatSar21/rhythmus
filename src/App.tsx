@@ -20,12 +20,13 @@ import PrivacyPage from "./pages/PrivacyPage";
 import HelpPage from "./pages/HelpPage";
 import ImpressumPage from "./pages/ImpressumPage";
 import MigratePage from "./pages/MigratePage";
+import { sichereStillWennFaellig } from "./lib/autoBackup";
 
 /** Unterseiten ohne Tabbar — sie tragen eine eigene Zurück-Leiste. */
 const FULLSCREEN_PATHS = ["/einstellungen", "/hilfe", "/datenschutz", "/impressum", "/woche", "/kalender", "/uebernehmen"];
 
 function Shell() {
-  const { profile, loading } = useAppState();
+  const { profile, loading, periodLogs, completedWorkouts } = useAppState();
   const location = useLocation();
   const [showTour, setShowTour] = useState(!walkthroughSeen());
 
@@ -54,6 +55,16 @@ function Shell() {
     if (!profile.onboardingComplete) return;
     void syncReminders(profile);
   }, [profile]);
+
+  // Stille Sicherung ins App-Verzeichnis, hoechstens woechentlich. Sie soll den
+  // Verlust des Geraets abfedern — das ist die Kehrseite von "kein Konto".
+  // Bewusst beim Start und nicht bei jeder Aenderung: Die Datei muss nicht
+  // aktuell auf die Minute sein, sie muss existieren.
+  useEffect(() => {
+    if (!profile.onboardingComplete) return;
+    void sichereStillWennFaellig(periodLogs.length > 0 || completedWorkouts.length > 0);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [profile.onboardingComplete]);
 
   if (loading) {
     return (

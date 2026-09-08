@@ -7,6 +7,7 @@ import { applyPreference, getStoredPreference, type ThemePreference } from "../l
 import { Capacitor } from "@capacitor/core";
 import { Share } from "@capacitor/share";
 import { openStoreForRating, SHARE_URL } from "../lib/rate";
+import { letzteSicherungGelesen, tageSeitSicherung } from "../lib/autoBackup";
 import { resetWalkthrough } from "../components/Walkthrough";
 import { getEffectiveCycleParams, toLocalDateKey } from "../lib/cycle";
 import { IconDownload, IconShare } from "../components/icons";
@@ -238,6 +239,9 @@ export default function SettingsPage() {
     setSaved(true);
     setTimeout(() => setSaved(false), 2000);
   }
+
+  // Nur zur Anzeige: der Merker der stillen Sicherung.
+  const autoBackupTage = tageSeitSicherung(letzteSicherungGelesen(), new Date());
 
   const cyclePct = ((cycleLength - CYCLE_MIN) / (CYCLE_MAX - CYCLE_MIN)) * 100;
   const daysPct = ((trainingDaysPerWeek - DAYS_MIN) / (DAYS_MAX - DAYS_MIN)) * 100;
@@ -516,6 +520,25 @@ export default function SettingsPage() {
         <button className="share-btn" style={{ marginTop: 9 }} onClick={() => fileInput.current?.click()}>
           {t("Sicherung einspielen", lang)}
         </button>
+
+        {/* Die stille Sicherung sichtbar machen. Etwas, das im Hintergrund
+            passiert und nirgends steht, ist fuer die Nutzerin dasselbe wie
+            nichts — sie kann sich nicht darauf verlassen, was sie nicht sieht.
+            Der zweite Satz nennt die Grenze: ohne Geraetesicherung nuetzt die
+            Datei nichts, und auf ein fremdes Geraet kommt man damit nicht. */}
+        {Capacitor.isNativePlatform() && (
+          <div className="infobox" style={{ marginTop: 10 }}>
+            {autoBackupTage === null
+              ? t("Zusätzlich legt Rhythmus automatisch eine Sicherung im App-Ordner an — beim nächsten Start zum ersten Mal.", lang)
+              : autoBackupTage === 0
+                ? t("Automatische Sicherung im App-Ordner: heute angelegt.", lang)
+                : `${t("Automatische Sicherung im App-Ordner: vor", lang)} ${autoBackupTage} ${t("Tagen", lang)}.`}{" "}
+            {t(
+              "Sie wandert in die Gerätesicherung von iOS bzw. Android und kommt auf einem neuen Gerät zurück. Ohne Gerätesicherung und für den Wechsel auf ein fremdes Gerät brauchst du den Knopf oben.",
+              lang,
+            )}
+          </div>
+        )}
         <Link
           to="/uebernehmen"
           className="share-btn"

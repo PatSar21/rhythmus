@@ -1412,6 +1412,14 @@ const DE_EN: Record<string, string> = {
   "Alle Quellen ansehen": "See all sources",
   "Rhythmus ist kein Medizinprodukt und ersetzt keine ärztliche Beratung.":
     "Rhythmus is not a medical device and does not replace medical advice.",
+  "Zusätzlich legt Rhythmus automatisch eine Sicherung im App-Ordner an — beim nächsten Start zum ersten Mal.":
+    "Rhythmus also writes an automatic backup to the app folder — for the first time on your next start.",
+  "Automatische Sicherung im App-Ordner: heute angelegt.":
+    "Automatic backup in the app folder: written today.",
+  "Automatische Sicherung im App-Ordner: vor":
+    "Automatic backup in the app folder:",
+  "Sie wandert in die Gerätesicherung von iOS bzw. Android und kommt auf einem neuen Gerät zurück. Ohne Gerätesicherung und für den Wechsel auf ein fremdes Gerät brauchst du den Knopf oben.":
+    "It travels with your iOS or Android device backup and returns on a new device. Without a device backup, and to move to someone else's device, you need the button above.",
   "So holst du deine alten Daten": "How to bring your old data over",
   "Diese App kennt keine Konten und keine Anmeldung. Deine Daten aus der früheren Web-Fassung holst du in drei Schritten hierher:":
     "This app has no accounts and no sign-in. Here is how to bring over your data from the earlier web version, in three steps:",
@@ -3093,6 +3101,14 @@ const DE_ES: Record<string, string> = {
   "Alle Quellen ansehen": "Ver todas las fuentes",
   "Rhythmus ist kein Medizinprodukt und ersetzt keine ärztliche Beratung.":
     "Rhythmus no es un producto sanitario y no sustituye el consejo médico.",
+  "Zusätzlich legt Rhythmus automatisch eine Sicherung im App-Ordner an — beim nächsten Start zum ersten Mal.":
+    "Rhythmus también guarda una copia automática en la carpeta de la app — la primera vez, al próximo inicio.",
+  "Automatische Sicherung im App-Ordner: heute angelegt.":
+    "Copia automática en la carpeta de la app: hecha hoy.",
+  "Automatische Sicherung im App-Ordner: vor":
+    "Copia automática en la carpeta de la app: hace",
+  "Sie wandert in die Gerätesicherung von iOS bzw. Android und kommt auf einem neuen Gerät zurück. Ohne Gerätesicherung und für den Wechsel auf ein fremdes Gerät brauchst du den Knopf oben.":
+    "Viaja con la copia de seguridad de tu dispositivo iOS o Android y vuelve en uno nuevo. Sin copia del dispositivo, y para pasar a un dispositivo ajeno, necesitas el botón de arriba.",
   "So holst du deine alten Daten": "Cómo traer tus datos anteriores",
   "Diese App kennt keine Konten und keine Anmeldung. Deine Daten aus der früheren Web-Fassung holst du in drei Schritten hierher:":
     "Esta app no tiene cuentas ni inicio de sesión. Así traes tus datos de la versión web anterior, en tres pasos:",
