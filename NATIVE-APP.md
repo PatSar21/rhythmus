@@ -444,3 +444,19 @@ Nutzerin dasselbe wie nichts.
 Die Faelligkeit steht als reine Funktion daneben und ist getestet, inklusive der
 beiden Faelle, in denen ein Merker sonst dauerhaft blockiert haette: unlesbarer
 Zeitstempel und eine Uhr, die zurueckgestellt wurde.
+
+### exportOptions.plist liegt jetzt im Projekt (08.09.2026)
+
+Die Datei lag bis dahin unter `/tmp` und war beim naechsten Build weg, weil das
+System den Ordner leert. Der Export scheitert dann mit „no such file“ — einer
+Meldung ueber eine fehlende Datei statt ueber die Signierung, was beim Suchen in
+die falsche Richtung fuehrt.
+
+Sie liegt jetzt als `ios/exportOptions.plist` im Projekt. Der Aufruf lautet
+entsprechend:
+
+```
+cd ios/App
+xcodebuild -exportArchive -archivePath <archiv> -exportPath <ziel> \
+  -exportOptionsPlist ../exportOptions.plist -allowProvisioningUpdates
+```

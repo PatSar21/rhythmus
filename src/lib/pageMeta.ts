@@ -33,7 +33,7 @@ const PUBLIC_PAGES: Record<string, PageMeta> = {
   "/hilfe": {
     title: "Hilfe & FAQ: Zyklusphasen, Training und Ernährung – Rhythmus",
     description:
-      "Was in den vier Zyklusphasen passiert, wie Rhythmus daraus Training und Mahlzeiten ableitet, und Antworten auf die häufigsten Fragen — mit den Quellen dazu.",
+      "Was in den vier Zyklusphasen passiert, wie Rhythmus daraus Training und Mahlzeiten ableitet, und Antworten auf die häufigsten Fragen – mit den Quellen dazu.",
   },
   "/datenschutz": {
     title: "Datenschutzerklärung – Rhythmus",

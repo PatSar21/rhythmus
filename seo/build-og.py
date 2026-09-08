@@ -65,7 +65,7 @@ p{{margin-top:24px;font-size:29px;font-weight:400;color:var(--muted);max-width:7
   <div class="ring"></div><div class="ring2"></div>
   <div class="brand"><div class="mark"></div><div class="word"></div></div>
   <h1>Zyklus, Ernährung und Training in einer App.</h1>
-  <p>Kostenlos, ohne Konto — deine Daten bleiben auf deinem Gerät.</p>
+  <p>Kostenlos, ohne Konto – deine Daten bleiben auf deinem Gerät.</p>
   <div class="phases">
     <div class="dot" style="background:var(--coral)"></div>
     <div class="dot" style="background:var(--orange)"></div>

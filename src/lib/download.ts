@@ -70,7 +70,7 @@ function formatRecipeBlock(recipe: Recipe, diet: DietType, scaleFactor: number, 
 
 function formatWorkoutBlock(workout: Workout, label?: string): string {
   const lines: string[] = [];
-  lines.push(label ? `${label} — ${workout.title}` : workout.title);
+  lines.push(label ? `${label} – ${workout.title}` : workout.title);
   for (const ex of workout.exercises) lines.push(`  - ${ex.name}: ${ex.sets} × ${ex.reps}`);
   return lines.join("\n");
 }
@@ -85,7 +85,7 @@ export function formatPhaseExport(
   lang: Language = "de",
 ): string {
   const lines: string[] = [];
-  lines.push(`Rhythmus — ${phase.label} (${seasonLabel})`);
+  lines.push(`Rhythmus – ${phase.label} (${seasonLabel})`);
   lines.push("=".repeat(40));
   lines.push("");
   lines.push(`${t("Trainingsintensität:", lang)} ${phase.intensityNote}`);
@@ -106,7 +106,7 @@ const WEEKDAY_NAMES_DE = ["Montag", "Dienstag", "Mittwoch", "Donnerstag", "Freit
 
 export function formatWorkoutPlanExport(weekPlan: Workout[], lang: Language = "de"): string {
   const lines: string[] = [];
-  lines.push(`Rhythmus — ${t("Wochentrainingsplan", lang)}`);
+  lines.push(`Rhythmus – ${t("Wochentrainingsplan", lang)}`);
   lines.push("=".repeat(40));
   lines.push("");
   weekPlan.forEach((workout, i) => {
@@ -130,11 +130,11 @@ export function formatWeeklyExport(
   lang: Language = "de",
 ): string {
   const lines: string[] = [];
-  lines.push(`Rhythmus — ${t("Deine Woche", lang)}`);
+  lines.push(`Rhythmus – ${t("Deine Woche", lang)}`);
   lines.push("=".repeat(40));
   lines.push("");
   for (const day of days) {
-    lines.push(`${day.label} — ${day.phaseLabel}`);
+    lines.push(`${day.label} – ${day.phaseLabel}`);
     lines.push(`${t("Training:", lang)} ${day.workout.title}`);
     for (const ex of day.workout.exercises) lines.push(`  - ${ex.name}: ${ex.sets} × ${ex.reps}`);
     for (const recipe of day.recipes) {

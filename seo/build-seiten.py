@@ -45,24 +45,24 @@ _spec.loader.exec_module(W)
 OHNE_KONTO_BODY = [
     ("h2", "Ohne Registrierung"),
     ("p", "Du tippst auf „Los geht’s“ und bist drin. Keine E-Mail, kein Passwort, keine "
-          "Bestätigungsmail, kein „Weiter mit Google“. Es gibt schlicht kein Konto — und damit "
+          "Bestätigungsmail, kein „Weiter mit Google“. Es gibt schlicht kein Konto – und damit "
           "auch keine Kennung, unter der sich deine Einträge irgendwo mit deinem Namen "
           "zusammenführen ließen."),
     ("h2", "Ohne Abo, ohne Bezahlschranke"),
     ("p", "Alles ist freigeschaltet. Es gibt keine Premium-Stufe, keine Testphase, die in ein "
           "Jahresabo läuft, und keine Funktion, die wir für eine spätere Bezahlfassung "
           "zurückhalten. Auch nicht die Auswertungen, die Datensicherung oder das "
-          "Symptomtagebuch — genau das, was anderswo hinter dem Schloss liegt."),
+          "Symptomtagebuch – genau das, was anderswo hinter dem Schloss liegt."),
     ("h2", "Ohne Werbung, ohne Tracking"),
     ("p", "Keine Anzeigen, keine Analyse-Software, keine Zählpixel. Die App lädt zur Laufzeit "
-          "nichts von fremden Servern nach — selbst die Schriften liefern wir mit, statt sie "
+          "nichts von fremden Servern nach – selbst die Schriften liefern wir mit, statt sie "
           "von Google Fonts zu holen. Das ist nachprüfbar: Schalte das Gerät in den Flugmodus. "
           "Rhythmus läuft weiter."),
     ("h2", "Ohne Datenweitergabe"),
     ("p", "Deine Einträge liegen im lokalen Speicher deines Browsers beziehungsweise deines "
           "Geräts. Sie werden nicht an einen Server übertragen, weil es keinen gibt: Wir "
           "betreiben keine Datenbank für Nutzerinnendaten. Was wir nicht haben, können wir "
-          "weder verlieren noch weitergeben — und auf Anfrage auch nicht herausgeben."),
+          "weder verlieren noch weitergeben – und auf Anfrage auch nicht herausgeben."),
     ("warn", "<strong>Eine Ausnahme, die dazugehört:</strong> Wer aus der alten Fassung von "
              "Rhythmus Daten übernehmen will, kann sich auf der Seite „Daten übernehmen“ "
              "einmalig beim alten Konto anmelden. Das ist ein freiwilliger, einmaliger "
@@ -73,7 +73,7 @@ OHNE_KONTO_BODY = [
           "Server können:"),
     ("ul", [
         "<strong>Keine Synchronisation.</strong> Deine Daten stehen auf dem Gerät, auf dem du "
-        "sie eingegeben hast — nicht auf dem Tablet daneben.",
+        "sie eingegeben hast – nicht auf dem Tablet daneben.",
         "<strong>Browserdaten gelöscht heißt Daten weg.</strong> Wir können nichts "
         "wiederherstellen, weil wir nie etwas hatten.",
         "<strong>Die Sicherung machst du selbst.</strong> Unter Einstellungen → Sicherung "
@@ -81,7 +81,7 @@ OHNE_KONTO_BODY = [
         "wiederfindest.",
     ]),
     ("h2", "Wie du das bei jeder App selbst prüfst"),
-    ("p", "Du musst uns nicht glauben. Diese Punkte kannst du überall nachsehen — bei uns "
+    ("p", "Du musst uns nicht glauben. Diese Punkte kannst du überall nachsehen – bei uns "
           "wie bei allen anderen:"),
     ("ul", [
         "<strong>Store-Eintrag lesen.</strong> Apple vermerkt „In-App-Käufe“, Google "
@@ -90,7 +90,7 @@ OHNE_KONTO_BODY = [
         "„Datensicherheit“ listen auf, was erhoben und ob es geteilt wird.",
         "<strong>Flugmodus einschalten.</strong> Läuft die App weiter, liegen die Daten auf "
         "dem Gerät. Bleibt sie leer, liegen sie woanders.",
-        "<strong>Den Ausgang prüfen.</strong> Kommst du wieder heraus — Daten exportieren und "
+        "<strong>Den Ausgang prüfen.</strong> Kommst du wieder heraus – Daten exportieren und "
         "vollständig löschen, ohne eine Mail schreiben zu müssen?",
     ]),
     ("p", "Warum eine kostenlose App trotzdem selten wirklich kostenlos ist, steht "
@@ -109,10 +109,10 @@ OHNE_KONTO = {
     "slug": "zyklus-app-ohne-konto",
     "kicker": "Rhythmus",
     "title": "Eine Zyklus-App ohne Konto, ohne Abo, ohne Werbung",
-    "meta_title": "Zyklus-App ohne Konto, ohne Abo, ohne Werbung — Rhythmus",
+    "meta_title": "Zyklus-App ohne Konto, ohne Abo, ohne Werbung – Rhythmus",
     "description": "Zyklus-App ohne Registrierung, ohne Abo, ohne Werbung und ohne "
     "Datenweitergabe: Alles bleibt lokal auf deinem Gerät. Kostenlos, und so gemeint.",
-    "lead": "Kein Konto, kein Passwort, kein Abo, keine Anzeigen — und deine Einträge "
+    "lead": "Kein Konto, kein Passwort, kein Abo, keine Anzeigen – und deine Einträge "
     "verlassen dein Gerät nicht. Auf dieser Seite steht, was das genau heißt, wo die "
     "Grenzen liegen und wie du beides selbst nachprüfst.",
     "body": OHNE_KONTO_BODY,
@@ -172,7 +172,7 @@ RECHNER_JS = """
       '<div class="erg"><span class="lbl">Eisprung, geschätzt</span>' +
       '<span class="val">' + fmt(eisprung) + '</span>' +
       '<span class="sub">Zyklustag ' + zyklustag +
-        (zyklustag === 14 ? '' : ' — nicht Tag 14') + '</span></div>' +
+        (zyklustag === 14 ? '' : ' – nicht Tag 14') + '</span></div>' +
       '<div class="erg"><span class="lbl">Fruchtbares Fenster</span>' +
       '<span class="val">' + fmt(fensterVon) + ' bis ' + fmt(fensterBis) + '</span>' +
       '<span class="sub">Die fünf Tage davor und der Eisprungtag selbst</span></div>' +
@@ -225,7 +225,7 @@ RECHNER_CSS = """
 RECHNER_BODY = [
     ("h2", "Warum nicht Tag 14"),
     ("p", "Die verbreitete Faustregel zählt vom Periodenbeginn 14 Tage vorwärts. Sie setzt "
-          "einen festen 28-Tage-Zyklus voraus — und rechnet die Schwankung an der falschen "
+          "einen festen 28-Tage-Zyklus voraus – und rechnet die Schwankung an der falschen "
           "Stelle ein."),
     ("p", "Denn die beiden Zyklushälften sind unterschiedlich stabil. Die <strong>Follikelphase</strong> "
           "von der Periode bis zum Eisprung ist die variable; sie wird länger oder kürzer. Die "
@@ -236,12 +236,12 @@ RECHNER_BODY = [
           "eher um Tag 18. Die Vorwärtsrechnung läge vier Tage daneben."),
     ("warn", "<strong>Nicht zur Verhütung geeignet.</strong> Das gilt für diesen Rechner und "
              "für jede andere Kalenderrechnung. Den tatsächlichen Zeitpunkt zeigen nur "
-             "Messungen — etwa Ovulationstests oder Basaltemperatur. Wer sicher verhüten will, "
+             "Messungen – etwa Ovulationstests oder Basaltemperatur. Wer sicher verhüten will, "
              "bespricht das ärztlich."),
     ("h2", "Wenn dein Zyklus schwankt"),
     ("p", "Das ist der Normalfall. Zyklen zwischen etwa 21 und 35 Tagen gelten als "
           "unauffällig, und auch bei derselben Person schwankt die Länge von Monat zu Monat. "
-          "Nimm für die Rechnung deinen Durchschnitt aus mehreren Zyklen — ein einzelner sagt "
+          "Nimm für die Rechnung deinen Durchschnitt aus mehreren Zyklen – ein einzelner sagt "
           "wenig."),
     ("p", "Mehr dazu, was als normal gilt und wann eine Abklärung sinnvoll ist, steht in "
           "<a href=\"/wissen/wie-lang-ist-ein-normaler-zyklus/\">Wie lang ist ein normaler "
@@ -252,11 +252,11 @@ RECHNER = {
     "slug": "eisprung-berechnen",
     "kicker": "Rechner",
     "title": "Eisprung berechnen",
-    "meta_title": "Eisprung berechnen: Rückwärtsrechnung statt Tag 14 — Rhythmus",
-    "description": "Eisprung und fruchtbares Fenster berechnen — vom Beginn der nächsten "
+    "meta_title": "Eisprung berechnen: Rückwärtsrechnung statt Tag 14 – Rhythmus",
+    "description": "Eisprung und fruchtbares Fenster berechnen – vom Beginn der nächsten "
     "Periode rückwärts statt starr ab Tag 14. Kostenlos, ohne Konto, Eingaben bleiben im Browser.",
     "lead": "Trag deinen letzten Periodenbeginn und deine durchschnittliche Zykluslänge ein. "
-    "Der Rechner schätzt daraus Eisprung, fruchtbares Fenster und die nächste Periode — mit "
+    "Der Rechner schätzt daraus Eisprung, fruchtbares Fenster und die nächste Periode – mit "
     "der Rechnung, die bei längeren Zyklen näher dranliegt als die Tag-14-Regel.",
     "body": RECHNER_BODY,
     "extra_css": RECHNER_CSS,
@@ -274,7 +274,7 @@ def baue(seite: dict) -> pathlib.Path:
         f'{seite.get("vor_body", "")}'
         f'<article>{W.render_body(seite["body"])}</article>'
         '<div class="box"><h2>Rhythmus öffnen</h2>'
-        "<p>Zyklus, Training und Ernährung in einer App. Kostenlos, werbefrei, ohne Konto — "
+        "<p>Zyklus, Training und Ernährung in einer App. Kostenlos, werbefrei, ohne Konto – "
         "deine Daten bleiben auf deinem Gerät.</p>"
         '<a class="cta" href="/">Jetzt starten</a></div>'
         '<a class="back" href="/wissen/">← Zum Wissensbereich</a>'

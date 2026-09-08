@@ -1,6 +1,6 @@
 # Einreichung: App Store & Play Store
 
-Stand: 07.09.2026 · App-ID `de.arhythmus.app` · iOS 1.4.1 (Build 18) · Android 1.4.1 (17)
+Stand: 08.09.2026 · App-ID `de.arhythmus.app` · iOS 1.4.2 (Build 19) · Android 1.4.2 (18)
 
 **Im App Store veröffentlicht am 05.09.2026** – App-ID `6804829452`,
 <https://apps.apple.com/de/app/rhythmus-zyklus-training/id6804829452>.
@@ -17,9 +17,9 @@ Dieses Dokument enthält (a) den fertigen Text für beide Store-Einträge und
 | Artefakt | Pfad | Zustand |
 | --- | --- | --- |
 | Website | <https://rhythmus.app> | **live**, eigene Domain |
-| iOS-IPA | `~/Desktop/Rhythmus-1.4.1-build18.ipa` | **signiert**, Build 18 |
+| iOS-IPA | `~/Desktop/Rhythmus-1.4.2-build19.ipa` | **signiert**, Build 19 |
 | iOS-Archiv | Xcode → Window → Organizer | bereitgelegt, direkt verteilbar |
-| Android-Bundle | `~/Desktop/Rhythmus-1.4.1-code17.aab` | **signiert**, versionCode 17 |
+| Android-Bundle | `~/Desktop/Rhythmus-1.4.2-code18.aab` | **signiert**, versionCode 18 |
 | Store-Screenshots | `store-screenshots/` | 6 Stück, 1320 × 2868 px |
 | App-Icon | Rhythmus-Signet, alle Auflösungen | fertig |
 | Deep Link | `de.rhythmus.app://uebernehmen` | unverändert, passt zur Supabase-Redirect-URL |
