@@ -125,6 +125,30 @@ echo "--- Uebertragen (cap sync) ------------------"
 npx cap sync
 echo
 
+# ---------- 4b. Uebertragung nachpruefen ----------
+# `ios/App/App/public` und die Android-Entsprechung liegen NICHT in git (siehe
+# ios/.gitignore). Sie entstehen allein durch `cap sync`. Bleibt der Schritt aus
+# oder scheitert er still, archiviert Xcode den alten Stand — und das faellt
+# erst auf, wenn die Version im Store ist. Am 08.09.2026 aufgeworfen; damals war
+# der Stand zwar richtig, aber nachgewiesen hatte ihn niemand.
+echo "--- Uebertragung pruefen --------------------"
+BUNDLE_DIST=$(grep -o 'assets/index-[A-Za-z0-9_-]*\.js' dist/index.html | head -1)
+for ZIEL in ios/App/App/public android/app/src/main/assets/public; do
+  if [ ! -f "$ZIEL/index.html" ]; then
+    echo "ABBRUCH: $ZIEL/index.html fehlt — cap sync ist nicht durchgelaufen."
+    exit 1
+  fi
+  BUNDLE_ZIEL=$(grep -o 'assets/index-[A-Za-z0-9_-]*\.js' "$ZIEL/index.html" | head -1)
+  if [ "$BUNDLE_DIST" != "$BUNDLE_ZIEL" ]; then
+    echo "ABBRUCH: $ZIEL traegt $BUNDLE_ZIEL, dist traegt $BUNDLE_DIST."
+    echo "Der native Build wuerde einen alten Web-Stand einpacken."
+    exit 1
+  fi
+  echo "  $ZIEL: $BUNDLE_ZIEL"
+done
+echo "Web-Stand in beiden Huellen identisch mit dist."
+echo
+
 # ---------- 5. Sicherung auffrischen ----------
 # Der Sinn: Eine Sicherung, an die man denken muss, ist irgendwann alt. Diese
 # entsteht bei jedem Release neu. Anlass war der 05.09.2026 — da stellte sich
