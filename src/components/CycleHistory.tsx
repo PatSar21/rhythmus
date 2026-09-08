@@ -18,7 +18,7 @@ import {
 import type { CyclePhaseId, EnergyCheckIn, Language, PeriodLog, SymptomId, SymptomLog } from "../lib/types";
 import { SourceNote } from "./Sources";
 
-/** Die letzten Zyklen im Balken — mehr passt auf einem Telefon nicht lesbar untereinander. */
+/** Die letzten Zyklen im Balken – mehr passt auf einem Telefon nicht lesbar untereinander. */
 const MAX_BARS = 12;
 
 const REGULARITY_LABEL: Record<Regularity, string> = {
@@ -42,7 +42,7 @@ function energyLabel(average: number, lang: Language): string {
  * Der Verlauf: was in den eigenen Einträgen steht, zurückgegeben an die, die sie
  * gemacht hat.
  *
- * Bis hierher war Rhythmus eine Einbahnstraße — Perioden, Energie und Symptome
+ * Bis hierher war Rhythmus eine Einbahnstraße – Perioden, Energie und Symptome
  * wanderten hinein und kamen nie wieder heraus. Genau der Rückweg ist der Grund,
  * warum man eine Zyklus-App über Monate hinweg weiter benutzt.
  *
@@ -66,7 +66,7 @@ export function CycleHistory({
    *
    * Ohne das war der Leerzustand eine Sackgasse: Er sagte, man solle die
    * Periode eintragen, bot dafuer aber keinen Weg an. Wer drei vergangene
-   * Zyklen aus dem Kopf nachtraegt, hat hier sofort eine Auswertung — das ist
+   * Zyklen aus dem Kopf nachtraegt, hat hier sofort eine Auswertung – das ist
    * der schnellste Weg zu etwas, das diese Seite ueberhaupt zeigen kann.
    */
   onLogPeriod?: () => void;
@@ -94,14 +94,14 @@ export function CycleHistory({
           </p>
           <div className="infobox">
             {periodLogs.length === 0
-              ? t("Trage deine Periode ein — vergangene Zyklen kannst du dabei nachtragen.", lang)
+              ? t("Trage deine Periode ein – vergangene Zyklen kannst du dabei nachtragen.", lang)
               : t("Ein Eintrag ist da. Mit dem nächsten Periodenbeginn steht dein erster Zyklus hier.", lang)}
           </div>
           {onLogPeriod && (
             <button className="addset" style={{ width: "100%" }} onClick={onLogPeriod}>
               {periodLogs.length === 0
-                ? t("Zum Kalender — Periode eintragen oder nachtragen →", lang)
-                : t("Zum Kalender — weiteren Zyklus nachtragen →", lang)}
+                ? t("Zum Kalender – Periode eintragen oder nachtragen →", lang)
+                : t("Zum Kalender – weiteren Zyklus nachtragen →", lang)}
             </button>
           )}
         </div>
@@ -126,7 +126,7 @@ export function CycleHistory({
                 <span>
                   {insight.kind === "energie_tief"
                     ? t("Hier war deine Energie im Schnitt am niedrigsten.", lang)
-                    : `${t(SYMPTOM_LABEL[insight.symptom as SymptomId], lang)} — ${t("an", lang)} ${Math.round(
+                    : `${t(SYMPTOM_LABEL[insight.symptom as SymptomId], lang)} – ${t("an", lang)} ${Math.round(
                         (insight.share ?? 0) * 100,
                       )} % ${t("deiner erfassten Tage in dieser Phase.", lang)}`}
                 </span>
@@ -134,7 +134,7 @@ export function CycleHistory({
             </div>
           ))}
           <div className="hint" style={{ textAlign: "left", paddingLeft: 2 }}>
-            {t("Beobachtungen aus deinen eigenen Einträgen — keine Diagnose.", lang)}
+            {t("Beobachtungen aus deinen eigenen Einträgen – keine Diagnose.", lang)}
           </div>
         </div>
       )}
@@ -240,7 +240,7 @@ export function CycleHistory({
         })}
         <div className="hint" style={{ textAlign: "left", paddingLeft: 2 }}>
           {t("In Klammern: Tage mit Energie-Eintrag in dieser Phase. Unter", lang)} {MIN_DAYS_FOR_INSIGHT}{" "}
-          {t("Tagen steht nur die Anzahl — für eine Einordnung ist das zu wenig.", lang)}
+          {t("Tagen steht nur die Anzahl – für eine Einordnung ist das zu wenig.", lang)}
         </div>
       </div>
 
@@ -248,7 +248,7 @@ export function CycleHistory({
         <div className="card-h">{t("Symptome pro Phase", lang)}</div>
         {PHASE_IDS.every((id) => symptoms[id].daysWithEntry === 0) ? (
           <p style={{ fontSize: 13, color: "var(--muted)" }}>
-            {t("Noch keine Symptome eingetragen — du findest sie im Reiter „Symptome“.", lang)}
+            {t("Noch keine Symptome eingetragen – du findest sie im Reiter „Symptome“.", lang)}
           </p>
         ) : (
           PHASE_IDS.map((id) => {

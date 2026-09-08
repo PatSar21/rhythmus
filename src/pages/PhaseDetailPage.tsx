@@ -33,7 +33,7 @@ export default function PhaseDetailPage() {
   const lifeStage = getLifeStage(profile.lifeStage);
   const { scaleFactor, calorieTarget } = getNutritionTargets(profile, lifeStage);
   // Optionaler ?date=-Parameter (z. B. aus dem Kalender für einen vergangenen Tag) bestimmt
-  // die Saison — sonst würden vergangene Tage aus einer anderen Jahreszeit fälschlich die
+  // die Saison – sonst würden vergangene Tage aus einer anderen Jahreszeit fälschlich die
   // aktuellen Rezepte zeigen.
   const dateParam = searchParams.get("date");
   const referenceDate = dateParam ? parseLocalDateKey(dateParam) : new Date();

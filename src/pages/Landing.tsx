@@ -8,7 +8,7 @@ import { APP_STORE_URL } from "../lib/rate";
 import type { Language } from "../lib/types";
 
 /**
- * Landing Page — Aufbau und Stil 1:1 aus dem Design-Projekt („Landing Page.html").
+ * Landing Page – Aufbau und Stil 1:1 aus dem Design-Projekt („Landing Page.html").
  * Die Styles liegen gekapselt unter `.lp` in index.css.
  */
 export default function Landing({
@@ -26,7 +26,7 @@ export default function Landing({
   const [restoreError, setRestoreError] = useState(false);
 
   // Nach einer Neuinstallation ist dies der einzige Weg zurück an die eigenen
-  // Daten — die Einstellungen sind vor dem Onboarding nicht erreichbar.
+  // Daten – die Einstellungen sind vor dem Onboarding nicht erreichbar.
   async function handleRestore(file: File) {
     const result = applyBackup(await file.text());
     if (!result.ok) {
@@ -126,7 +126,7 @@ export default function Landing({
           </button>
         </div>
         {/* Seit dem 05.09.2026 im App Store. Android laeuft noch im
-            geschlossenen Test, deshalb steht hier bewusst nur Apple — eine
+            geschlossenen Test, deshalb steht hier bewusst nur Apple – eine
             Play-Schaltflaeche wuerde ins Leere fuehren.
             Bewusst kein Nachbau des offiziellen Apple-Abzeichens: dessen
             Gestaltung darf nur im Original verwendet werden, ein aehnlich
@@ -231,7 +231,7 @@ export default function Landing({
           <h2>{t("Jede Phase braucht etwas anderes", lang)}</h2>
           <p>
             {t(
-              "Jede Phase bringt andere Bedürfnisse mit — Rhythmus passt Training und Ernährung automatisch an.",
+              "Jede Phase bringt andere Bedürfnisse mit – Rhythmus passt Training und Ernährung automatisch an.",
               lang,
             )}
           </p>
@@ -278,7 +278,7 @@ export default function Landing({
           {t("Jetzt kostenlos starten", lang)}
         </button>
         <p style={{ marginTop: 18, marginBottom: 0, fontSize: 13 }}>
-          {t("Ohne Konto — deine Daten bleiben lokal auf diesem Gerät.", lang)}
+          {t("Ohne Konto – deine Daten bleiben lokal auf diesem Gerät.", lang)}
         </p>
 
         <div style={{ marginTop: 14 }}>

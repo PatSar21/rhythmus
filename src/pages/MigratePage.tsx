@@ -101,7 +101,7 @@ export default function MigratePage() {
           Pruefer wie eine App mit Zugangssperre aussehen (Apple 2.1(a)) und
           verlangte nach Richtlinie 4.8 zusaetzlich "Sign in with Apple".
           Wer noch ein altes Konto hat, holt die Daten auf rhythmus.app als
-          Sicherung und spielt sie hier ein — das kommt ohne Anmeldung aus. */}
+          Sicherung und spielt sie hier ein – das kommt ohne Anmeldung aus. */}
       {phase === "anmelden" && Capacitor.isNativePlatform() && (
         <>
           <div className="card">
@@ -215,7 +215,7 @@ export default function MigratePage() {
           </Link>
           <div className="infobox">
             {t(
-              "Lade dir am besten gleich in den Einstellungen eine Sicherung herunter — deine Daten liegen ab jetzt nur noch auf diesem Gerät.",
+              "Lade dir am besten gleich in den Einstellungen eine Sicherung herunter – deine Daten liegen ab jetzt nur noch auf diesem Gerät.",
               lang,
             )}
           </div>

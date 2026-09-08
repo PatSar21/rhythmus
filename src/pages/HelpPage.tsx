@@ -73,7 +73,7 @@ export default function HelpPage() {
 
       {/* ===== WISSEN =====
           Bewusst ein <a> und kein <Link>: /wissen sind statische Seiten
-          ausserhalb des Routers — im Web wie in der nativen App, wo sie als
+          ausserhalb des Routers – im Web wie in der nativen App, wo sie als
           echte Dateien im Paket liegen und offline funktionieren. */}
       <section>
         <h2 className="pagesec">{c.knowledgeHeading}</h2>

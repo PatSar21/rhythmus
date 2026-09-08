@@ -44,17 +44,17 @@ export const CYCLE_SUPPLEMENT_NOTES: CyclePhaseSupplementNote[] = [
   {
     phase: "menstruation",
     focus: "Eisen, Magnesium, entzündungshemmend",
-    gaps: "Eisen und Magnesium sind jetzt über den Cycle Complex Botanicals abgedeckt — ein separates Eisenpräparat lohnt sich trotzdem erst nach einem Blutbild.",
+    gaps: "Eisen und Magnesium sind jetzt über den Cycle Complex Botanicals abgedeckt – ein separates Eisenpräparat lohnt sich trotzdem erst nach einem Blutbild.",
   },
   {
     phase: "follikel",
     focus: "Protein hoch, komplexe Kohlenhydrate, Fermentiertes für die Darmflora",
-    gaps: "Kein spezifisches Supplement nötig — der Fokus liegt hier auf Ernährung, nicht auf Nahrungsergänzung.",
+    gaps: "Kein spezifisches Supplement nötig – der Fokus liegt hier auf Ernährung, nicht auf Nahrungsergänzung.",
   },
   {
     phase: "ovulation",
     focus: "Antioxidantien, Zink",
-    gaps: "Zink ist über den Cycle Complex Botanicals im Sortiment enthalten (Fokus Menstruation/Luteal) — ein eigenständiges Ovulations-Produkt gibt es dafür nicht.",
+    gaps: "Zink ist über den Cycle Complex Botanicals im Sortiment enthalten (Fokus Menstruation/Luteal) – ein eigenständiges Ovulations-Produkt gibt es dafür nicht.",
   },
   {
     phase: "luteal",
@@ -170,7 +170,7 @@ export const SUPPLEMENTS: Supplement[] = [
     doseLabel: "1 Kapsel",
     vegan: true,
     ingredients: [{ label: "Fermentiertes Ingwerpulver", amount: 300, unit: "mg" }],
-    flag: "Fermentiert mit Koji-Pilz (Aspergillus oryzae) — kein Speise-/Vitalpilz, erscheint nicht als Zutat im Endprodukt.",
+    flag: "Fermentiert mit Koji-Pilz (Aspergillus oryzae) – kein Speise-/Vitalpilz, erscheint nicht als Zutat im Endprodukt.",
     cyclePhases: ["menstruation"],
   },
   {
@@ -183,7 +183,7 @@ export const SUPPLEMENTS: Supplement[] = [
       { label: "Knoblauchextrakt", amount: 1875, unit: "mg" },
       { label: "Allicin", amount: 75, unit: "mg" },
     ],
-    flag: "Kann die Blutgerinnung beeinflussen — Vorsicht bei Blutverdünnern oder vor Eingriffen.",
+    flag: "Kann die Blutgerinnung beeinflussen – Vorsicht bei Blutverdünnern oder vor Eingriffen.",
   },
   {
     id: "omega3-epa-dha-algenoel",
@@ -194,7 +194,7 @@ export const SUPPLEMENTS: Supplement[] = [
     ingredients: [],
     doseGroups: [
       {
-        label: "Herstellerempfehlung — 1 Kapsel",
+        label: "Herstellerempfehlung – 1 Kapsel",
         ingredients: [
           { label: "Algenöl", amount: 1000, unit: "mg" },
           { label: "EPA", amount: 400, unit: "mg" },
@@ -202,14 +202,14 @@ export const SUPPLEMENTS: Supplement[] = [
         ],
       },
       {
-        label: "Rhythmus-Plan — 2 Kapseln",
+        label: "Rhythmus-Plan – 2 Kapseln",
         ingredients: [
           { label: "EPA", amount: 800, unit: "mg" },
           { label: "DHA", amount: 450, unit: "mg" },
         ],
       },
     ],
-    flag: "Der Plan sieht 2 Kapseln/Tag vor — das liegt über der Herstellerempfehlung von 1 Kapsel/Tag.",
+    flag: "Der Plan sieht 2 Kapseln/Tag vor – das liegt über der Herstellerempfehlung von 1 Kapsel/Tag.",
     cyclePhases: ["luteal"],
   },
   {
@@ -228,9 +228,9 @@ export const SUPPLEMENTS: Supplement[] = [
       { label: "Mönchspfefferextrakt", amount: "enthalten", unit: "" },
     ],
     contraindications: [
-      "Schwangerschaft, Stillzeit. Mönchspfeffer kann den Hormonhaushalt beeinflussen — bei hormoneller Verhütung (z. B. der Pille) vorab ärztlich abklären.",
+      "Schwangerschaft, Stillzeit. Mönchspfeffer kann den Hormonhaushalt beeinflussen – bei hormoneller Verhütung (z. B. der Pille) vorab ärztlich abklären.",
     ],
-    flag: "Deckt Eisen, Magnesium, Vitamin B6 und Zink in einem Produkt ab — separate Einzelpräparate dafür sind bei Einnahme meist nicht zusätzlich nötig. Genaue mg-Angaben stehen auf der Produktseite.",
+    flag: "Deckt Eisen, Magnesium, Vitamin B6 und Zink in einem Produkt ab – separate Einzelpräparate dafür sind bei Einnahme meist nicht zusätzlich nötig. Genaue mg-Angaben stehen auf der Produktseite.",
     cyclePhases: ["menstruation", "luteal"],
   },
   {
@@ -243,7 +243,7 @@ export const SUPPLEMENTS: Supplement[] = [
     contraindications: [
       "Schwangerschaft, Stillzeit, Kinder und Jugendliche. Nur zur kurzfristigen Anwendung, abends vor dem Schlafengehen.",
     ],
-    flag: "Johanniskraut-Extrakt ist ein starker CYP3A4-Induktor und kann die Wirkung hormoneller Verhütungsmittel (z. B. der Pille), Antidepressiva und Blutverdünnern abschwächen — vor Einnahme unbedingt ärztlich abklären.",
+    flag: "Johanniskraut-Extrakt ist ein starker CYP3A4-Induktor und kann die Wirkung hormoneller Verhütungsmittel (z. B. der Pille), Antidepressiva und Blutverdünnern abschwächen – vor Einnahme unbedingt ärztlich abklären.",
     cyclePhases: ["luteal"],
   },
   {
@@ -253,7 +253,7 @@ export const SUPPLEMENTS: Supplement[] = [
     doseLabel: "10 g (ca. 1 gehäufter EL)",
     vegan: false,
     ingredients: [{ label: "Kollagenhydrolysat (Typ I & III, 2000 Da)", amount: 10, unit: "g" }],
-    contraindications: ["Nicht vegan — aus Weiderind. Bei Fischallergie oder veganer Ernährung nicht geeignet."],
+    contraindications: ["Nicht vegan – aus Weiderind. Bei Fischallergie oder veganer Ernährung nicht geeignet."],
   },
 ];
 

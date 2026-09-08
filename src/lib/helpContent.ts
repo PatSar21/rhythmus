@@ -65,7 +65,7 @@ const DE: HelpContent = {
 
   phasesHeading: "Die vier Zyklusphasen",
   phasesIntro:
-    "Alle Empfehlungen in Rhythmus richten sich nach diesen vier Phasen. Die genauen Tage verschieben sich mit deiner individuellen Zykluslänge — die Beschreibung unten geht von einem typischen ~28-Tage-Zyklus aus.",
+    "Alle Empfehlungen in Rhythmus richten sich nach diesen vier Phasen. Die genauen Tage verschieben sich mit deiner individuellen Zykluslänge – die Beschreibung unten geht von einem typischen ~28-Tage-Zyklus aus.",
   phaseDays: {
     menstruation: "meist Tag 1–5",
     follikel: "direkt nach der Periode bis kurz vor dem Eisprung",
@@ -74,43 +74,43 @@ const DE: HelpContent = {
   },
   phaseText: {
     menstruation:
-      "Östrogen und Progesteron sind auf ihrem Tiefpunkt, die Gebärmutterschleimhaut wird abgestoßen — das ist die Periode selbst. Energie und Kraftgefühl sind bei vielen Frauen in dieser Phase am niedrigsten.",
+      "Östrogen und Progesteron sind auf ihrem Tiefpunkt, die Gebärmutterschleimhaut wird abgestoßen – das ist die Periode selbst. Energie und Kraftgefühl sind bei vielen Frauen in dieser Phase am niedrigsten.",
     follikel:
-      "Ein Eibläschen (Follikel) reift heran, Östrogen steigt kontinuierlich an. Diese Phase ist in der Länge am variabelsten — bei einem kürzeren oder längeren Zyklus verschiebt sich vor allem sie, nicht die Lutealphase. Energie und Motivation nehmen bei vielen Frauen spürbar zu.",
+      "Ein Eibläschen (Follikel) reift heran, Östrogen steigt kontinuierlich an. Diese Phase ist in der Länge am variabelsten – bei einem kürzeren oder längeren Zyklus verschiebt sich vor allem sie, nicht die Lutealphase. Energie und Motivation nehmen bei vielen Frauen spürbar zu.",
     ovulation:
-      "Östrogen erreicht seinen Höhepunkt, ein LH-Anstieg löst den Eisprung aus — das Ei wird freigesetzt. Wird oft als Phase mit der höchsten Leistungsfähigkeit beschrieben; wie stark das tatsächlich spürbar ist, ist von Frau zu Frau unterschiedlich (siehe FAQ unten).",
+      "Östrogen erreicht seinen Höhepunkt, ein LH-Anstieg löst den Eisprung aus – das Ei wird freigesetzt. Wird oft als Phase mit der höchsten Leistungsfähigkeit beschrieben; wie stark das tatsächlich spürbar ist, ist von Frau zu Frau unterschiedlich (siehe FAQ unten).",
     luteal:
-      "Progesteron steigt nach dem Eisprung an und dominiert die zweite Zyklushälfte. Diese Phase ist über Zyklen hinweg deutlich konstanter in der Länge als die Follikelphase — deshalb rechnet Rhythmus den Eisprung von der nächsten Periode aus rückwärts. Findet keine Befruchtung statt, fallen beide Hormone gegen Ende wieder ab — die Tage kurz vor der Periode (PMS) fühlen sich bei vielen Frauen entsprechend anders an.",
+      "Progesteron steigt nach dem Eisprung an und dominiert die zweite Zyklushälfte. Diese Phase ist über Zyklen hinweg deutlich konstanter in der Länge als die Follikelphase – deshalb rechnet Rhythmus den Eisprung von der nächsten Periode aus rückwärts. Findet keine Befruchtung statt, fallen beide Hormone gegen Ende wieder ab – die Tage kurz vor der Periode (PMS) fühlen sich bei vielen Frauen entsprechend anders an.",
   },
   phasesOutro: "Ausführliche Trainings- und Ernährungsempfehlungen je Phase findest du auf der ",
   phasesLinkLabel: "Zyklus-Seite",
-  phasesOutroAfter: " — dort auf eine Phase tippen für Details.",
+  phasesOutroAfter: " – dort auf eine Phase tippen für Details.",
 
   howHeading: "So funktioniert's",
   how: [
     {
       title: "Periode eintragen",
-      text: 'Auf der Heute- oder Zyklus-Seite: "Periode beginnt heute" antippen, wenn deine Periode einsetzt, und "Periode heute beendet", wenn sie vorbei ist. Vergangene Einträge lassen sich im Kalender nachtragen oder korrigieren. Sobald mindestens zwei Periodenstarts erfasst sind, berechnet Rhythmus deine durchschnittliche Zykluslänge und Periodendauer automatisch aus deiner eigenen Historie — die Werte in den Einstellungen sind nur der Startpunkt, bevor genug Daten vorliegen.',
+      text: 'Auf der Heute- oder Zyklus-Seite: "Periode beginnt heute" antippen, wenn deine Periode einsetzt, und "Periode heute beendet", wenn sie vorbei ist. Vergangene Einträge lassen sich im Kalender nachtragen oder korrigieren. Sobald mindestens zwei Periodenstarts erfasst sind, berechnet Rhythmus deine durchschnittliche Zykluslänge und Periodendauer automatisch aus deiner eigenen Historie – die Werte in den Einstellungen sind nur der Startpunkt, bevor genug Daten vorliegen.',
     },
     {
       title: "Energie-Check-in",
-      text: "Täglich auf der Heute-Seite angeben, wie du dich fühlst (niedrig / geht so / gut). Fühlst du dich an einem Trainingstag niedrig, schlägt Rhythmus automatisch eine sanftere Alternative vor — du kannst jederzeit trotzdem das geplante Training anzeigen lassen.",
+      text: "Täglich auf der Heute-Seite angeben, wie du dich fühlst (niedrig / geht so / gut). Fühlst du dich an einem Trainingstag niedrig, schlägt Rhythmus automatisch eine sanftere Alternative vor – du kannst jederzeit trotzdem das geplante Training anzeigen lassen.",
     },
     {
       title: "Training protokollieren",
-      text: 'Bei jeder Übung Gewicht und Wiederholungen pro Satz eintragen — auf der Heute-Seite für das Training des Tages, oder auf der Sport-Seite für jeden beliebigen Wochentag. Einträge lassen sich antippen und wieder entfernen. Auf der Sport-Seite kann außerdem jeder Wochentag individuell umbenannt und mit eigenen Übungen bestückt werden ("Übungen bearbeiten") — z. B. wenn du statt Krafttraining lieber Schwimmen oder Fußball einträgst.',
+      text: 'Bei jeder Übung Gewicht und Wiederholungen pro Satz eintragen – auf der Heute-Seite für das Training des Tages, oder auf der Sport-Seite für jeden beliebigen Wochentag. Einträge lassen sich antippen und wieder entfernen. Auf der Sport-Seite kann außerdem jeder Wochentag individuell umbenannt und mit eigenen Übungen bestückt werden ("Übungen bearbeiten") – z. B. wenn du statt Krafttraining lieber Schwimmen oder Fußball einträgst.',
     },
     {
       title: "Ernährung & eigene Rezepte",
-      text: 'Die Ernährungs-Seite schlägt dir passend zu deiner aktuellen Phase drei Mahlzeiten vor, skaliert auf dein Kalorienziel. Über "+ Wunschgericht hinzufügen" kannst du eigene Rezepte ergänzen, die unabhängig von Phase und Jahreszeit immer sichtbar bleiben. Im Reiter "Einkauf" findest du eine Einkaufsliste, die automatisch aus den Zutaten deiner Tagesempfehlungen zusammengestellt wird — eigene Artikel lassen sich manuell ergänzen und einzeln abhaken.',
+      text: 'Die Ernährungs-Seite schlägt dir passend zu deiner aktuellen Phase drei Mahlzeiten vor, skaliert auf dein Kalorienziel. Über "+ Wunschgericht hinzufügen" kannst du eigene Rezepte ergänzen, die unabhängig von Phase und Jahreszeit immer sichtbar bleiben. Im Reiter "Einkauf" findest du eine Einkaufsliste, die automatisch aus den Zutaten deiner Tagesempfehlungen zusammengestellt wird – eigene Artikel lassen sich manuell ergänzen und einzeln abhaken.',
     },
     {
       title: "Supplemente",
-      text: 'Zeigt den kompletten, Blueprint-inspirierten Produktkatalog mit Dosierung und Wirkstoffen. Oben auf der Seite kannst du unter "Heute einnehmen" abhaken, was du bereits genommen hast — vorausgewählt sind die Produkte, die zu deiner aktuellen Zyklusphase passen. Eigene Supplemente, die nicht im Sortiment sind, lassen sich über "+ Eigenes Supplement" ergänzen.',
+      text: 'Zeigt den kompletten, Blueprint-inspirierten Produktkatalog mit Dosierung und Wirkstoffen. Oben auf der Seite kannst du unter "Heute einnehmen" abhaken, was du bereits genommen hast – vorausgewählt sind die Produkte, die zu deiner aktuellen Zyklusphase passen. Eigene Supplemente, die nicht im Sortiment sind, lassen sich über "+ Eigenes Supplement" ergänzen.',
     },
     {
       title: "Symptome",
-      text: 'Im Reiter "Symptome" auf der Zyklus-Seite kannst du täglich ankreuzen, was du bemerkst (Kopfschmerz, Müdigkeit, Krämpfe, Heißhunger, gute Laune) — unabhängig vom Energie-Check-in, rein freiwillig.',
+      text: 'Im Reiter "Symptome" auf der Zyklus-Seite kannst du täglich ankreuzen, was du bemerkst (Kopfschmerz, Müdigkeit, Krämpfe, Heißhunger, gute Laune) – unabhängig vom Energie-Check-in, rein freiwillig.',
     },
     {
       title: "Erinnerungen, Sprache & Darstellung",
@@ -126,35 +126,35 @@ const DE: HelpContent = {
   faq: [
     {
       q: "Warum passt sich Rhythmus an meinen Zyklus an?",
-      a: 'Hormonspiegel verändern sich im Verlauf des Zyklus spürbar, und viele Frauen berichten von Unterschieden in Energie, Kraftgefühl und Stimmung zwischen den Phasen — das ist der Ausgangsgedanke von Rhythmus. Die wissenschaftliche Beweislage zu tatsächlichen Leistungsunterschieden ist allerdings uneinheitlich (siehe nächste Frage) — deshalb kombiniert Rhythmus die Phasen-Empfehlung bewusst mit deinem täglichen Energie-Check-in: fühlst du dich unabhängig von der "erwarteten" Phase schwächer, schlägt die App trotzdem eine sanftere Alternative vor.',
+      a: 'Hormonspiegel verändern sich im Verlauf des Zyklus spürbar, und viele Frauen berichten von Unterschieden in Energie, Kraftgefühl und Stimmung zwischen den Phasen – das ist der Ausgangsgedanke von Rhythmus. Die wissenschaftliche Beweislage zu tatsächlichen Leistungsunterschieden ist allerdings uneinheitlich (siehe nächste Frage) – deshalb kombiniert Rhythmus die Phasen-Empfehlung bewusst mit deinem täglichen Energie-Check-in: fühlst du dich unabhängig von der "erwarteten" Phase schwächer, schlägt die App trotzdem eine sanftere Alternative vor.',
     },
     {
       q: "Bedeutet das, meine Leistungsfähigkeit ist in bestimmten Phasen wirklich schlechter?",
-      a: "Nicht zwangsläufig. Aktuelle systematische Übersichtsarbeiten (2024/2025) kommen überwiegend zu dem Schluss, dass hormonelle Schwankungen im Zyklus die sportliche Leistungsfähigkeit im Mittel nur gering oder gar nicht beeinflussen — einzelne Studien finden kleine Unterschiede bei Beweglichkeit (Ovulationsphase), aerober/anaerober Kapazität und Muskelkater-Empfinden (Menstruations- und Prämenstruationsphase), aber die Ergebnisse sind uneinheitlich und die Studienqualität schwankt stark. Eine McMaster-Studie fand z. B. keinen messbaren Unterschied beim Muskelaufbau zwischen den Zyklusphasen. Rhythmus versteht die Phasen-Empfehlungen daher als groben Rahmen und Impuls zur Selbstbeobachtung, nicht als physiologisches Gesetz.",
+      a: "Nicht zwangsläufig. Aktuelle systematische Übersichtsarbeiten (2024/2025) kommen überwiegend zu dem Schluss, dass hormonelle Schwankungen im Zyklus die sportliche Leistungsfähigkeit im Mittel nur gering oder gar nicht beeinflussen – einzelne Studien finden kleine Unterschiede bei Beweglichkeit (Ovulationsphase), aerober/anaerober Kapazität und Muskelkater-Empfinden (Menstruations- und Prämenstruationsphase), aber die Ergebnisse sind uneinheitlich und die Studienqualität schwankt stark. Eine McMaster-Studie fand z. B. keinen messbaren Unterschied beim Muskelaufbau zwischen den Zyklusphasen. Rhythmus versteht die Phasen-Empfehlungen daher als groben Rahmen und Impuls zur Selbstbeobachtung, nicht als physiologisches Gesetz.",
     },
     {
       q: "Wie zuverlässig ist die Phasen- und Eisprung-Vorhersage?",
-      a: 'Rhythmus nutzt die verbreitete Kalendermethode: der Eisprung wird 14 Tage vor der nächsten erwarteten Periode verankert, weil die Lutealphase (die Zeit zwischen Eisprung und Periode) über Zyklen hinweg erfahrungsgemäß deutlich konstanter ist als die Zeit davor. Das ist dieselbe Grundlage, die auch andere Zyklus-Apps verwenden. Wichtig zu wissen: Kalendermethoden sind Schätzungen — Studien zeigen, dass selbst bei einem "klassischen" 28-Tage-Zyklus nur bei einem Bruchteil der Frauen der Eisprung tatsächlich exakt an Tag 14 stattfindet. Je mehr eigene Periodendaten du einträgst, desto genauer wird die Berechnung, weil sie sich dann an deiner echten Historie orientiert statt an einem pauschalen Durchschnittswert. Bei hormoneller Verhütung, unregelmäßigem Zyklus oder in der Perimenopause ist die Vorhersage grundsätzlich weniger zuverlässig.',
+      a: 'Rhythmus nutzt die verbreitete Kalendermethode: der Eisprung wird 14 Tage vor der nächsten erwarteten Periode verankert, weil die Lutealphase (die Zeit zwischen Eisprung und Periode) über Zyklen hinweg erfahrungsgemäß deutlich konstanter ist als die Zeit davor. Das ist dieselbe Grundlage, die auch andere Zyklus-Apps verwenden. Wichtig zu wissen: Kalendermethoden sind Schätzungen – Studien zeigen, dass selbst bei einem "klassischen" 28-Tage-Zyklus nur bei einem Bruchteil der Frauen der Eisprung tatsächlich exakt an Tag 14 stattfindet. Je mehr eigene Periodendaten du einträgst, desto genauer wird die Berechnung, weil sie sich dann an deiner echten Historie orientiert statt an einem pauschalen Durchschnittswert. Bei hormoneller Verhütung, unregelmäßigem Zyklus oder in der Perimenopause ist die Vorhersage grundsätzlich weniger zuverlässig.',
     },
     {
       q: "Woher kommt mein Kalorienziel?",
-      a: "Aus der Mifflin-St-Jeor-Formel — einer der am besten untersuchten Schätzformeln für den Grundumsatz, die in Validierungsstudien bei gesunden Erwachsenen im Schnitt am genauesten abschneidet. Der Grundumsatz wird mit deinem Aktivitätsfaktor (aus Trainingstagen und -intensität) hochgerechnet und je nach Zielgewicht leicht angepasst. Wie jede Formel ist das eine Schätzung, keine Messung — bei starkem Über- oder Untergewicht oder besonderen gesundheitlichen Umständen kann die Abweichung größer ausfallen.",
+      a: "Aus der Mifflin-St-Jeor-Formel – einer der am besten untersuchten Schätzformeln für den Grundumsatz, die in Validierungsstudien bei gesunden Erwachsenen im Schnitt am genauesten abschneidet. Der Grundumsatz wird mit deinem Aktivitätsfaktor (aus Trainingstagen und -intensität) hochgerechnet und je nach Zielgewicht leicht angepasst. Wie jede Formel ist das eine Schätzung, keine Messung – bei starkem Über- oder Untergewicht oder besonderen gesundheitlichen Umständen kann die Abweichung größer ausfallen.",
     },
     {
       q: "Warum wird nur Protein als Makronährstoff einzeln vorgegeben, nicht Kohlenhydrate oder Fett?",
-      a: 'Weil Protein der Nährstoff ist, bei dem "nur auf Kalorien achten" am ehesten zu wenig ist — und weil sich der Bedarf mit der Lebensphase deutlich verändert. Die International Society of Sports Nutrition empfiehlt aktiven Frauen 1,6–2,2 g Protein pro Kilogramm Körpergewicht, mit dem oberen Bereich (1,8–2,0 g/kg) speziell für peri- und postmenopausale Frauen — weil der sinkende Östrogenspiegel eine sogenannte anabole Resistenz der Muskulatur mit sich bringt, also mehr Protein nötig ist, um denselben Muskelerhalt wie zuvor zu erreichen. Rhythmus setzt deshalb 1,7 g/kg in den Aufbaujahren und rund um eine Schwangerschaft an, 1,9 g/kg in der Perimenopause und 2,0 g/kg in der Menopause. Kohlenhydrate und Fett werden nicht separat vorgegeben — die Idee ist, dass sich diese über die vorgeschlagenen, bereits phasenspezifisch ausbalancierten Rezepte von selbst füllen.',
+      a: 'Weil Protein der Nährstoff ist, bei dem "nur auf Kalorien achten" am ehesten zu wenig ist – und weil sich der Bedarf mit der Lebensphase deutlich verändert. Die International Society of Sports Nutrition empfiehlt aktiven Frauen 1,6–2,2 g Protein pro Kilogramm Körpergewicht, mit dem oberen Bereich (1,8–2,0 g/kg) speziell für peri- und postmenopausale Frauen – weil der sinkende Östrogenspiegel eine sogenannte anabole Resistenz der Muskulatur mit sich bringt, also mehr Protein nötig ist, um denselben Muskelerhalt wie zuvor zu erreichen. Rhythmus setzt deshalb 1,7 g/kg in den Aufbaujahren und rund um eine Schwangerschaft an, 1,9 g/kg in der Perimenopause und 2,0 g/kg in der Menopause. Kohlenhydrate und Fett werden nicht separat vorgegeben – die Idee ist, dass sich diese über die vorgeschlagenen, bereits phasenspezifisch ausbalancierten Rezepte von selbst füllen.',
     },
     {
       q: "Was hat es mit dem Blueprint-inspirierten Supplement-Stack auf sich?",
-      a: "Die Auswahl orientiert sich am Blueprint-Protokoll von Bryan Johnson — dem ursprünglichen Grundgedanken hinter Rhythmus — und überträgt dessen Ansatz einer auf Langlebigkeit ausgerichteten Supplement-Einnahme auf diese App. Die konkreten Produkte stammen von sunday.de; es besteht keine Werbepartnerschaft, das Sortiment passt lediglich inhaltlich gut zum Protokoll, und die Empfehlung beruht auf eigener Nutzungserfahrung. Herstellerangaben sind nicht unabhängig laboranalysiert — vor Einnahme immer die aktuelle Produktseite bzw. das Etikett prüfen.",
+      a: "Die Auswahl orientiert sich am Blueprint-Protokoll von Bryan Johnson – dem ursprünglichen Grundgedanken hinter Rhythmus – und überträgt dessen Ansatz einer auf Langlebigkeit ausgerichteten Supplement-Einnahme auf diese App. Die konkreten Produkte stammen von sunday.de; es besteht keine Werbepartnerschaft, das Sortiment passt lediglich inhaltlich gut zum Protokoll, und die Empfehlung beruht auf eigener Nutzungserfahrung. Herstellerangaben sind nicht unabhängig laboranalysiert – vor Einnahme immer die aktuelle Produktseite bzw. das Etikett prüfen.",
     },
     {
       q: "Ist das, was Rhythmus vorschlägt, medizinischer Rat?",
-      a: "Nein. Alle Angaben zu Training, Ernährung, Kalorien- und Proteinzielen sowie Supplementen sind allgemeine Orientierung auf Basis öffentlich zugänglicher Forschung — keine individuelle medizinische, ernährungsmedizinische oder trainingswissenschaftliche Beratung. Bei bestehenden Erkrankungen, Schwangerschaft, Kinderwunsch, Wechseljahresbeschwerden oder vor der Einnahme neuer Supplemente solltest du das immer mit einer Ärztin oder einem Arzt besprechen, idealerweise mit Blutbild.",
+      a: "Nein. Alle Angaben zu Training, Ernährung, Kalorien- und Proteinzielen sowie Supplementen sind allgemeine Orientierung auf Basis öffentlich zugänglicher Forschung – keine individuelle medizinische, ernährungsmedizinische oder trainingswissenschaftliche Beratung. Bei bestehenden Erkrankungen, Schwangerschaft, Kinderwunsch, Wechseljahresbeschwerden oder vor der Einnahme neuer Supplemente solltest du das immer mit einer Ärztin oder einem Arzt besprechen, idealerweise mit Blutbild.",
     },
     {
       q: "Was passiert mit meinen Daten?",
-      a: "Deine Daten sind privat und nur für dich sichtbar — es findet kein Tracking und keine Analyse-Software statt. Details dazu in der ",
+      a: "Deine Daten sind privat und nur für dich sichtbar – es findet kein Tracking und keine Analyse-Software statt. Details dazu in der ",
       link: { to: "/datenschutz", label: "Datenschutzerklärung" },
       aAfter: ".",
     },
@@ -167,7 +167,7 @@ const DE: HelpContent = {
   knowledgeHeading: "Zum Weiterlesen",
   knowledgeTitle: "Wissen",
   knowledgeText:
-    "Ausführliche Artikel zu Zyklus, Training und Ernährung — Eisenbedarf, Heißhunger vor der Periode, Trainieren während der Blutung, Kalorienbedarf. Mit denselben Quellen, die auch in der App stehen.",
+    "Ausführliche Artikel zu Zyklus, Training und Ernährung – Eisenbedarf, Heißhunger vor der Periode, Trainieren während der Blutung, Kalorienbedarf. Mit denselben Quellen, die auch in der App stehen.",
   knowledgeLinkLabel: "Alle Artikel ansehen →",
 
   sourcesHeading: "Wissenschaftliche Quellen",

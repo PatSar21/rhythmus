@@ -20,15 +20,15 @@ const DE_EN: Record<string, string> = {
     "Skip",
   "Willkommen bei Rhythmus":
     "Welcome to Rhythmus",
-  "Ein kurzer Rundgang durch die App — 30 Sekunden, dann kennst du dich aus. Du kannst jederzeit abbrechen.":
+  "Ein kurzer Rundgang durch die App – 30 Sekunden, dann kennst du dich aus. Du kannst jederzeit abbrechen.":
     "A quick tour of the app — 30 seconds and you'll know your way around. You can stop at any time.",
   "Heute und Zyklus":
     "Today and Cycle",
-  "„Heute“ zeigt deine aktuelle Phase, dein Energielevel und das Training des Tages. Unter „Zyklus“ findest du das Zyklusrad, den Kalender und deine Symptome — dort trägst du auch deine Periode ein.":
+  "„Heute“ zeigt deine aktuelle Phase, dein Energielevel und das Training des Tages. Unter „Zyklus“ findest du das Zyklusrad, den Kalender und deine Symptome – dort trägst du auch deine Periode ein.":
     "“Today” shows your current phase, your energy level and the day's workout. Under “Cycle” you'll find the cycle wheel, the calendar and your symptoms — that's also where you log your period.",
   "Ernährung und Supplemente":
     "Nutrition and Supplements",
-  "„Ernährung“ schlägt drei Mahlzeiten passend zu deiner Phase vor, skaliert auf dein Kalorienziel — mit Einkaufsliste. Unter „Supps“ siehst du, welche Nährstoffe in dieser Phase eine Rolle spielen.":
+  "„Ernährung“ schlägt drei Mahlzeiten passend zu deiner Phase vor, skaliert auf dein Kalorienziel – mit Einkaufsliste. Unter „Supps“ siehst du, welche Nährstoffe in dieser Phase eine Rolle spielen.":
     "“Nutrition” suggests three meals matched to your phase, scaled to your calorie target — with a shopping list. Under “Supps” you'll see which nutrients matter in this phase.",
   "Training und Profil":
     "Training and Profile",
@@ -36,7 +36,7 @@ const DE_EN: Record<string, string> = {
     "“Training” holds your weekly plan, which you can tick off day by day. Under “Profile” you'll find your data, the settings and the backup.",
   "Deine Daten bleiben hier":
     "Your data stays here",
-  "Alles wird nur auf diesem Gerät gespeichert — kein Konto, kein Server. Lade dir in den Einstellungen ab und zu eine Sicherung herunter, sonst sind die Daten weg, wenn du die App entfernst.":
+  "Alles wird nur auf diesem Gerät gespeichert – kein Konto, kein Server. Lade dir in den Einstellungen ab und zu eine Sicherung herunter, sonst sind die Daten weg, wenn du die App entfernst.":
     "Everything is stored on this device only — no account, no server. Download a backup from the settings now and then, otherwise the data is gone if you remove the app.",
   // ---- Life stages ----
   "Aufbaujahre": "Building Years",
@@ -67,7 +67,7 @@ const DE_EN: Record<string, string> = {
     "Same as the Building Years, plus pelvic floor and load adjustments if pregnancy or breastfeeding come up.",
   "Ohne Kinderwunsch: wie Aufbaujahre, Volumen an Alltag anpassen":
     "Without plans for children: same as Building Years, adjust volume to daily life",
-  "Schwangerschaft: moderates Krafttraining, keine neuen Höchstlasten, Beckenboden Pflicht — mit Ärztin/Hebamme abstimmen":
+  "Schwangerschaft: moderates Krafttraining, keine neuen Höchstlasten, Beckenboden Pflicht – mit Ärztin/Hebamme abstimmen":
     "Pregnancy: moderate strength training, no new max lifts, pelvic floor work mandatory — coordinate with your OB/midwife",
   "Postpartum: erst Rückbildung, dann 6–12 Wochen Beckenboden-/Rumpfreha, danach schrittweiser Aufbau":
     "Postpartum: recovery first, then 6–12 weeks of pelvic floor/core rehab, then gradual rebuilding",
@@ -76,14 +76,14 @@ const DE_EN: Record<string, string> = {
     "Pregnancy: approx. +300 kcal from the 2nd trimester, folic acid, more iron, no alcohol",
   "Stillzeit: ca. +500 kcal, mehr Flüssigkeit, Folat/Eisen/DHA weiterführen":
     "Breastfeeding: approx. +500 kcal, more fluids, continue folate/iron/DHA",
-  "Kinderwunsch/Schwangerschaft: Folsäure, Jod, DHA — mit Ärztin abstimmen":
+  "Kinderwunsch/Schwangerschaft: Folsäure, Jod, DHA – mit Ärztin abstimmen":
     "Trying to conceive/pregnancy: folic acid, iodine, DHA — coordinate with your doctor",
   "Kreatin & hochdosierte Supplements in Schwangerschaft pausieren":
     "Pause creatine & high-dose supplements during pregnancy",
   "Stillzeit: Vitamin D3, DHA, Jod fortführen": "Breastfeeding: continue vitamin D3, DHA, iodine",
 
   "ca. 38–50": "approx. 38–50",
-  "Jetzt intensivieren statt kürzertreten — das schützt Muskeln und Knochen am wirksamsten.":
+  "Jetzt intensivieren statt kürzertreten – das schützt Muskeln und Knochen am wirksamsten.":
     "Intensify now instead of easing off — this protects muscle and bone most effectively.",
   "Krafttraining 4x/Woche, Gewichte eher steigern als reduzieren":
     "Strength training 4x/week, increase weights rather than reduce them",
@@ -115,7 +115,7 @@ const DE_EN: Record<string, string> = {
     "Increase nutrient density per calorie, not just eat less",
   "Kalzium, falls Ernährung nicht ausreicht": "Calcium, if diet isn't enough",
   "Kreatin und Vitamin B12": "Creatine and vitamin B12",
-  "Hormonersatztherapie ist ärztliche Entscheidung, kein Supplement — als Thema mit der Gynäkologin ansprechen":
+  "Hormonersatztherapie ist ärztliche Entscheidung, kein Supplement – als Thema mit der Gynäkologin ansprechen":
     "Hormone replacement therapy is a medical decision, not a supplement — bring it up with your gynecologist",
 
   // ---- Cycle phases ----
@@ -123,7 +123,7 @@ const DE_EN: Record<string, string> = {
   "Lutealphase": "Luteal Phase",
   "Leicht bis moderat: Mobility und leichtes Krafttraining": "Light to moderate: mobility and light strength training",
   "Eisen, Magnesium, entzündungshemmend": "Iron, magnesium, anti-inflammatory",
-  "Gewicht und Sätze heute um ca. 20 % reduzieren — Fokus auf Technik statt Maximalkraft.":
+  "Gewicht und Sätze heute um ca. 20 % reduzieren – Fokus auf Technik statt Maximalkraft.":
     "Reduce weight and sets by about 20% today — focus on technique rather than max strength.",
   "Rotes Fleisch, Linsen, Kichererbsen, Spinat": "Red meat, lentils, chickpeas, spinach",
   "Dazu Vitamin C: Paprika, Zitrone, Orange": "Pair with vitamin C: bell pepper, lemon, orange",
@@ -133,27 +133,27 @@ const DE_EN: Record<string, string> = {
   "Exzessiv Kaffee": "Excessive coffee",
   "Hier die intensivsten Krafteinheiten und PR-Versuche": "Your most intense strength sessions and PR attempts go here",
   "Protein hoch, komplexe Kohlenhydrate": "Protein high, complex carbs",
-  "Höchste Belastbarkeit im Zyklus — heute ist der beste Tag für schwere Sätze und mehr Gewicht.":
+  "Höchste Belastbarkeit im Zyklus – heute ist der beste Tag für schwere Sätze und mehr Gewicht.":
     "Highest resilience in the cycle — today is the best day for heavy sets and more weight.",
   "Vollkorn, Quinoa, Süßkartoffel": "Whole grains, quinoa, sweet potato",
   "Mageres Protein: Hähnchen, Fisch, Tofu": "Lean protein: chicken, fish, tofu",
   "Fermentiertes: Kimchi, Joghurt, Sauerkraut": "Fermented foods: kimchi, yogurt, sauerkraut",
-  "Höchste Leistungsfähigkeit — HIIT, schwere Sätze": "Peak performance — HIIT, heavy sets",
+  "Höchste Leistungsfähigkeit – HIIT, schwere Sätze": "Peak performance — HIIT, heavy sets",
   "Antioxidantien, viel Wasser": "Antioxidants, plenty of water",
-  "Spitzenleistung rund um den Eisprung möglich — heute sind PR-Versuche und explosive Übungen gut geeignet.":
+  "Spitzenleistung rund um den Eisprung möglich – heute sind PR-Versuche und explosive Übungen gut geeignet.":
     "Peak performance possible around ovulation — today is well suited for PR attempts and explosive exercises.",
   "Beeren, Zitrusfrüchte": "Berries, citrus fruits",
   "Grünes Blattgemüse": "Leafy greens",
   "Nüsse und Kürbiskerne (Zink)": "Nuts and pumpkin seeds (zinc)",
   "Volumen runter, Fokus auf Ausdauer und Technik": "Volume down, focus on endurance and technique",
   "Mehr Kalorien (+100–300 kcal), Kalzium, B6 gegen PMS": "More calories (+100–300 kcal), calcium, B6 for PMS",
-  "Volumen und Gewicht heute etwas reduzieren — Fokus auf saubere Technik und Ausdauer statt Maximalkraft.":
+  "Volumen und Gewicht heute etwas reduzieren – Fokus auf saubere Technik und Ausdauer statt Maximalkraft.":
     "Reduce volume and weight a bit today — focus on clean technique and endurance rather than max strength.",
   "Vollkornprodukte, Hülsenfrüchte": "Whole grain products, legumes",
   "Milchprodukte oder angereicherte Alternativen (Kalzium)": "Dairy or fortified alternatives (calcium)",
   "Bananen (B6, Kalium)": "Bananas (B6, potassium)",
   "Kürbiskerne, Spinat (Magnesium)": "Pumpkin seeds, spinach (magnesium)",
-  "Zu viel Salz, Alkohol, Koffein — verstärken PMS-Symptome": "Too much salt, alcohol, caffeine — worsen PMS symptoms",
+  "Zu viel Salz, Alkohol, Koffein – verstärken PMS-Symptome": "Too much salt, alcohol, caffeine — worsen PMS symptoms",
 
   // ---- Recipes: titles ----
   "Porridge mit Leinsamen und Beeren": "Porridge with Flaxseed and Berries",
@@ -387,7 +387,7 @@ const DE_EN: Record<string, string> = {
   "Burpees": "Burpees",
   "Sprints (Rad oder Laufen)": "Sprints (bike or run)",
   "Ruhetag": "Rest Day",
-  "Kein Training — optional leichter Spaziergang": "No training — optional easy walk",
+  "Kein Training – optional leichter Spaziergang": "No training — optional easy walk",
 
   // ---- Reps strings ----
   "8 Wdh.": "8 reps",
@@ -446,16 +446,16 @@ const DE_EN: Record<string, string> = {
   "Deine Daten sind privat und nur für dich sichtbar.": "Your data is private and visible only to you.",
   "Unverkäufliches Liebhaberprojekt, komplett kostenfrei.": "Not for sale — a passion project, completely free.",
   "Dein Zyklus, verstanden": "Your cycle, understood",
-  "Erkenne auf einen Blick deine aktuelle Phase — und was sie für Energie, Körper und Stimmung bedeutet.":
+  "Erkenne auf einen Blick deine aktuelle Phase – und was sie für Energie, Körper und Stimmung bedeutet.":
     "See your current phase at a glance — and what it means for energy, body, and mood.",
   "Periode selbst eintragen": "Log your period yourself",
-  "Zykluslänge und Phasen berechnen sich automatisch aus deinen eigenen Periodendaten — wie in Flo oder Clue.":
+  "Zykluslänge und Phasen berechnen sich automatisch aus deinen eigenen Periodendaten – wie in Flo oder Clue.":
     "Cycle length and phases are calculated automatically from your own period data — like in Flo or Clue.",
   "Training nach Phase": "Training by phase",
-  "Trainingspläne mit Satz-für-Satz-Log, die sich automatisch an deine Zyklusphase anpassen — schwer, wenn du kannst, sanft, wenn nötig.":
+  "Trainingspläne mit Satz-für-Satz-Log, die sich automatisch an deine Zyklusphase anpassen – schwer, wenn du kannst, sanft, wenn nötig.":
     "Training plans with a set-by-set log that automatically adapt to your cycle phase — heavy when you can, gentle when needed.",
   "Ernährung, die passt": "Nutrition that fits",
-  "Rezepte und Einkaufslisten abgestimmt auf deine Ernährungsform und die aktuelle Phase — inklusive eigener Wunschgerichte.":
+  "Rezepte und Einkaufslisten abgestimmt auf deine Ernährungsform und die aktuelle Phase – inklusive eigener Wunschgerichte.":
     "Recipes and shopping lists tailored to your diet type and current phase — including your own custom recipes.",
   "Energie im Blick": "Energy at a glance",
   "Täglicher Check-in zeigt dir, wie sich deine Energie über den Zyklus hinweg verändert.":
@@ -464,7 +464,7 @@ const DE_EN: Record<string, string> = {
   "Blueprint-inspirierter Supplement-Stack je Zyklusphase, plus Installation als App auf deinem Homescreen.":
     "Blueprint-inspired supplement stack per cycle phase, plus installation as an app on your home screen.",
   "Die vier Zyklusphasen": "The four cycle phases",
-  "Jede Phase bringt andere Bedürfnisse mit — Rhythmus passt Training und Ernährung automatisch an.":
+  "Jede Phase bringt andere Bedürfnisse mit – Rhythmus passt Training und Ernährung automatisch an.":
     "Each phase brings different needs — Rhythmus automatically adapts training and nutrition.",
   "Sport, Ernährung & Energie auf deinen Zyklus abgestimmt": "Fitness, nutrition & energy tuned to your cycle",
   "Rhythmus begleitet dich durch alle Phasen deines Zyklus mit personalisierten Empfehlungen für Training, Ernährung und Wohlbefinden.":
@@ -502,13 +502,13 @@ const DE_EN: Record<string, string> = {
   "Periode heute beendet": "Period ended today",
   "deiner Periode": "of your period",
   "Letzten Eintrag rückgängig machen": "Undo last entry",
-  "Startwert, bis du deine Periode über \"Periode beginnt heute\" auf der Startseite einträgst — danach berechnet Rhythmus Zykluslänge und Periodendauer automatisch aus deiner Historie.":
+  "Startwert, bis du deine Periode über \"Periode beginnt heute\" auf der Startseite einträgst – danach berechnet Rhythmus Zykluslänge und Periodendauer automatisch aus deiner Historie.":
     "A starting point until you log your period with \"Period starts today\" on the home screen — after that, Rhythmus calculates your cycle length and period duration automatically from your history.",
   "Aus deiner Historie berechnet": "Calculated from your history",
   "Tage Zyklus": "day cycle",
   "Tage Periode": "day period",
   "überschreibt die Werte oben automatisch.": "automatically overrides the values above.",
-  "In der Perimenopause wird der Zyklus oft unregelmäßig — nutze einen groben Schätzwert, du kannst das Datum jederzeit korrigieren.":
+  "In der Perimenopause wird der Zyklus oft unregelmäßig – nutze einen groben Schätzwert, du kannst das Datum jederzeit korrigieren.":
     "In perimenopause the cycle is often irregular — use a rough estimate, you can correct the date anytime.",
   "Ein paar Körperdaten": "A few body stats",
   "Damit Portionsgrößen und Nährstoffziele zu dir passen, nicht zu einer Durchschnittsperson.":
@@ -589,7 +589,7 @@ const DE_EN: Record<string, string> = {
   "Dein Trainingsfokus in": "Your training focus in",
   "Wochenplan": "Weekly plan",
   "Herunterladen": "Download",
-  "Intensität an die Zyklusphase anpassen — siehe Hinweis oben.": "Adjust intensity to your cycle phase — see note above.",
+  "Intensität an die Zyklusphase anpassen – siehe Hinweis oben.": "Adjust intensity to your cycle phase — see note above.",
 
   // ---- Nutrition ----
   "ändern": "change",
@@ -598,7 +598,7 @@ const DE_EN: Record<string, string> = {
   "Deine Tagesziele": "Your Daily Targets",
   "kcal/Tag": "kcal/day",
   "Protein/Tag": "Protein/day",
-  "Grobe Schätzung auf Basis deiner Angaben — kein medizinischer Rat. Rezeptmengen unten sind bereits darauf skaliert.":
+  "Grobe Schätzung auf Basis deiner Angaben – kein medizinischer Rat. Rezeptmengen unten sind bereits darauf skaliert.":
     "Rough estimate based on your inputs — not medical advice. Recipe amounts below are already scaled to it.",
   "Heute ·": "Today ·",
   "Heute eher meiden:": "Better avoid today:",
@@ -614,10 +614,10 @@ const DE_EN: Record<string, string> = {
 
   // ---- Supplements page ----
   "← Ernährung": "← Nutrition",
-  "Eigener Bereich, getrennt von den allgemeinen Lebensphasen-Empfehlungen — konkrete Produkte mit Dosierung und Wirkstoffen.":
+  "Eigener Bereich, getrennt von den allgemeinen Lebensphasen-Empfehlungen – konkrete Produkte mit Dosierung und Wirkstoffen.":
     "A dedicated area, separate from the general life-stage guidance — specific products with dosage and active ingredients.",
   "Empfehlung": "Recommendation",
-  "Diese Auswahl orientiert sich am Blueprint-Protokoll von Bryan Johnson — dem Grundgedanken von Rhythmus seit Projektstart — und überträgt dessen Ansatz einer optimierten, auf Langlebigkeit ausgerichteten Supplement-Aufnahme auf diese App. Keine medizinische Vorgabe, sondern eine Empfehlung als Ausgangspunkt für dein eigenes Protokoll.":
+  "Diese Auswahl orientiert sich am Blueprint-Protokoll von Bryan Johnson – dem Grundgedanken von Rhythmus seit Projektstart – und überträgt dessen Ansatz einer optimierten, auf Langlebigkeit ausgerichteten Supplement-Aufnahme auf diese App. Keine medizinische Vorgabe, sondern eine Empfehlung als Ausgangspunkt für dein eigenes Protokoll.":
     "This selection follows Bryan Johnson's Blueprint protocol — the founding idea behind Rhythmus — applying its approach to optimized, longevity-focused supplement intake to this app. Not medical guidance, but a recommendation as a starting point for your own protocol.",
   "Es besteht keine Werbepartnerschaft mit sunday.de. Das Sortiment passt lediglich ideal zum Protokoll, und die Empfehlung beruht auf eigener Nutzungserfahrung.":
     "There is no advertising partnership with sunday.de. Their range simply fits the protocol well, and this recommendation is based on personal experience using it.",
@@ -635,11 +635,11 @@ const DE_EN: Record<string, string> = {
   "Protein hoch, komplexe Kohlenhydrate, Fermentiertes für die Darmflora": "High protein, complex carbs, fermented foods for gut health",
   "Antioxidantien, Zink": "Antioxidants, zinc",
   "Kalzium, Vitamin B6 gegen PMS, Magnesium": "Calcium, vitamin B6 for PMS, magnesium",
-  "Eisen und Magnesium sind jetzt über den Cycle Complex Botanicals abgedeckt — ein separates Eisenpräparat lohnt sich trotzdem erst nach einem Blutbild.":
+  "Eisen und Magnesium sind jetzt über den Cycle Complex Botanicals abgedeckt – ein separates Eisenpräparat lohnt sich trotzdem erst nach einem Blutbild.":
     "Iron and magnesium are now covered by the Cycle Complex Botanicals — a separate iron supplement is still only worth it after a blood test.",
-  "Kein spezifisches Supplement nötig — der Fokus liegt hier auf Ernährung, nicht auf Nahrungsergänzung.":
+  "Kein spezifisches Supplement nötig – der Fokus liegt hier auf Ernährung, nicht auf Nahrungsergänzung.":
     "No specific supplement needed here — the focus is on food, not supplementation.",
-  "Zink ist über den Cycle Complex Botanicals im Sortiment enthalten (Fokus Menstruation/Luteal) — ein eigenständiges Ovulations-Produkt gibt es dafür nicht.":
+  "Zink ist über den Cycle Complex Botanicals im Sortiment enthalten (Fokus Menstruation/Luteal) – ein eigenständiges Ovulations-Produkt gibt es dafür nicht.":
     "Zinc is included via the Cycle Complex Botanicals (focused on menstruation/luteal) — there's no standalone ovulation-phase product for it.",
   "Vitamin B6 und Magnesium sind jetzt über den Cycle Complex Botanicals abgedeckt, ergänzt um Melatonin Pflanzlich für die in dieser Phase häufigen Schlafstörungen. Kalzium bleibt im aktuellen Sortiment eine Lücke.":
     "Vitamin B6 and magnesium are now covered by the Cycle Complex Botanicals, complemented by Melatonin Plant-Based for the sleep disruption common in this phase. Calcium remains a gap in the current range.",
@@ -664,8 +664,8 @@ const DE_EN: Record<string, string> = {
   "2 Kapseln (im Plan)": "2 capsules (per plan)",
   "10 g (ca. 1 gehäufter EL)": "10 g (about 1 heaping tbsp)",
 
-  "Herstellerempfehlung — 1 Kapsel": "Manufacturer recommendation — 1 capsule",
-  "Rhythmus-Plan — 2 Kapseln": "Rhythmus plan — 2 capsules",
+  "Herstellerempfehlung – 1 Kapsel": "Manufacturer recommendation — 1 capsule",
+  "Rhythmus-Plan – 2 Kapseln": "Rhythmus plan — 2 capsules",
 
   "Vitamin D3": "Vitamin D3",
   "Vitamin K2 (MK7)": "Vitamin K2 (MK7)",
@@ -716,21 +716,21 @@ const DE_EN: Record<string, string> = {
   "Kinder unter 7 Jahren.": "Children under 7 years old.",
   "Piperin ist ein CYP3A4-Hemmer und kann den Medikamenten-Metabolismus beeinflussen.":
     "Piperine is a CYP3A4 inhibitor and can affect how medications are metabolized.",
-  "Fermentiert mit Koji-Pilz (Aspergillus oryzae) — kein Speise-/Vitalpilz, erscheint nicht als Zutat im Endprodukt.":
+  "Fermentiert mit Koji-Pilz (Aspergillus oryzae) – kein Speise-/Vitalpilz, erscheint nicht als Zutat im Endprodukt.":
     "Fermented with koji mold (Aspergillus oryzae) — not a culinary/medicinal mushroom, and doesn't appear as an ingredient in the final product.",
-  "Kann die Blutgerinnung beeinflussen — Vorsicht bei Blutverdünnern oder vor Eingriffen.":
+  "Kann die Blutgerinnung beeinflussen – Vorsicht bei Blutverdünnern oder vor Eingriffen.":
     "May affect blood clotting — use caution with blood thinners or before procedures.",
-  "Der Plan sieht 2 Kapseln/Tag vor — das liegt über der Herstellerempfehlung von 1 Kapsel/Tag.":
+  "Der Plan sieht 2 Kapseln/Tag vor – das liegt über der Herstellerempfehlung von 1 Kapsel/Tag.":
     "The plan calls for 2 capsules/day — above the manufacturer's recommendation of 1 capsule/day.",
-  "Schwangerschaft, Stillzeit. Mönchspfeffer kann den Hormonhaushalt beeinflussen — bei hormoneller Verhütung (z. B. der Pille) vorab ärztlich abklären.":
+  "Schwangerschaft, Stillzeit. Mönchspfeffer kann den Hormonhaushalt beeinflussen – bei hormoneller Verhütung (z. B. der Pille) vorab ärztlich abklären.":
     "Pregnancy, breastfeeding. Chasteberry can affect hormone balance — check with a doctor beforehand if using hormonal contraception (e.g. the pill).",
-  "Deckt Eisen, Magnesium, Vitamin B6 und Zink in einem Produkt ab — separate Einzelpräparate dafür sind bei Einnahme meist nicht zusätzlich nötig. Genaue mg-Angaben stehen auf der Produktseite.":
+  "Deckt Eisen, Magnesium, Vitamin B6 und Zink in einem Produkt ab – separate Einzelpräparate dafür sind bei Einnahme meist nicht zusätzlich nötig. Genaue mg-Angaben stehen auf der Produktseite.":
     "Covers iron, magnesium, vitamin B6, and zinc in one product — separate individual supplements for these usually aren't needed on top of it. Exact mg amounts are on the product page.",
   "Schwangerschaft, Stillzeit, Kinder und Jugendliche. Nur zur kurzfristigen Anwendung, abends vor dem Schlafengehen.":
     "Pregnancy, breastfeeding, children and adolescents. For short-term use only, in the evening before bed.",
-  "Johanniskraut-Extrakt ist ein starker CYP3A4-Induktor und kann die Wirkung hormoneller Verhütungsmittel (z. B. der Pille), Antidepressiva und Blutverdünnern abschwächen — vor Einnahme unbedingt ärztlich abklären.":
+  "Johanniskraut-Extrakt ist ein starker CYP3A4-Induktor und kann die Wirkung hormoneller Verhütungsmittel (z. B. der Pille), Antidepressiva und Blutverdünnern abschwächen – vor Einnahme unbedingt ärztlich abklären.":
     "St. John's wort extract is a strong CYP3A4 inducer and can weaken the effect of hormonal contraceptives (e.g. the pill), antidepressants, and blood thinners — check with a doctor before taking.",
-  "Nicht vegan — aus Weiderind. Bei Fischallergie oder veganer Ernährung nicht geeignet.":
+  "Nicht vegan – aus Weiderind. Bei Fischallergie oder veganer Ernährung nicht geeignet.":
     "Not vegan — from grass-fed cattle. Not suitable for fish allergies or a vegan diet.",
 
   // ---- Cycle overview ----
@@ -741,7 +741,7 @@ const DE_EN: Record<string, string> = {
   "Tippe auf eine Phase für Training, Rezepte und Einkaufsliste.": "Tap a phase for training, recipes, and shopping list.",
   "Training:": "Training:",
   "Ernährung:": "Nutrition:",
-  "Bei hormoneller Verhütung oder unregelmäßigem Zyklus (z. B. in der Perimenopause) sind diese Phasen eine grobe Orientierung — höre auf deine Tagesform.":
+  "Bei hormoneller Verhütung oder unregelmäßigem Zyklus (z. B. in der Perimenopause) sind diese Phasen eine grobe Orientierung – höre auf deine Tagesform.":
     "If you're on hormonal birth control or have an irregular cycle (e.g. in perimenopause), these phases are a rough guide — listen to how you feel each day.",
 
   // ---- Ovulation prediction ----
@@ -753,7 +753,7 @@ const DE_EN: Record<string, string> = {
   "Tag)": "day)",
   "Fruchtbares Fenster": "Fertile Window",
   "Nächste Periode": "Next Period",
-  "Schätzung nach der Kalendermethode — bei unregelmäßigem Zyklus (z. B. Perimenopause oder hormonelle Verhütung) weniger zuverlässig.":
+  "Schätzung nach der Kalendermethode – bei unregelmäßigem Zyklus (z. B. Perimenopause oder hormonelle Verhütung) weniger zuverlässig.":
     "Estimate based on the calendar method — less reliable with an irregular cycle (e.g. perimenopause or hormonal birth control).",
 
   // ---- Phase detail ----
@@ -776,7 +776,7 @@ const DE_EN: Record<string, string> = {
   "+ Satz eintragen": "+ Log a set",
   "kg": "kg",
   "Wdh.": "reps",
-  "Du fühlst dich heute schwächer — hier ein sanfterer Vorschlag.": "You said you're feeling low today — here's a gentler suggestion.",
+  "Du fühlst dich heute schwächer – hier ein sanfterer Vorschlag.": "You said you're feeling low today — here's a gentler suggestion.",
   "Trotzdem geplantes Training zeigen": "Show planned workout anyway",
   "Protokolliert": "Logged",
   "Sätze protokolliert": "sets logged",
@@ -792,11 +792,11 @@ const DE_EN: Record<string, string> = {
   "Meine Rezepte": "My Recipes",
   "Abbrechen": "Cancel",
   "+ Wunschgericht hinzufügen": "+ Add your own dish",
-  "Deine eigenen Rezepte — unabhängig von Phase und Jahreszeit, immer sichtbar.":
+  "Deine eigenen Rezepte – unabhängig von Phase und Jahreszeit, immer sichtbar.":
     "Your own recipes — independent of phase and season, always visible.",
   "Name des Gerichts": "Dish name",
-  "Zutaten — eine pro Zeile": "Ingredients — one per line",
-  "Zubereitung — ein Schritt pro Zeile": "Instructions — one step per line",
+  "Zutaten – eine pro Zeile": "Ingredients — one per line",
+  "Zubereitung – ein Schritt pro Zeile": "Instructions — one step per line",
   "Rezept speichern": "Save recipe",
   "Noch keine eigenen Rezepte hinzugefügt.": "No recipes of your own yet.",
   "Rezept löschen": "Delete recipe",
@@ -826,7 +826,7 @@ const DE_EN: Record<string, string> = {
     "Automatically calculated from your training inputs and used in your calorie target.",
   "Eigene Sportart (optional)": "Your own sport (optional)",
   "Eigene Sportart pro Tag (optional)": "Your own sport per day (optional)",
-  "Übungen pro Tag anpassen kannst du später jederzeit auf der Sport-Seite — direkt bei den Übungen, die du ändern möchtest.":
+  "Übungen pro Tag anpassen kannst du später jederzeit auf der Sport-Seite – direkt bei den Übungen, die du ändern möchtest.":
     "You can adjust exercises per day any time later on the Sport page — right where the exercises you want to change are shown.",
   "z. B. Laufen, Schwimmen, Yoga, Fußball …": "e.g. running, swimming, yoga, football …",
   "Trägst du für einen Tag eine eigene Sportart ein, ersetzt sie an genau diesem Tag den Rhythmus-Standardplan (Kraft/Cardio/Ruhetag).":
@@ -839,10 +839,10 @@ const DE_EN: Record<string, string> = {
   "Training erledigt": "Training done",
 
   "Daten sichern": "Back up your data",
-  "Rhythmus speichert alles nur auf diesem Gerät. Lade dir regelmäßig eine Sicherung herunter — sonst sind deine Daten weg, wenn du die App entfernst oder das Gerät wechselst.": "Rhythmus stores everything on this device only. Download a backup regularly — otherwise your data is gone if you remove the app or switch devices.",
+  "Rhythmus speichert alles nur auf diesem Gerät. Lade dir regelmäßig eine Sicherung herunter – sonst sind deine Daten weg, wenn du die App entfernst oder das Gerät wechselst.": "Rhythmus stores everything on this device only. Download a backup regularly — otherwise your data is gone if you remove the app or switch devices.",
   "Sicherung herunterladen": "Download backup",
   "Sicherung einspielen": "Restore backup",
-  "Sicherung eingespielt — die App wird neu geladen.": "Backup restored — reloading the app.",
+  "Sicherung eingespielt – die App wird neu geladen.": "Backup restored — reloading the app.",
   "Datei konnte nicht gelesen werden.": "Could not read that file.",
   "Bitte wähle eine Sicherungsdatei, die du hier exportiert hast.": "Please pick a backup file you exported here.",
   "Beim Einspielen wird dein aktueller Stand vollständig ersetzt.": "Restoring replaces your current data completely.",
@@ -867,7 +867,7 @@ const DE_EN: Record<string, string> = {
   "Eigene Rezepte": "Your own recipes",
   "Eigene Supplemente": "Your own supplements",
   "Zur App": "Go to the app",
-  "Lade dir am besten gleich in den Einstellungen eine Sicherung herunter — deine Daten liegen ab jetzt nur noch auf diesem Gerät.": "Best download a backup in the settings right away — from now on your data lives only on this device.",
+  "Lade dir am besten gleich in den Einstellungen eine Sicherung herunter – deine Daten liegen ab jetzt nur noch auf diesem Gerät.": "Best download a backup in the settings right away — from now on your data lives only on this device.",
   "Das hat nicht geklappt": "That did not work",
   "Erneut versuchen": "Try again",
   "Schon ein Konto gehabt? Daten übernehmen": "Had an account before? Import your data",
@@ -932,7 +932,7 @@ const DE_EN: Record<string, string> = {
   "Deine Periode": "Your period",
   "Kalorien / Tag": "Calories / day",
   "Protein / Tag": "Protein / day",
-  "Heute ist Ruhetag — Regeneration zählt auch.": "Today is a rest day — recovery counts too.",
+  "Heute ist Ruhetag – Regeneration zählt auch.": "Today is a rest day — recovery counts too.",
   "Zyklus-Daten": "Cycle data",
   "Letzte Periode": "Last period",
   "Periodendauer": "Period length",
@@ -948,10 +948,10 @@ const DE_EN: Record<string, string> = {
   "wird automatisch aus deinen Trainingsangaben berechnet und fließt in dein Kalorienziel ein.":
     "is calculated automatically from your training details and feeds into your calorie target.",
   "Deine Daten": "Your data",
-  "Ohne Konto — deine Daten bleiben lokal auf diesem Gerät.": "No account needed — your data stays locally on this device.",
+  "Ohne Konto – deine Daten bleiben lokal auf diesem Gerät.": "No account needed — your data stays locally on this device.",
   "Alle Daten löschen": "Delete all data",
   "Alle Daten wirklich löschen?": "Really delete all data?",
-  "Alle deine Daten — Profil, Zyklus- und Trainingshistorie, eigene Rezepte — werden unwiderruflich gelöscht. Das kann nicht rückgängig gemacht werden.":
+  "Alle deine Daten – Profil, Zyklus- und Trainingshistorie, eigene Rezepte – werden unwiderruflich gelöscht. Das kann nicht rückgängig gemacht werden.":
     "All your data — profile, cycle and training history, your own recipes — will be permanently deleted. This cannot be undone.",
   "Wird gelöscht …": "Deleting …",
   "Endgültig löschen": "Delete permanently",
@@ -973,7 +973,7 @@ const DE_EN: Record<string, string> = {
   "Krämpfe": "Cramps",
   "Heißhunger": "Cravings",
   "Gute Laune": "Good mood",
-  "Tippe im Kalender auf einen Tag — auch vergangene Einträge lassen sich bearbeiten, und der errechnete Eisprung passt sich automatisch an.":
+  "Tippe im Kalender auf einen Tag – auch vergangene Einträge lassen sich bearbeiten, und der errechnete Eisprung passt sich automatisch an.":
     "Tap a day in the calendar — past entries can be edited too, and the calculated ovulation adjusts automatically.",
   "läuft": "ongoing",
   "Periode läuft": "Period ongoing",
@@ -1045,7 +1045,7 @@ const DE_EN: Record<string, string> = {
   "Anmelden": "Sign in",
   "Neu hier? Registrieren": "New here? Sign up",
   "Schon ein Konto? Anmelden": "Already have an account? Sign in",
-  "Bestätigungslink wurde an deine E-Mail geschickt — bitte E-Mail-Postfach prüfen.":
+  "Bestätigungslink wurde an deine E-Mail geschickt – bitte E-Mail-Postfach prüfen.":
     "A confirmation link has been sent to your email — please check your inbox.",
   "Kein E-Mail erhalten? Erneut senden": "Didn't get an email? Resend",
   "Wird gesendet …": "Sending …",
@@ -1404,15 +1404,15 @@ const DE_EN: Record<string, string> = {
   "Errechneter Eisprung": "Estimated ovulation",
   "Periode eintragen": "Log your period",
   "Portionen ändern": "Change servings",
-  "Grobe Schätzung auf Basis deiner Angaben — kein medizinischer Rat. Rezeptmengen oben sind bereits darauf skaliert.":
+  "Grobe Schätzung auf Basis deiner Angaben – kein medizinischer Rat. Rezeptmengen oben sind bereits darauf skaliert.":
     "A rough estimate based on your entries — not medical advice. The recipe amounts above are already scaled to it.",
-  "Startwert, bis du deine Periode über „Periode beginnt heute\" auf der Startseite einträgst — danach berechnet Rhythmus Zykluslänge und Periodendauer automatisch aus deiner Historie.":
+  "Startwert, bis du deine Periode über „Periode beginnt heute\" auf der Startseite einträgst – danach berechnet Rhythmus Zykluslänge und Periodendauer automatisch aus deiner Historie.":
     "A starting value until you log your period via \u201CPeriod starts today\u201D on the home screen — after that, Rhythmus calculates cycle length and period duration from your history automatically.",
   "Quellen zu diesen Angaben": "Sources for this information",
   "Alle Quellen ansehen": "See all sources",
   "Rhythmus ist kein Medizinprodukt und ersetzt keine ärztliche Beratung.":
     "Rhythmus is not a medical device and does not replace medical advice.",
-  "Zusätzlich legt Rhythmus automatisch eine Sicherung im App-Ordner an — beim nächsten Start zum ersten Mal.":
+  "Zusätzlich legt Rhythmus automatisch eine Sicherung im App-Ordner an – beim nächsten Start zum ersten Mal.":
     "Rhythmus also writes an automatic backup to the app folder — for the first time on your next start.",
   "Automatische Sicherung im App-Ordner: heute angelegt.":
     "Automatic backup in the app folder: written today.",
@@ -1464,13 +1464,13 @@ const DE_EN: Record<string, string> = {
     "On the plan today:",
   "Uhrzeit":
     "Time",
-  "Erinnert dich einmal täglich daran, dein Energielevel einzutragen — und zeigt den Hinweis zusätzlich auf der Startseite.":
+  "Erinnert dich einmal täglich daran, dein Energielevel einzutragen – und zeigt den Hinweis zusätzlich auf der Startseite.":
     "Reminds you once a day to log your energy level — and also shows the note on the home screen.",
   "Meldet sich an deinen Trainingstagen mit dem Training des Tages.":
     "Gets in touch on your training days with the day's workout.",
-  "Erinnert dich täglich an deine Supplemente — und zeigt die Empfehlung deiner Lebensphase auf der Startseite.":
+  "Erinnert dich täglich an deine Supplemente – und zeigt die Empfehlung deiner Lebensphase auf der Startseite.":
     "Reminds you daily about your supplements — and shows your life stage's recommendation on the home screen.",
-  "Die Erinnerungen kommen als Benachrichtigung auf dein Gerät — auch wenn Rhythmus geschlossen ist.":
+  "Die Erinnerungen kommen als Benachrichtigung auf dein Gerät – auch wenn Rhythmus geschlossen ist.":
     "Reminders arrive as notifications on your device — even when Rhythmus is closed.",
   "Benachrichtigungen sind für Rhythmus ausgeschaltet.":
     "Notifications are turned off for Rhythmus.",
@@ -1485,7 +1485,7 @@ const DE_EN: Record<string, string> = {
     "No history yet",
   "Sobald zwei Perioden eingetragen sind, entsteht hier deine eigene Auswertung: Zykluslängen, Energie pro Phase und wiederkehrende Symptome.":
     "As soon as two periods are logged, your own analysis appears here: cycle lengths, energy per phase and recurring symptoms.",
-  "Trage deine Periode auf der Startseite oder im Kalender ein — vergangene Zyklen kannst du nachtragen.":
+  "Trage deine Periode auf der Startseite oder im Kalender ein – vergangene Zyklen kannst du nachtragen.":
     "Log your period on the home screen or in the calendar — you can add past cycles too.",
   "Ein Eintrag ist da. Mit dem nächsten Periodenbeginn steht dein erster Zyklus hier.":
     "One entry is in. With the next period start, your first cycle will appear here.",
@@ -1495,7 +1495,7 @@ const DE_EN: Record<string, string> = {
     "This is where your energy was lowest on average.",
   "deiner erfassten Tage in dieser Phase.":
     "of your recorded days in this phase.",
-  "Beobachtungen aus deinen eigenen Einträgen — keine Diagnose.":
+  "Beobachtungen aus deinen eigenen Einträgen – keine Diagnose.":
     "Observations from your own entries — not a diagnosis.",
   "Deine Zyklen":
     "Your cycles",
@@ -1529,7 +1529,7 @@ const DE_EN: Record<string, string> = {
     "In brackets: days with an energy entry in this phase.",
   "Symptome pro Phase":
     "Symptoms per phase",
-  "Noch keine Symptome eingetragen — du findest sie im Reiter „Symptome“.":
+  "Noch keine Symptome eingetragen – du findest sie im Reiter „Symptome“.":
     "No symptoms logged yet — you'll find them in the “Symptoms” tab.",
   "Noch keine Einträge in dieser Phase.":
     "No entries in this phase yet.",
@@ -1543,11 +1543,11 @@ const DE_EN: Record<string, string> = {
     "on",
   "In Klammern: Tage mit Energie-Eintrag in dieser Phase. Unter":
     "In brackets: days with an energy entry in this phase. Below",
-  "Tagen steht nur die Anzahl — für eine Einordnung ist das zu wenig.":
+  "Tagen steht nur die Anzahl – für eine Einordnung ist das zu wenig.":
     "days only the count is shown — too little to draw a conclusion from.",
   "Schritt":
     "Step",
-  "Ohne dieses Datum kann Rhythmus deine Zyklusphase nicht berechnen — und genau daran hängt alles Weitere. Ungefähr genügt, du kannst es jederzeit korrigieren.":
+  "Ohne dieses Datum kann Rhythmus deine Zyklusphase nicht berechnen – und genau daran hängt alles Weitere. Ungefähr genügt, du kannst es jederzeit korrigieren.":
     "Without this date Rhythmus cannot work out your cycle phase — and everything else depends on it. A rough date is enough, you can correct it any time.",
   "Trainingsfokus":
     "Training focus",
@@ -1565,21 +1565,21 @@ const DE_EN: Record<string, string> = {
     "Postpartum",
   "Stillzeit":
     "Breastfeeding",
-  "Kein Zielgewicht im Kopf? Lass das Feld einfach leer — dann rechnet Rhythmus mit deinem aktuellen Gewicht.":
+  "Kein Zielgewicht im Kopf? Lass das Feld einfach leer – dann rechnet Rhythmus mit deinem aktuellen Gewicht.":
     "No target weight in mind? Just leave the field empty — Rhythmus will use your current weight.",
-  "Ein Wert liegt außerhalb des möglichen Bereichs — bitte noch einmal prüfen.":
+  "Ein Wert liegt außerhalb des möglichen Bereichs – bitte noch einmal prüfen.":
     "One value is outside the possible range — please check it again.",
   "Gewicht, Größe und Alter braucht Rhythmus, um dein Kalorien- und Proteinziel zu berechnen. Ohne sie stünden dort Werte, die zu einer fremden Person gehören.":
     "Rhythmus needs your weight, height and age to work out your calorie and protein targets. Without them, those numbers would belong to someone else.",
-  "Trage deine Periode ein — vergangene Zyklen kannst du dabei nachtragen.":
+  "Trage deine Periode ein – vergangene Zyklen kannst du dabei nachtragen.":
     "Log your period — you can add past cycles at the same time.",
-  "Zum Kalender — Periode eintragen oder nachtragen →":
+  "Zum Kalender – Periode eintragen oder nachtragen →":
     "To the calendar — log or backfill a period →",
-  "Zum Kalender — weiteren Zyklus nachtragen →":
+  "Zum Kalender – weiteren Zyklus nachtragen →":
     "To the calendar — add another cycle →",
   "Bitte Körperdaten prüfen.":
     "Please check your body data.",
-  "Gewicht, Größe und Alter müssen ausgefüllt und plausibel sein — sie tragen dein Kalorien- und Proteinziel.":
+  "Gewicht, Größe und Alter müssen ausgefüllt und plausibel sein – sie tragen dein Kalorien- und Proteinziel.":
     "Weight, height and age need to be filled in and plausible — they carry your calorie and protein targets.",
 };
 
@@ -1599,15 +1599,15 @@ const DE_ES: Record<string, string> = {
     "Saltar",
   "Willkommen bei Rhythmus":
     "Te damos la bienvenida a Rhythmus",
-  "Ein kurzer Rundgang durch die App — 30 Sekunden, dann kennst du dich aus. Du kannst jederzeit abbrechen.":
+  "Ein kurzer Rundgang durch die App – 30 Sekunden, dann kennst du dich aus. Du kannst jederzeit abbrechen.":
     "Un recorrido rápido por la app — 30 segundos y ya sabrás moverte. Puedes salir cuando quieras.",
   "Heute und Zyklus":
     "Hoy y Ciclo",
-  "„Heute“ zeigt deine aktuelle Phase, dein Energielevel und das Training des Tages. Unter „Zyklus“ findest du das Zyklusrad, den Kalender und deine Symptome — dort trägst du auch deine Periode ein.":
+  "„Heute“ zeigt deine aktuelle Phase, dein Energielevel und das Training des Tages. Unter „Zyklus“ findest du das Zyklusrad, den Kalender und deine Symptome – dort trägst du auch deine Periode ein.":
     "“Hoy” muestra tu fase actual, tu nivel de energía y el entrenamiento del día. En “Ciclo” encontrarás la rueda del ciclo, el calendario y tus síntomas — ahí también registras la regla.",
   "Ernährung und Supplemente":
     "Nutrición y suplementos",
-  "„Ernährung“ schlägt drei Mahlzeiten passend zu deiner Phase vor, skaliert auf dein Kalorienziel — mit Einkaufsliste. Unter „Supps“ siehst du, welche Nährstoffe in dieser Phase eine Rolle spielen.":
+  "„Ernährung“ schlägt drei Mahlzeiten passend zu deiner Phase vor, skaliert auf dein Kalorienziel – mit Einkaufsliste. Unter „Supps“ siehst du, welche Nährstoffe in dieser Phase eine Rolle spielen.":
     "“Nutrición” propone tres comidas acordes a tu fase, ajustadas a tu objetivo calórico — con lista de la compra. En “Supl.” ves qué nutrientes importan en esta fase.",
   "Training und Profil":
     "Entrenamiento y perfil",
@@ -1615,7 +1615,7 @@ const DE_ES: Record<string, string> = {
     "“Entrenamiento” tiene tu plan semanal, que puedes ir marcando día a día. En “Perfil” están tus datos, los ajustes y la copia de seguridad.",
   "Deine Daten bleiben hier":
     "Tus datos se quedan aquí",
-  "Alles wird nur auf diesem Gerät gespeichert — kein Konto, kein Server. Lade dir in den Einstellungen ab und zu eine Sicherung herunter, sonst sind die Daten weg, wenn du die App entfernst.":
+  "Alles wird nur auf diesem Gerät gespeichert – kein Konto, kein Server. Lade dir in den Einstellungen ab und zu eine Sicherung herunter, sonst sind die Daten weg, wenn du die App entfernst.":
     "Todo se guarda solo en este dispositivo — sin cuenta, sin servidor. Descarga de vez en cuando una copia de seguridad desde los ajustes; si no, perderás los datos al desinstalar la app.",
   "Aufbaujahre": "Años de construcción",
   "ca. 15–29": "aprox. 15–29",
@@ -1645,7 +1645,7 @@ const DE_ES: Record<string, string> = {
     "Como los años de construcción, más ajustes de suelo pélvico y carga si llega un embarazo o la lactancia.",
   "Ohne Kinderwunsch: wie Aufbaujahre, Volumen an Alltag anpassen":
     "Sin deseo de hijos: como los años de construcción, ajusta el volumen a tu día a día",
-  "Schwangerschaft: moderates Krafttraining, keine neuen Höchstlasten, Beckenboden Pflicht — mit Ärztin/Hebamme abstimmen":
+  "Schwangerschaft: moderates Krafttraining, keine neuen Höchstlasten, Beckenboden Pflicht – mit Ärztin/Hebamme abstimmen":
     "Embarazo: fuerza moderada, sin nuevas cargas máximas, suelo pélvico obligatorio — acuérdalo con tu ginecóloga o matrona",
   "Postpartum: erst Rückbildung, dann 6–12 Wochen Beckenboden-/Rumpfreha, danach schrittweiser Aufbau":
     "Posparto: primero recuperación, luego 6–12 semanas de rehabilitación de suelo pélvico y core, después progresión gradual",
@@ -1655,13 +1655,13 @@ const DE_ES: Record<string, string> = {
     "Embarazo: aprox. +300 kcal desde el 2º trimestre, ácido fólico, más hierro, nada de alcohol",
   "Stillzeit: ca. +500 kcal, mehr Flüssigkeit, Folat/Eisen/DHA weiterführen":
     "Lactancia: aprox. +500 kcal, más líquidos, continúa con folato, hierro y DHA",
-  "Kinderwunsch/Schwangerschaft: Folsäure, Jod, DHA — mit Ärztin abstimmen":
+  "Kinderwunsch/Schwangerschaft: Folsäure, Jod, DHA – mit Ärztin abstimmen":
     "Búsqueda de embarazo o embarazo: ácido fólico, yodo, DHA — acuérdalo con tu médica",
   "Kreatin & hochdosierte Supplements in Schwangerschaft pausieren":
     "Pausa la creatina y los suplementos en dosis altas durante el embarazo",
   "Stillzeit: Vitamin D3, DHA, Jod fortführen": "Lactancia: continúa con vitamina D3, DHA y yodo",
   "ca. 38–50": "aprox. 38–50",
-  "Jetzt intensivieren statt kürzertreten — das schützt Muskeln und Knochen am wirksamsten.":
+  "Jetzt intensivieren statt kürzertreten – das schützt Muskeln und Knochen am wirksamsten.":
     "Ahora toca intensificar en vez de bajar el ritmo — así proteges músculo y hueso con más eficacia.",
   "Krafttraining 4x/Woche, Gewichte eher steigern als reduzieren":
     "Entrenamiento de fuerza 4x/semana, sube los pesos en lugar de bajarlos",
@@ -1700,14 +1700,14 @@ const DE_ES: Record<string, string> = {
     "Aumenta la densidad de nutrientes por caloría, no solo comas menos",
   "Kalzium, falls Ernährung nicht ausreicht": "Calcio, si la alimentación no basta",
   "Kreatin und Vitamin B12": "Creatina y vitamina B12",
-  "Hormonersatztherapie ist ärztliche Entscheidung, kein Supplement — als Thema mit der Gynäkologin ansprechen":
+  "Hormonersatztherapie ist ärztliche Entscheidung, kein Supplement – als Thema mit der Gynäkologin ansprechen":
     "La terapia hormonal sustitutiva es una decisión médica, no un suplemento — plantéalo con tu ginecóloga",
   "Follikelphase": "Fase folicular",
   "Lutealphase": "Fase lútea",
   "Leicht bis moderat: Mobility und leichtes Krafttraining":
     "Suave a moderado: movilidad y fuerza ligera",
   "Eisen, Magnesium, entzündungshemmend": "Hierro, magnesio, antiinflamatorio",
-  "Gewicht und Sätze heute um ca. 20 % reduzieren — Fokus auf Technik statt Maximalkraft.":
+  "Gewicht und Sätze heute um ca. 20 % reduzieren – Fokus auf Technik statt Maximalkraft.":
     "Reduce hoy el peso y las series alrededor de un 20 % — céntrate en la técnica, no en la fuerza máxima.",
   "Rotes Fleisch, Linsen, Kichererbsen, Spinat": "Carne roja, lentejas, garbanzos, espinacas",
   "Dazu Vitamin C: Paprika, Zitrone, Orange": "Acompaña con vitamina C: pimiento, limón, naranja",
@@ -1718,14 +1718,14 @@ const DE_ES: Record<string, string> = {
   "Hier die intensivsten Krafteinheiten und PR-Versuche":
     "Aquí van tus sesiones de fuerza más intensas y los intentos de récord",
   "Protein hoch, komplexe Kohlenhydrate": "Proteína alta, carbohidratos complejos",
-  "Höchste Belastbarkeit im Zyklus — heute ist der beste Tag für schwere Sätze und mehr Gewicht.":
+  "Höchste Belastbarkeit im Zyklus – heute ist der beste Tag für schwere Sätze und mehr Gewicht.":
     "Máxima capacidad del ciclo — hoy es el mejor día para series pesadas y más peso.",
   "Vollkorn, Quinoa, Süßkartoffel": "Integrales, quinoa, boniato",
   "Mageres Protein: Hähnchen, Fisch, Tofu": "Proteína magra: pollo, pescado, tofu",
   "Fermentiertes: Kimchi, Joghurt, Sauerkraut": "Fermentados: kimchi, yogur, chucrut",
-  "Höchste Leistungsfähigkeit — HIIT, schwere Sätze": "Máximo rendimiento — HIIT, series pesadas",
+  "Höchste Leistungsfähigkeit – HIIT, schwere Sätze": "Máximo rendimiento — HIIT, series pesadas",
   "Antioxidantien, viel Wasser": "Antioxidantes, mucha agua",
-  "Spitzenleistung rund um den Eisprung möglich — heute sind PR-Versuche und explosive Übungen gut geeignet.":
+  "Spitzenleistung rund um den Eisprung möglich – heute sind PR-Versuche und explosive Übungen gut geeignet.":
     "Rendimiento máximo posible alrededor de la ovulación — hoy van bien los intentos de récord y los ejercicios explosivos.",
   "Beeren, Zitrusfrüchte": "Frutos rojos, cítricos",
   "Grünes Blattgemüse": "Verduras de hoja verde",
@@ -1734,14 +1734,14 @@ const DE_ES: Record<string, string> = {
     "Baja el volumen, céntrate en resistencia y técnica",
   "Mehr Kalorien (+100–300 kcal), Kalzium, B6 gegen PMS":
     "Más calorías (+100–300 kcal), calcio, B6 contra el SPM",
-  "Volumen und Gewicht heute etwas reduzieren — Fokus auf saubere Technik und Ausdauer statt Maximalkraft.":
+  "Volumen und Gewicht heute etwas reduzieren – Fokus auf saubere Technik und Ausdauer statt Maximalkraft.":
     "Reduce hoy un poco el volumen y el peso — céntrate en la técnica limpia y la resistencia, no en la fuerza máxima.",
   "Vollkornprodukte, Hülsenfrüchte": "Productos integrales, legumbres",
   "Milchprodukte oder angereicherte Alternativen (Kalzium)":
     "Lácteos o alternativas enriquecidas (calcio)",
   "Bananen (B6, Kalium)": "Plátanos (B6, potasio)",
   "Kürbiskerne, Spinat (Magnesium)": "Pipas de calabaza, espinacas (magnesio)",
-  "Zu viel Salz, Alkohol, Koffein — verstärken PMS-Symptome":
+  "Zu viel Salz, Alkohol, Koffein – verstärken PMS-Symptome":
     "Demasiada sal, alcohol o cafeína — agravan los síntomas del SPM",
   "Porridge mit Leinsamen und Beeren": "Porridge con semillas de lino y frutos rojos",
   "Linsensalat mit Paprika und Zitronendressing":
@@ -1988,7 +1988,7 @@ const DE_ES: Record<string, string> = {
   "Burpees": "Burpees",
   "Sprints (Rad oder Laufen)": "Sprints (bici o carrera)",
   "Ruhetag": "Día de descanso",
-  "Kein Training — optional leichter Spaziergang": "Sin entrenamiento — opcional, un paseo suave",
+  "Kein Training – optional leichter Spaziergang": "Sin entrenamiento — opcional, un paseo suave",
   "8 Wdh.": "8 reps",
   "10 Wdh.": "10 reps",
   "10 pro Seite": "10 por lado",
@@ -2039,16 +2039,16 @@ const DE_ES: Record<string, string> = {
   "Unverkäufliches Liebhaberprojekt, komplett kostenfrei.":
     "Proyecto personal sin ánimo de lucro, totalmente gratuito.",
   "Dein Zyklus, verstanden": "Tu ciclo, entendido",
-  "Erkenne auf einen Blick deine aktuelle Phase — und was sie für Energie, Körper und Stimmung bedeutet.":
+  "Erkenne auf einen Blick deine aktuelle Phase – und was sie für Energie, Körper und Stimmung bedeutet.":
     "Reconoce de un vistazo en qué fase estás — y qué significa para tu energía, tu cuerpo y tu ánimo.",
   "Periode selbst eintragen": "Registra tú misma la regla",
-  "Zykluslänge und Phasen berechnen sich automatisch aus deinen eigenen Periodendaten — wie in Flo oder Clue.":
+  "Zykluslänge und Phasen berechnen sich automatisch aus deinen eigenen Periodendaten – wie in Flo oder Clue.":
     "La duración del ciclo y las fases se calculan solas a partir de tus propios registros — como en Flo o Clue.",
   "Training nach Phase": "Entrenamiento según la fase",
-  "Trainingspläne mit Satz-für-Satz-Log, die sich automatisch an deine Zyklusphase anpassen — schwer, wenn du kannst, sanft, wenn nötig.":
+  "Trainingspläne mit Satz-für-Satz-Log, die sich automatisch an deine Zyklusphase anpassen – schwer, wenn du kannst, sanft, wenn nötig.":
     "Planes de entrenamiento con registro serie a serie que se adaptan solos a tu fase del ciclo — duro cuando puedes, suave cuando toca.",
   "Ernährung, die passt": "Nutrición que encaja",
-  "Rezepte und Einkaufslisten abgestimmt auf deine Ernährungsform und die aktuelle Phase — inklusive eigener Wunschgerichte.":
+  "Rezepte und Einkaufslisten abgestimmt auf deine Ernährungsform und die aktuelle Phase – inklusive eigener Wunschgerichte.":
     "Recetas y listas de la compra adaptadas a tu tipo de alimentación y a la fase actual — incluidos tus platos favoritos.",
   "Energie im Blick": "Energía a la vista",
   "Täglicher Check-in zeigt dir, wie sich deine Energie über den Zyklus hinweg verändert.":
@@ -2057,7 +2057,7 @@ const DE_ES: Record<string, string> = {
   "Blueprint-inspirierter Supplement-Stack je Zyklusphase, plus Installation als App auf deinem Homescreen.":
     "Pauta de suplementos inspirada en Blueprint para cada fase del ciclo, además de instalación como app en tu pantalla de inicio.",
   "Die vier Zyklusphasen": "Las cuatro fases del ciclo",
-  "Jede Phase bringt andere Bedürfnisse mit — Rhythmus passt Training und Ernährung automatisch an.":
+  "Jede Phase bringt andere Bedürfnisse mit – Rhythmus passt Training und Ernährung automatisch an.":
     "Cada fase trae necesidades distintas — Rhythmus adapta el entrenamiento y la nutrición automáticamente.",
   "Sport, Ernährung & Energie auf deinen Zyklus abgestimmt":
     "Deporte, nutrición y energía adaptados a tu ciclo",
@@ -2100,13 +2100,13 @@ const DE_ES: Record<string, string> = {
   "Periode heute beendet": "La regla ha terminado hoy",
   "deiner Periode": "de tu regla",
   "Letzten Eintrag rückgängig machen": "Deshacer el último registro",
-  "Startwert, bis du deine Periode über \"Periode beginnt heute\" auf der Startseite einträgst — danach berechnet Rhythmus Zykluslänge und Periodendauer automatisch aus deiner Historie.":
+  "Startwert, bis du deine Periode über \"Periode beginnt heute\" auf der Startseite einträgst – danach berechnet Rhythmus Zykluslänge und Periodendauer automatisch aus deiner Historie.":
     "Valor inicial hasta que registres tu regla con “La regla empieza hoy” en la pantalla de inicio — a partir de ahí Rhythmus calcula sola la duración del ciclo y de la regla a partir de tu historial.",
   "Aus deiner Historie berechnet": "Calculado a partir de tu historial",
   "Tage Zyklus": "días de ciclo",
   "Tage Periode": "días de regla",
   "überschreibt die Werte oben automatisch.": "sobrescribe automáticamente los valores de arriba.",
-  "In der Perimenopause wird der Zyklus oft unregelmäßig — nutze einen groben Schätzwert, du kannst das Datum jederzeit korrigieren.":
+  "In der Perimenopause wird der Zyklus oft unregelmäßig – nutze einen groben Schätzwert, du kannst das Datum jederzeit korrigieren.":
     "En la perimenopausia el ciclo suele volverse irregular — usa una estimación aproximada, siempre puedes corregir la fecha.",
   "Ein paar Körperdaten": "Algunos datos corporales",
   "Damit Portionsgrößen und Nährstoffziele zu dir passen, nicht zu einer Durchschnittsperson.":
@@ -2184,7 +2184,7 @@ const DE_ES: Record<string, string> = {
   "Dein Trainingsfokus in": "Tu foco de entrenamiento en",
   "Wochenplan": "Plan semanal",
   "Herunterladen": "Descargar",
-  "Intensität an die Zyklusphase anpassen — siehe Hinweis oben.":
+  "Intensität an die Zyklusphase anpassen – siehe Hinweis oben.":
     "Adapta la intensidad a la fase del ciclo — mira el aviso de arriba.",
   "ändern": "cambiar",
   "Abgestimmt auf": "Adaptado a",
@@ -2192,7 +2192,7 @@ const DE_ES: Record<string, string> = {
   "Deine Tagesziele": "Tus objetivos diarios",
   "kcal/Tag": "kcal/día",
   "Protein/Tag": "proteína/día",
-  "Grobe Schätzung auf Basis deiner Angaben — kein medizinischer Rat. Rezeptmengen unten sind bereits darauf skaliert.":
+  "Grobe Schätzung auf Basis deiner Angaben – kein medizinischer Rat. Rezeptmengen unten sind bereits darauf skaliert.":
     "Estimación aproximada a partir de tus datos — no es consejo médico. Las cantidades de las recetas de abajo ya están ajustadas a ella.",
   "Heute ·": "Hoy ·",
   "Heute eher meiden:": "Hoy mejor evitar:",
@@ -2210,10 +2210,10 @@ const DE_ES: Record<string, string> = {
   "Blueprint-inspirierter Supplement-Stack ansehen →":
     "Ver la pauta de suplementos inspirada en Blueprint →",
   "← Ernährung": "← Nutrición",
-  "Eigener Bereich, getrennt von den allgemeinen Lebensphasen-Empfehlungen — konkrete Produkte mit Dosierung und Wirkstoffen.":
+  "Eigener Bereich, getrennt von den allgemeinen Lebensphasen-Empfehlungen – konkrete Produkte mit Dosierung und Wirkstoffen.":
     "Un apartado propio, separado de las recomendaciones generales por etapa vital — productos concretos con dosis y principios activos.",
   "Empfehlung": "Recomendación",
-  "Diese Auswahl orientiert sich am Blueprint-Protokoll von Bryan Johnson — dem Grundgedanken von Rhythmus seit Projektstart — und überträgt dessen Ansatz einer optimierten, auf Langlebigkeit ausgerichteten Supplement-Aufnahme auf diese App. Keine medizinische Vorgabe, sondern eine Empfehlung als Ausgangspunkt für dein eigenes Protokoll.":
+  "Diese Auswahl orientiert sich am Blueprint-Protokoll von Bryan Johnson – dem Grundgedanken von Rhythmus seit Projektstart – und überträgt dessen Ansatz einer optimierten, auf Langlebigkeit ausgerichteten Supplement-Aufnahme auf diese App. Keine medizinische Vorgabe, sondern eine Empfehlung als Ausgangspunkt für dein eigenes Protokoll.":
     "Esta selección se orienta en el protocolo Blueprint de Bryan Johnson — la idea de fondo de Rhythmus desde el inicio del proyecto — y traslada a esta app su enfoque de una suplementación optimizada y orientada a la longevidad. No es una indicación médica, sino una recomendación como punto de partida para tu propio protocolo.",
   "Es besteht keine Werbepartnerschaft mit sunday.de. Das Sortiment passt lediglich ideal zum Protokoll, und die Empfehlung beruht auf eigener Nutzungserfahrung.":
     "No existe ninguna colaboración publicitaria con sunday.de. Su catálogo simplemente encaja bien con el protocolo, y la recomendación se basa en la experiencia propia de uso.",
@@ -2232,11 +2232,11 @@ const DE_ES: Record<string, string> = {
     "Proteína alta, carbohidratos complejos, fermentados para la flora intestinal",
   "Antioxidantien, Zink": "Antioxidantes, zinc",
   "Kalzium, Vitamin B6 gegen PMS, Magnesium": "Calcio, vitamina B6 contra el SPM, magnesio",
-  "Eisen und Magnesium sind jetzt über den Cycle Complex Botanicals abgedeckt — ein separates Eisenpräparat lohnt sich trotzdem erst nach einem Blutbild.":
+  "Eisen und Magnesium sind jetzt über den Cycle Complex Botanicals abgedeckt – ein separates Eisenpräparat lohnt sich trotzdem erst nach einem Blutbild.":
     "El hierro y el magnesio ya están cubiertos por Cycle Complex Botanicals — aun así, un preparado de hierro aparte solo tiene sentido tras una analítica.",
-  "Kein spezifisches Supplement nötig — der Fokus liegt hier auf Ernährung, nicht auf Nahrungsergänzung.":
+  "Kein spezifisches Supplement nötig – der Fokus liegt hier auf Ernährung, nicht auf Nahrungsergänzung.":
     "No hace falta ningún suplemento específico — aquí el foco está en la alimentación, no en la suplementación.",
-  "Zink ist über den Cycle Complex Botanicals im Sortiment enthalten (Fokus Menstruation/Luteal) — ein eigenständiges Ovulations-Produkt gibt es dafür nicht.":
+  "Zink ist über den Cycle Complex Botanicals im Sortiment enthalten (Fokus Menstruation/Luteal) – ein eigenständiges Ovulations-Produkt gibt es dafür nicht.":
     "El zinc está incluido en el catálogo a través de Cycle Complex Botanicals (foco en menstruación y fase lútea) — no hay un producto propio para la ovulación.",
   "Vitamin B6 und Magnesium sind jetzt über den Cycle Complex Botanicals abgedeckt, ergänzt um Melatonin Pflanzlich für die in dieser Phase häufigen Schlafstörungen. Kalzium bleibt im aktuellen Sortiment eine Lücke.":
     "La vitamina B6 y el magnesio ya están cubiertos por Cycle Complex Botanicals, complementados con Melatonina Vegetal para los problemas de sueño frecuentes en esta fase. El calcio sigue siendo un hueco en el catálogo actual.",
@@ -2258,8 +2258,8 @@ const DE_ES: Record<string, string> = {
   "1 Kapsel": "1 cápsula",
   "2 Kapseln (im Plan)": "2 cápsulas (en el plan)",
   "10 g (ca. 1 gehäufter EL)": "10 g (aprox. 1 cda colmada)",
-  "Herstellerempfehlung — 1 Kapsel": "Recomendación del fabricante — 1 cápsula",
-  "Rhythmus-Plan — 2 Kapseln": "Plan de Rhythmus — 2 cápsulas",
+  "Herstellerempfehlung – 1 Kapsel": "Recomendación del fabricante — 1 cápsula",
+  "Rhythmus-Plan – 2 Kapseln": "Plan de Rhythmus — 2 cápsulas",
   "Vitamin D3": "Vitamina D3",
   "Vitamin K2 (MK7)": "Vitamina K2 (MK7)",
   "Nicotinamid-Ribosidchlorid (NR)": "Cloruro de ribósido de nicotinamida (NR)",
@@ -2308,21 +2308,21 @@ const DE_ES: Record<string, string> = {
   "Kinder unter 7 Jahren.": "Menores de 7 años.",
   "Piperin ist ein CYP3A4-Hemmer und kann den Medikamenten-Metabolismus beeinflussen.":
     "La piperina inhibe el CYP3A4 y puede alterar el metabolismo de los medicamentos.",
-  "Fermentiert mit Koji-Pilz (Aspergillus oryzae) — kein Speise-/Vitalpilz, erscheint nicht als Zutat im Endprodukt.":
+  "Fermentiert mit Koji-Pilz (Aspergillus oryzae) – kein Speise-/Vitalpilz, erscheint nicht als Zutat im Endprodukt.":
     "Fermentado con hongo koji (Aspergillus oryzae) — no es un hongo comestible ni medicinal y no aparece como ingrediente en el producto final.",
-  "Kann die Blutgerinnung beeinflussen — Vorsicht bei Blutverdünnern oder vor Eingriffen.":
+  "Kann die Blutgerinnung beeinflussen – Vorsicht bei Blutverdünnern oder vor Eingriffen.":
     "Puede afectar a la coagulación — precaución con anticoagulantes o antes de una intervención.",
-  "Der Plan sieht 2 Kapseln/Tag vor — das liegt über der Herstellerempfehlung von 1 Kapsel/Tag.":
+  "Der Plan sieht 2 Kapseln/Tag vor – das liegt über der Herstellerempfehlung von 1 Kapsel/Tag.":
     "El plan prevé 2 cápsulas al día — por encima de la recomendación del fabricante de 1 cápsula al día.",
-  "Schwangerschaft, Stillzeit. Mönchspfeffer kann den Hormonhaushalt beeinflussen — bei hormoneller Verhütung (z. B. der Pille) vorab ärztlich abklären.":
+  "Schwangerschaft, Stillzeit. Mönchspfeffer kann den Hormonhaushalt beeinflussen – bei hormoneller Verhütung (z. B. der Pille) vorab ärztlich abklären.":
     "Embarazo, lactancia. El sauzgatillo puede alterar el equilibrio hormonal — si usas anticoncepción hormonal (por ejemplo la píldora), consúltalo antes con tu médica o médico.",
-  "Deckt Eisen, Magnesium, Vitamin B6 und Zink in einem Produkt ab — separate Einzelpräparate dafür sind bei Einnahme meist nicht zusätzlich nötig. Genaue mg-Angaben stehen auf der Produktseite.":
+  "Deckt Eisen, Magnesium, Vitamin B6 und Zink in einem Produkt ab – separate Einzelpräparate dafür sind bei Einnahme meist nicht zusätzlich nötig. Genaue mg-Angaben stehen auf der Produktseite.":
     "Cubre hierro, magnesio, vitamina B6 y zinc en un solo producto — tomándolo, normalmente no hacen falta preparados sueltos adicionales. Las cantidades exactas en mg están en la página del producto.",
   "Schwangerschaft, Stillzeit, Kinder und Jugendliche. Nur zur kurzfristigen Anwendung, abends vor dem Schlafengehen.":
     "Embarazo, lactancia, niñas, niños y adolescentes. Solo para uso puntual, por la noche antes de dormir.",
-  "Johanniskraut-Extrakt ist ein starker CYP3A4-Induktor und kann die Wirkung hormoneller Verhütungsmittel (z. B. der Pille), Antidepressiva und Blutverdünnern abschwächen — vor Einnahme unbedingt ärztlich abklären.":
+  "Johanniskraut-Extrakt ist ein starker CYP3A4-Induktor und kann die Wirkung hormoneller Verhütungsmittel (z. B. der Pille), Antidepressiva und Blutverdünnern abschwächen – vor Einnahme unbedingt ärztlich abklären.":
     "El extracto de hipérico es un inductor potente del CYP3A4 y puede reducir el efecto de los anticonceptivos hormonales (por ejemplo la píldora), los antidepresivos y los anticoagulantes — consúltalo sin falta con tu médica o médico antes de tomarlo.",
-  "Nicht vegan — aus Weiderind. Bei Fischallergie oder veganer Ernährung nicht geeignet.":
+  "Nicht vegan – aus Weiderind. Bei Fischallergie oder veganer Ernährung nicht geeignet.":
     "No es vegano — procede de ternera de pasto. No apto en caso de alergia al pescado ni para una alimentación vegana.",
   "Dein Zyklus": "Tu ciclo",
   "Zyklus ändern": "Cambiar el ciclo",
@@ -2332,7 +2332,7 @@ const DE_ES: Record<string, string> = {
     "Toca una fase para ver entrenamiento, recetas y lista de la compra.",
   "Training:": "Entrenamiento:",
   "Ernährung:": "Nutrición:",
-  "Bei hormoneller Verhütung oder unregelmäßigem Zyklus (z. B. in der Perimenopause) sind diese Phasen eine grobe Orientierung — höre auf deine Tagesform.":
+  "Bei hormoneller Verhütung oder unregelmäßigem Zyklus (z. B. in der Perimenopause) sind diese Phasen eine grobe Orientierung – höre auf deine Tagesform.":
     "Con anticoncepción hormonal o un ciclo irregular (por ejemplo en la perimenopausia), estas fases son solo una orientación aproximada — escucha cómo te encuentras cada día.",
   "Eisprung-Vorhersage": "Predicción de la ovulación",
   "Voraussichtlicher Eisprung": "Ovulación prevista",
@@ -2342,7 +2342,7 @@ const DE_ES: Record<string, string> = {
   "Tag)": "día)",
   "Fruchtbares Fenster": "Ventana fértil",
   "Nächste Periode": "Próxima regla",
-  "Schätzung nach der Kalendermethode — bei unregelmäßigem Zyklus (z. B. Perimenopause oder hormonelle Verhütung) weniger zuverlässig.":
+  "Schätzung nach der Kalendermethode – bei unregelmäßigem Zyklus (z. B. Perimenopause oder hormonelle Verhütung) weniger zuverlässig.":
     "Estimación por el método del calendario — menos fiable con un ciclo irregular (por ejemplo en la perimenopausia o con anticoncepción hormonal).",
   "← Alle Phasen": "← Todas las fases",
   "Trainingsintensität in dieser Phase": "Intensidad del entrenamiento en esta fase",
@@ -2359,7 +2359,7 @@ const DE_ES: Record<string, string> = {
   "+ Satz eintragen": "+ Registrar serie",
   "kg": "kg",
   "Wdh.": "reps",
-  "Du fühlst dich heute schwächer — hier ein sanfterer Vorschlag.":
+  "Du fühlst dich heute schwächer – hier ein sanfterer Vorschlag.":
     "Hoy te sientes con menos fuerza — aquí tienes una propuesta más suave.",
   "Trotzdem geplantes Training zeigen": "Mostrar igualmente el entrenamiento previsto",
   "Protokolliert": "Registrado",
@@ -2374,11 +2374,11 @@ const DE_ES: Record<string, string> = {
   "Meine Rezepte": "Mis recetas",
   "Abbrechen": "Cancelar",
   "+ Wunschgericht hinzufügen": "+ Añadir plato favorito",
-  "Deine eigenen Rezepte — unabhängig von Phase und Jahreszeit, immer sichtbar.":
+  "Deine eigenen Rezepte – unabhängig von Phase und Jahreszeit, immer sichtbar.":
     "Tus propias recetas — independientes de la fase y la estación, siempre visibles.",
   "Name des Gerichts": "Nombre del plato",
-  "Zutaten — eine pro Zeile": "Ingredientes — uno por línea",
-  "Zubereitung — ein Schritt pro Zeile": "Preparación — un paso por línea",
+  "Zutaten – eine pro Zeile": "Ingredientes — uno por línea",
+  "Zubereitung – ein Schritt pro Zeile": "Preparación — un paso por línea",
   "Rezept speichern": "Guardar receta",
   "Noch keine eigenen Rezepte hinzugefügt.": "Todavía no has añadido recetas propias.",
   "Rezept löschen": "Eliminar receta",
@@ -2407,7 +2407,7 @@ const DE_ES: Record<string, string> = {
     "Se calcula automáticamente a partir de tus datos de entrenamiento y entra en tu objetivo calórico.",
   "Eigene Sportart (optional)": "Deporte propio (opcional)",
   "Eigene Sportart pro Tag (optional)": "Deporte propio por día (opcional)",
-  "Übungen pro Tag anpassen kannst du später jederzeit auf der Sport-Seite — direkt bei den Übungen, die du ändern möchtest.":
+  "Übungen pro Tag anpassen kannst du später jederzeit auf der Sport-Seite – direkt bei den Übungen, die du ändern möchtest.":
     "Los ejercicios de cada día puedes ajustarlos después cuando quieras en la página de Deporte — justo en los ejercicios que quieras cambiar.",
   "z. B. Laufen, Schwimmen, Yoga, Fußball …": "por ejemplo correr, natación, yoga, fútbol …",
   "Trägst du für einen Tag eine eigene Sportart ein, ersetzt sie an genau diesem Tag den Rhythmus-Standardplan (Kraft/Cardio/Ruhetag).":
@@ -2419,11 +2419,11 @@ const DE_ES: Record<string, string> = {
   "Training als erledigt markieren": "Marcar el entrenamiento como hecho",
   "Training erledigt": "Entrenamiento hecho",
   "Daten sichern": "Copia de seguridad",
-  "Rhythmus speichert alles nur auf diesem Gerät. Lade dir regelmäßig eine Sicherung herunter — sonst sind deine Daten weg, wenn du die App entfernst oder das Gerät wechselst.":
+  "Rhythmus speichert alles nur auf diesem Gerät. Lade dir regelmäßig eine Sicherung herunter – sonst sind deine Daten weg, wenn du die App entfernst oder das Gerät wechselst.":
     "Rhythmus lo guarda todo solo en este dispositivo. Descarga una copia de seguridad con regularidad — si no, perderás tus datos al desinstalar la app o cambiar de dispositivo.",
   "Sicherung herunterladen": "Descargar copia de seguridad",
   "Sicherung einspielen": "Restaurar copia de seguridad",
-  "Sicherung eingespielt — die App wird neu geladen.": "Copia restaurada — la app se va a recargar.",
+  "Sicherung eingespielt – die App wird neu geladen.": "Copia restaurada — la app se va a recargar.",
   "Datei konnte nicht gelesen werden.": "No se ha podido leer el archivo.",
   "Bitte wähle eine Sicherungsdatei, die du hier exportiert hast.":
     "Elige un archivo de copia de seguridad exportado desde aquí.",
@@ -2451,7 +2451,7 @@ const DE_ES: Record<string, string> = {
   "Eigene Rezepte": "recetas propias",
   "Eigene Supplemente": "suplementos propios",
   "Zur App": "Ir a la app",
-  "Lade dir am besten gleich in den Einstellungen eine Sicherung herunter — deine Daten liegen ab jetzt nur noch auf diesem Gerät.":
+  "Lade dir am besten gleich in den Einstellungen eine Sicherung herunter – deine Daten liegen ab jetzt nur noch auf diesem Gerät.":
     "Lo mejor es que descargues ahora mismo una copia de seguridad en los ajustes — a partir de ahora tus datos solo están en este dispositivo.",
   "Das hat nicht geklappt": "No ha funcionado",
   "Erneut versuchen": "Intentar de nuevo",
@@ -2522,7 +2522,7 @@ const DE_ES: Record<string, string> = {
   "Deine Periode": "Tu regla",
   "Kalorien / Tag": "Calorías / día",
   "Protein / Tag": "Proteína / día",
-  "Heute ist Ruhetag — Regeneration zählt auch.":
+  "Heute ist Ruhetag – Regeneration zählt auch.":
     "Hoy toca descanso — la recuperación también cuenta.",
   "Zyklus-Daten": "Datos del ciclo",
   "Letzte Periode": "Última regla",
@@ -2539,11 +2539,11 @@ const DE_ES: Record<string, string> = {
   "wird automatisch aus deinen Trainingsangaben berechnet und fließt in dein Kalorienziel ein.":
     "se calcula automáticamente a partir de tus datos de entrenamiento y entra en tu objetivo calórico.",
   "Deine Daten": "Tus datos",
-  "Ohne Konto — deine Daten bleiben lokal auf diesem Gerät.":
+  "Ohne Konto – deine Daten bleiben lokal auf diesem Gerät.":
     "Sin cuenta — tus datos se quedan en local, en este dispositivo.",
   "Alle Daten löschen": "Eliminar todos los datos",
   "Alle Daten wirklich löschen?": "¿Seguro que quieres eliminar todos los datos?",
-  "Alle deine Daten — Profil, Zyklus- und Trainingshistorie, eigene Rezepte — werden unwiderruflich gelöscht. Das kann nicht rückgängig gemacht werden.":
+  "Alle deine Daten – Profil, Zyklus- und Trainingshistorie, eigene Rezepte – werden unwiderruflich gelöscht. Das kann nicht rückgängig gemacht werden.":
     "Todos tus datos — perfil, historial de ciclo y entrenamiento, recetas propias — se eliminarán de forma irreversible. Esto no se puede deshacer.",
   "Wird gelöscht …": "Eliminando …",
   "Endgültig löschen": "Eliminar definitivamente",
@@ -2565,7 +2565,7 @@ const DE_ES: Record<string, string> = {
   "Krämpfe": "Calambres",
   "Heißhunger": "Antojos",
   "Gute Laune": "Buen ánimo",
-  "Tippe im Kalender auf einen Tag — auch vergangene Einträge lassen sich bearbeiten, und der errechnete Eisprung passt sich automatisch an.":
+  "Tippe im Kalender auf einen Tag – auch vergangene Einträge lassen sich bearbeiten, und der errechnete Eisprung passt sich automatisch an.":
     "Toca un día en el calendario — también puedes editar registros pasados, y la ovulación calculada se ajusta sola.",
   "läuft": "en curso",
   "Periode läuft": "Regla en curso",
@@ -2632,7 +2632,7 @@ const DE_ES: Record<string, string> = {
   "Anmelden": "Iniciar sesión",
   "Neu hier? Registrieren": "¿Nueva por aquí? Regístrate",
   "Schon ein Konto? Anmelden": "¿Ya tienes cuenta? Inicia sesión",
-  "Bestätigungslink wurde an deine E-Mail geschickt — bitte E-Mail-Postfach prüfen.":
+  "Bestätigungslink wurde an deine E-Mail geschickt – bitte E-Mail-Postfach prüfen.":
     "Te hemos enviado un enlace de confirmación por correo — revisa tu bandeja de entrada.",
   "Kein E-Mail erhalten? Erneut senden": "¿No has recibido el correo? Enviar de nuevo",
   "Wird gesendet …": "Enviando …",
@@ -3093,15 +3093,15 @@ const DE_ES: Record<string, string> = {
   "Errechneter Eisprung": "Ovulación estimada",
   "Periode eintragen": "Registrar la regla",
   "Portionen ändern": "Cambiar porciones",
-  "Grobe Schätzung auf Basis deiner Angaben — kein medizinischer Rat. Rezeptmengen oben sind bereits darauf skaliert.":
+  "Grobe Schätzung auf Basis deiner Angaben – kein medizinischer Rat. Rezeptmengen oben sind bereits darauf skaliert.":
     "Estimación aproximada a partir de tus datos — no es consejo médico. Las cantidades de las recetas de arriba ya están ajustadas a ella.",
-  "Startwert, bis du deine Periode über „Periode beginnt heute\" auf der Startseite einträgst — danach berechnet Rhythmus Zykluslänge und Periodendauer automatisch aus deiner Historie.":
+  "Startwert, bis du deine Periode über „Periode beginnt heute\" auf der Startseite einträgst – danach berechnet Rhythmus Zykluslänge und Periodendauer automatisch aus deiner Historie.":
     "Valor inicial hasta que registres tu regla con “La regla empieza hoy” en la pantalla de inicio — a partir de ahí Rhythmus calcula sola la duración del ciclo y de la regla a partir de tu historial.",
   "Quellen zu diesen Angaben": "Fuentes de esta información",
   "Alle Quellen ansehen": "Ver todas las fuentes",
   "Rhythmus ist kein Medizinprodukt und ersetzt keine ärztliche Beratung.":
     "Rhythmus no es un producto sanitario y no sustituye el consejo médico.",
-  "Zusätzlich legt Rhythmus automatisch eine Sicherung im App-Ordner an — beim nächsten Start zum ersten Mal.":
+  "Zusätzlich legt Rhythmus automatisch eine Sicherung im App-Ordner an – beim nächsten Start zum ersten Mal.":
     "Rhythmus también guarda una copia automática en la carpeta de la app — la primera vez, al próximo inicio.",
   "Automatische Sicherung im App-Ordner: heute angelegt.":
     "Copia automática en la carpeta de la app: hecha hoy.",
@@ -3153,13 +3153,13 @@ const DE_ES: Record<string, string> = {
     "Hoy toca:",
   "Uhrzeit":
     "Hora",
-  "Erinnert dich einmal täglich daran, dein Energielevel einzutragen — und zeigt den Hinweis zusätzlich auf der Startseite.":
+  "Erinnert dich einmal täglich daran, dein Energielevel einzutragen – und zeigt den Hinweis zusätzlich auf der Startseite.":
     "Te recuerda una vez al día que registres tu nivel de energía — y además muestra el aviso en la pantalla de inicio.",
   "Meldet sich an deinen Trainingstagen mit dem Training des Tages.":
     "Te avisa en tus días de entrenamiento con la sesión del día.",
-  "Erinnert dich täglich an deine Supplemente — und zeigt die Empfehlung deiner Lebensphase auf der Startseite.":
+  "Erinnert dich täglich an deine Supplemente – und zeigt die Empfehlung deiner Lebensphase auf der Startseite.":
     "Te recuerda a diario tus suplementos — y muestra la recomendación de tu etapa vital en la pantalla de inicio.",
-  "Die Erinnerungen kommen als Benachrichtigung auf dein Gerät — auch wenn Rhythmus geschlossen ist.":
+  "Die Erinnerungen kommen als Benachrichtigung auf dein Gerät – auch wenn Rhythmus geschlossen ist.":
     "Los recordatorios llegan como notificación a tu dispositivo, incluso con Rhythmus cerrado.",
   "Benachrichtigungen sind für Rhythmus ausgeschaltet.":
     "Las notificaciones están desactivadas para Rhythmus.",
@@ -3174,7 +3174,7 @@ const DE_ES: Record<string, string> = {
     "Todavía sin historial",
   "Sobald zwei Perioden eingetragen sind, entsteht hier deine eigene Auswertung: Zykluslängen, Energie pro Phase und wiederkehrende Symptome.":
     "En cuanto registres dos periodos, aquí aparecerá tu propio análisis: duración de los ciclos, energía por fase y síntomas recurrentes.",
-  "Trage deine Periode auf der Startseite oder im Kalender ein — vergangene Zyklen kannst du nachtragen.":
+  "Trage deine Periode auf der Startseite oder im Kalender ein – vergangene Zyklen kannst du nachtragen.":
     "Registra tu periodo en la pantalla de inicio o en el calendario; también puedes añadir ciclos pasados.",
   "Ein Eintrag ist da. Mit dem nächsten Periodenbeginn steht dein erster Zyklus hier.":
     "Ya hay un registro. Con el siguiente inicio de periodo aparecerá aquí tu primer ciclo.",
@@ -3184,7 +3184,7 @@ const DE_ES: Record<string, string> = {
     "Aquí tu energía fue en promedio la más baja.",
   "deiner erfassten Tage in dieser Phase.":
     "de tus días registrados en esta fase.",
-  "Beobachtungen aus deinen eigenen Einträgen — keine Diagnose.":
+  "Beobachtungen aus deinen eigenen Einträgen – keine Diagnose.":
     "Observaciones a partir de tus propios registros, no un diagnóstico.",
   "Deine Zyklen":
     "Tus ciclos",
@@ -3218,7 +3218,7 @@ const DE_ES: Record<string, string> = {
     "Entre paréntesis: días con registro de energía en esta fase.",
   "Symptome pro Phase":
     "Síntomas por fase",
-  "Noch keine Symptome eingetragen — du findest sie im Reiter „Symptome“.":
+  "Noch keine Symptome eingetragen – du findest sie im Reiter „Symptome“.":
     "Aún no hay síntomas registrados; los encontrarás en la pestaña «Síntomas».",
   "Noch keine Einträge in dieser Phase.":
     "Aún no hay registros en esta fase.",
@@ -3232,11 +3232,11 @@ const DE_ES: Record<string, string> = {
     "en",
   "In Klammern: Tage mit Energie-Eintrag in dieser Phase. Unter":
     "Entre paréntesis: días con registro de energía en esta fase. Por debajo de",
-  "Tagen steht nur die Anzahl — für eine Einordnung ist das zu wenig.":
+  "Tagen steht nur die Anzahl – für eine Einordnung ist das zu wenig.":
     "días solo se muestra el número: es demasiado poco para sacar conclusiones.",
   "Schritt":
     "Paso",
-  "Ohne dieses Datum kann Rhythmus deine Zyklusphase nicht berechnen — und genau daran hängt alles Weitere. Ungefähr genügt, du kannst es jederzeit korrigieren.":
+  "Ohne dieses Datum kann Rhythmus deine Zyklusphase nicht berechnen – und genau daran hängt alles Weitere. Ungefähr genügt, du kannst es jederzeit korrigieren.":
     "Sin esta fecha Rhythmus no puede calcular tu fase del ciclo, y todo lo demás depende de ella. Basta con una fecha aproximada, puedes corregirla cuando quieras.",
   "Trainingsfokus":
     "Enfoque del entrenamiento",
@@ -3254,21 +3254,21 @@ const DE_ES: Record<string, string> = {
     "Posparto",
   "Stillzeit":
     "Lactancia",
-  "Kein Zielgewicht im Kopf? Lass das Feld einfach leer — dann rechnet Rhythmus mit deinem aktuellen Gewicht.":
+  "Kein Zielgewicht im Kopf? Lass das Feld einfach leer – dann rechnet Rhythmus mit deinem aktuellen Gewicht.":
     "¿No tienes un peso objetivo en mente? Deja el campo vacío: Rhythmus usará tu peso actual.",
-  "Ein Wert liegt außerhalb des möglichen Bereichs — bitte noch einmal prüfen.":
+  "Ein Wert liegt außerhalb des möglichen Bereichs – bitte noch einmal prüfen.":
     "Un valor está fuera del rango posible; revísalo, por favor.",
   "Gewicht, Größe und Alter braucht Rhythmus, um dein Kalorien- und Proteinziel zu berechnen. Ohne sie stünden dort Werte, die zu einer fremden Person gehören.":
     "Rhythmus necesita tu peso, altura y edad para calcular tus objetivos de calorías y proteína. Sin ellos, esas cifras serían de otra persona.",
-  "Trage deine Periode ein — vergangene Zyklen kannst du dabei nachtragen.":
+  "Trage deine Periode ein – vergangene Zyklen kannst du dabei nachtragen.":
     "Registra tu periodo; de paso puedes añadir ciclos pasados.",
-  "Zum Kalender — Periode eintragen oder nachtragen →":
+  "Zum Kalender – Periode eintragen oder nachtragen →":
     "Al calendario: registrar o añadir un periodo →",
-  "Zum Kalender — weiteren Zyklus nachtragen →":
+  "Zum Kalender – weiteren Zyklus nachtragen →":
     "Al calendario: añadir otro ciclo →",
   "Bitte Körperdaten prüfen.":
     "Revisa tus datos corporales.",
-  "Gewicht, Größe und Alter müssen ausgefüllt und plausibel sein — sie tragen dein Kalorien- und Proteinziel.":
+  "Gewicht, Größe und Alter müssen ausgefüllt und plausibel sein – sie tragen dein Kalorien- und Proteinziel.":
     "El peso, la altura y la edad deben estar completos y ser plausibles: sostienen tus objetivos de calorías y proteína.",
 };
 

@@ -5,13 +5,13 @@ import type { Language } from "../lib/types";
 const TINTS = ["ic-coral", "ic-orange", "ic-blue", "ic-purple"];
 
 /**
- * Hinweise einer Lebensphase — allgemein Geltendes oben, Sonderfälle darunter
+ * Hinweise einer Lebensphase – allgemein Geltendes oben, Sonderfälle darunter
  * und als solche gekennzeichnet.
  *
  * Vorher standen in den Kernjahren drei Zeilen gleichberechtigt untereinander,
  * alle mit demselben Symbol und unter der Überschrift „Dein Trainingsfokus":
  * ohne Kinderwunsch, Schwangerschaft, Postpartum. Wer weder schwanger ist noch
- * stillt, las zwei Absätze über etwas, das sie nicht betrifft — ohne dass die
+ * stillt, las zwei Absätze über etwas, das sie nicht betrifft – ohne dass die
  * Seite das kenntlich machte.
  *
  * Es wird bewusst nichts weggelassen: Die App fragt nicht, ob jemand schwanger

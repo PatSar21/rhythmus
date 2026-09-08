@@ -51,7 +51,7 @@ const REMINDER_OPTIONS: {
   {
     key: "remindEnergyCheckin",
     label: "Tägliches Energie-Check-in",
-    hint: "Erinnert dich einmal täglich daran, dein Energielevel einzutragen — und zeigt den Hinweis zusätzlich auf der Startseite.",
+    hint: "Erinnert dich einmal täglich daran, dein Energielevel einzutragen – und zeigt den Hinweis zusätzlich auf der Startseite.",
   },
   {
     key: "remindTrainingDay",
@@ -61,7 +61,7 @@ const REMINDER_OPTIONS: {
   {
     key: "remindSupplements",
     label: "Supplement-Erinnerung",
-    hint: "Erinnert dich täglich an deine Supplemente — und zeigt die Empfehlung deiner Lebensphase auf der Startseite.",
+    hint: "Erinnert dich täglich an deine Supplemente – und zeigt die Empfehlung deiner Lebensphase auf der Startseite.",
   },
 ];
 
@@ -78,7 +78,7 @@ export default function SettingsPage() {
    * Vorher lief jede Eingabe durch `Number(e.target.value)`. Wer das Feld
    * loeschte, um seinen eigenen Wert einzutragen, bekam eine 0 hineingeschrieben
    * und tippte dann gegen sie an: aus "53" wurde "053", aus "168" wurde "016".
-   * Eine Testerin ist genau darueber gestolpert — bei allen vier Feldern.
+   * Eine Testerin ist genau darueber gestolpert – bei allen vier Feldern.
    *
    * Die Folge stand danach auf der Startseite: ein Kalorienziel von 50 kcal,
    * gerechnet aus 16 cm Koerpergroesse.
@@ -136,7 +136,7 @@ export default function SettingsPage() {
   /**
    * Die Erlaubnis wird erst beim Einschalten erfragt, nicht beim Öffnen der
    * Seite: Wer keine Erinnerung will, soll auch nicht danach gefragt werden.
-   * Das System fragt genau einmal — danach entscheidet nur noch die
+   * Das System fragt genau einmal – danach entscheidet nur noch die
    * Geräteeinstellung, worauf der Hinweis unten verweist.
    */
   async function toggleReminder(key: ReminderKey, next: boolean) {
@@ -148,7 +148,7 @@ export default function SettingsPage() {
   /**
    * Die Sprache wird sofort gespeichert, nicht erst mit "Speichern".
    *
-   * Die ganze Oberflaeche wechselt beim Antippen sichtbar die Sprache — das
+   * Die ganze Oberflaeche wechselt beim Antippen sichtbar die Sprache – das
    * liest sich wie "erledigt". Wer die Einstellungen danach verliess, ohne zu
    * speichern, landete aber wieder in der alten Sprache. Genau das ist beim
    * Erstellen der spanischen Store-Screenshots am 05.09.2026 passiert.
@@ -168,7 +168,7 @@ export default function SettingsPage() {
   }
 
   async function handleShare() {
-    // Frueher `window.location.origin` — in der nativen App ist das
+    // Frueher `window.location.origin` – in der nativen App ist das
     // `capacitor://localhost` bzw. `https://localhost`. Weiterempfohlen wurde
     // also eine Adresse, die auf keinem anderen Geraet existiert.
     const url = SHARE_URL;
@@ -180,7 +180,7 @@ export default function SettingsPage() {
       try {
         await Share.share({ title: "Rhythmus", text, url, dialogTitle: t("Rhythmus weiterempfehlen", lang) });
       } catch {
-        // Teilen-Blatt abgebrochen — kein Fehlerzustand noetig.
+        // Teilen-Blatt abgebrochen – kein Fehlerzustand noetig.
       }
       return;
     }
@@ -194,7 +194,7 @@ export default function SettingsPage() {
       try {
         await nav.share(shareData);
       } catch {
-        // Nutzerin hat den Teilen-Dialog abgebrochen — kein Fehlerzustand nötig.
+        // Nutzerin hat den Teilen-Dialog abgebrochen – kein Fehlerzustand nötig.
       }
       return;
     }
@@ -219,7 +219,7 @@ export default function SettingsPage() {
   }
 
   async function handleSave() {
-    // Sollte durch den gesperrten Knopf nicht vorkommen — aber ein unsinniger
+    // Sollte durch den gesperrten Knopf nicht vorkommen – aber ein unsinniger
     // Koerperwert wandert sonst still in jede Naehrstoffrechnung.
     if (!bodyUsable) return;
     await saveProfile({
@@ -311,7 +311,7 @@ export default function SettingsPage() {
         <div className="slabel">{t("Zyklus", lang)}</div>
         <div className="shelp">
           {t(
-            "Startwert, bis du deine Periode über „Periode beginnt heute\" auf der Startseite einträgst — danach berechnet Rhythmus Zykluslänge und Periodendauer automatisch aus deiner Historie.",
+            "Startwert, bis du deine Periode über „Periode beginnt heute\" auf der Startseite einträgst – danach berechnet Rhythmus Zykluslänge und Periodendauer automatisch aus deiner Historie.",
             lang,
           )}
         </div>
@@ -350,7 +350,7 @@ export default function SettingsPage() {
                 {effective.cycleLength} {t("Tage Zyklus,", lang)} {effective.menstruationLength}{" "}
                 {t("Tage Periode", lang)}
               </b>{" "}
-              — {t("überschreibt die Werte oben automatisch.", lang)}
+              – {t("überschreibt die Werte oben automatisch.", lang)}
             </div>
           )}
         </div>
@@ -436,7 +436,7 @@ export default function SettingsPage() {
             <b>
               {t("Aktivitätsfaktor:", lang)} {activityFactor.toFixed(2)}×
             </b>{" "}
-            —{" "}
+            –{" "}
             {t(
               "wird automatisch aus deinen Trainingsangaben berechnet und fließt in dein Kalorienziel ein.",
               lang,
@@ -447,7 +447,7 @@ export default function SettingsPage() {
         <div className="slabel">{t("Erinnerungen", lang)}</div>
         <div className="shelp">
           {nativeReminders
-            ? t("Die Erinnerungen kommen als Benachrichtigung auf dein Gerät — auch wenn Rhythmus geschlossen ist.", lang)
+            ? t("Die Erinnerungen kommen als Benachrichtigung auf dein Gerät – auch wenn Rhythmus geschlossen ist.", lang)
             : t("Im Browser erscheinen die Erinnerungen auf der Startseite. Benachrichtigungen auf dein Gerät gibt es in der App aus dem App Store oder Play Store.", lang)}
         </div>
         {nativeReminders && notifPermission === "denied" && (
@@ -495,7 +495,7 @@ export default function SettingsPage() {
           <div className="infobox" style={{ background: "var(--tint-coral)" }}>
             <b style={{ color: "var(--coral)" }}>{t("Bitte Körperdaten prüfen.", lang)}</b>{" "}
             {t(
-              "Gewicht, Größe und Alter müssen ausgefüllt und plausibel sein — sie tragen dein Kalorien- und Proteinziel.",
+              "Gewicht, Größe und Alter müssen ausgefüllt und plausibel sein – sie tragen dein Kalorien- und Proteinziel.",
               lang,
             )}
           </div>
@@ -509,7 +509,7 @@ export default function SettingsPage() {
         <div className="slabel">{t("Daten sichern", lang)}</div>
         <div className="shelp">
           {t(
-            "Rhythmus speichert alles nur auf diesem Gerät. Lade dir regelmäßig eine Sicherung herunter — sonst sind deine Daten weg, wenn du die App entfernst oder das Gerät wechselst.",
+            "Rhythmus speichert alles nur auf diesem Gerät. Lade dir regelmäßig eine Sicherung herunter – sonst sind deine Daten weg, wenn du die App entfernst oder das Gerät wechselst.",
             lang,
           )}
         </div>
@@ -523,13 +523,13 @@ export default function SettingsPage() {
 
         {/* Die stille Sicherung sichtbar machen. Etwas, das im Hintergrund
             passiert und nirgends steht, ist fuer die Nutzerin dasselbe wie
-            nichts — sie kann sich nicht darauf verlassen, was sie nicht sieht.
+            nichts – sie kann sich nicht darauf verlassen, was sie nicht sieht.
             Der zweite Satz nennt die Grenze: ohne Geraetesicherung nuetzt die
             Datei nichts, und auf ein fremdes Geraet kommt man damit nicht. */}
         {Capacitor.isNativePlatform() && (
           <div className="infobox" style={{ marginTop: 10 }}>
             {autoBackupTage === null
-              ? t("Zusätzlich legt Rhythmus automatisch eine Sicherung im App-Ordner an — beim nächsten Start zum ersten Mal.", lang)
+              ? t("Zusätzlich legt Rhythmus automatisch eine Sicherung im App-Ordner an – beim nächsten Start zum ersten Mal.", lang)
               : autoBackupTage === 0
                 ? t("Automatische Sicherung im App-Ordner: heute angelegt.", lang)
                 : `${t("Automatische Sicherung im App-Ordner: vor", lang)} ${autoBackupTage} ${t("Tagen", lang)}.`}{" "}
@@ -558,7 +558,7 @@ export default function SettingsPage() {
           }}
         />
         {importState === "done" && (
-          <div className="infobox">{t("Sicherung eingespielt — die App wird neu geladen.", lang)}</div>
+          <div className="infobox">{t("Sicherung eingespielt – die App wird neu geladen.", lang)}</div>
         )}
         {importState === "error" && (
           <div className="infobox" style={{ background: "var(--tint-coral)" }}>
@@ -575,14 +575,14 @@ export default function SettingsPage() {
         <div className="hr" />
 
         <div className="slabel">{t("Deine Daten", lang)}</div>
-        <div className="acct">{t("Ohne Konto — deine Daten bleiben lokal auf diesem Gerät.", lang)}</div>
+        <div className="acct">{t("Ohne Konto – deine Daten bleiben lokal auf diesem Gerät.", lang)}</div>
 
         {showDeleteConfirm ? (
           <div className="kontocard" style={{ borderColor: "var(--coral)" }}>
             <b>{t("Alle Daten wirklich löschen?", lang)}</b>
             <p>
               {t(
-                "Alle deine Daten — Profil, Zyklus- und Trainingshistorie, eigene Rezepte — werden unwiderruflich gelöscht. Das kann nicht rückgängig gemacht werden.",
+                "Alle deine Daten – Profil, Zyklus- und Trainingshistorie, eigene Rezepte – werden unwiderruflich gelöscht. Das kann nicht rückgängig gemacht werden.",
                 lang,
               )}
             </p>

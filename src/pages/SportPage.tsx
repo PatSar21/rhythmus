@@ -23,7 +23,7 @@ const WEEKDAY_LABELS_EN = ["Mo", "Tu", "We", "Th", "Fr", "Sa", "Su"];
 const WEEKDAY_LABELS_ES = ["Lu", "Ma", "Mi", "Ju", "Vi", "Sá", "Do"];
 const TINTS = ["ic-coral", "ic-orange", "ic-purple", "ic-blue"];
 
-/** Passendes Emoji zum Trainingstitel — rein dekorativ, wie im Design-System. */
+/** Passendes Emoji zum Trainingstitel – rein dekorativ, wie im Design-System. */
 function workoutEmoji(title: string): string {
   const s = title.toLowerCase();
   if (s.includes("ruhetag")) return "😴";
@@ -104,7 +104,7 @@ export default function SportPage() {
 
       <div className="card">
         <div className="card-h">
-          {/* Vorher "Dein Trainingsfokus in Kernjahre" — grammatisch schief bei
+          {/* Vorher "Dein Trainingsfokus in Kernjahre" – grammatisch schief bei
               jedem der vier Labels. Der Doppelpunkt loest das ohne Beugung. */}
           {t("Trainingsfokus", lang)}: {lifeStage.label}
         </div>
@@ -176,7 +176,7 @@ export default function SportPage() {
                 <div style={{ padding: "12px 0 16px" }}>
                   {workout.exercises.length === 0 ? (
                     <p style={{ fontSize: 12.5, color: "var(--muted)" }}>
-                      {t("Heute ist Ruhetag — Regeneration zählt auch.", lang)}
+                      {t("Heute ist Ruhetag – Regeneration zählt auch.", lang)}
                     </p>
                   ) : (
                     workout.exercises.map((ex, j) => {
@@ -293,7 +293,7 @@ export default function SportPage() {
       </div>
 
       <div className="hint" style={{ textAlign: "left", padding: "0 2px 8px" }}>
-        {t("Intensität an die Zyklusphase anpassen — siehe Hinweis oben.", lang)}
+        {t("Intensität an die Zyklusphase anpassen – siehe Hinweis oben.", lang)}
       </div>
       <SourceNote topic="training" />
     </AppScreen>

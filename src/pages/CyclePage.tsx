@@ -234,7 +234,7 @@ export default function CyclePage() {
             )}
             <div className="hint">
               {t(
-                "Tippe im Kalender auf einen Tag — auch vergangene Einträge lassen sich bearbeiten, und der errechnete Eisprung passt sich automatisch an.",
+                "Tippe im Kalender auf einen Tag – auch vergangene Einträge lassen sich bearbeiten, und der errechnete Eisprung passt sich automatisch an.",
                 lang,
               )}
             </div>
@@ -287,7 +287,7 @@ export default function CyclePage() {
 
           <div className="hint" style={{ textAlign: "left", padding: "0 2px 8px" }}>
             {t(
-              "Bei hormoneller Verhütung oder unregelmäßigem Zyklus (z. B. in der Perimenopause) sind diese Phasen eine grobe Orientierung — höre auf deine Tagesform.",
+              "Bei hormoneller Verhütung oder unregelmäßigem Zyklus (z. B. in der Perimenopause) sind diese Phasen eine grobe Orientierung – höre auf deine Tagesform.",
               lang,
             )}
           </div>

@@ -108,14 +108,14 @@ ARTICLES = [
         "description": "Die meisten Gratis-Zyklus-Apps verdienen an Werbung, Abos oder Daten. "
         "Wie diese Modelle funktionieren, wie du sie selbst prüfst und wie Rhythmus finanziert ist.",
         "lead": "Im Store ist fast jede Zyklus-App erst einmal gratis. Trotzdem stehen dahinter "
-        "Firmen mit Angestellten, Servern und Geldgebern. Das Geld kommt also irgendwoher — "
+        "Firmen mit Angestellten, Servern und Geldgebern. Das Geld kommt also irgendwoher – "
         "und wo es herkommt, entscheidet mit, was aus deinen Eingaben wird.",
         "sources": [],
         "body": [
             ("h2", "Kostenlos ist ein Preisschild, kein Geschäftsmodell"),
             ("p", "Herunterladen kostet nichts, Registrieren kostet nichts, die ersten Wochen "
                   "kosten nichts. Nur ist Software zu bauen und zu betreiben nicht umsonst. "
-                  "Irgendwo in der Rechnung steht eine Einnahme — sie ist beim Herunterladen "
+                  "Irgendwo in der Rechnung steht eine Einnahme – sie ist beim Herunterladen "
                   "bloß nicht sichtbar."),
             ("p", "Für dich ist das keine akademische Frage. Das Geschäftsmodell entscheidet, "
                   "welche Funktion hinter einer Schranke liegt, wie oft du zum Abo gedrängt wirst "
@@ -126,13 +126,13 @@ ARTICLES = [
                 "passend ausgespielt werden können, wandern in der Regel Gerätekennungen und "
                 "Nutzungsverhalten an Werbenetzwerke.",
                 "<strong>Freemium mit Bezahlschranke.</strong> Die Grundfunktionen sind frei, das "
-                "Nützliche — Auswertungen, Symptome, Export, Erinnerungen — liegt hinter "
+                "Nützliche – Auswertungen, Symptome, Export, Erinnerungen – liegt hinter "
                 "„Premium“. Die Gratisfassung ist dann weniger ein Produkt als eine Verkaufsfläche.",
                 "<strong>Abo mit Testphase.</strong> Sieben Tage frei, danach läuft ein Jahresabo, "
                 "das rechtzeitig gekündigt werden will. Kostenlos war nur der Anfang.",
                 "<strong>Daten als Ware.</strong> Das heikelste Modell: Nutzungs- oder "
                 "Gesundheitsdaten werden ausgewertet, angereichert oder weitergegeben. Was genau "
-                "geschieht, steht — wenn überhaupt — in der Datenschutzerklärung unter "
+                "geschieht, steht – wenn überhaupt – in der Datenschutzerklärung unter "
                 "„Weitergabe an Dritte“.",
             ]),
             ("p", "Keines dieser Modelle ist an sich verwerflich. Wer für Arbeit Geld nimmt, ist "
@@ -148,7 +148,7 @@ ARTICLES = [
                   "der Schaden im Fall der Fälle größer ist."),
             ("warn", "Eine Einwilligung, die du beim ersten Start weggetippt hast, ist trotzdem "
                      "eine Einwilligung. Wenn dir eine App wichtig ist, lies ihre "
-                     "Datenschutzerklärung einmal wirklich — vor allem die Abschnitte zur "
+                     "Datenschutzerklärung einmal wirklich – vor allem die Abschnitte zur "
                      "Weitergabe an Dritte und zu Übermittlungen außerhalb der EU."),
             ("h2", "Der Fünf-Minuten-Test"),
             ("p", "Du musst dafür niemandem glauben, auch uns nicht. Diese Punkte kannst du bei "
@@ -174,21 +174,21 @@ ARTICLES = [
                 "schwerer wieder heraus als hinein.",
             ]),
             ("h2", "Wie Rhythmus finanziert ist"),
-            ("p", "Ausführlich — kein Konto, kein Abo, keine Werbung, keine Datenweitergabe — "
+            ("p", "Ausführlich – kein Konto, kein Abo, keine Werbung, keine Datenweitergabe – "
                   "steht das auf <a href=\"/zyklus-app-ohne-konto/\">dieser Seite</a>, samt "
                   "dem, was uns dieses Modell kostet."),
             ("p", "Kurz: gar nicht. Rhythmus ist ein Liebhaberprojekt, kein Unternehmen. Es gibt "
                   "keine Werbung, keine In-App-Käufe, kein Abonnement, keine Premium-Stufe und "
                   "keine Funktion, die wir für eine spätere Bezahlfassung zurückhalten. Dasselbe "
-                  "steht in unserem <a href=\"/impressum\">Impressum</a> — dort haften wir dafür."),
+                  "steht in unserem <a href=\"/impressum\">Impressum</a> – dort haften wir dafür."),
             ("p", "Möglich ist das, weil die App fast nichts kostet: Sie hat kein Backend. Deine "
-                  "Eingaben liegen im Speicher deines Browsers, nicht in unserer Datenbank — wir "
+                  "Eingaben liegen im Speicher deines Browsers, nicht in unserer Datenbank – wir "
                   "betreiben keine. Es gibt keine Registrierung, keine Analyse-Software und kein "
                   "Tracking; selbst die Schriften liefern wir mit, statt sie von fremden Servern "
                   "nachzuladen. Übrig bleibt das Ausliefern einiger Programmdateien."),
             ("p", "Das hat einen Nebeneffekt, der uns wichtiger ist als der Preis: Wir haben "
                   "nichts zu verkaufen. Deshalb müssen wir auch keine Wirkung behaupten, die die "
-                  "Studienlage nicht hergibt — nachzulesen in "
+                  "Studienlage nicht hergibt – nachzulesen in "
                   "<a href=\"/wissen/zyklusbasiertes-training-evidenz/\">unserem Artikel zum "
                   "zyklusbasierten Training</a>, in dem wir die Belege für unser eigenes Konzept "
                   "einordnen."),
@@ -197,7 +197,7 @@ ARTICLES = [
                   "was Server können:"),
             ("ul", [
                 "<strong>Keine Synchronisation.</strong> Deine Daten stehen auf dem Gerät, auf dem "
-                "du sie eingegeben hast — nicht auf dem Tablet daneben.",
+                "du sie eingegeben hast – nicht auf dem Tablet daneben.",
                 "<strong>Browserdaten gelöscht heißt Daten weg.</strong> Wir können nichts "
                 "wiederherstellen, weil wir nie etwas hatten.",
                 "<strong>Die Sicherung machst du selbst.</strong> Unter Einstellungen → Sicherung "
@@ -209,12 +209,12 @@ ARTICLES = [
             ("warn", "Wir behaupten nicht, die Ersten oder die Einzigen zu sein. Es gibt weitere "
                      "Zyklus-Apps ohne Werbung und ohne Abo, einige davon quelloffen. Der Test "
                      "weiter oben ist genau dafür gedacht: damit du selbst nachprüfen kannst, wer "
-                     "hält, was er verspricht — bei uns wie bei allen anderen."),
+                     "hält, was er verspricht – bei uns wie bei allen anderen."),
             ("h2", "Worauf es hinausläuft"),
             ("p", "„Kostenlos“ allein sagt wenig. Die brauchbarere Frage lautet, womit eine App "
                   "Geld verdient und was sie dafür von dir braucht. Bei den einen ist die Antwort "
                   "ein Abo, bei den anderen deine Aufmerksamkeit, bei wieder anderen deine Daten. "
-                  "Bei uns lautet sie: nichts — dafür liegt die Datensicherung bei dir."),
+                  "Bei uns lautet sie: nichts – dafür liegt die Datensicherung bei dir."),
         ],
     },
     {
@@ -233,7 +233,7 @@ ARTICLES = [
         "steckt, was hinter der Bezahlschranke liegt und was das über Zyklus-Apps verrät.",
         "lead": "Flo und Clue sind die beiden bekanntesten Zyklus-Apps, und beide stehen im "
         "Store als „Gratis“. Beide verkaufen zusätzlich ein Abonnement. Wir haben "
-        "nachgesehen, wo genau die Grenze verläuft — anhand dessen, was die Anbieter "
+        "nachgesehen, wo genau die Grenze verläuft – anhand dessen, was die Anbieter "
         "selbst auflisten.",
         "sources": [],
         "body": [
@@ -249,12 +249,12 @@ ARTICLES = [
             ]),
             ("p", "Hinter der Bezahlschranke liegen:"),
             ("ul", [
-                "<strong>Tägliche Storys zur Gesundheit</strong> — die personalisierten "
+                "<strong>Tägliche Storys zur Gesundheit</strong> – die personalisierten "
                 "Tageshinweise",
                 "<strong>Die Bibliothek</strong> mit Artikeln, Videos und Audiobeiträgen",
                 "<strong>Der Gesundheitsassistent</strong>, Flos Chatbot",
                 "<strong>Flo für Paare</strong>, das Teilen mit dem Partner",
-                "<strong>Zyklustrends</strong> — die Auswertung der eigenen Historie",
+                "<strong>Zyklustrends</strong> – die Auswertung der eigenen Historie",
                 "<strong>Personalisiertes ärztliches Fachwissen</strong>",
                 "<strong>Detaillierte Schwangerschaftsverfolgung</strong>",
             ]),
@@ -265,7 +265,7 @@ ARTICLES = [
             ("h2", "Clue: das Deuten kostet"),
             ("p", "Clue nennt für Clue Plus im Wesentlichen acht Punkte:"),
             ("ul", [
-                "<strong>Erweiterte Zyklusprognosen</strong> — Periode, PMS und fruchtbares "
+                "<strong>Erweiterte Zyklusprognosen</strong> – Periode, PMS und fruchtbares "
                 "Fenster bis zu zwölf Monate im Voraus",
                 "<strong>Voller Zugriff auf den Inhaltsbereich</strong>",
                 "<strong>Datenvisualisierung</strong> zur Mustererkennung",
@@ -275,30 +275,30 @@ ARTICLES = [
                 "<strong>Die Modi Conceive, Pregnancy und Perimenopause</strong>",
                 "Weitere Auswertungsansichten",
             ]),
-            ("p", "Anders als oft behauptet finanziert sich Clue <em>nicht</em> über Werbung — "
+            ("p", "Anders als oft behauptet finanziert sich Clue <em>nicht</em> über Werbung – "
                   "das Unternehmen schreibt selbst, damit kein Geld zu verdienen. Das Abo ist "
                   "dort tatsächlich die Einnahmequelle, nicht ein Zusatz zu Anzeigen."),
             ("h2", "Das Muster: eintragen ist frei, verstehen kostet"),
             ("p", "Legt man beide Listen nebeneinander, fällt dasselbe Schnittmuster auf. "
-                  "Kostenlos ist das <strong>Führen des Tagebuchs</strong> — Periode eintragen, "
+                  "Kostenlos ist das <strong>Führen des Tagebuchs</strong> – Periode eintragen, "
                   "Symptome ankreuzen, Kalender ansehen, eine Vorhersage bekommen. Geld kostet "
                   "das <strong>Deuten</strong>: was die eingetragenen Daten über dich sagen."),
             ("p", "Bei Flo heißt dieser Punkt „Zyklustrends“, bei Clue „Datenvisualisierung“ "
                   "und „erweiterte Prognosen“. Gemeint ist beide Male die Auswertung der eigenen "
                   "Historie. Auch personalisierte Erinnerungen stehen bei Clue im Abo."),
             ("p", "Das ist betriebswirtschaftlich nachvollziehbar: Das Tagebuch bindet die "
-                  "Nutzerin, die Auswertung wird mit jedem Monat wertvoller — und damit ein "
+                  "Nutzerin, die Auswertung wird mit jedem Monat wertvoller – und damit ein "
                   "guter Zeitpunkt, nach Geld zu fragen. Unangenehm ist daran nur, dass "
                   "ausgerechnet der Teil hinter der Schranke liegt, für den man überhaupt "
                   "eingetragen hat."),
             ("h2", "Wo Rhythmus anders liegt"),
             ("ul", [
                 "<strong>Der Verlauf ist bei uns im kostenlosen Teil.</strong> Zykluslängen, "
-                "Regelmäßigkeit, Energie und Symptome nach Phasen — das entspricht dem, wofür "
+                "Regelmäßigkeit, Energie und Symptome nach Phasen – das entspricht dem, wofür "
                 "andere ein Abo verlangen.",
                 "<strong>Erinnerungen ebenfalls.</strong> Energie-Check-in, Trainingstage, "
                 "Supplemente, mit selbst gewählter Uhrzeit.",
-                "<strong>Ernährung und Training gibt es dort gar nicht</strong> — auch nicht "
+                "<strong>Ernährung und Training gibt es dort gar nicht</strong> – auch nicht "
                 "im Abo. Das ist kein Preisunterschied, sondern ein anderer Zuschnitt.",
                 "<strong>Kein Konto.</strong> Deine Einträge liegen auf deinem Gerät, nicht "
                 "auf unserem Server. Wir betreiben keinen.",
@@ -309,7 +309,7 @@ ARTICLES = [
                   "Woche, eigene Modi für Kinderwunsch und Perimenopause, Partner-Funktionen "
                   "und Prognosen über viele Monate."),
             ("warn", "Wenn du schwanger bist, es werden möchtest oder in der Perimenopause "
-                     "steckst, ersetzt Rhythmus diese Apps nicht — und behauptet es auch nicht. "
+                     "steckst, ersetzt Rhythmus diese Apps nicht – und behauptet es auch nicht. "
                      "Wir sind eine App für Training und Ernährung entlang des Zyklus, keine "
                      "Schwangerschaftsbegleitung."),
             ("h2", "Was du selbst prüfen kannst"),
@@ -337,7 +337,7 @@ ARTICLES = [
         "description": "1,2 g? 2 g? Was die Fachgesellschaft für Sporternährung tatsächlich empfiehlt, "
         "warum die Forschung überwiegend an Männern gemacht wurde und womit Rhythmus rechnet.",
         "lead": "Kaum eine Zahl wird so oft und so unterschiedlich genannt wie der Proteinbedarf. "
-        "Dabei gibt es dazu ein Positionspapier einer Fachgesellschaft — mit einer Spanne statt "
+        "Dabei gibt es dazu ein Positionspapier einer Fachgesellschaft – mit einer Spanne statt "
         "einer Zahl, und mit einer Einschränkung, die für Frauen besonders zählt.",
         "sources": ["jaeger2017", "sims2023", "mifflin1990"],
         "body": [
@@ -345,7 +345,7 @@ ARTICLES = [
             ("p", "Die International Society of Sports Nutrition nennt in ihrem Positionspapier "
                   "zu Protein und Sport <strong>1,4 bis 2,0 Gramm pro Kilogramm Körpergewicht "
                   "und Tag</strong> als ausreichend für die meisten Menschen, die trainieren. "
-                  "Nicht pro Mahlzeit, nicht pro Trainingstag — pro Tag und pro Kilogramm."),
+                  "Nicht pro Mahlzeit, nicht pro Trainingstag – pro Tag und pro Kilogramm."),
             ("p", "Bei 65 Kilogramm sind das 91 bis 130 Gramm. Die Spanne ist kein Ausweichen: "
                   "Wer viel und schwer trainiert, liegt eher oben, wer moderat trainiert, eher "
                   "unten. Beide Werte sind belegt, keiner ist der einzig richtige."),
@@ -365,14 +365,14 @@ ARTICLES = [
                 "<strong>Menopause und danach:</strong> 2,0 g pro Kilogramm",
             ]),
             ("p", "Die Werte steigen mit dem Alter, weil der Körper Protein schlechter in "
-                  "Muskulatur umsetzt — dieselbe Menge bewirkt später weniger. Alle drei liegen "
+                  "Muskulatur umsetzt – dieselbe Menge bewirkt später weniger. Alle drei liegen "
                   "innerhalb der Spanne aus dem Positionspapier, die oberen beiden am oberen "
                   "Rand."),
             ("p", "Das Kalorienziel daneben stammt aus der Mifflin-St-Jeor-Gleichung, dem "
                   "gebräuchlichsten Schätzverfahren für den Grundumsatz, multipliziert mit einem "
                   "Aktivitätsfaktor aus deinen Trainingsangaben. Auch das ist eine Schätzung: "
                   "Die Gleichung erklärte in ihrer Ursprungsstudie etwa 71 Prozent der "
-                  "Streuung — bei rund drei von zehn Menschen liegt sie also spürbar daneben."),
+                  "Streuung – bei rund drei von zehn Menschen liegt sie also spürbar daneben."),
             ("h2", "Zwei Missverständnisse"),
             ("ul", [
                 "<strong>„Pro Kilogramm“ heißt Körpergewicht, nicht Muskelmasse.</strong> Manche "
@@ -389,7 +389,7 @@ ARTICLES = [
             ("h2", "Praktisch"),
             ("p", "Die Menge über den Tag zu verteilen ist leichter, als sie in eine Mahlzeit zu "
                   "packen. Rhythmus schlägt drei Mahlzeiten passend zur Zyklusphase vor und "
-                  "skaliert die Mengen auf dein Ziel — omnivor, vegetarisch oder vegan. "
+                  "skaliert die Mengen auf dein Ziel – omnivor, vegetarisch oder vegan. "
                   "Bei pflanzlicher Ernährung lohnt der Blick auf die Zusammenstellung: "
                   "Hülsenfrüchte und Getreide ergänzen sich in ihrem Aminosäuremuster besser "
                   "als jedes für sich."),
@@ -400,9 +400,9 @@ ARTICLES = [
         "title": "Die Lutealphase: die zwei Wochen vor der Periode",
         "meta_title": "Lutealphase: Dauer, was im Körper passiert, was normal ist",
         "description": "Wann die Lutealphase beginnt, wie lange sie normalerweise dauert, was "
-        "Progesteron dabei tut — und warum ausgerechnet diese Phase die Zyklusberechnung trägt.",
+        "Progesteron dabei tut – und warum ausgerechnet diese Phase die Zyklusberechnung trägt.",
         "lead": "Die Lutealphase ist die Zeit zwischen Eisprung und nächster Periode. Sie ist die "
-        "Phase, über die am meisten geklagt wird — und zugleich die, auf der jede "
+        "Phase, über die am meisten geklagt wird – und zugleich die, auf der jede "
         "Zyklusvorhersage aufbaut, auch unsere.",
         "sources": ["clevelandLuteal", "acogCycle", "hackney2025"],
         "body": [
@@ -414,12 +414,12 @@ ARTICLES = [
                   "Was einen Zyklus lang oder kurz macht, entscheidet sich meist vor dem "
                   "Eisprung, nicht danach."),
             ("h2", "Was im Körper passiert"),
-            ("p", "Aus dem Follikel, der die Eizelle freigegeben hat, wird der Gelbkörper — "
+            ("p", "Aus dem Follikel, der die Eizelle freigegeben hat, wird der Gelbkörper – "
                   "lateinisch <em>corpus luteum</em>, daher der Name der Phase. Er bildet "
                   "Progesteron und Östrogen. Progesteron bereitet die Gebärmutterschleimhaut auf "
                   "eine mögliche Schwangerschaft vor, sie wird dicker."),
             ("p", "Bleibt die Befruchtung aus, bildet sich der Gelbkörper zurück, der "
-                  "Progesteronspiegel fällt — und mit diesem Abfall beginnt die Blutung. Die "
+                  "Progesteronspiegel fällt – und mit diesem Abfall beginnt die Blutung. Die "
                   "Beschwerden, über die in dieser Zeit berichtet wird, fallen in dieses "
                   "Fenster: Stimmungsschwankungen, Spannen der Brust, Wassereinlagerungen, "
                   "Hautveränderungen, veränderter Appetit."),
@@ -431,14 +431,14 @@ ARTICLES = [
             ("warn", "Eine Verankerung ist keine Messung. Selbst bei einem klassischen "
                      "28-Tage-Zyklus findet der Eisprung nur bei einem Teil der Frauen "
                      "tatsächlich an Tag 14 statt. Je mehr eigene Periodendaten eingetragen "
-                     "sind, desto näher liegt die Rechnung an der eigenen Historie — eine "
+                     "sind, desto näher liegt die Rechnung an der eigenen Historie – eine "
                      "Kalendermethode bleibt sie trotzdem, und als Verhütung taugt sie nicht."),
             ("h2", "Training in dieser Zeit"),
             ("p", "Hier ist die Studienlage weniger eindeutig, als der Ton vieler Beiträge "
                   "vermuten lässt. Die Übersichtsarbeit von Hackney und Kolleginnen ordnet die "
                   "Frage historisch ein und zeigt vor allem, wie uneinheitlich die Befunde "
-                  "sind. Wer daraus feste Regeln ableitet — schwer heben nur vorne, schonen "
-                  "nur hinten — geht über das hinaus, was die Belege hergeben."),
+                  "sind. Wer daraus feste Regeln ableitet – schwer heben nur vorne, schonen "
+                  "nur hinten – geht über das hinaus, was die Belege hergeben."),
             ("p", "Ausführlich haben wir das in "
                   "<a href=\"/wissen/zyklusbasiertes-training-evidenz/\">unserem Artikel zur "
                   "Evidenz des zyklusbasierten Trainings</a> aufgeschrieben, samt der Frage, "
@@ -446,13 +446,13 @@ ARTICLES = [
             ("h2", "Die häufigsten Beschwerden im Einzelnen"),
             ("ul", [
                 "<a href=\"/wissen/heisshunger-vor-der-periode/\">Heißhunger vor der Periode</a> "
-                "— woher er kommt und was hilft",
+                "– woher er kommt und was hilft",
                 "<a href=\"/wissen/wassereinlagerungen-vor-der-periode/\">Wassereinlagerungen</a> "
-                "— warum die Waage in dieser Woche schwindelt",
+                "– warum die Waage in dieser Woche schwindelt",
             ]),
             ("warn", "Wenn deine Lutealphase wiederholt deutlich kürzer als zehn Tage ist, wenn "
                      "die Beschwerden deinen Alltag ernsthaft einschränken oder wenn sich etwas "
-                     "plötzlich ändert, gehört das ärztlich besprochen — besonders bei "
+                     "plötzlich ändert, gehört das ärztlich besprochen – besonders bei "
                      "Kinderwunsch. Eine App kann das weder feststellen noch ausschließen."),
         ],
     },
@@ -464,7 +464,7 @@ ARTICLES = [
         "Blutung sagt, wie du sinnvoll anpasst und wann Schmerzen abgeklärt gehören.",
         "lead": "„Während der Periode soll man sich schonen“ steht in der einen Hälfte des Internets, "
         "„Sport hilft gegen Krämpfe“ in der anderen. Beides wird als Tatsache erzählt. Wir haben "
-        "nachgesehen, was sich belegen lässt — und was du daraus für dich machen kannst.",
+        "nachgesehen, was sich belegen lässt – und was du daraus für dich machen kannst.",
         "sources": ["mcnulty2020", "hackney2025", "sims2023"],
         "body": [
             ("h2", "Die kurze Antwort"),
@@ -473,7 +473,7 @@ ARTICLES = [
                   "zu machen. Beides ist eine Entscheidung über den Tag, nicht über den Zyklus."),
             ("h2", "Was die Studien zur Leistung sagen"),
             ("p", "Die meistzitierte Meta-Analyse zur körperlichen Leistung über den Zyklus findet "
-                  "für die frühe Phase — also die Tage der Blutung — allenfalls einen sehr kleinen "
+                  "für die frühe Phase – also die Tage der Blutung – allenfalls einen sehr kleinen "
                   "Nachteil gegenüber den übrigen Phasen. „Sehr klein“ heißt hier: kleiner als das, "
                   "was Schlaf, Ernährung oder die Tagesform ohnehin ausmachen. Die Autorinnen und "
                   "Autoren stufen die Sicherheit dieser Aussage zudem als gering ein."),
@@ -482,7 +482,7 @@ ARTICLES = [
                   "Durchschnittswert aus Studien sagt dir deshalb wenig darüber, wie dein Dienstag "
                   "aussieht."),
             ("warn", "Daraus folgt beides nicht: weder „du kannst währenddessen nichts leisten“ "
-                     "noch „die Periode ist völlig egal“. Was folgt, ist eine unbequemere Aussage — "
+                     "noch „die Periode ist völlig egal“. Was folgt, ist eine unbequemere Aussage – "
                      "der Kalender kann es dir nicht vorhersagen, dein Körper am Tag selbst schon."),
             ("h2", "Was du sinnvoll anpasst"),
             ("p", "Statt zu pausieren oder stur durchzuziehen, verschiebst du an schlechten Tagen "
@@ -499,7 +499,7 @@ ARTICLES = [
                 "<strong>Trinken und essen wie sonst.</strong> Weniger essen, weil man sich "
                 "aufgedunsen fühlt, macht den Tag schlechter, nicht besser.",
             ]),
-            ("p", "Ob Bewegung Regelschmerzen lindert, hören wir oft — belegen können wir es mit "
+            ("p", "Ob Bewegung Regelschmerzen lindert, hören wir oft – belegen können wir es mit "
                   "den Quellen, die wir hier führen, nicht. Wenn dir leichtes Ausdauertraining "
                   "guttut, ist das Grund genug, es zu tun; ein Versprechen machen wir daraus nicht."),
             ("h2", "Wenn die Blutung stark ist"),
@@ -510,15 +510,15 @@ ARTICLES = [
                   "sondern ins Labor. Wie das geht, steht in "
                   "<a href=\"/wissen/eisen-periode-sport/\">unserem Artikel zu Eisen, Periode "
                   "und Sport</a>."),
-            ("warn", "Schmerzen, die dich regelmäßig aus dem Alltag werfen — Schule, Arbeit oder "
-                     "Training fallen aus, Schmerzmittel reichen nicht —, sind kein normales Maß "
+            ("warn", "Schmerzen, die dich regelmäßig aus dem Alltag werfen – Schule, Arbeit oder "
+                     "Training fallen aus, Schmerzmittel reichen nicht –, sind kein normales Maß "
                      "und kein Charaktertest. Sie gehören ärztlich abgeklärt; unter anderem "
                      "Endometriose bleibt oft jahrelang unerkannt, weil starke Regelschmerzen als "
                      "normal abgetan werden."),
             ("h2", "Was Rhythmus damit macht"),
             ("p", "Die App schreibt dir für die Tage der Blutung kein festes Programm vor. "
                   "Maßgeblich ist der tägliche Energie-Check-in: Fällt er niedrig aus, schlägt "
-                  "Rhythmus eine leichtere Einheit vor — unabhängig davon, welcher Zyklustag "
+                  "Rhythmus eine leichtere Einheit vor – unabhängig davon, welcher Zyklustag "
                   "gerade ist. Warum wir das so gebaut haben statt nach Phasenplan, steht in "
                   "<a href=\"/wissen/zyklusbasiertes-training-evidenz/\">unserem Artikel zur "
                   "Studienlage beim zyklusbasierten Training</a>."),
@@ -534,7 +534,7 @@ ARTICLES = [
         "description": "In der Woche vor der Periode ist der Appetit oft ein anderer. Was davon "
         "zum Zyklus gehört, was an zu wenig Essen liegt und was tatsächlich hilft.",
         "lead": "Es ist selten der Wunsch nach Brokkoli. In der Woche vor der Periode kippt der "
-        "Appetit bei vielen ins Süße oder Salzige — und weil das als Willensschwäche gilt, folgt "
+        "Appetit bei vielen ins Süße oder Salzige – und weil das als Willensschwäche gilt, folgt "
         "am nächsten Tag das Gegensteuern. Genau da fängt das eigentliche Problem an.",
         "sources": ["clevelandLuteal", "sims2023", "jaeger2017"],
         "body": [
@@ -542,7 +542,7 @@ ARTICLES = [
             ("p", "Nach dem Eisprung beginnt die Lutealphase, die zweite Zyklushälfte. Zu den "
                   "Beschwerden, die viele daraus kennen, zählen neben Spannungsgefühl, Blähbauch "
                   "und Stimmungsschwankungen ausdrücklich auch Appetitveränderungen und "
-                  "Heißhunger. Das ist beschrieben und verbreitet — du erfindest es dir nicht."),
+                  "Heißhunger. Das ist beschrieben und verbreitet – du erfindest es dir nicht."),
             ("warn", "Wie stark das ausfällt und über welchen Mechanismus genau, ist nicht "
                      "abschließend geklärt. Wer dir eine exakte Kalorienzahl nennt, die dein Körper "
                      "in der zweiten Zyklushälfte angeblich zusätzlich braucht, geht über das "
@@ -550,7 +550,7 @@ ARTICLES = [
             ("h2", "Der häufigere Grund steht woanders"),
             ("p", "Bevor der Zyklus die Erklärung wird, lohnt der Blick auf den Tag davor. "
                   "Heißhunger am Abend ist sehr oft die Rechnung für zu wenig Essen am Morgen und "
-                  "Mittag — ein ausgelassenes Frühstück, ein Mittagessen aus dem Automaten, "
+                  "Mittag – ein ausgelassenes Frühstück, ein Mittagessen aus dem Automaten, "
                   "danach Training. Der Körper holt sich abends zurück, was ihm tagsüber gefehlt "
                   "hat, und er holt es sich bevorzugt in schnell verfügbarer Form."),
             ("p", "In der Woche vor der Periode fallen beide Dinge zusammen: der ohnehin veränderte "
@@ -563,12 +563,12 @@ ARTICLES = [
                 "abends nicht mehr mit dem Verstand.",
                 "<strong>Protein zu jeder Hauptmahlzeit.</strong> Für Menschen, die Kraft "
                 "trainieren, liegen die Empfehlungen deutlich über den allgemeinen Referenzwerten "
-                "für Erwachsene — und Mahlzeiten mit Protein sättigen spürbar länger.",
+                "für Erwachsene – und Mahlzeiten mit Protein sättigen spürbar länger.",
                 "<strong>Nicht gegensteuern.</strong> Der Tag nach einem großen Abend ist der "
                 "denkbar schlechteste, um Kalorien zu streichen. Damit baust du den nächsten "
                 "Heißhunger auf.",
                 "<strong>Schlaf ernst nehmen.</strong> Kurze Nächte verschieben Appetit und "
-                "Impulskontrolle in genau die falsche Richtung — und in der zweiten Zyklushälfte "
+                "Impulskontrolle in genau die falsche Richtung – und in der zweiten Zyklushälfte "
                 "schlafen viele ohnehin schlechter.",
                 "<strong>Das Verlangen einplanen statt bekämpfen.</strong> Etwas Süßes nach dem "
                 "Abendessen, bewusst und in normaler Menge, kostet weniger als der Kampf dagegen "
@@ -576,7 +576,7 @@ ARTICLES = [
             ]),
             ("h2", "Warum die Waage jetzt nichts beiträgt"),
             ("p", "In derselben Woche steigt bei vielen das Gewicht, ohne dass sich am Körperfett "
-                  "etwas geändert hätte — es ist überwiegend Wasser. Wer diese Zahl als Urteil "
+                  "etwas geändert hätte – es ist überwiegend Wasser. Wer diese Zahl als Urteil "
                   "über den eigenen Abend liest, verschärft genau den Kreislauf aus Verzicht und "
                   "Heißhunger. Warum das so ist, steht in "
                   "<a href=\"/wissen/wassereinlagerungen-vor-der-periode/\">unserem Artikel zu "
@@ -584,13 +584,13 @@ ARTICLES = [
             ("h2", "Was Rhythmus damit macht"),
             ("p", "Die App rechnet dir keine Strafkalorien vor und kürzt dir nach einem großen "
                   "Abend nichts. Die Mahlzeitenvorschläge sind auf die jeweilige Phase abgestimmt "
-                  "und in der zweiten Zyklushälfte bewusst sättigend angelegt — mit Protein und "
+                  "und in der zweiten Zyklushälfte bewusst sättigend angelegt – mit Protein und "
                   "Ballaststoffen statt mit Verboten. Was eine berechnete Kalorienzahl überhaupt "
                   "leisten kann, ordnen wir in "
                   "<a href=\"/wissen/kalorienbedarf-frauen-berechnen/\">diesem Artikel</a> ein."),
-            ("warn", "Wenn regelmäßig ein Kontrollverlust dazugehört — größere Mengen in kurzer "
+            ("warn", "Wenn regelmäßig ein Kontrollverlust dazugehört – größere Mengen in kurzer "
                      "Zeit, Scham danach, Gegenmaßnahmen wie Erbrechen, Fasten oder exzessives "
-                     "Training —, ist das kein prämenstruelles Thema mehr. Dafür gibt es Hilfe, "
+                     "Training –, ist das kein prämenstruelles Thema mehr. Dafür gibt es Hilfe, "
                      "und sie zu suchen ist keine Überreaktion. In Deutschland berät das "
                      "Bundesinstitut für Öffentliche Gesundheit (früher BZgA) unter "
                      "0221 892031; die Beratung selbst ist kostenfrei."),
@@ -600,11 +600,11 @@ ARTICLES = [
         "slug": "zyklusbasiertes-training-evidenz",
         "title": "Zyklusbasiertes Training: Was davon wirklich belegt ist",
         "meta_title": "Zyklusbasiertes Training: Was die Studien wirklich zeigen",
-        "description": "„In der Follikelphase baust du mehr Muskeln auf“ — was ist daran belegt? "
+        "description": "„In der Follikelphase baust du mehr Muskeln auf“ – was ist daran belegt? "
         "Ein ehrlicher Blick auf die Studienlage zum zyklusbasierten Training, mit Quellen.",
         "lead": "Kaum eine Behauptung wird im Fitnessbereich so selbstsicher wiederholt wie die, "
         "dass die Zyklusphase vorgibt, wie du trainieren sollst. Wir haben nachgesehen, "
-        "was davon in der Forschung wirklich steht — und unsere eigene App danach gebaut.",
+        "was davon in der Forschung wirklich steht – und unsere eigene App danach gebaut.",
         "sources": ["mcnulty2020", "hackney2025", "sims2023"],
         "body": [
             ("h2", "Was behauptet wird"),
@@ -638,7 +638,7 @@ ARTICLES = [
             ("warn", "Das heißt nicht, dass der Zyklus egal ist. Es heißt, dass niemand seriös "
                      "vorhersagen kann, wie <em>deine</em> Leistung in einer bestimmten Phase ausfällt."),
             ("h2", "Was dagegen gut belegt ist"),
-            ("p", "Unstrittig ist, dass sich das Befinden über den Zyklus verändert — Schlaf, "
+            ("p", "Unstrittig ist, dass sich das Befinden über den Zyklus verändert – Schlaf, "
                   "Schmerzempfinden, Motivation, wahrgenommene Anstrengung. Ebenfalls gut belegt ist, "
                   "dass Sportlerinnen besondere Aufmerksamkeit bei der Energie- und "
                   "Nährstoffversorgung brauchen; die Positionsbestimmung der International Society of "
@@ -648,7 +648,7 @@ ARTICLES = [
             ("h2", "Was wir daraus gebaut haben"),
             ("p", "Rhythmus steuert deshalb über <strong>Autoregulation</strong>, nicht über "
                   "Hormontheorie. Du gibst täglich an, wie du dich fühlst; fällt der Check-in niedrig "
-                  "aus, schlägt die App eine sanftere Einheit vor — unabhängig davon, was der Plan "
+                  "aus, schlägt die App eine sanftere Einheit vor – unabhängig davon, was der Plan "
                   "für diesen Tag vorgesehen hatte. Die Zyklusphase liefert den Kontext und eine "
                   "sinnvolle Periodisierung über den Monat. Sie gibt keine Befehle."),
             ("p", "Das ist die unspektakulärere Variante. Sie hat den Vorteil, dass sie auch dann "
@@ -659,10 +659,10 @@ ARTICLES = [
     {
         "slug": "wassereinlagerungen-vor-der-periode",
         "title": "Vor der Periode zugenommen? Meistens ist es Wasser",
-        "meta_title": "Vor der Periode zugenommen: Wasser statt Fett — was dahintersteckt",
+        "meta_title": "Vor der Periode zugenommen: Wasser statt Fett – was dahintersteckt",
         "description": "Die Waage zeigt in der Woche vor der Periode plötzlich mehr, obwohl sich "
         "am Training nichts geändert hat. Warum das normal ist und wie du sinnvoll misst.",
-        "lead": "Du trainierst seit Wochen sauber, isst wie geplant — und dann steht in der Woche "
+        "lead": "Du trainierst seit Wochen sauber, isst wie geplant – und dann steht in der Woche "
         "vor der Periode auf einmal ein Kilo mehr auf der Waage. Das ist der Moment, in dem "
         "erfahrungsgemäß die meisten aufhören. Dabei sagt die Zahl etwas anderes, als sie zu sagen scheint.",
         "sources": ["clevelandLuteal", "acogCycle"],
@@ -671,25 +671,25 @@ ARTICLES = [
             ("p", "Nach dem Eisprung beginnt die Lutealphase. Progesteron steigt an und bestimmt die "
                   "zweite Zyklushälfte, bis kurz vor der Periode beide Hormone wieder abfallen. In "
                   "diese Phase fallen die Beschwerden, die viele als prämenstruelles Syndrom kennen: "
-                  "Spannungsgefühl, Blähbauch, Brustspannen, Stimmungsschwankungen — und eben ein "
+                  "Spannungsgefühl, Blähbauch, Brustspannen, Stimmungsschwankungen – und eben ein "
                   "verändertes Körpergewicht."),
             ("p", "Der Körper hält in dieser Zeit vermehrt Wasser zurück. Auf der Waage sieht das "
                   "aus wie eine Zunahme. Am Körperfett hat sich in dieser Woche nichts geändert; "
                   "dafür wäre ein erheblicher Energieüberschuss nötig, den ein paar Tage schlicht "
                   "nicht hergeben."),
-            ("warn", "Wie stark das ausfällt, ist von Frau zu Frau sehr unterschiedlich — und die "
+            ("warn", "Wie stark das ausfällt, ist von Frau zu Frau sehr unterschiedlich – und die "
                      "genaue Menge lässt sich nicht seriös als feste Zahl angeben. Manche merken "
                      "nichts, andere sehen deutliche Ausschläge. Beides ist unauffällig."),
             ("h2", "Warum das mehr kostet als ein Kilo"),
             ("p", "Das eigentliche Problem ist nicht das Wasser, sondern die Deutung. Wer die Zahl "
                   "für ein Urteil über das eigene Training hält, zieht in genau dieser Woche die "
                   "falschen Schlüsse: Die Kalorien werden gekürzt, das Training verschärft, oder das "
-                  "Vorhaben wird ganz abgebrochen — ausgerechnet in der Phase, in der der Körper "
+                  "Vorhaben wird ganz abgebrochen – ausgerechnet in der Phase, in der der Körper "
                   "ohnehin mehr Erholung braucht."),
             ("h2", "Sinnvoller messen"),
             ("ul", [
                 "<strong>Zyklus mit Zyklus vergleichen, nicht Woche mit Woche.</strong> Nimm immer "
-                "dieselbe Stelle im Zyklus — etwa den dritten Tag nach Periodenbeginn. Nur so "
+                "dieselbe Stelle im Zyklus – etwa den dritten Tag nach Periodenbeginn. Nur so "
                 "vergleichst du Gleiches mit Gleichem.",
                 "<strong>In der Woche vor der Periode die Waage stehen lassen.</strong> Sie liefert "
                 "dort keine brauchbare Information, kostet aber Motivation.",
@@ -702,7 +702,7 @@ ARTICLES = [
             ("h2", "Was Rhythmus damit macht"),
             ("p", "Die App trägt deine Einträge über die Zyklen hinweg zusammen, statt Tageswerte "
                   "gegeneinander zu stellen. Der tägliche Energie-Check-in ist dabei bewusst kein "
-                  "Gewichtsfeld: Wie du dich fühlst, steuert das Training — nicht, was die Waage "
+                  "Gewichtsfeld: Wie du dich fühlst, steuert das Training – nicht, was die Waage "
                   "an einem einzelnen Morgen anzeigt."),
             ("warn", "Wenn Beschwerden vor der Periode dich regelmäßig stark einschränken, gehört "
                      "das in ärztliche Abklärung. Ausgeprägte prämenstruelle Beschwerden sind "
@@ -715,7 +715,7 @@ ARTICLES = [
         "meta_title": "Periode bleibt aus beim Sport: Warum das ein Warnsignal ist (RED-S)",
         "description": "Eine ausbleibende Periode wird im Sport oft als Zeichen guter Form "
         "missverstanden. Was relativer Energiemangel bedeutet, woran du ihn erkennst und wann du zur Ärztin gehst.",
-        "lead": "„Seit ich richtig trainiere, habe ich meine Periode nicht mehr — läuft doch.“ "
+        "lead": "„Seit ich richtig trainiere, habe ich meine Periode nicht mehr – läuft doch.“ "
         "Diesen Satz hört man erschreckend oft. Er beschreibt kein Zeichen guter Form, "
         "sondern eines der ersten Warnsignale dafür, dass der Körper zu wenig Energie bekommt.",
         "sources": ["sims2023", "hackney2025"],
@@ -724,7 +724,7 @@ ARTICLES = [
             ("p", "Der Fachbegriff lautet relativer Energiemangel im Sport, englisch abgekürzt "
                   "RED-S. Gemeint ist ein Zustand, in dem über längere Zeit weniger Energie zur "
                   "Verfügung steht, als Training und Grundumsatz zusammen brauchen. Das muss nicht "
-                  "aus einer bewussten Diät kommen — häufig entsteht es schlicht daraus, dass der "
+                  "aus einer bewussten Diät kommen – häufig entsteht es schlicht daraus, dass der "
                   "Trainingsumfang steigt und das Essen nicht mitwächst."),
             ("p", "Fehlt Energie dauerhaft, fährt der Körper herunter, was gerade nicht "
                   "überlebenswichtig ist. Der Zyklus gehört zu den ersten Funktionen, die dabei "
@@ -743,7 +743,7 @@ ARTICLES = [
                   "Wochen, sind ein Grund genauer hinzusehen."),
             ("warn", "<strong>Das ist keine Diagnose, und Rhythmus stellt keine.</strong> Bleibt "
                      "deine Periode drei Monate oder länger aus, gehört das in die gynäkologische "
-                     "Praxis — auch und gerade dann, wenn du dich gut fühlst. Es gibt für eine "
+                     "Praxis – auch und gerade dann, wenn du dich gut fühlst. Es gibt für eine "
                      "ausbleibende Periode noch andere Ursachen, die abgeklärt werden sollten."),
             ("h2", "Warum der Irrtum so hartnäckig ist"),
             ("p", "In einem Umfeld, das Disziplin belohnt, wirkt das Ausbleiben der Periode wie ein "
@@ -751,7 +751,7 @@ ARTICLES = [
                   "ausbleiben: Die Leistung hält oft noch eine Weile, bevor sie einbricht. Genau "
                   "deshalb wird der Zeitpunkt verpasst, an dem eine Korrektur einfach gewesen wäre."),
             ("p", "Langfristig steht mehr auf dem Spiel als der Zyklus. Betroffen sind unter "
-                  "anderem Knochendichte, Immunsystem und die Anpassung an das Training selbst — "
+                  "anderem Knochendichte, Immunsystem und die Anpassung an das Training selbst – "
                   "also genau das, wofür trainiert wird."),
             ("h2", "Was wir in der App anders machen"),
             ("p", "Rhythmus fragt täglich nach deinem Energielevel und schlägt bei niedrigen "
@@ -759,23 +759,23 @@ ARTICLES = [
                   "Kalorienbedarf wird aus deinen Angaben berechnet und nicht künstlich "
                   "kleingerechnet: Es gibt in der App kein Abnehmversprechen und keine "
                   "Defizit-Voreinstellung. Und wenn deine Periode ausbleibt, verschwindet sie nicht "
-                  "still aus der Statistik — sie fehlt sichtbar im Kalender."),
+                  "still aus der Statistik – sie fehlt sichtbar im Kalender."),
         ],
     },
     {
         "slug": "wie-lang-ist-ein-normaler-zyklus",
-        "title": "Wie lang ist ein normaler Zyklus — und wann ist der Eisprung?",
+        "title": "Wie lang ist ein normaler Zyklus – und wann ist der Eisprung?",
         "meta_title": "Normale Zykluslänge und Eisprung berechnen: Was wirklich zählt",
-        "description": "28 Tage und Eisprung an Tag 14 — das stimmt für die wenigsten. "
+        "description": "28 Tage und Eisprung an Tag 14 – das stimmt für die wenigsten. "
         "Was als normale Zykluslänge gilt, warum der Eisprung schwankt und wie man ihn sinnvoll schätzt.",
         "lead": "Fast jede Erklärung zum Zyklus beginnt mit 28 Tagen und einem Eisprung an Tag 14. "
-        "Das ist ein Lehrbuchbeispiel, kein Durchschnitt, den man bei sich erwarten sollte — und es "
+        "Das ist ein Lehrbuchbeispiel, kein Durchschnitt, den man bei sich erwarten sollte – und es "
         "führt dazu, dass viele ihren eigenen Zyklus für unregelmäßig halten, obwohl er es nicht ist.",
         "sources": ["sohda2017", "acogCycle", "clevelandLuteal"],
         "body": [
             ("h2", "Was als normal gilt"),
             ("p", "Zyklen zwischen etwa 21 und 35 Tagen gelten als unauffällig. Auch bei derselben "
-                  "Person schwankt die Länge von Monat zu Monat — das ist die Regel, nicht die "
+                  "Person schwankt die Länge von Monat zu Monat – das ist die Regel, nicht die "
                   "Ausnahme. Die Auswertung großer Mengen von Tracking-Daten zeigt genau dieses Bild: "
                   "erhebliche Streuung zwischen Personen und innerhalb einer Person über die Zyklen hinweg."),
             ("p", "Anders gesagt: Wenn dein Zyklus mal 26 und mal 31 Tage dauert, ist das kein Befund. "
@@ -786,20 +786,20 @@ ARTICLES = [
                   "einen festen 28-Tage-Zyklus voraus und rechnet die Schwankung an der falschen "
                   "Stelle ein."),
             ("p", "Denn die beiden Zyklushälften sind unterschiedlich stabil. Die "
-                  "<strong>Follikelphase</strong> — von der Periode bis zum Eisprung — ist die "
+                  "<strong>Follikelphase</strong> – von der Periode bis zum Eisprung – ist die "
                   "variable. Sie wird länger oder kürzer, je nachdem wie lange die Eizelle zum Reifen "
                   "braucht. Die <strong>Lutealphase</strong> danach ist über Zyklen hinweg deutlich "
                   "konstanter und dauert meist rund zwölf bis vierzehn Tage."),
             ("p", "Daraus folgt die bessere Schätzung: <strong>vom Beginn der nächsten Periode "
                   "rückwärts rechnen</strong>, nicht von der letzten vorwärts. Bei einem "
-                  "32-Tage-Zyklus liegt der Eisprung dann eher um Tag 18 als um Tag 14 — die "
+                  "32-Tage-Zyklus liegt der Eisprung dann eher um Tag 18 als um Tag 14 – die "
                   "Vorwärtsrechnung läge vier Tage daneben."),
             ("warn", "Genau so rechnet Rhythmus. Das bleibt trotzdem eine <em>Schätzung</em>: Der "
                      "tatsächliche Zeitpunkt lässt sich nur mit Messungen bestimmen, etwa über "
                      "Ovulationstests oder Basaltemperatur. <strong>Zur Verhütung ist keine dieser "
-                     "Rechnungen geeignet</strong> — auch die in dieser App nicht."),
+                     "Rechnungen geeignet</strong> – auch die in dieser App nicht."),
             ("h2", "Was das fürs Training bedeutet"),
-            ("p", "Wenig — und das ist der Punkt. Wer seinen Trainingsplan an einem geschätzten "
+            ("p", "Wenig – und das ist der Punkt. Wer seinen Trainingsplan an einem geschätzten "
                   "Eisprung ausrichtet, baut auf einer Zahl mit mehreren Tagen Unsicherheit. Deshalb "
                   "ist die Phase in Rhythmus Kontext und kein Kommando; gesteuert wird über deinen "
                   "täglichen Energie-Check-in."),
@@ -822,10 +822,10 @@ ARTICLES = [
     {
         "slug": "eisen-periode-sport",
         "title": "Eisen, Periode und Sport: erst messen, dann schlucken",
-        "meta_title": "Eisenmangel bei Periode und Sport: Was hilft — und was schadet",
+        "meta_title": "Eisenmangel bei Periode und Sport: Was hilft – und was schadet",
         "description": "Menstruierende Sportlerinnen haben ein erhöhtes Risiko für Eisenmangel. "
         "Warum man Eisen trotzdem nicht auf Verdacht nehmen sollte und was stattdessen hilft.",
-        "lead": "Müdigkeit, schlechtere Leistung, blasse Haut — bei diesen Zeichen landet man schnell "
+        "lead": "Müdigkeit, schlechtere Leistung, blasse Haut – bei diesen Zeichen landet man schnell "
         "beim Eisenpräparat aus der Drogerie. Der erhöhte Bedarf ist real, der Griff zur Dose auf "
         "Verdacht trotzdem die falsche Reihenfolge.",
         "sources": ["odsIron", "sims2023"],
@@ -834,20 +834,20 @@ ARTICLES = [
             ("p", "Über die Menstruation geht regelmäßig Blut und damit Eisen verloren. Deshalb liegt "
                   "die empfohlene Zufuhr für menstruierende Frauen deutlich höher als für Männer "
                   "derselben Altersgruppe. Kommt intensives Ausdauertraining dazu, steigt das Risiko "
-                  "weiter — das Merkblatt der US-Gesundheitsbehörde führt Sportlerinnen und Frauen mit "
+                  "weiter – das Merkblatt der US-Gesundheitsbehörde führt Sportlerinnen und Frauen mit "
                   "starken Blutungen ausdrücklich als Risikogruppen."),
             ("p", "Die Positionsbestimmung der International Society of Sports Nutrition zur Ernährung "
                   "von Sportlerinnen greift denselben Punkt auf: Eisen gehört zu den Nährstoffen, bei "
                   "denen ein Mangel die Leistung messbar beeinträchtigt."),
             ("h2", "Warum trotzdem nicht auf Verdacht"),
             ("p", "Müdigkeit ist ein unspezifisches Zeichen. Sie kann von zu wenig Schlaf kommen, von "
-                  "zu wenig Energie insgesamt, von der Schilddrüse — oder tatsächlich von Eisenmangel. "
+                  "zu wenig Energie insgesamt, von der Schilddrüse – oder tatsächlich von Eisenmangel. "
                   "Wer rät, behandelt womöglich das Falsche und übersieht dabei die eigentliche Ursache."),
             ("p", "Dazu kommt: Zu viel Eisen ist nicht harmlos. Häufige Nebenwirkungen sind "
                   "Magen-Darm-Beschwerden, und der Körper hat keinen wirksamen Weg, einen Überschuss "
                   "wieder loszuwerden."),
             ("warn", "<strong>Erst messen, dann ergänzen.</strong> Aussagekräftig ist vor allem das "
-                     "<em>Ferritin</em> — der Speicherwert. Das Hämoglobin allein fällt erst, wenn die "
+                     "<em>Ferritin</em> – der Speicherwert. Das Hämoglobin allein fällt erst, wenn die "
                      "Speicher schon leer sind. Lass den Wert bestimmen und die Dosis ärztlich "
                      "festlegen, statt selbst zu dosieren."),
             ("h2", "Was du unabhängig davon tun kannst"),
@@ -855,7 +855,7 @@ ARTICLES = [
                 "<strong>Eisenreich essen.</strong> Rotes Fleisch, Hülsenfrüchte, Haferflocken, "
                 "Kürbiskerne, dunkelgrünes Gemüse.",
                 "<strong>Vitamin C dazu.</strong> Es verbessert die Aufnahme aus pflanzlichen Quellen "
-                "spürbar — Paprika, Zitrusfrüchte oder ein Spritzer Zitrone zur Mahlzeit.",
+                "spürbar – Paprika, Zitrusfrüchte oder ein Spritzer Zitrone zur Mahlzeit.",
                 "<strong>Kaffee und Tee zeitlich trennen.</strong> Sie hemmen die Aufnahme; eine "
                 "Stunde Abstand zur eisenreichen Mahlzeit reicht meist.",
                 "<strong>Bei vegetarischer oder veganer Ernährung genauer hinschauen.</strong> "
@@ -865,7 +865,7 @@ ARTICLES = [
             ("p", "Die App hebt in der Menstruationsphase eisenreiche Mahlzeiten hervor und weist bei "
                   "den Supplementen darauf hin, dass Eisen in den Ferritin-Bereich gehört und nicht in "
                   "die Selbstmedikation. Eine Empfehlung, einfach Eisen zu nehmen, wirst du dort nicht "
-                  "finden — das wäre genau der Fehler, den dieser Text beschreibt."),
+                  "finden – das wäre genau der Fehler, den dieser Text beschreibt."),
         ],
     },
     {
@@ -875,7 +875,7 @@ ARTICLES = [
         "description": "Wie der tägliche Kalorienbedarf berechnet wird, warum jede Formel nur eine "
         "Schätzung ist und was der Zyklus damit zu tun hat.",
         "lead": "Jede App wirft dir eine Kalorienzahl aus, und sie klingt sehr genau. Sie ist es "
-        "nicht — sie ist eine Schätzung mit erheblicher Streuung. Das zu wissen ändert, wie man mit "
+        "nicht – sie ist eine Schätzung mit erheblicher Streuung. Das zu wissen ändert, wie man mit "
         "ihr umgeht.",
         "sources": ["mifflin1990", "sims2023", "jaeger2017"],
         "body": [
@@ -883,7 +883,7 @@ ARTICLES = [
             ("p", "Ausgangspunkt ist der Grundumsatz: der Energieverbrauch in völliger Ruhe. Die "
                   "gebräuchlichste Schätzformel stammt von Mifflin und St Jeor aus dem Jahr 1990 und "
                   "verrechnet Gewicht, Größe, Alter und Geschlecht. Auf diesen Wert kommt ein Faktor "
-                  "für deine Aktivität — heraus kommt der Tagesbedarf."),
+                  "für deine Aktivität – heraus kommt der Tagesbedarf."),
             ("p", "Rhythmus benutzt genau diese Formel. Nicht, weil sie besonders exakt wäre, sondern "
                   "weil sie unter den einfachen Schätzformeln vergleichsweise gut abschneidet und ohne "
                   "Messgeräte auskommt."),
@@ -894,13 +894,13 @@ ARTICLES = [
                   "Verbrauch mehrere hundert Kilokalorien auseinanderliegen."),
             ("p", "Sinnvoll ist deshalb dieses Vorgehen: Nimm die Zahl als Ausgangspunkt, iss zwei bis "
                   "drei Wochen ungefähr danach und beobachte, was passiert. Deine Beobachtung schlägt "
-                  "die Formel — derselbe Gedanke wie beim Training."),
+                  "die Formel – derselbe Gedanke wie beim Training."),
             ("warn", "Und die Waage täuscht in der zweiten Zyklushälfte. Wie du damit umgehst, steht "
                      'in <a href="/wissen/wassereinlagerungen-vor-der-periode/">Vor der Periode '
                      "zugenommen?</a>"),
             ("h2", "Was der Zyklus damit zu tun hat"),
             ("p", "Es gibt Hinweise auf einen leicht erhöhten Ruheumsatz in der zweiten Zyklushälfte. "
-                  "Die Größenordnung ist klein und die Datenlage uneinheitlich — klein genug, dass sie "
+                  "Die Größenordnung ist klein und die Datenlage uneinheitlich – klein genug, dass sie "
                   "in der Ungenauigkeit der Formel untergeht. Wir rechnen das deshalb nicht in eine "
                   "eigene Zahl um."),
             ("p", "Praktisch relevanter ist etwas anderes: Der Appetit verändert sich über den Zyklus "
@@ -908,7 +908,7 @@ ARTICLES = [
             ("h2", "Wichtiger als die Kalorienzahl"),
             ("ul", [
                 "<strong>Überhaupt genug essen.</strong> Zu wenig Energie über längere Zeit hat "
-                'Folgen, die weit über das Gewicht hinausgehen — siehe <a href="/wissen/'
+                'Folgen, die weit über das Gewicht hinausgehen – siehe <a href="/wissen/'
                 'periode-bleibt-aus-sport/">Wenn die Periode ausbleibt</a>.',
                 "<strong>Ausreichend Protein.</strong> Für Menschen, die Kraft trainieren, liegen die "
                 "Empfehlungen deutlich über dem, was allgemeine Referenzwerte für Erwachsene angeben.",
@@ -920,12 +920,12 @@ ARTICLES = [
 ]
 
 OVERVIEW = {
-    "meta_title": "Wissen: Zyklus, Training und Ernährung — Rhythmus",
-    "description": "Verständliche Artikel zu Zyklus, Training und Ernährung — mit Belegen und "
+    "meta_title": "Wissen: Zyklus, Training und Ernährung – Rhythmus",
+    "description": "Verständliche Artikel zu Zyklus, Training und Ernährung – mit Belegen und "
     "ohne Wirkversprechen. Von den Leuten hinter der kostenlosen Zyklus-App Rhythmus.",
     "title": "Wissen",
     "lead": "Themen, bei denen im Netz besonders viel Unsinn steht. Wir schreiben auf, was "
-    "sich belegen lässt — und sagen dazu, wo die Belege dünn sind.",
+    "sich belegen lässt – und sagen dazu, wo die Belege dünn sind.",
 }
 
 # ----------------------------------------------------------------- Vorlage ----
@@ -1124,7 +1124,7 @@ def build_article(art: dict) -> None:
         f'<article>{render_body(art["body"])}</article>'
         f'{render_sources(art["sources"])}'
         '<div class="box"><h2>Rhythmus ausprobieren</h2>'
-        "<p>Zyklus, Training und Ernährung in einer App. Kostenlos, werbefrei, ohne Konto — "
+        "<p>Zyklus, Training und Ernährung in einer App. Kostenlos, werbefrei, ohne Konto – "
         "deine Daten bleiben auf deinem Gerät.</p>"
         '<a class="cta" href="/">Jetzt öffnen</a></div>'
         '<a class="back" href="/wissen/">← Alle Beiträge</a>'
@@ -1160,7 +1160,7 @@ def build_overview() -> None:
         '<h2 style="margin-top:46px;font-size:21px;font-weight:600">Außerdem hier</h2>'
         '<div class="cards" style="margin-top:18px">'
         '<a class="card" href="/eisprung-berechnen/"><h2>Eisprung berechnen</h2>'
-        '<p>Rechner für Eisprung, fruchtbares Fenster und die nächste Periode — '
+        '<p>Rechner für Eisprung, fruchtbares Fenster und die nächste Periode – '
         'rückwärts von der nächsten Periode statt starr ab Tag 14.</p>'
         '<div class="more">Zum Rechner →</div></a>'
         '<a class="card" href="/zyklus-app-ohne-konto/"><h2>Ohne Konto, ohne Abo, ohne Werbung</h2>'
@@ -1178,7 +1178,7 @@ def build_overview() -> None:
         meta_title=esc(OVERVIEW["meta_title"]),
         description=esc(OVERVIEW["description"]),
         canonical=f"{SITE}/wissen/",
-        og_title="Wissen — Rhythmus",
+        og_title="Wissen – Rhythmus",
         og_type="website",
         site=SITE,
         css=CSS,

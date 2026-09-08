@@ -2,12 +2,12 @@ import { Link } from "react-router-dom";
 import { SubPage } from "../components/AppScreen";
 
 /**
- * Impressum nach § 5 DDG. Bewusst nur auf Deutsch — rechtlich verbindliche
+ * Impressum nach § 5 DDG. Bewusst nur auf Deutsch – rechtlich verbindliche
  * Angaben sollen eine maßgebliche Sprachfassung haben; dieselbe Entscheidung
  * gilt für die Datenschutzerklärung.
  *
  * Die Anschrift muss mit der in der Datenschutzerklärung (Abschnitt 1) und den
- * Store-Einträgen übereinstimmen — wer hier etwas ändert, muss dort nachziehen.
+ * Store-Einträgen übereinstimmen – wer hier etwas ändert, muss dort nachziehen.
  */
 export default function ImpressumPage() {
   const link = { color: "var(--purple)" };
@@ -72,8 +72,8 @@ export default function ImpressumPage() {
         <h2 className="sec" style={{ fontSize: 15 }}>Haftung für Inhalte und Links</h2>
         <p className="mt-2 text-sm text-ink-soft">
           Die Inhalte dieser App erstellen wir mit Sorgfalt, können aber keine Gewähr für Richtigkeit, Vollständigkeit
-          und Aktualität übernehmen. Für Inhalte externer Seiten, auf die wir verlinken — etwa die in der Hilfe
-          genannten Studien und Leitlinien —, ist ausschließlich deren jeweiliger Anbieter verantwortlich. Zum
+          und Aktualität übernehmen. Für Inhalte externer Seiten, auf die wir verlinken – etwa die in der Hilfe
+          genannten Studien und Leitlinien –, ist ausschließlich deren jeweiliger Anbieter verantwortlich. Zum
           Zeitpunkt der Verlinkung waren dort keine Rechtsverstöße erkennbar; werden uns welche bekannt, entfernen wir
           den Link.
         </p>
@@ -100,7 +100,7 @@ export default function ImpressumPage() {
       <section className="card">
         <h2 className="sec" style={{ fontSize: 15 }}>Datenschutz</h2>
         <p className="mt-2 text-sm text-ink-soft">
-          Wie wir mit deinen Daten umgehen — kurz gesagt: Sie bleiben auf deinem Gerät — steht in der{" "}
+          Wie wir mit deinen Daten umgehen – kurz gesagt: Sie bleiben auf deinem Gerät – steht in der{" "}
           <Link to="/datenschutz" style={link}>
             Datenschutzerklärung
           </Link>

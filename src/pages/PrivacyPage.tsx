@@ -80,7 +80,7 @@ export default function PrivacyPage() {
         <h2 className="sec" style={{ fontSize: 15 }}>5. Speicherort und Hosting</h2>
         <p className="mt-2 text-sm text-ink-soft">
           Alle deine Eingaben werden ausschließlich im lokalen Speicher (localStorage) deines Browsers abgelegt. Es
-          gibt keine Datenbank und keinen Server, an den diese Daten übertragen werden — entsprechend besteht auch
+          gibt keine Datenbank und keinen Server, an den diese Daten übertragen werden – entsprechend besteht auch
           keine Auftragsverarbeitung und keine Übermittlung in Drittländer. Beim Aufruf der App werden lediglich die
           Programmdateien vom Hosting-Anbieter ausgeliefert; dabei fallen technisch bedingt Server-Logdaten wie deine
           IP-Adresse an, die nicht mit deinen Zyklus- oder Gesundheitsdaten zusammengeführt werden.
@@ -92,7 +92,7 @@ export default function PrivacyPage() {
         <p className="mt-2 text-sm text-ink-soft">
           Rhythmus benötigt weder Registrierung noch Anmeldung. Es werden keine Zugangsdaten erhoben und keine Daten
           an Anmeldedienste Dritter übermittelt. Da deine Daten nur auf diesem Gerät liegen, sind sie in einem anderen
-          Browser oder auf einem anderen Gerät nicht verfügbar — und gehen verloren, wenn du die Browserdaten dieser
+          Browser oder auf einem anderen Gerät nicht verfügbar – und gehen verloren, wenn du die Browserdaten dieser
           Seite löschst.
         </p>
       </section>

@@ -8,14 +8,14 @@ import type { Language } from "../lib/types";
 /**
  * Willkommensbildschirm der installierten App.
  *
- * Bis hierher startete auch die native App auf der Web-Landingpage — mit einem
+ * Bis hierher startete auch die native App auf der Web-Landingpage – mit einem
  * Knopf „Jetzt im App Store laden", einem Hinweis „Für Android in Vorbereitung"
  * und einem vollständigen Website-Footer. Also mit der Aufforderung, eine App
  * zu laden, die man gerade geöffnet hat.
  *
  * Diese Seite trägt nur, was der erste Start wirklich braucht: die Zustimmung,
  * den Start und die beiden Wege zurück an eigene Daten. Letztere sind wichtiger,
- * als sie aussehen — nach einer Neuinstallation sind die Einstellungen nicht
+ * als sie aussehen – nach einer Neuinstallation sind die Einstellungen nicht
  * erreichbar, das hier ist der einzige Zugang zur eigenen Sicherung.
  *
  * Die Landingpage bleibt unverändert, sie ist die Startseite im Web.
@@ -99,7 +99,7 @@ export default function NativeWelcome({
       <button className="savebig" style={{ marginTop: 18 }} disabled={!consentGiven} onClick={onStart}>
         {t("Jetzt kostenlos starten", lang)}
       </button>
-      <p className="nw-note">{t("Ohne Konto — deine Daten bleiben lokal auf diesem Gerät.", lang)}</p>
+      <p className="nw-note">{t("Ohne Konto – deine Daten bleiben lokal auf diesem Gerät.", lang)}</p>
 
       <div className="nw-recover">
         <Link to="/uebernehmen">{t("Schon ein Konto gehabt? Daten übernehmen", lang)}</Link>

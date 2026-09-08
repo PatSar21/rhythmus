@@ -174,7 +174,7 @@ export default function NutritionPage() {
             </div>
             <div className="infobox">
               {t(
-                "Grobe Schätzung auf Basis deiner Angaben — kein medizinischer Rat. Rezeptmengen oben sind bereits darauf skaliert.",
+                "Grobe Schätzung auf Basis deiner Angaben – kein medizinischer Rat. Rezeptmengen oben sind bereits darauf skaliert.",
                 lang,
               )}
             </div>
@@ -212,7 +212,7 @@ export default function NutritionPage() {
                 <textarea
                   value={newIngredients}
                   onChange={(e) => setNewIngredients(e.target.value)}
-                  placeholder={t("Zutaten — eine pro Zeile", lang)}
+                  placeholder={t("Zutaten – eine pro Zeile", lang)}
                   rows={4}
                   className="tinput"
                   style={{ marginTop: 10, resize: "vertical" }}
@@ -220,7 +220,7 @@ export default function NutritionPage() {
                 <textarea
                   value={newSteps}
                   onChange={(e) => setNewSteps(e.target.value)}
-                  placeholder={t("Zubereitung — ein Schritt pro Zeile", lang)}
+                  placeholder={t("Zubereitung – ein Schritt pro Zeile", lang)}
                   rows={4}
                   className="tinput"
                   style={{ marginTop: 10, resize: "vertical" }}

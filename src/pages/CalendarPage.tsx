@@ -69,7 +69,7 @@ export default function CalendarPage() {
     ),
     lang,
   );
-  // Saison hängt vom ausgewählten Tag ab, nicht vom heutigen Datum — sonst zeigen vergangene
+  // Saison hängt vom ausgewählten Tag ab, nicht vom heutigen Datum – sonst zeigen vergangene
   // Tage aus einer anderen Jahreszeit fälschlich die aktuellen Rezepte.
   const selectedRecipes = getPhaseRecipes(selectedRawPhase, selected).map((r) => translateRecipe(r, lang));
 

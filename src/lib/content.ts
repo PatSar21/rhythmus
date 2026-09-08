@@ -36,7 +36,7 @@ export const LIFE_STAGES: LifeStage[] = [
     tagline: "Wie die Aufbaujahre, plus Beckenboden- und Belastungsanpassung, falls Schwangerschaft oder Stillzeit ansteht.",
     sport: [
       "Ohne Kinderwunsch: wie Aufbaujahre, Volumen an Alltag anpassen",
-      "Schwangerschaft: moderates Krafttraining, keine neuen Höchstlasten, Beckenboden Pflicht — mit Ärztin/Hebamme abstimmen",
+      "Schwangerschaft: moderates Krafttraining, keine neuen Höchstlasten, Beckenboden Pflicht – mit Ärztin/Hebamme abstimmen",
       "Postpartum: erst Rückbildung, dann 6–12 Wochen Beckenboden-/Rumpfreha, danach schrittweiser Aufbau",
     ],
     ernaehrung: [
@@ -45,7 +45,7 @@ export const LIFE_STAGES: LifeStage[] = [
       "Stillzeit: ca. +500 kcal, mehr Flüssigkeit, Folat/Eisen/DHA weiterführen",
     ],
     supplements: [
-      "Kinderwunsch/Schwangerschaft: Folsäure, Jod, DHA — mit Ärztin abstimmen",
+      "Kinderwunsch/Schwangerschaft: Folsäure, Jod, DHA – mit Ärztin abstimmen",
       "Kreatin & hochdosierte Supplements in Schwangerschaft pausieren",
       "Stillzeit: Vitamin D3, DHA, Jod fortführen",
     ],
@@ -55,7 +55,7 @@ export const LIFE_STAGES: LifeStage[] = [
     id: "perimenopause",
     label: "Perimenopause",
     ageRange: "ca. 38–50",
-    tagline: "Jetzt intensivieren statt kürzertreten — das schützt Muskeln und Knochen am wirksamsten.",
+    tagline: "Jetzt intensivieren statt kürzertreten – das schützt Muskeln und Knochen am wirksamsten.",
     sport: [
       "Krafttraining 4x/Woche, Gewichte eher steigern als reduzieren",
       "Fokus auf Grundübungen: Kniebeugen, Kreuzheben, Rudern, Drücken",
@@ -97,7 +97,7 @@ export const LIFE_STAGES: LifeStage[] = [
       "Vitamin D3 + K2",
       "Kalzium, falls Ernährung nicht ausreicht",
       "Kreatin und Vitamin B12",
-      "Hormonersatztherapie ist ärztliche Entscheidung, kein Supplement — als Thema mit der Gynäkologin ansprechen",
+      "Hormonersatztherapie ist ärztliche Entscheidung, kein Supplement – als Thema mit der Gynäkologin ansprechen",
     ],
     proteinPerKg: 2.0,
   },
@@ -111,7 +111,7 @@ export const CYCLE_PHASES: CyclePhase[] = [
     colorSoft: "var(--color-phase-menstruation-soft)",
     trainingFokus: "Leicht bis moderat: Mobility und leichtes Krafttraining",
     ernaehrungFokus: "Eisen, Magnesium, entzündungshemmend",
-    intensityNote: "Gewicht und Sätze heute um ca. 20 % reduzieren — Fokus auf Technik statt Maximalkraft.",
+    intensityNote: "Gewicht und Sätze heute um ca. 20 % reduzieren – Fokus auf Technik statt Maximalkraft.",
     lebensmittel: [
       "Rotes Fleisch, Linsen, Kichererbsen, Spinat",
       "Dazu Vitamin C: Paprika, Zitrone, Orange",
@@ -461,7 +461,7 @@ export const CYCLE_PHASES: CyclePhase[] = [
     colorSoft: "var(--color-phase-follikel-soft)",
     trainingFokus: "Hier die intensivsten Krafteinheiten und PR-Versuche",
     ernaehrungFokus: "Protein hoch, komplexe Kohlenhydrate",
-    intensityNote: "Höchste Belastbarkeit im Zyklus — heute ist der beste Tag für schwere Sätze und mehr Gewicht.",
+    intensityNote: "Höchste Belastbarkeit im Zyklus – heute ist der beste Tag für schwere Sätze und mehr Gewicht.",
     lebensmittel: [
       "Vollkorn, Quinoa, Süßkartoffel",
       "Mageres Protein: Hähnchen, Fisch, Tofu",
@@ -808,9 +808,9 @@ export const CYCLE_PHASES: CyclePhase[] = [
     label: "Ovulation",
     color: "var(--color-phase-ovulation)",
     colorSoft: "var(--color-phase-ovulation-soft)",
-    trainingFokus: "Höchste Leistungsfähigkeit — HIIT, schwere Sätze",
+    trainingFokus: "Höchste Leistungsfähigkeit – HIIT, schwere Sätze",
     ernaehrungFokus: "Antioxidantien, viel Wasser",
-    intensityNote: "Spitzenleistung rund um den Eisprung möglich — heute sind PR-Versuche und explosive Übungen gut geeignet.",
+    intensityNote: "Spitzenleistung rund um den Eisprung möglich – heute sind PR-Versuche und explosive Übungen gut geeignet.",
     lebensmittel: [
       "Beeren, Zitrusfrüchte",
       "Grünes Blattgemüse",
@@ -1076,14 +1076,14 @@ export const CYCLE_PHASES: CyclePhase[] = [
     colorSoft: "var(--color-phase-luteal-soft)",
     trainingFokus: "Volumen runter, Fokus auf Ausdauer und Technik",
     ernaehrungFokus: "Mehr Kalorien (+100–300 kcal), Kalzium, B6 gegen PMS",
-    intensityNote: "Volumen und Gewicht heute etwas reduzieren — Fokus auf saubere Technik und Ausdauer statt Maximalkraft.",
+    intensityNote: "Volumen und Gewicht heute etwas reduzieren – Fokus auf saubere Technik und Ausdauer statt Maximalkraft.",
     lebensmittel: [
       "Vollkornprodukte, Hülsenfrüchte",
       "Milchprodukte oder angereicherte Alternativen (Kalzium)",
       "Bananen (B6, Kalium)",
       "Kürbiskerne, Spinat (Magnesium)",
     ],
-    meiden: ["Zu viel Salz, Alkohol, Koffein — verstärken PMS-Symptome"],
+    meiden: ["Zu viel Salz, Alkohol, Koffein – verstärken PMS-Symptome"],
     recipesBySeason: {
       winter: [
         {
@@ -1455,7 +1455,7 @@ export const WEEKLY_WORKOUTS: Workout[] = [
   },
   {
     title: "Ruhetag",
-    exercises: [{ name: "Kein Training — optional leichter Spaziergang", sets: 1, reps: "frei" }],
+    exercises: [{ name: "Kein Training – optional leichter Spaziergang", sets: 1, reps: "frei" }],
   },
 ];
 
@@ -1478,7 +1478,7 @@ const TRAINING_DAY_PATTERN: Record<number, number[]> = {
  * Baut den 7-Tage-Plan (Mo–So) passend zu den tatsächlichen Trainingstagen/Woche.
  * An trainingsfreien Tagen steht automatisch der Ruhetag; sind für einen Tag eigene Übungen
  * hinterlegt (`customExercisesByDay[weekdayIndex]`), ersetzen sie an genau diesem Tag die
- * generischen Kraft-/Cardio-/Ruhetag-Übungen — unabhängig von den anderen Wochentagen.
+ * generischen Kraft-/Cardio-/Ruhetag-Übungen – unabhängig von den anderen Wochentagen.
  */
 export function buildWeeklyPlan(
   trainingDaysPerWeek: number,
@@ -1514,7 +1514,7 @@ export function getWeeklyWorkout(
   return plan[((weekdayIndex % 7) + 7) % 7];
 }
 
-/** Sanftere Alternative für Tage mit niedrig angegebener Energie — Mobility statt geplantem Krafttraining. */
+/** Sanftere Alternative für Tage mit niedrig angegebener Energie – Mobility statt geplantem Krafttraining. */
 export function getGentleAlternativeWorkout(): Workout {
   return WEEKLY_WORKOUTS[3];
 }
@@ -1528,7 +1528,7 @@ export function getCyclePhase(id: string): CyclePhase {
 }
 
 /**
- * Weichere Verlaufsfarben je Zyklusphase — für große Flächen (Phasen-Banner, Kalendertage,
+ * Weichere Verlaufsfarben je Zyklusphase – für große Flächen (Phasen-Banner, Kalendertage,
  * Ring-Diagramm), auf denen dunkle Schrift statt weißer Schrift genutzt wird. `CYCLE_PHASES[].color`
  * bleibt die dunklere, textlesbare Variante für Badges/kleine Schrift auf hellem Grund.
  */

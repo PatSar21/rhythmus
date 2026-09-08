@@ -19,7 +19,7 @@ import {
 import type { DietType, LifeStageId, TrainingIntensity } from "../lib/types";
 
 const STEPS = ["welcome", "name", "lifestage", "cycle", "body", "diet", "done"] as const;
-/** Schritte mit Eingabe — Willkommen und Abschluss zaehlen nicht mit. */
+/** Schritte mit Eingabe – Willkommen und Abschluss zaehlen nicht mit. */
 const TOTAL_STEPS = 5;
 type Step = (typeof STEPS)[number];
 
@@ -45,7 +45,7 @@ export default function Onboarding() {
    * Bewusst LEER, nicht mit `profile.lastPeriodStart` vorbelegt.
    *
    * Das Profil traegt als Startwert das heutige Datum. Wer den Schritt
-   * durchtippte — und das Feld sah ja ausgefuellt aus —, sagte der App damit,
+   * durchtippte – und das Feld sah ja ausgefuellt aus –, sagte der App damit,
    * ihre Periode habe heute begonnen. Auf der Startseite stand danach
    * gleichzeitig "Zyklustag 1 - Menstruation", "28 Tage bis Periode" und ein
    * Knopf "Periode beginnt heute". Drei Aussagen, die sich widersprechen, und
@@ -56,7 +56,7 @@ export default function Onboarding() {
   const [lastPeriodStart, setLastPeriodStart] = useState("");
   const [cycleLength, setCycleLength] = useState(profile.cycleLength);
   /**
-   * Auch hier bewusst LEER statt vorbelegt — dieselbe Ueberlegung wie beim
+   * Auch hier bewusst LEER statt vorbelegt – dieselbe Ueberlegung wie beim
    * Periodendatum. Vorbelegt standen 65 kg, 168 cm und 30 Jahre da; wer
    * durchtippte, bekam Kalorienziel und BMI einer erfundenen Person. Und zwar
    * auf genau dem Bildschirm, der verspricht, dass die Werte "zu dir passen,
@@ -81,7 +81,7 @@ export default function Onboarding() {
     //
     // Am Ende war zu spaet: `saveProfile` ist asynchron, die Shell hatte ihren
     // Zustand da laengst gelesen, und der Rundgang legte sich trotzdem ueber
-    // die Startseite — direkt nach "Alles bereit, dein Plan fuer heute ist da".
+    // die Startseite – direkt nach "Alles bereit, dein Plan fuer heute ist da".
     // Wer die Einrichtung durchlaeuft, braucht danach keine Fuehrung durch
     // dieselben Seiten; ueber "Rundgang erneut ansehen" in den Einstellungen
     // bleibt er erreichbar.
@@ -94,7 +94,7 @@ export default function Onboarding() {
     await saveProfile({
       name,
       lifeStage,
-      // Kann nach dem Pflichtfeld eigentlich nicht leer sein — aber ein leerer
+      // Kann nach dem Pflichtfeld eigentlich nicht leer sein – aber ein leerer
       // Datumsschluessel wuerde jede Phasenrechnung sprengen.
       lastPeriodStart: lastPeriodStart || toLocalDateKey(new Date()),
       cycleLength,
@@ -236,7 +236,7 @@ export default function Onboarding() {
               {!lastPeriodStart && (
                 <p className="rounded-lg border border-ink/10 px-3.5 py-2.5 text-xs text-ink-soft">
                   {t(
-                    "Ohne dieses Datum kann Rhythmus deine Zyklusphase nicht berechnen — und genau daran hängt alles Weitere. Ungefähr genügt, du kannst es jederzeit korrigieren.",
+                    "Ohne dieses Datum kann Rhythmus deine Zyklusphase nicht berechnen – und genau daran hängt alles Weitere. Ungefähr genügt, du kannst es jederzeit korrigieren.",
                     lang,
                   )}
                 </p>
@@ -244,7 +244,7 @@ export default function Onboarding() {
               {lifeStage === "perimenopause" && (
                 <p className="rounded-lg border border-ink/10 px-3.5 py-2.5 text-xs text-ink-soft" style={{ backgroundColor: "var(--color-phase-luteal-soft)" }}>
                   {t(
-                    "In der Perimenopause wird der Zyklus oft unregelmäßig — nutze einen groben Schätzwert, du kannst das Datum jederzeit korrigieren.",
+                    "In der Perimenopause wird der Zyklus oft unregelmäßig – nutze einen groben Schätzwert, du kannst das Datum jederzeit korrigieren.",
                     lang,
                   )}
                 </p>
@@ -314,14 +314,14 @@ export default function Onboarding() {
                 </label>
               </div>
               <p className="text-xs text-ink-soft">
-                {t("Kein Zielgewicht im Kopf? Lass das Feld einfach leer — dann rechnet Rhythmus mit deinem aktuellen Gewicht.", lang)}
+                {t("Kein Zielgewicht im Kopf? Lass das Feld einfach leer – dann rechnet Rhythmus mit deinem aktuellen Gewicht.", lang)}
               </p>
               {bodyOutOfRange.length > 0 && (
                 <p
                   className="rounded-lg px-3.5 py-2.5 text-xs"
                   style={{ background: "var(--tint-coral)", color: "var(--coral)" }}
                 >
-                  {t("Ein Wert liegt außerhalb des möglichen Bereichs — bitte noch einmal prüfen.", lang)}
+                  {t("Ein Wert liegt außerhalb des möglichen Bereichs – bitte noch einmal prüfen.", lang)}
                 </p>
               )}
               {!requiredBodyDataComplete(bodyDraft) && bodyOutOfRange.length === 0 && (
@@ -391,7 +391,7 @@ export default function Onboarding() {
                 </p>
                 <p className="mt-4 rounded-lg bg-surface px-3.5 py-2.5 text-xs text-ink-soft">
                   {t(
-                    "Übungen pro Tag anpassen kannst du später jederzeit auf der Sport-Seite — direkt bei den Übungen, die du ändern möchtest.",
+                    "Übungen pro Tag anpassen kannst du später jederzeit auf der Sport-Seite – direkt bei den Übungen, die du ändern möchtest.",
                     lang,
                   )}
                 </p>
@@ -489,7 +489,7 @@ function StepShell({
       </div>
       {stepIndex !== undefined && (
         // Die Einrichtung hatte keine Fortschrittsanzeige, der Rundgang danach
-        // schon — genau andersherum war es sinnvoll.
+        // schon – genau andersherum war es sinnvoll.
         <div className="stepbar" aria-label={`${t("Schritt", profile.language)} ${stepIndex} ${t("von", profile.language)} ${TOTAL_STEPS}`}>
           {Array.from({ length: TOTAL_STEPS }, (_, i) => (
             <i key={i} className={i < stepIndex ? "on" : ""} />

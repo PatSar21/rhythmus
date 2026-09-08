@@ -91,7 +91,7 @@ export default function Today() {
   // Trainingstage diese Woche, an denen mindestens ein Satz protokolliert wurde.
   const weekPlan = buildWeeklyPlan(profile.trainingDaysPerWeek, profile.customExercisesByDay, profile.customTitleByDay);
   const monday = startOfWeek(now, { weekStartsOn: 1 });
-  // Gezählt wird, was ausdrücklich abgehakt wurde — nicht, wo zufällig ein Satz steht.
+  // Gezählt wird, was ausdrücklich abgehakt wurde – nicht, wo zufällig ein Satz steht.
   const weekDaysLogged = weekPlan.reduce(
     (count, _rawDay, i) => (completedWorkouts.includes(toLocalDateKey(addDays(monday, i))) ? count + 1 : count),
     0,
@@ -256,7 +256,7 @@ export default function Today() {
 
         {usingGentleWorkout && (
           <div className="infobox" style={{ marginBottom: 12, marginTop: 0 }}>
-            {t("Du fühlst dich heute schwächer — hier ein sanfterer Vorschlag.", lang)}{" "}
+            {t("Du fühlst dich heute schwächer – hier ein sanfterer Vorschlag.", lang)}{" "}
             <button
               onClick={() => setShowScheduledAnyway(true)}
               style={{ color: "var(--coral)", fontWeight: 700, background: "none", border: "none", padding: 0, cursor: "pointer", fontFamily: "inherit", fontSize: 11 }}
@@ -267,7 +267,7 @@ export default function Today() {
         )}
 
         {workout.exercises.length === 0 ? (
-          <p style={{ fontSize: 13, color: "var(--muted)" }}>{t("Heute ist Ruhetag — Regeneration zählt auch.", lang)}</p>
+          <p style={{ fontSize: 13, color: "var(--muted)" }}>{t("Heute ist Ruhetag – Regeneration zählt auch.", lang)}</p>
         ) : (
           workout.exercises.map((ex, i) => {
             const rawName = rawWorkout.exercises[i].name;

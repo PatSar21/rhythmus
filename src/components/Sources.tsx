@@ -7,7 +7,7 @@ import { SOURCES, SOURCES_BY_TOPIC, type SourceId, type SourceTopic } from "../l
 /**
  * Belegliste.
  *
- * Titel und Zeitschrift bleiben in der Originalsprache — eine Quellenangabe
+ * Titel und Zeitschrift bleiben in der Originalsprache – eine Quellenangabe
  * uebersetzt man nicht. Jeder Eintrag ist anklickbar und fuehrt direkt zur
  * Studie oder zum Merkblatt.
  */

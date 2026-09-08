@@ -9,7 +9,7 @@ export function walkthroughSeen(): boolean {
   try {
     return window.localStorage.getItem(STORAGE_KEY) === "1";
   } catch {
-    return true; // Kein Speicher — dann lieber nicht bei jedem Start aufpoppen.
+    return true; // Kein Speicher – dann lieber nicht bei jedem Start aufpoppen.
   }
 }
 
@@ -17,7 +17,7 @@ export function markWalkthroughSeen() {
   try {
     window.localStorage.setItem(STORAGE_KEY, "1");
   } catch {
-    /* Speicher blockiert — der Rundgang erscheint dann erneut, das ist verkraftbar. */
+    /* Speicher blockiert – der Rundgang erscheint dann erneut, das ist verkraftbar. */
   }
 }
 
@@ -29,22 +29,22 @@ export function resetWalkthrough() {
   }
 }
 
-/** Die Schritte spiegeln die Tabbar — deshalb dieselbe Reihenfolge wie unten in der Leiste. */
+/** Die Schritte spiegeln die Tabbar – deshalb dieselbe Reihenfolge wie unten in der Leiste. */
 const STEPS: { emoji: string; title: string; text: string }[] = [
   {
     emoji: "👋",
     title: "Willkommen bei Rhythmus",
-    text: "Ein kurzer Rundgang durch die App — 30 Sekunden, dann kennst du dich aus. Du kannst jederzeit abbrechen.",
+    text: "Ein kurzer Rundgang durch die App – 30 Sekunden, dann kennst du dich aus. Du kannst jederzeit abbrechen.",
   },
   {
     emoji: "📅",
     title: "Heute und Zyklus",
-    text: "„Heute“ zeigt deine aktuelle Phase, dein Energielevel und das Training des Tages. Unter „Zyklus“ findest du das Zyklusrad, den Kalender und deine Symptome — dort trägst du auch deine Periode ein.",
+    text: "„Heute“ zeigt deine aktuelle Phase, dein Energielevel und das Training des Tages. Unter „Zyklus“ findest du das Zyklusrad, den Kalender und deine Symptome – dort trägst du auch deine Periode ein.",
   },
   {
     emoji: "🥗",
     title: "Ernährung und Supplemente",
-    text: "„Ernährung“ schlägt drei Mahlzeiten passend zu deiner Phase vor, skaliert auf dein Kalorienziel — mit Einkaufsliste. Unter „Supps“ siehst du, welche Nährstoffe in dieser Phase eine Rolle spielen.",
+    text: "„Ernährung“ schlägt drei Mahlzeiten passend zu deiner Phase vor, skaliert auf dein Kalorienziel – mit Einkaufsliste. Unter „Supps“ siehst du, welche Nährstoffe in dieser Phase eine Rolle spielen.",
   },
   {
     emoji: "💪",
@@ -54,7 +54,7 @@ const STEPS: { emoji: string; title: string; text: string }[] = [
   {
     emoji: "🔒",
     title: "Deine Daten bleiben hier",
-    text: "Alles wird nur auf diesem Gerät gespeichert — kein Konto, kein Server. Lade dir in den Einstellungen ab und zu eine Sicherung herunter, sonst sind die Daten weg, wenn du die App entfernst.",
+    text: "Alles wird nur auf diesem Gerät gespeichert – kein Konto, kein Server. Lade dir in den Einstellungen ab und zu eine Sicherung herunter, sonst sind die Daten weg, wenn du die App entfernst.",
   },
 ];
 

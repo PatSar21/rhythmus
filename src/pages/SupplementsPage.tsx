@@ -133,7 +133,7 @@ export default function SupplementsPage() {
         <div className="card-h" style={{ color: "var(--coral)" }}>{t("Empfehlung", lang)}</div>
         <p style={{ fontSize: 12.5, lineHeight: 1.6, color: "var(--ink)" }}>
           {t(
-            "Diese Auswahl orientiert sich am Blueprint-Protokoll von Bryan Johnson — dem Grundgedanken von Rhythmus seit Projektstart — und überträgt dessen Ansatz einer optimierten, auf Langlebigkeit ausgerichteten Supplement-Aufnahme auf diese App. Keine medizinische Vorgabe, sondern eine Empfehlung als Ausgangspunkt für dein eigenes Protokoll.",
+            "Diese Auswahl orientiert sich am Blueprint-Protokoll von Bryan Johnson – dem Grundgedanken von Rhythmus seit Projektstart – und überträgt dessen Ansatz einer optimierten, auf Langlebigkeit ausgerichteten Supplement-Aufnahme auf diese App. Keine medizinische Vorgabe, sondern eine Empfehlung als Ausgangspunkt für dein eigenes Protokoll.",
             lang,
           )}
         </p>
