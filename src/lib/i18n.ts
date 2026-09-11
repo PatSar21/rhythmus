@@ -98,8 +98,10 @@ const DE_EN: Record<string, string> = {
   "Ballaststoffe hoch für Blutzuckerstabilität": "Fiber high for blood sugar stability",
   "Vitamin D3 + K2": "Vitamin D3 + K2",
   "Kreatin, ggf. auf 5 g/Tag": "Creatine, up to 5 g/day if needed",
-  "Magnesium gegen Schlafprobleme und PMS-ähnliche Symptome": "Magnesium for sleep issues and PMS-like symptoms",
-  "Omega-3, B-Vitamin-Komplex bei Stimmungsschwankungen": "Omega-3, B-vitamin complex for mood swings",
+  "Magnesium – trägt zur normalen Funktion des Nervensystems bei":
+    "Magnesium — contributes to the normal functioning of the nervous system",
+  "Omega-3, B-Vitamin-Komplex – tragen zur normalen psychischen Funktion bei":
+    "Omega-3, B-vitamin complex — contribute to normal psychological function",
 
   "Menopause & danach": "Menopause & Beyond",
   "Knochendichte und Herz-Kreislauf werden gleichrangig zur Priorität Nummer eins.":
@@ -146,7 +148,7 @@ const DE_EN: Record<string, string> = {
   "Grünes Blattgemüse": "Leafy greens",
   "Nüsse und Kürbiskerne (Zink)": "Nuts and pumpkin seeds (zinc)",
   "Volumen runter, Fokus auf Ausdauer und Technik": "Volume down, focus on endurance and technique",
-  "Mehr Kalorien (+100–300 kcal), Kalzium, B6 gegen PMS": "More calories (+100–300 kcal), calcium, B6 for PMS",
+  "Mehr Kalorien (+100–300 kcal), Kalzium, Vitamin B6": "More calories (+100–300 kcal), calcium, vitamin B6",
   "Volumen und Gewicht heute etwas reduzieren – Fokus auf saubere Technik und Ausdauer statt Maximalkraft.":
     "Reduce volume and weight a bit today — focus on clean technique and endurance rather than max strength.",
   "Vollkornprodukte, Hülsenfrüchte": "Whole grain products, legumes",
@@ -616,9 +618,11 @@ const DE_EN: Record<string, string> = {
   "← Ernährung": "← Nutrition",
   "Eigener Bereich, getrennt von den allgemeinen Lebensphasen-Empfehlungen – konkrete Produkte mit Dosierung und Wirkstoffen.":
     "A dedicated area, separate from the general life-stage guidance — specific products with dosage and active ingredients.",
-  "Empfehlung": "Recommendation",
-  "Diese Auswahl orientiert sich am Blueprint-Protokoll von Bryan Johnson – dem Grundgedanken von Rhythmus seit Projektstart – und überträgt dessen Ansatz einer optimierten, auf Langlebigkeit ausgerichteten Supplement-Aufnahme auf diese App. Keine medizinische Vorgabe, sondern eine Empfehlung als Ausgangspunkt für dein eigenes Protokoll.":
-    "This selection follows Bryan Johnson's Blueprint protocol — the founding idea behind Rhythmus — applying its approach to optimized, longevity-focused supplement intake to this app. Not medical guidance, but a recommendation as a starting point for your own protocol.",
+  "Woher diese Auswahl kommt": "Where this selection comes from",
+  "Link zum Hersteller. Keine Werbepartnerschaft, keine Provision.":
+    "Link to the manufacturer. No advertising partnership, no commission.",
+  "Diese Auswahl orientiert sich am Blueprint-Protokoll von Bryan Johnson – dem Grundgedanken von Rhythmus seit Projektstart – und überträgt dessen Ansatz einer optimierten, auf Langlebigkeit ausgerichteten Supplement-Aufnahme auf diese App. Keine medizinische Vorgabe und keine individuelle Beratung, sondern ein Ausgangspunkt für dein eigenes Protokoll – besprich ihn mit deiner Ärztin oder deinem Arzt.":
+    "This selection follows Bryan Johnson's Blueprint protocol — the founding idea behind Rhythmus — applying its approach to optimized, longevity-focused supplement intake to this app. Not medical guidance and not individual advice, but a starting point for your own protocol — discuss it with your doctor.",
   "Es besteht keine Werbepartnerschaft mit sunday.de. Das Sortiment passt lediglich ideal zum Protokoll, und die Empfehlung beruht auf eigener Nutzungserfahrung.":
     "There is no advertising partnership with sunday.de. Their range simply fits the protocol well, and this recommendation is based on personal experience using it.",
   "Herstellerangaben, Stand": "Manufacturer data, as of",
@@ -634,15 +638,16 @@ const DE_EN: Record<string, string> = {
     "From the fitness-plan project: which nutrients are the focus in each cycle phase, and where the current range already covers that.",
   "Protein hoch, komplexe Kohlenhydrate, Fermentiertes für die Darmflora": "High protein, complex carbs, fermented foods for gut health",
   "Antioxidantien, Zink": "Antioxidants, zinc",
-  "Kalzium, Vitamin B6 gegen PMS, Magnesium": "Calcium, vitamin B6 for PMS, magnesium",
+  "Kalzium, Vitamin B6 (trägt zur Regulierung der Hormontätigkeit bei), Magnesium":
+    "Calcium, vitamin B6 (contributes to the regulation of hormonal activity), magnesium",
   "Eisen und Magnesium sind jetzt über den Cycle Complex Botanicals abgedeckt – ein separates Eisenpräparat lohnt sich trotzdem erst nach einem Blutbild.":
     "Iron and magnesium are now covered by the Cycle Complex Botanicals — a separate iron supplement is still only worth it after a blood test.",
   "Kein spezifisches Supplement nötig – der Fokus liegt hier auf Ernährung, nicht auf Nahrungsergänzung.":
     "No specific supplement needed here — the focus is on food, not supplementation.",
   "Zink ist über den Cycle Complex Botanicals im Sortiment enthalten (Fokus Menstruation/Luteal) – ein eigenständiges Ovulations-Produkt gibt es dafür nicht.":
     "Zinc is included via the Cycle Complex Botanicals (focused on menstruation/luteal) — there's no standalone ovulation-phase product for it.",
-  "Vitamin B6 und Magnesium sind jetzt über den Cycle Complex Botanicals abgedeckt, ergänzt um Melatonin Pflanzlich für die in dieser Phase häufigen Schlafstörungen. Kalzium bleibt im aktuellen Sortiment eine Lücke.":
-    "Vitamin B6 and magnesium are now covered by the Cycle Complex Botanicals, complemented by Melatonin Plant-Based for the sleep disruption common in this phase. Calcium remains a gap in the current range.",
+  "Vitamin B6 und Magnesium sind über den Cycle Complex Botanicals abgedeckt. Kalzium bleibt im aktuellen Sortiment eine Lücke.":
+    "Vitamin B6 and magnesium are covered by the Cycle Complex Botanicals. Calcium remains a gap in the current range.",
 
   "Long-Vty All in One Komplex": "Long-Vty All in One Complex",
   "Vitamin K2 MK7 Tropfen 100µg": "Vitamin K2 MK7 drops 100µg",
@@ -661,11 +666,10 @@ const DE_EN: Record<string, string> = {
   "3 Kapseln": "3 capsules",
   "1 Tropfen": "1 drop",
   "1 Kapsel": "1 capsule",
-  "2 Kapseln (im Plan)": "2 capsules (per plan)",
   "10 g (ca. 1 gehäufter EL)": "10 g (about 1 heaping tbsp)",
 
   "Herstellerempfehlung – 1 Kapsel": "Manufacturer recommendation — 1 capsule",
-  "Rhythmus-Plan – 2 Kapseln": "Rhythmus plan — 2 capsules",
+  "Blueprint-Protokoll – 2 Kapseln": "Blueprint protocol — 2 capsules",
 
   "Vitamin D3": "Vitamin D3",
   "Vitamin K2 (MK7)": "Vitamin K2 (MK7)",
@@ -720,8 +724,8 @@ const DE_EN: Record<string, string> = {
     "Fermented with koji mold (Aspergillus oryzae) — not a culinary/medicinal mushroom, and doesn't appear as an ingredient in the final product.",
   "Kann die Blutgerinnung beeinflussen – Vorsicht bei Blutverdünnern oder vor Eingriffen.":
     "May affect blood clotting — use caution with blood thinners or before procedures.",
-  "Der Plan sieht 2 Kapseln/Tag vor – das liegt über der Herstellerempfehlung von 1 Kapsel/Tag.":
-    "The plan calls for 2 capsules/day — above the manufacturer's recommendation of 1 capsule/day.",
+  "Rhythmus folgt der Herstellerempfehlung von 1 Kapsel/Tag. Das Blueprint-Protokoll rechnet mit der doppelten Menge – wer das übernehmen möchte, sollte es vorher ärztlich abklären.":
+    "Rhythmus follows the manufacturer's recommendation of 1 capsule/day. The Blueprint protocol works with twice that amount — if you want to follow it, check with a doctor first.",
   "Schwangerschaft, Stillzeit. Mönchspfeffer kann den Hormonhaushalt beeinflussen – bei hormoneller Verhütung (z. B. der Pille) vorab ärztlich abklären.":
     "Pregnancy, breastfeeding. Chasteberry can affect hormone balance — check with a doctor beforehand if using hormonal contraception (e.g. the pill).",
   "Deckt Eisen, Magnesium, Vitamin B6 und Zink in einem Produkt ab – separate Einzelpräparate dafür sind bei Einnahme meist nicht zusätzlich nötig. Genaue mg-Angaben stehen auf der Produktseite.":
@@ -1677,10 +1681,10 @@ const DE_ES: Record<string, string> = {
   "Ballaststoffe hoch für Blutzuckerstabilität": "Fibra alta para estabilizar la glucosa",
   "Vitamin D3 + K2": "Vitamina D3 + K2",
   "Kreatin, ggf. auf 5 g/Tag": "Creatina, si hace falta hasta 5 g/día",
-  "Magnesium gegen Schlafprobleme und PMS-ähnliche Symptome":
-    "Magnesio para problemas de sueño y síntomas tipo SPM",
-  "Omega-3, B-Vitamin-Komplex bei Stimmungsschwankungen":
-    "Omega-3 y complejo de vitaminas B si hay cambios de humor",
+  "Magnesium – trägt zur normalen Funktion des Nervensystems bei":
+    "Magnesio — contribuye al funcionamiento normal del sistema nervioso",
+  "Omega-3, B-Vitamin-Komplex – tragen zur normalen psychischen Funktion bei":
+    "Omega-3, complejo de vitaminas B — contribuyen a la función psicológica normal",
   "Menopause & danach": "Menopausia y después",
   "Knochendichte und Herz-Kreislauf werden gleichrangig zur Priorität Nummer eins.":
     "La densidad ósea y la salud cardiovascular pasan a ser la prioridad número uno por igual.",
@@ -1732,8 +1736,8 @@ const DE_ES: Record<string, string> = {
   "Nüsse und Kürbiskerne (Zink)": "Frutos secos y pipas de calabaza (zinc)",
   "Volumen runter, Fokus auf Ausdauer und Technik":
     "Baja el volumen, céntrate en resistencia y técnica",
-  "Mehr Kalorien (+100–300 kcal), Kalzium, B6 gegen PMS":
-    "Más calorías (+100–300 kcal), calcio, B6 contra el SPM",
+  "Mehr Kalorien (+100–300 kcal), Kalzium, Vitamin B6":
+    "Más calorías (+100–300 kcal), calcio, vitamina B6",
   "Volumen und Gewicht heute etwas reduzieren – Fokus auf saubere Technik und Ausdauer statt Maximalkraft.":
     "Reduce hoy un poco el volumen y el peso — céntrate en la técnica limpia y la resistencia, no en la fuerza máxima.",
   "Vollkornprodukte, Hülsenfrüchte": "Productos integrales, legumbres",
@@ -2212,9 +2216,11 @@ const DE_ES: Record<string, string> = {
   "← Ernährung": "← Nutrición",
   "Eigener Bereich, getrennt von den allgemeinen Lebensphasen-Empfehlungen – konkrete Produkte mit Dosierung und Wirkstoffen.":
     "Un apartado propio, separado de las recomendaciones generales por etapa vital — productos concretos con dosis y principios activos.",
-  "Empfehlung": "Recomendación",
-  "Diese Auswahl orientiert sich am Blueprint-Protokoll von Bryan Johnson – dem Grundgedanken von Rhythmus seit Projektstart – und überträgt dessen Ansatz einer optimierten, auf Langlebigkeit ausgerichteten Supplement-Aufnahme auf diese App. Keine medizinische Vorgabe, sondern eine Empfehlung als Ausgangspunkt für dein eigenes Protokoll.":
-    "Esta selección se orienta en el protocolo Blueprint de Bryan Johnson — la idea de fondo de Rhythmus desde el inicio del proyecto — y traslada a esta app su enfoque de una suplementación optimizada y orientada a la longevidad. No es una indicación médica, sino una recomendación como punto de partida para tu propio protocolo.",
+  "Woher diese Auswahl kommt": "De dónde viene esta selección",
+  "Link zum Hersteller. Keine Werbepartnerschaft, keine Provision.":
+    "Enlace al fabricante. Sin colaboración publicitaria ni comisión.",
+  "Diese Auswahl orientiert sich am Blueprint-Protokoll von Bryan Johnson – dem Grundgedanken von Rhythmus seit Projektstart – und überträgt dessen Ansatz einer optimierten, auf Langlebigkeit ausgerichteten Supplement-Aufnahme auf diese App. Keine medizinische Vorgabe und keine individuelle Beratung, sondern ein Ausgangspunkt für dein eigenes Protokoll – besprich ihn mit deiner Ärztin oder deinem Arzt.":
+    "Esta selección se orienta en el protocolo Blueprint de Bryan Johnson — la idea de fondo de Rhythmus desde el inicio del proyecto — y traslada a esta app su enfoque de una suplementación optimizada y orientada a la longevidad. No es una indicación médica ni un asesoramiento individual, sino un punto de partida para tu propio protocolo: coméntalo con tu médica o médico.",
   "Es besteht keine Werbepartnerschaft mit sunday.de. Das Sortiment passt lediglich ideal zum Protokoll, und die Empfehlung beruht auf eigener Nutzungserfahrung.":
     "No existe ninguna colaboración publicitaria con sunday.de. Su catálogo simplemente encaja bien con el protocolo, y la recomendación se basa en la experiencia propia de uso.",
   "Herstellerangaben, Stand": "Datos del fabricante, a fecha de",
@@ -2231,15 +2237,16 @@ const DE_ES: Record<string, string> = {
   "Protein hoch, komplexe Kohlenhydrate, Fermentiertes für die Darmflora":
     "Proteína alta, carbohidratos complejos, fermentados para la flora intestinal",
   "Antioxidantien, Zink": "Antioxidantes, zinc",
-  "Kalzium, Vitamin B6 gegen PMS, Magnesium": "Calcio, vitamina B6 contra el SPM, magnesio",
+  "Kalzium, Vitamin B6 (trägt zur Regulierung der Hormontätigkeit bei), Magnesium":
+    "Calcio, vitamina B6 (contribuye a la regulación de la actividad hormonal), magnesio",
   "Eisen und Magnesium sind jetzt über den Cycle Complex Botanicals abgedeckt – ein separates Eisenpräparat lohnt sich trotzdem erst nach einem Blutbild.":
     "El hierro y el magnesio ya están cubiertos por Cycle Complex Botanicals — aun así, un preparado de hierro aparte solo tiene sentido tras una analítica.",
   "Kein spezifisches Supplement nötig – der Fokus liegt hier auf Ernährung, nicht auf Nahrungsergänzung.":
     "No hace falta ningún suplemento específico — aquí el foco está en la alimentación, no en la suplementación.",
   "Zink ist über den Cycle Complex Botanicals im Sortiment enthalten (Fokus Menstruation/Luteal) – ein eigenständiges Ovulations-Produkt gibt es dafür nicht.":
     "El zinc está incluido en el catálogo a través de Cycle Complex Botanicals (foco en menstruación y fase lútea) — no hay un producto propio para la ovulación.",
-  "Vitamin B6 und Magnesium sind jetzt über den Cycle Complex Botanicals abgedeckt, ergänzt um Melatonin Pflanzlich für die in dieser Phase häufigen Schlafstörungen. Kalzium bleibt im aktuellen Sortiment eine Lücke.":
-    "La vitamina B6 y el magnesio ya están cubiertos por Cycle Complex Botanicals, complementados con Melatonina Vegetal para los problemas de sueño frecuentes en esta fase. El calcio sigue siendo un hueco en el catálogo actual.",
+  "Vitamin B6 und Magnesium sind über den Cycle Complex Botanicals abgedeckt. Kalzium bleibt im aktuellen Sortiment eine Lücke.":
+    "La vitamina B6 y el magnesio están cubiertos por Cycle Complex Botanicals. El calcio sigue siendo un hueco en el catálogo actual.",
   "Long-Vty All in One Komplex": "Long-Vty All in One Komplex",
   "Vitamin K2 MK7 Tropfen 100µg": "Vitamina K2 MK7 gotas 100 µg",
   "Lycopin-Kapseln (LycoBeads 20 %)": "Cápsulas de licopeno (LycoBeads 20 %)",
@@ -2256,10 +2263,9 @@ const DE_ES: Record<string, string> = {
   "3 Kapseln": "3 cápsulas",
   "1 Tropfen": "1 gota",
   "1 Kapsel": "1 cápsula",
-  "2 Kapseln (im Plan)": "2 cápsulas (en el plan)",
   "10 g (ca. 1 gehäufter EL)": "10 g (aprox. 1 cda colmada)",
   "Herstellerempfehlung – 1 Kapsel": "Recomendación del fabricante — 1 cápsula",
-  "Rhythmus-Plan – 2 Kapseln": "Plan de Rhythmus — 2 cápsulas",
+  "Blueprint-Protokoll – 2 Kapseln": "Protocolo Blueprint — 2 cápsulas",
   "Vitamin D3": "Vitamina D3",
   "Vitamin K2 (MK7)": "Vitamina K2 (MK7)",
   "Nicotinamid-Ribosidchlorid (NR)": "Cloruro de ribósido de nicotinamida (NR)",
@@ -2312,8 +2318,8 @@ const DE_ES: Record<string, string> = {
     "Fermentado con hongo koji (Aspergillus oryzae) — no es un hongo comestible ni medicinal y no aparece como ingrediente en el producto final.",
   "Kann die Blutgerinnung beeinflussen – Vorsicht bei Blutverdünnern oder vor Eingriffen.":
     "Puede afectar a la coagulación — precaución con anticoagulantes o antes de una intervención.",
-  "Der Plan sieht 2 Kapseln/Tag vor – das liegt über der Herstellerempfehlung von 1 Kapsel/Tag.":
-    "El plan prevé 2 cápsulas al día — por encima de la recomendación del fabricante de 1 cápsula al día.",
+  "Rhythmus folgt der Herstellerempfehlung von 1 Kapsel/Tag. Das Blueprint-Protokoll rechnet mit der doppelten Menge – wer das übernehmen möchte, sollte es vorher ärztlich abklären.":
+    "Rhythmus sigue la recomendación del fabricante de 1 cápsula al día. El protocolo Blueprint cuenta con el doble — si quieres seguirlo, consúltalo antes con tu médica o médico.",
   "Schwangerschaft, Stillzeit. Mönchspfeffer kann den Hormonhaushalt beeinflussen – bei hormoneller Verhütung (z. B. der Pille) vorab ärztlich abklären.":
     "Embarazo, lactancia. El sauzgatillo puede alterar el equilibrio hormonal — si usas anticoncepción hormonal (por ejemplo la píldora), consúltalo antes con tu médica o médico.",
   "Deckt Eisen, Magnesium, Vitamin B6 und Zink in einem Produkt ab – separate Einzelpräparate dafür sind bei Einnahme meist nicht zusätzlich nötig. Genaue mg-Angaben stehen auf der Produktseite.":

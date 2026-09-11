@@ -130,10 +130,10 @@ export default function SupplementsPage() {
       </div>
 
       <div className="card" style={{ background: "var(--tint-coral)" }}>
-        <div className="card-h" style={{ color: "var(--coral)" }}>{t("Empfehlung", lang)}</div>
+        <div className="card-h" style={{ color: "var(--coral)" }}>{t("Woher diese Auswahl kommt", lang)}</div>
         <p style={{ fontSize: 12.5, lineHeight: 1.6, color: "var(--ink)" }}>
           {t(
-            "Diese Auswahl orientiert sich am Blueprint-Protokoll von Bryan Johnson – dem Grundgedanken von Rhythmus seit Projektstart – und überträgt dessen Ansatz einer optimierten, auf Langlebigkeit ausgerichteten Supplement-Aufnahme auf diese App. Keine medizinische Vorgabe, sondern eine Empfehlung als Ausgangspunkt für dein eigenes Protokoll.",
+            "Diese Auswahl orientiert sich am Blueprint-Protokoll von Bryan Johnson – dem Grundgedanken von Rhythmus seit Projektstart – und überträgt dessen Ansatz einer optimierten, auf Langlebigkeit ausgerichteten Supplement-Aufnahme auf diese App. Keine medizinische Vorgabe und keine individuelle Beratung, sondern ein Ausgangspunkt für dein eigenes Protokoll – besprich ihn mit deiner Ärztin oder deinem Arzt.",
             lang,
           )}
         </p>
@@ -259,6 +259,9 @@ export default function SupplementsPage() {
                   <a {...externalLinkProps(s.url)} className="edit" style={{ display: "inline-block", marginTop: 10 }}>
                     {t("Produktseite ansehen ↗", lang)}
                   </a>
+                  <div style={{ fontSize: 11, lineHeight: 1.5, color: "var(--muted)", marginTop: 6 }}>
+                    {t("Link zum Hersteller. Keine Werbepartnerschaft, keine Provision.", lang)}
+                  </div>
                 </div>
               )}
             </div>

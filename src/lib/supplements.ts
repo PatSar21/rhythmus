@@ -21,7 +21,7 @@ export interface Supplement {
   ingredients: SupplementIngredient[];
   contraindications?: string[];
   flag?: string;
-  /** Nur beim Omega-3-Sonderfall: Herstellerempfehlung vs. im Rhythmus-Plan vorgesehene Dosis. */
+  /** Nur beim Omega-3-Sonderfall: Herstellerempfehlung vs. die im Blueprint-Protokoll vorgesehene Dosis. */
   doseGroups?: SupplementDoseGroup[];
   /** Zyklusphasen, zu deren Ernährungsfokus (aus dem Fitnessplan-Projekt) dieses Supplement inhaltlich passt. */
   cyclePhases?: CyclePhaseId[];
@@ -58,8 +58,8 @@ export const CYCLE_SUPPLEMENT_NOTES: CyclePhaseSupplementNote[] = [
   },
   {
     phase: "luteal",
-    focus: "Kalzium, Vitamin B6 gegen PMS, Magnesium",
-    gaps: "Vitamin B6 und Magnesium sind jetzt über den Cycle Complex Botanicals abgedeckt, ergänzt um Melatonin Pflanzlich für die in dieser Phase häufigen Schlafstörungen. Kalzium bleibt im aktuellen Sortiment eine Lücke.",
+    focus: "Kalzium, Vitamin B6 (trägt zur Regulierung der Hormontätigkeit bei), Magnesium",
+    gaps: "Vitamin B6 und Magnesium sind über den Cycle Complex Botanicals abgedeckt. Kalzium bleibt im aktuellen Sortiment eine Lücke.",
   },
 ];
 
@@ -189,7 +189,7 @@ export const SUPPLEMENTS: Supplement[] = [
     id: "omega3-epa-dha-algenoel",
     name: "Omega-3 EPA/DHA Algenöl",
     url: "https://www.sunday.de/omega-3-epa-dha-kapseln.html",
-    doseLabel: "2 Kapseln (im Plan)",
+    doseLabel: "1 Kapsel",
     vegan: true,
     ingredients: [],
     doseGroups: [
@@ -202,14 +202,14 @@ export const SUPPLEMENTS: Supplement[] = [
         ],
       },
       {
-        label: "Rhythmus-Plan – 2 Kapseln",
+        label: "Blueprint-Protokoll – 2 Kapseln",
         ingredients: [
           { label: "EPA", amount: 800, unit: "mg" },
           { label: "DHA", amount: 450, unit: "mg" },
         ],
       },
     ],
-    flag: "Der Plan sieht 2 Kapseln/Tag vor – das liegt über der Herstellerempfehlung von 1 Kapsel/Tag.",
+    flag: "Rhythmus folgt der Herstellerempfehlung von 1 Kapsel/Tag. Das Blueprint-Protokoll rechnet mit der doppelten Menge – wer das übernehmen möchte, sollte es vorher ärztlich abklären.",
     cyclePhases: ["luteal"],
   },
   {
@@ -244,7 +244,6 @@ export const SUPPLEMENTS: Supplement[] = [
       "Schwangerschaft, Stillzeit, Kinder und Jugendliche. Nur zur kurzfristigen Anwendung, abends vor dem Schlafengehen.",
     ],
     flag: "Johanniskraut-Extrakt ist ein starker CYP3A4-Induktor und kann die Wirkung hormoneller Verhütungsmittel (z. B. der Pille), Antidepressiva und Blutverdünnern abschwächen – vor Einnahme unbedingt ärztlich abklären.",
-    cyclePhases: ["luteal"],
   },
   {
     id: "kollagen-sunglow-pure",

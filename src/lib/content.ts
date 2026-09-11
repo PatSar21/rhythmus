@@ -71,8 +71,8 @@ export const LIFE_STAGES: LifeStage[] = [
     supplements: [
       "Vitamin D3 + K2",
       "Kreatin, ggf. auf 5 g/Tag",
-      "Magnesium gegen Schlafprobleme und PMS-ähnliche Symptome",
-      "Omega-3, B-Vitamin-Komplex bei Stimmungsschwankungen",
+      "Magnesium – trägt zur normalen Funktion des Nervensystems bei",
+      "Omega-3, B-Vitamin-Komplex – tragen zur normalen psychischen Funktion bei",
     ],
     proteinPerKg: 1.9,
   },
@@ -1075,7 +1075,7 @@ export const CYCLE_PHASES: CyclePhase[] = [
     color: "var(--color-phase-luteal)",
     colorSoft: "var(--color-phase-luteal-soft)",
     trainingFokus: "Volumen runter, Fokus auf Ausdauer und Technik",
-    ernaehrungFokus: "Mehr Kalorien (+100–300 kcal), Kalzium, B6 gegen PMS",
+    ernaehrungFokus: "Mehr Kalorien (+100–300 kcal), Kalzium, Vitamin B6",
     intensityNote: "Volumen und Gewicht heute etwas reduzieren – Fokus auf saubere Technik und Ausdauer statt Maximalkraft.",
     lebensmittel: [
       "Vollkornprodukte, Hülsenfrüchte",
