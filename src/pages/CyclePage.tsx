@@ -123,6 +123,7 @@ export default function CyclePage() {
     cycleParams.cycleLength,
     new Date(),
     cycleParams.menstruationLength,
+    periodLogs,
   );
   const currentPhase = translatePhase(getCyclePhase(currentPhaseId), lang);
   const segments = getPhaseSegments(cycleParams.cycleLength, cycleParams.menstruationLength);
@@ -144,6 +145,7 @@ export default function CyclePage() {
     cycleParams.cycleLength,
     selected,
     cycleParams.menstruationLength,
+    periodLogs,
   );
   const selectedPhase = translatePhase(getCyclePhase(selectedInfo.phase), lang);
   const selectedCheckIn = findCheckIn(checkIns, selected);
@@ -334,6 +336,7 @@ export default function CyclePage() {
                   cycleParams.cycleLength,
                   day,
                   cycleParams.menstruationLength,
+                  periodLogs,
                 );
                 const fertile = isInFertileWindow(
                   cycleParams.lastPeriodStart,

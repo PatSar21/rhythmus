@@ -17,11 +17,18 @@ import { DownloadButton } from "../components/DownloadButton";
 import { EditableShoppingList } from "../components/EditableShoppingList";
 import { SubPage } from "../components/AppScreen";
 import { t } from "../lib/i18n";
-import type { MealType } from "../lib/types";
+import type { MealType, Season } from "../lib/types";
 import { SourceNote } from "../components/Sources";
 
 const MEAL_EMOJI: Record<MealType, string> = { fruehstueck: "🥐", mittag: "🍝", abendessen: "🍽" };
 const MEAL_TINT: Record<MealType, string> = { fruehstueck: "ic-orange", mittag: "ic-blue", abendessen: "ic-coral" };
+
+const SEASON_LABELS: Record<Season, string> = {
+  fruehling: "Frühling",
+  sommer: "Sommer",
+  herbst: "Herbst",
+  winter: "Winter",
+};
 
 export default function PhaseDetailPage() {
   const { phaseId } = useParams();
@@ -41,7 +48,7 @@ export default function PhaseDetailPage() {
   const recipes = rawRecipes.map((r) => translateRecipe(r, lang));
   const shoppingList = getShoppingList(rawRecipes, profile.dietType, scaleFactor, lang);
   const season = getSeason(referenceDate);
-  const seasonLabel = t(season === "sommer" ? "Sommer" : "Winter", lang);
+  const seasonLabel = t(SEASON_LABELS[season], lang);
 
   const [openRecipe, setOpenRecipe] = useState<string | null>(null);
 

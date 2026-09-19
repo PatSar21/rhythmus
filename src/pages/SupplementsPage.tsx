@@ -42,6 +42,7 @@ export default function SupplementsPage() {
     cycleParams.cycleLength,
     new Date(),
     cycleParams.menstruationLength,
+    periodLogs,
   );
   const currentPhase = translatePhase(getCyclePhase(phaseId), lang);
   const todayKey = toLocalDateKey(new Date());

@@ -56,6 +56,7 @@ export default function CalendarPage() {
     cycleParams.cycleLength,
     selected,
     cycleParams.menstruationLength,
+    periodLogs,
   );
   const selectedRawPhase = getCyclePhase(selectedInfo.phase);
   const selectedPhase = translatePhase(selectedRawPhase, lang);
@@ -133,6 +134,7 @@ export default function CalendarPage() {
               cycleParams.cycleLength,
               day,
               cycleParams.menstruationLength,
+              periodLogs,
             );
             const fertile = isInFertileWindow(
               cycleParams.lastPeriodStart,

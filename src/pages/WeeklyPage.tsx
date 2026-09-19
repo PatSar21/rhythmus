@@ -46,6 +46,7 @@ export default function WeeklyPage() {
       cycleParams.cycleLength,
       date,
       cycleParams.menstruationLength,
+      periodLogs,
     );
     const rawPhase = getCyclePhase(info.phase);
     const phase = translatePhase(rawPhase, lang);

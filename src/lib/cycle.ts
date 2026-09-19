@@ -73,12 +73,16 @@ export function getPhaseSegments(cycleLength: number, menstruationLength: number
  * Zyklen hinweg deutlich konstanter als die Follikelphase), daher strecken/stauchen
  * kürzere/längere Zyklen vor allem die Follikelphase. `menstruationLength` (Standard 5
  * Tage) bestimmt, wie lange die Menstruationsphase dauert, bevor die Follikelphase beginnt.
+ *
+ * `periodLogs` ist optional, sollte aber ueberall mitgegeben werden, wo eine Phase angezeigt
+ * wird: eingetragene Blutungstage haben Vorrang vor der Rechnung (siehe `blutungsstatus`).
  */
 export function getCycleInfo(
   lastPeriodStart: string,
   cycleLength: number,
   onDate: Date = new Date(),
   menstruationLength: number = 5,
+  periodLogs: PeriodLog[] = [],
 ): CycleInfo {
   const start = parseLocalDateKey(lastPeriodStart);
   const daysSince = differenceInCalendarDays(onDate, start);
@@ -100,7 +104,80 @@ export function getCycleInfo(
     phase = "luteal";
   }
 
+  // Was eingetragen ist, schlaegt was gerechnet ist.
+  const status = blutungsstatus(onDate, periodLogs, cycleLength);
+  if (status === "blutung") {
+    phase = "menstruation";
+  } else if (status === "beendet" && phase === "menstruation") {
+    phase = "follikel";
+  }
+
   return { dayOfCycle, phase };
+}
+
+/**
+ * Wie lange ein offener Periodeneintrag hoechstens als Blutung zaehlt.
+ *
+ * Wer das Ende zu schliessen vergisst, soll nicht wochenlang Menstruationsrezepte
+ * bekommen. Nach dieser Grenze faellt die Phase still auf die Rechnung zurueck.
+ * 10 Tage liegen deutlich ueber der ueblichen Blutungsdauer (3–7 Tage) und damit
+ * weit genug weg, um niemandem mitten in der Periode dazwischenzufunken.
+ */
+const MAX_OFFENE_BLUTUNGSTAGE = 10;
+
+export type Blutungsstatus = "blutung" | "beendet" | "unbekannt";
+
+/**
+ * Was die Eintraege ueber einen Tag sagen — unabhaengig davon, was die Zyklusrechnung sagt.
+ *
+ * Anlass: Die Phase entstand allein aus `lastPeriodStart` plus einer *gemittelten*
+ * Blutungsdauer. Wer laenger blutete als ihr eigener Durchschnitt, las auf der
+ * Startseite "Periode laeuft" und auf derselben App Follikelphase samt
+ * Follikel-Rezepten. Wer frueher fertig war, bekam umgekehrt noch zwei Tage
+ * Menstruationsrezepte, obwohl sie "Periode heute beendet" gedrueckt hatte.
+ * Beides sind Widersprueche zwischen einer Angabe der Nutzerin und einem Mittelwert —
+ * und in dem Streit gewinnt die Angabe.
+ *
+ * - `blutung`  – der Tag liegt in einem eingetragenen Zeitraum (offene Eintraege
+ *                zaehlen nur bis heute und hoechstens `MAX_OFFENE_BLUTUNGSTAGE` Tage).
+ * - `beendet`  – der juengste Eintrag vor diesem Tag ist abgeschlossen und lag davor,
+ *                der Tag gehoert aber noch in denselben Zyklus.
+ * - `unbekannt`– es gibt nichts Eingetragenes, das diesen Tag abdeckt. Dann bleibt es
+ *                bei der Rechnung, also auch fuer alle kuenftigen Zyklen.
+ */
+export function blutungsstatus(
+  date: Date,
+  logs: PeriodLog[],
+  cycleLength: number,
+  today: Date = new Date(),
+): Blutungsstatus {
+  if (logs.length === 0) return "unbekannt";
+  const dateKey = toLocalDateKey(date);
+
+  const passend = logs
+    .filter((l) => l.startDate <= dateKey)
+    .sort((a, b) => a.startDate.localeCompare(b.startDate));
+  const juengster = passend[passend.length - 1];
+  if (!juengster) return "unbekannt";
+
+  const ende = juengster.endDate ?? offenesEnde(juengster.startDate, today);
+  if (ende !== null && dateKey <= ende) return "blutung";
+
+  // Ein offener Eintrag ohne belastbares Ende sagt ueber spaetere Tage nichts aus.
+  if (juengster.endDate === null) return "unbekannt";
+
+  // Nur innerhalb desselben Zyklus. Sonst wuerde ein abgeschlossener Eintrag auch die
+  // *erwartete naechste* Periode wegargumentieren — genau das, was die Wochenvorschau zeigt.
+  const abstand = differenceInCalendarDays(date, parseLocalDateKey(juengster.startDate));
+  return abstand < cycleLength ? "beendet" : "unbekannt";
+}
+
+/** Letzter Tag, den ein noch offener Eintrag abdeckt: heute, gedeckelt auf `MAX_OFFENE_BLUTUNGSTAGE`. */
+function offenesEnde(startDate: string, today: Date): string | null {
+  const start = parseLocalDateKey(startDate);
+  const deckel = toLocalDateKey(addDays(start, MAX_OFFENE_BLUTUNGSTAGE - 1));
+  const heute = toLocalDateKey(today);
+  return heute < deckel ? heute : deckel;
 }
 
 export interface OvulationPrediction {
@@ -196,10 +273,21 @@ export function parseLocalDateKey(dateKey: string): Date {
   return new Date(year, month - 1, day);
 }
 
-/** Sommerhalbjahr (April–September) vs. Winterhalbjahr (Oktober–März) — wird jeden Monat neu geprüft. */
+/**
+ * Meteorologische Jahreszeit des Datums — wird jeden Monat neu geprüft.
+ *
+ * Frühling März–Mai · Sommer Juni–August · Herbst September–November · Winter Dezember–Februar.
+ *
+ * Vorher gab es nur zwei Halbjahre. Der September fiel damit zu den Sommergerichten,
+ * obwohl hier Kürbis, Pflaume und Feldsalat anfangen, und der März zu den Wintergerichten,
+ * obwohl der Spargel kommt.
+ */
 export function getSeason(date: Date): Season {
   const month = date.getMonth() + 1; // 1–12
-  return month >= 4 && month <= 9 ? "sommer" : "winter";
+  if (month >= 3 && month <= 5) return "fruehling";
+  if (month >= 6 && month <= 8) return "sommer";
+  if (month >= 9 && month <= 11) return "herbst";
+  return "winter";
 }
 
 /**

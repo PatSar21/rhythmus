@@ -48,12 +48,26 @@ export interface Ingredient {
 
 export type MealType = "fruehstueck" | "mittag" | "abendessen";
 
-/** Sommerhalbjahr (Apr–Sep) vs. Winterhalbjahr (Okt–Mär) — bestimmt, welcher Rezeptsatz gilt. */
-export type Season = "sommer" | "winter";
+/**
+ * Meteorologische Jahreszeit — bestimmt, welche Rezepte angeboten werden.
+ *
+ * Vorher waren es nur zwei Halbjahre (Apr–Sep, Okt–Mär). Damit lag der halbe
+ * September bei den Sommergerichten und der halbe März bei den Wintergerichten,
+ * und Kürbis, Spargel oder Feldsalat hatten gar keine eigene Zeit.
+ */
+export type Season = "fruehling" | "sommer" | "herbst" | "winter";
 
 export interface Recipe {
   title: string;
   mealType: MealType;
+  /**
+   * Zyklusphasen, zu deren Ernährungsschwerpunkt das Gericht passt. Ein Gericht darf zu
+   * mehreren gehören — Linsen mit Vitamin-C-Quelle taugen für die Menstruation (Eisen)
+   * genauso wie für die Lutealphase (komplexe Kohlenhydrate, Magnesium).
+   */
+  phases: CyclePhaseId[];
+  /** Jahreszeiten, in denen die Hauptzutaten hier Saison haben. */
+  seasons: Season[];
   /** Anteil am Tageskalorienziel, mit dem diese Mahlzeit skaliert wird (z. B. 0.3 = 30 %). */
   calorieShare: number;
   vegetarianTitle?: string;
@@ -72,7 +86,6 @@ export interface CyclePhase {
   intensityNote: string;
   lebensmittel: string[];
   meiden: string[];
-  recipesBySeason: Record<Season, Recipe[]>;
 }
 
 export interface UserProfile {

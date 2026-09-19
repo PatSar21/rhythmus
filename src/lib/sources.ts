@@ -12,7 +12,12 @@
  * englischen und spanischen Oberflaeche: eine Quellenangabe uebersetzt man nicht.
  * Uebersetzt wird nur, was drumherum steht (siehe `i18n.ts`).
  *
- * Alle Verweise wurden am 03.09.2026 geprueft.
+ * Alle Verweise wurden am 03.09.2026 angelegt und am 19.09.2026 erneut abgerufen.
+ * my.clevelandclinic.org und ods.od.nih.gov beantworten automatisierte Abrufe mit 403;
+ * die Adressen selbst sind unveraendert.
+ *
+ * Fuer die Ernaehrung wurde am 19.09.2026 bewusst nach Arbeiten mit hohem Impact Factor
+ * gesucht (Lancet, Nutrition Reviews) statt nach der naechstbesten Uebersichtsarbeit.
  */
 
 export type SourceId =
@@ -27,7 +32,13 @@ export type SourceId =
   | "odsIron"
   | "odsMagnesium"
   | "odsVitaminD"
-  | "odsOmega3";
+  | "odsOmega3"
+  | "reynolds2019"
+  | "pasricha2021"
+  | "robinson2025"
+  | "mohammadi2022"
+  | "willett2019"
+  | "dge2024";
 
 export interface Source {
   /** Autorinnen, Autoren oder Herausgeber, mit Jahr. */
@@ -113,6 +124,44 @@ export const SOURCES: Record<SourceId, Source> = {
     publisher: "NIH ODS",
     url: "https://ods.od.nih.gov/factsheets/Omega3FattyAcids-HealthProfessional/",
   },
+  reynolds2019: {
+    authors: "Reynolds, A., Mann, J., Cummings, J. et al. (2019)",
+    title: "Carbohydrate quality and human health: a series of systematic reviews and meta-analyses",
+    publisher: "The Lancet 393(10170), 434–445",
+    url: "https://pubmed.ncbi.nlm.nih.gov/30638909/",
+  },
+  pasricha2021: {
+    authors: "Pasricha, S.-R., Tye-Din, J., Muckenthaler, M. U. & Swinkels, D. W. (2021)",
+    title: "Iron deficiency",
+    publisher: "The Lancet 397(10270), 233–248",
+    url: "https://pubmed.ncbi.nlm.nih.gov/33285139/",
+  },
+  robinson2025: {
+    authors: "Robinson, J., Ferreira, A., Iacovou, M. & Kellow, N. J. (2025)",
+    title:
+      "Effect of nutritional interventions on the psychological symptoms of premenstrual syndrome in women of reproductive age: a systematic review of randomized controlled trials",
+    publisher: "Nutrition Reviews 83(2), 280–306",
+    url: "https://pubmed.ncbi.nlm.nih.gov/38684926/",
+  },
+  mohammadi2022: {
+    authors: "Mohammadi, M. M., Mirjalili, R. & Faraji, A. (2022)",
+    title:
+      "The impact of omega-3 polyunsaturated fatty acids on primary dysmenorrhea: a systematic review and meta-analysis of randomized controlled trials",
+    publisher: "European Journal of Clinical Pharmacology 78(5), 721–731",
+    url: "https://pubmed.ncbi.nlm.nih.gov/35059756/",
+  },
+  willett2019: {
+    authors: "Willett, W., Rockström, J., Loken, B. et al. (2019)",
+    title: "Food in the Anthropocene: the EAT-Lancet Commission on healthy diets from sustainable food systems",
+    publisher: "The Lancet 393(10170), 447–492",
+    url: "https://pubmed.ncbi.nlm.nih.gov/30660336/",
+  },
+  dge2024: {
+    authors: "Deutsche Gesellschaft für Ernährung (2024)",
+    title: "Gut essen und trinken – die DGE-Empfehlungen",
+    publisher: "DGE",
+    url: "https://www.dge.de/gesunde-ernaehrung/gut-essen-und-trinken/dge-empfehlungen/",
+  },
 };
 
 /** Reihenfolge der vollstaendigen Liste auf der Hilfe-Seite. */
@@ -129,6 +178,12 @@ export const ALL_SOURCE_IDS: SourceId[] = [
   "odsMagnesium",
   "odsVitaminD",
   "odsOmega3",
+  "dge2024",
+  "reynolds2019",
+  "pasricha2021",
+  "robinson2025",
+  "mohammadi2022",
+  "willett2019",
 ];
 
 export type SourceTopic = "zyklus" | "ernaehrung" | "supplemente" | "training";
@@ -136,7 +191,18 @@ export type SourceTopic = "zyklus" | "ernaehrung" | "supplemente" | "training";
 /** Welche Belege unter welcher Seite stehen. */
 export const SOURCES_BY_TOPIC: Record<SourceTopic, SourceId[]> = {
   zyklus: ["hackney2025", "acogCycle", "clevelandLuteal", "sohda2017"],
-  ernaehrung: ["sims2023", "jaeger2017", "mifflin1990", "hackney2025"],
-  supplemente: ["odsIron", "odsMagnesium", "odsVitaminD", "odsOmega3", "sims2023"],
+  ernaehrung: [
+    "dge2024",
+    "reynolds2019",
+    "pasricha2021",
+    "robinson2025",
+    "mohammadi2022",
+    "willett2019",
+    "sims2023",
+    "jaeger2017",
+    "mifflin1990",
+    "hackney2025",
+  ],
+  supplemente: ["odsIron", "odsMagnesium", "odsVitaminD", "odsOmega3", "pasricha2021", "robinson2025", "sims2023"],
   training: ["mcnulty2020", "hackney2025", "jaeger2017"],
 };

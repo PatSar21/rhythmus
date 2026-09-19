@@ -46,6 +46,7 @@ export default function SportPage() {
     cycleParams.cycleLength,
     new Date(),
     cycleParams.menstruationLength,
+    periodLogs,
   );
   const phase = translatePhase(getCyclePhase(phaseId), lang);
   const todayIndex = getWeekdayIndex(new Date());

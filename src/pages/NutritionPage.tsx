@@ -74,6 +74,7 @@ export default function NutritionPage() {
     cycleParams.cycleLength,
     new Date(),
     cycleParams.menstruationLength,
+    periodLogs,
   );
   const rawPhase = getCyclePhase(phaseId);
   const phase = translatePhase(rawPhase, lang);

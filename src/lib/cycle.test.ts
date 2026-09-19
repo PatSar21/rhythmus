@@ -1,4 +1,4 @@
-import { describe, expect, it } from "vitest";
+import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 import {
   getCycleInfo,
   getOvulationDay,
@@ -183,5 +183,86 @@ describe("initialPeriodLog", () => {
     // Der Kern der Beschwerde: gestern eingetragen heisst heute Tag 2.
     const log = initialPeriodLog("2026-09-05", heute)!;
     expect(getCycleInfo(log.startDate, 28, heute).dayOfCycle).toBe(2);
+  });
+});
+
+/**
+ * Was eingetragen ist, schlaegt was gerechnet ist.
+ *
+ * Gemeldet am 19.09.2026: "Ich habe angegeben, dass ich meine Periode habe, und es gibt
+ * mir Rezepte fuer Follikel." Die Phase entstand bis dahin allein aus dem Periodenbeginn
+ * plus einer *gemittelten* Blutungsdauer. Wer laenger blutete als der eigene Durchschnitt,
+ * las auf der Startseite "Periode laeuft" und bekam auf derselben App Follikelphase samt
+ * Follikel-Rezepten — zwei Aussagen derselben App ueber denselben Tag, die sich
+ * widersprechen. Der umgekehrte Fall war genauso falsch: Wer "Periode heute beendet"
+ * gedrueckt hatte, bekam je nach Durchschnitt noch zwei Tage Menstruationsrezepte.
+ */
+describe("Eingetragene Blutungstage schlagen die Rechnung", () => {
+  const heute = new Date(2026, 8, 17, 12);
+
+  // Offene Eintraege zaehlen nur bis heute. Ohne feste Uhr haengt das Ergebnis am
+  // Kalender der Maschine, auf der die Tests laufen.
+  beforeEach(() => {
+    vi.useFakeTimers();
+    vi.setSystemTime(heute);
+  });
+  afterEach(() => {
+    vi.useRealTimers();
+  });
+
+  it("zeigt Menstruation, solange der Eintrag offen ist — auch nach dem Durchschnitt", () => {
+    // Beginn am 11.09., Durchschnitt 5 Tage: gerechnet waere der 17.09. Tag 7 und damit
+    // Follikelphase. Der Eintrag ist aber noch offen, sie blutet also noch.
+    const logs = [{ id: "1", startDate: "2026-09-11", endDate: null }];
+    expect(getCycleInfo("2026-09-11", 28, heute, 5).phase).toBe("follikel");
+    expect(getCycleInfo("2026-09-11", 28, heute, 5, logs).phase).toBe("menstruation");
+  });
+
+  it("beendet die Menstruation, sobald der Eintrag geschlossen ist", () => {
+    // Beginn am 15.09., am 16.09. beendet. Gerechnet waere der 17.09. noch Tag 3.
+    const logs = [{ id: "1", startDate: "2026-09-15", endDate: "2026-09-16" }];
+    expect(getCycleInfo("2026-09-15", 28, heute, 5).phase).toBe("menstruation");
+    expect(getCycleInfo("2026-09-15", 28, heute, 5, logs).phase).toBe("follikel");
+  });
+
+  it("laesst den Zyklustag unangetastet", () => {
+    // Nur die Phase folgt dem Eintrag. Der Zyklustag zaehlt weiter ab Periodenbeginn,
+    // sonst wuerde die Startseite "Tag 7" und die Phasenanzeige verschiedene Zyklen meinen.
+    const logs = [{ id: "1", startDate: "2026-09-11", endDate: null }];
+    expect(getCycleInfo("2026-09-11", 28, heute, 5, logs).dayOfCycle).toBe(7);
+  });
+
+  it("deutet einen vergessenen offenen Eintrag nicht als wochenlange Blutung", () => {
+    // Nach zehn Tagen faellt die Phase still auf die Rechnung zurueck.
+    const logs = [{ id: "1", startDate: "2026-09-01", endDate: null }];
+    expect(getCycleInfo("2026-09-01", 28, heute, 5, logs).phase).toBe("luteal");
+  });
+
+  it("zaehlt einen offenen Eintrag nicht in die Zukunft", () => {
+    // Die Wochenvorschau zeigt sieben Tage voraus. Dass heute Blutung ist, sagt ueber
+    // uebermorgen nichts — dort gilt wieder die Rechnung.
+    const logs = [{ id: "1", startDate: "2026-09-16", endDate: null }];
+    const inZweiTagen = new Date(2026, 8, 19, 12);
+    expect(getCycleInfo("2026-09-16", 28, inZweiTagen, 1, logs).phase).toBe("follikel");
+  });
+
+  it("argumentiert die naechste erwartete Periode nicht weg", () => {
+    // Ein abgeschlossener Eintrag gilt nur fuer seinen eigenen Zyklus. 28 Tage spaeter
+    // steht die naechste Periode an, und die Vorschau muss sie zeigen.
+    const logs = [{ id: "1", startDate: "2026-08-20", endDate: "2026-08-24" }];
+    const naechsterZyklus = new Date(2026, 8, 17, 12);
+    expect(getCycleInfo("2026-08-20", 28, naechsterZyklus, 5, logs).phase).toBe("menstruation");
+  });
+
+  it("ordnet einen Tag dem Eintrag zu, der ihn abdeckt, nicht dem juengsten", () => {
+    const logs = [
+      { id: "1", startDate: "2026-08-20", endDate: "2026-08-24" },
+      { id: "2", startDate: "2026-09-15", endDate: null },
+    ];
+    expect(getCycleInfo("2026-09-15", 28, new Date(2026, 7, 22, 12), 5, logs).phase).toBe("menstruation");
+  });
+
+  it("bleibt ohne Eintraege bei der Rechnung", () => {
+    expect(getCycleInfo("2026-09-11", 28, heute, 5, []).phase).toBe("follikel");
   });
 });
