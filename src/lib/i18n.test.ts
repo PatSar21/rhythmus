@@ -14,11 +14,11 @@ import { t } from "./i18n";
 const GLEICH_EN = new Set([
   "Feta", "Avocado", "Tofu", "Bulgur", "Tahini", "Quinoa", "Tempeh", "Zucchini", "Skyr",
   "Kimchi", "Granola", "Falafel", "Couscous", "Mango", "Orange", "Halloumi", "Polenta",
-  "Kohlrabi", "Dill", "Parmesan", "Aubergine",
+  "Kohlrabi", "Dill", "Parmesan", "Aubergine", "Amaranth", "Ricotta",
 ]);
 const GLEICH_ES = new Set([
   "Feta", "Tofu", "Bulgur", "Tahini", "Quinoa", "Tempeh", "Skyr", "Kimchi", "Tomate",
-  "Granola", "Falafel", "Mango", "Halloumi", "Polenta",
+  "Granola", "Falafel", "Mango", "Halloumi", "Polenta", "Ricotta",
 ]);
 
 function rezeptTexte(): string[] {
