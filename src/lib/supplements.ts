@@ -44,7 +44,7 @@ export const CYCLE_SUPPLEMENT_NOTES: CyclePhaseSupplementNote[] = [
   {
     phase: "menstruation",
     focus: "Eisen, Magnesium, entzündungshemmend",
-    gaps: "Eisen und Magnesium sind jetzt über den Cycle Complex Botanicals abgedeckt – ein separates Eisenpräparat lohnt sich trotzdem erst nach einem Blutbild.",
+    gaps: "Eisen und Magnesium sind jetzt über den Cycle Complex Botanicals abgedeckt – ein separates Eisenpräparat lohnt sich trotzdem erst nach einem Blutbild mit Ferritinwert.",
   },
   {
     phase: "follikel",

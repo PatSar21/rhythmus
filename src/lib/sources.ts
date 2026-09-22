@@ -38,7 +38,9 @@ export type SourceId =
   | "robinson2025"
   | "mohammadi2022"
   | "willett2019"
-  | "dge2024";
+  | "dge2024"
+  | "pengelly2025"
+  | "tucker2025";
 
 export interface Source {
   /** Autorinnen, Autoren oder Herausgeber, mit Jahr. */
@@ -136,6 +138,26 @@ export const SOURCES: Record<SourceId, Source> = {
     publisher: "The Lancet 397(10270), 233–248",
     url: "https://pubmed.ncbi.nlm.nih.gov/33285139/",
   },
+  // Am 22.09.2026 ergaenzt: die einzige systematische Uebersicht, die
+  // ausschliesslich Sportlerinnen betrachtet. Liefert die Schwelle
+  // Ferritin < 40 µg/l und die Groessenordnung des Leistungsverlusts.
+  pengelly2025: {
+    authors: "Pengelly, M., Pumpa, K., Pyne, D. B. & Etxebarria, N. (2025)",
+    title:
+      "Iron deficiency, supplementation, and sports performance in female athletes: " +
+      "A systematic review",
+    publisher: "Journal of Sport and Health Science 14, 101009",
+    url: "https://pubmed.ncbi.nlm.nih.gov/39536912/",
+  },
+  // Am 22.09.2026 ergaenzt: Meta-Analyse zur Energieaufnahme ueber den Zyklus.
+  // Ersetzt die bisherige Aussage, es gebe keine belastbare Zahl.
+  tucker2025: {
+    authors: "Tucker, J. A. L., McCarthy, S. F., Bornath, D. P. D. et al. (2025)",
+    title:
+      "The Effect of the Menstrual Cycle on Energy Intake: A Systematic Review and Meta-analysis",
+    publisher: "Nutrition Reviews 83(3), e866–e876",
+    url: "https://pubmed.ncbi.nlm.nih.gov/39008822/",
+  },
   robinson2025: {
     authors: "Robinson, J., Ferreira, A., Iacovou, M. & Kellow, N. J. (2025)",
     title:
@@ -181,6 +203,8 @@ export const ALL_SOURCE_IDS: SourceId[] = [
   "dge2024",
   "reynolds2019",
   "pasricha2021",
+  "pengelly2025",
+  "tucker2025",
   "robinson2025",
   "mohammadi2022",
   "willett2019",
@@ -195,6 +219,8 @@ export const SOURCES_BY_TOPIC: Record<SourceTopic, SourceId[]> = {
     "dge2024",
     "reynolds2019",
     "pasricha2021",
+    "pengelly2025",
+    "tucker2025",
     "robinson2025",
     "mohammadi2022",
     "willett2019",
@@ -203,6 +229,15 @@ export const SOURCES_BY_TOPIC: Record<SourceTopic, SourceId[]> = {
     "mifflin1990",
     "hackney2025",
   ],
-  supplemente: ["odsIron", "odsMagnesium", "odsVitaminD", "odsOmega3", "pasricha2021", "robinson2025", "sims2023"],
+  supplemente: [
+    "odsIron",
+    "odsMagnesium",
+    "odsVitaminD",
+    "odsOmega3",
+    "pasricha2021",
+    "pengelly2025",
+    "robinson2025",
+    "sims2023",
+  ],
   training: ["mcnulty2020", "hackney2025", "jaeger2017"],
 };

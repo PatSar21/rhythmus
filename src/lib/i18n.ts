@@ -642,8 +642,8 @@ const DE_EN: Record<string, string> = {
   "Antioxidantien, Zink": "Antioxidants, zinc",
   "Kalzium, Vitamin B6 (trägt zur Regulierung der Hormontätigkeit bei), Magnesium":
     "Calcium, vitamin B6 (contributes to the regulation of hormonal activity), magnesium",
-  "Eisen und Magnesium sind jetzt über den Cycle Complex Botanicals abgedeckt – ein separates Eisenpräparat lohnt sich trotzdem erst nach einem Blutbild.":
-    "Iron and magnesium are now covered by the Cycle Complex Botanicals — a separate iron supplement is still only worth it after a blood test.",
+  "Eisen und Magnesium sind jetzt über den Cycle Complex Botanicals abgedeckt – ein separates Eisenpräparat lohnt sich trotzdem erst nach einem Blutbild mit Ferritinwert.":
+    "Iron and magnesium are now covered by the Cycle Complex Botanicals — a separate iron supplement is still only worth it after a blood test that includes ferritin.",
   "Kein spezifisches Supplement nötig – der Fokus liegt hier auf Ernährung, nicht auf Nahrungsergänzung.":
     "No specific supplement needed here — the focus is on food, not supplementation.",
   "Zink ist über den Cycle Complex Botanicals im Sortiment enthalten (Fokus Menstruation/Luteal) – ein eigenständiges Ovulations-Produkt gibt es dafür nicht.":
@@ -2605,8 +2605,8 @@ const DE_ES: Record<string, string> = {
   "Antioxidantien, Zink": "Antioxidantes, zinc",
   "Kalzium, Vitamin B6 (trägt zur Regulierung der Hormontätigkeit bei), Magnesium":
     "Calcio, vitamina B6 (contribuye a la regulación de la actividad hormonal), magnesio",
-  "Eisen und Magnesium sind jetzt über den Cycle Complex Botanicals abgedeckt – ein separates Eisenpräparat lohnt sich trotzdem erst nach einem Blutbild.":
-    "El hierro y el magnesio ya están cubiertos por Cycle Complex Botanicals — aun así, un preparado de hierro aparte solo tiene sentido tras una analítica.",
+  "Eisen und Magnesium sind jetzt über den Cycle Complex Botanicals abgedeckt – ein separates Eisenpräparat lohnt sich trotzdem erst nach einem Blutbild mit Ferritinwert.":
+    "El hierro y el magnesio ya están cubiertos por Cycle Complex Botanicals — aun así, un preparado de hierro aparte solo tiene sentido tras una analítica con ferritina.",
   "Kein spezifisches Supplement nötig – der Fokus liegt hier auf Ernährung, nicht auf Nahrungsergänzung.":
     "No hace falta ningún suplemento específico — aquí el foco está en la alimentación, no en la suplementación.",
   "Zink ist über den Cycle Complex Botanicals im Sortiment enthalten (Fokus Menstruation/Luteal) – ein eigenständiges Ovulations-Produkt gibt es dafür nicht.":
