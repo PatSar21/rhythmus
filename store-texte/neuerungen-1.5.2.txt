@@ -2,42 +2,20 @@
 NEUERUNGEN — Version 1.5.2        (App Store Connect, je Sprache ein Feld)
 ================================================================================
 
-1.5.1 wurde nie eingereicht. Diese Texte gelten für alle, die von 1.4.3 kommen,
-und decken deshalb beides ab: den Inhalt von 1.5.1 und die Änderungen vom
-22.09.2026. Der neue Startseiten-Abschnitt „Woher Rhythmus kommt" steht
-absichtlich nicht drin. Die native App zeigt NativeWelcome, nicht die
-Landingpage. Ihn sieht nur, wer rhythmus.app im Browser öffnet.
+1.5.1 (Build 23) liegt bei Apple in Prüfung. Wer sie bekommt, hat die
+Zyklusphase und die 162 Rezepte bereits. Diese Texte beschreiben deshalb nur,
+was danach dazugekommen ist.
+
+Falls 1.5.1 abgelehnt wird: den Inhalt aus `neuerungen-1.5.1.txt` wieder
+aufnehmen, sonst erfährt niemand davon.
+
+Bei Play ist die Lage anders. Dort steht 1.5.0 (code 21) mit dem Inhalt von
+1.4.3, der Text in `play-1.5.2.txt` trägt 1.5.1 deshalb mit.
+
+Der Startseiten-Abschnitt „Woher Rhythmus kommt" steht absichtlich nirgends
+drin. Die native App zeigt NativeWelcome, nicht die Landingpage.
 
 --- DEUTSCH ---
-
-Deine Periode zählt jetzt mehr als der Durchschnitt
-
-Eine Nutzerin hat uns geschrieben, sie habe ihre Periode eingetragen und
-bekomme trotzdem Rezepte für die Follikelphase. Sie hatte recht.
-
-Die App hat die Zyklusphase bisher aus deinem Periodenbeginn und einer
-gemittelten Blutungsdauer berechnet. Deine eingetragenen Periodentage selbst
-kamen darin nicht vor. Wer länger blutete als ihr eigener Durchschnitt, las auf
-der Startseite „Periode läuft" und gleichzeitig „Follikelphase". Wer früher
-fertig war, bekam noch zwei Tage Menstruationsrezepte.
-
-Ab jetzt gilt, was du einträgst. Ein offener Eintrag heißt Menstruation, auch
-am achten Tag. Ein geschlossener heißt, sie ist vorbei, auch wenn der
-Durchschnitt etwas anderes sagt.
-
-Mehr Gerichte, und sie passen zur Jahreszeit
-
-Dieselbe Nutzerin schrieb, die Gerichte wiederholten sich alle vier Tage. Auch
-das stimmte: Pro Phase, Halbjahr und Mahlzeit gab es genau vier.
-
-Es sind jetzt 162 Rezepte statt 90, und sie folgen vier Jahreszeiten statt zwei
-Halbjahren. Im September gab es bisher Sommergerichte, weil das Halbjahr bis
-Ende September lief. Jetzt kommen Kürbis, Pflaume und Feldsalat, im Frühling
-Spargel und Bärlauch.
-
-Neu sind außerdem eisenreiche Frühstücke für die Menstruation, immer mit einer
-Vitamin-C-Quelle daneben, und magnesiumbetonte Gerichte für die Lutealphase.
-
 
 Zwei neue Belege, und beim Eisen steht jetzt der Ferritinwert dabei
 
@@ -49,38 +27,10 @@ aufklappbaren Quellenblocks unter Ernährung und Supplementen.
 Beim Eisen hieß es bisher, ein separates Präparat lohne sich erst nach einem
 Blutbild. Das war zu ungenau. Ein normales Hämoglobin schließt einen leeren
 Speicher nicht aus, dafür braucht es den Ferritinwert. Genau der steht jetzt im
-Hinweis, in allen drei Sprachen.
+Hinweis.
 
 
 --- ENGLISCH ---
-
-Your logged period now outweighs the average
-
-A user wrote to us: she had logged her period and was still getting follicular
-phase recipes. She was right.
-
-Until now the app worked out your cycle phase from your period start plus an
-averaged bleeding length. The days you actually logged never came into it. If
-you bled longer than your own average, the home screen said "period running"
-and "follicular phase" at the same time. If you finished earlier, you got two
-more days of menstruation recipes.
-
-From now on what you log wins. An open entry means menstruation, even on day
-eight. A closed one means it's over, whatever the average says.
-
-More dishes, and they match the season
-
-The same user wrote that the dishes repeated every four days. That was true
-too: there were exactly four per phase, half-year and meal.
-
-There are now 162 recipes instead of 90, and they follow four seasons instead
-of two half-years. September used to bring summer dishes because the half-year
-ran to the end of September. Now it brings squash, plums and lamb's lettuce,
-and spring brings asparagus and wild garlic.
-
-Also new: iron-rich breakfasts for menstruation, always with a source of
-vitamin C alongside, and magnesium-led dishes for the luteal phase.
-
 
 Two new references, and the iron note now names ferritin
 
@@ -90,39 +40,10 @@ cycle. Both also appear in the source panels under Nutrition and Supplements.
 
 The iron note used to say that a separate supplement is only worth it after a
 blood test. That was too vague. A normal haemoglobin doesn't rule out empty
-stores, that takes ferritin. The note names it now, in all three languages.
+stores, that takes ferritin. The note names it now.
 
 
 --- SPANISCH ---
-
-Tu regla registrada pesa más que el promedio
-
-Una usuaria nos escribió: había registrado su regla y aun así recibía recetas
-de la fase folicular. Tenía razón.
-
-Hasta ahora la app calculaba tu fase a partir del inicio de la regla y una
-duración media del sangrado. Los días que tú registrabas no entraban en la
-cuenta. Si sangrabas más que tu propia media, la pantalla de inicio decía «la
-regla está en curso» y «fase folicular» a la vez. Si terminabas antes, te daba
-dos días más de recetas de menstruación.
-
-A partir de ahora manda lo que tú registras. Un registro abierto significa
-menstruación, también el octavo día. Uno cerrado significa que ya pasó, diga lo
-que diga el promedio.
-
-Más platos, y acordes con la estación
-
-La misma usuaria escribió que los platos se repetían cada cuatro días. También
-era cierto: había exactamente cuatro por fase, semestre y comida.
-
-Ahora hay 162 recetas en lugar de 90, y siguen cuatro estaciones en vez de dos
-semestres. En septiembre salían platos de verano porque el semestre llegaba
-hasta finales de septiembre. Ahora salen calabaza, ciruela y canónigos, y en
-primavera espárragos y ajo de oso.
-
-Además son nuevos los desayunos ricos en hierro para la menstruación, siempre
-con una fuente de vitamina C al lado, y platos con magnesio para la fase lútea.
-
 
 Dos fuentes nuevas, y en el hierro aparece la ferritina
 
@@ -133,5 +54,4 @@ bloques de fuentes de Alimentación y Suplementos.
 
 Sobre el hierro se decía que un preparado aparte solo tiene sentido tras una
 analítica. Era poco preciso. Una hemoglobina normal no descarta las reservas
-vacías, para eso hace falta la ferritina. Ahora se menciona, en los tres
-idiomas.
+vacías, para eso hace falta la ferritina. Ahora se menciona.

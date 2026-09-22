@@ -10,8 +10,10 @@ BUNDLE
   Web-Stand:   assets/index-DG52whfQ.js, nach cap sync identisch in dist,
                der iOS- und der Android-Hülle
   Hinweis:     1.5.1 (code 22) liegt signiert als ~/Desktop/Rhythmus-1.5.1-code22.aab
-               auf dem Schreibtisch und wurde nie hochgeladen. Diese Fassung
-               ersetzt sie, der alte Text steht in Rhythmus-Play-1.5.1.txt.
+               auf dem Schreibtisch und wurde bei Play nie hochgeladen. Der
+               letzte Produktionsstand ist 1.5.0 (code 21), inhaltlich 1.4.3.
+               Dieser Text traegt den Inhalt von 1.5.1 deshalb mit -- anders als
+               der Apple-Text, denn dort liegt 1.5.1 (Build 23) in Pruefung.
 
 RELEASENAME  (nur in der Console sichtbar, max. 50 Zeichen)
 

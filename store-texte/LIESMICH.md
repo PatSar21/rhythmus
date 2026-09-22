@@ -28,5 +28,11 @@ zählt neu.
 
 ## Stand
 
-`1.5.1` wurde gebaut, signiert und nie eingereicht. `1.5.2` nimmt den Inhalt
-deshalb mit: Nutzerinnen kommen von 1.4.3 und sehen beides auf einmal.
+`1.5.1` liegt bei Apple in Prüfung (Build 23) und wurde bei Play nie
+hochgeladen. Deshalb sind die beiden 1.5.2-Texte unterschiedlich lang: Der
+Apple-Text beschreibt nur, was nach 1.5.1 dazukam, der Play-Text trägt den
+Inhalt von 1.5.1 mit, weil dort 1.5.0 mit dem Stand von 1.4.3 live ist.
+
+**Die Regel dahinter:** Ein Versionstext richtet sich danach, was die
+Nutzerinnen dieses Stores schon haben. Das kann sich zwischen Apple und Play
+unterscheiden, und dann unterscheiden sich auch die Texte.
