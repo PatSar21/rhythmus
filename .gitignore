@@ -50,3 +50,7 @@ instagram/src/*.html
 instagram/reels/*.html
 instagram/reels/out
 instagram/reels/encode
+
+# Quellordner des Icon-Satzes samt Sicherung der alten Dateien — im Repository
+# stehen die Icons an ihrem Platz, dieser Ordner ist nur die Werkbank.
+icons-neu/
