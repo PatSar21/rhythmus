@@ -1,12 +1,12 @@
 ================================================================================
-PLAY STORE — Version 1.5.2 (versionCode 23)            Stand: 22.09.2026
+PLAY STORE — Version 1.5.2 (versionCode 24)            Stand: 22.09.2026
 ================================================================================
 
 BUNDLE
-  Datei:       ~/Desktop/Rhythmus-1.5.2-code23.aab   (7.198.042 Bytes)
-  Version:     versionName 1.5.2, versionCode 23
+  Datei:       ~/Desktop/Rhythmus-1.5.2-code24.aab   (7.198.046 Bytes)
+  Version:     versionName 1.5.2, versionCode 24
   Signatur:    mit android/rhythmus-upload.jks, jarsigner bestätigt
-  Web-Stand:   assets/index-DclWq7L_.js, nach cap sync identisch in dist,
+  Web-Stand:   assets/index-DIxuODKo.js, nach cap sync identisch in dist,
                der iOS- und der Android-Hülle
   Hinweis:     1.5.1 (code 22) liegt signiert auf dem Schreibtisch und wurde bei
                Play nie hochgeladen. Der letzte Produktionsstand ist 1.5.0
@@ -16,7 +16,7 @@ BUNDLE
 
 RELEASENAME  (nur in der Console sichtbar, max. 50 Zeichen)
 
-  1.5.2 (23) Rezeptseiten, Wischen, neues Icon
+  1.5.2 (24) Rezeptseiten, Wischen, neues Icon
 
 ================================================================================
 VERSIONSHINWEISE — Feld „Was ist neu", max. 500 Zeichen je Sprache
