@@ -17,6 +17,7 @@ import { DownloadButton } from "../components/DownloadButton";
 import { EditableShoppingList } from "../components/EditableShoppingList";
 import { SubPage } from "../components/AppScreen";
 import { t } from "../lib/i18n";
+import { leseHerkunft } from "../lib/herkunft";
 import type { MealType, Season } from "../lib/types";
 import { SourceNote } from "../components/Sources";
 
@@ -44,6 +45,9 @@ export default function PhaseDetailPage() {
   // aktuellen Rezepte zeigen.
   const dateParam = searchParams.get("date");
   const referenceDate = dateParam ? parseLocalDateKey(dateParam) : new Date();
+  // Wer aus der Ernaehrung kommt, soll auch dorthin zurueck. Vorher stand hier
+  // immer "Alle Phasen" und fuehrte in den Zyklusbereich — egal, woher man kam.
+  const herkunft = leseHerkunft(searchParams.get("von"), { backTo: "/zyklus", backLabel: "← Alle Phasen" });
   const rawRecipes = getPhaseRecipes(rawPhase, referenceDate);
   const recipes = rawRecipes.map((r) => translateRecipe(r, lang));
   const shoppingList = getShoppingList(rawRecipes, profile.dietType, scaleFactor, lang);
@@ -62,8 +66,8 @@ export default function PhaseDetailPage() {
 
   return (
     <SubPage
-      backTo="/zyklus"
-      backLabel={t("← Alle Phasen", lang)}
+      backTo={herkunft.backTo}
+      backLabel={t(herkunft.backLabel, lang)}
       title={phase.label}
       action={<DownloadButton label={t("Herunterladen", lang)} onClick={handleDownload} />}
     >

@@ -1973,6 +1973,26 @@ const DE_EN: Record<string, string> = {
   "Neu starten": "Restart",
   "Im App Store öffnen": "Open in the App Store",
   "Version": "Version",
+
+  // Navigation, Wochen-Tab und Rezeptseite, 22.09.2026.
+  "Alles zu dieser Phase ansehen →": "See everything about this phase →",
+  "Deine Mahlzeiten für die nächsten 7 Tage. Tippe ein Gericht an.": "Your meals for the next 7 days. Tap a dish to open it.",
+  "Einkauf für heute": "Shopping for today",
+  "Zutaten für die drei Mahlzeiten von heute.": "Ingredients for today's three meals.",
+  "Einkauf für die ganze Woche": "Shopping for the whole week",
+  "Alle sieben Tage zusammengefasst, heute eingeschlossen.": "All seven days together, today included.",
+  "Eigene Produkte": "Your own items",
+  "Was du selbst hinzufügst, bleibt hier stehen – unabhängig von Tag und Woche.": "Anything you add yourself stays here, whichever list you shop from.",
+  "Rezept": "Recipe",
+  "Dieses Gericht gibt es an diesem Tag nicht mehr.": "This dish is no longer on the plan for that day.",
+  "Mengen sind auf dein Kalorienziel umgerechnet.": "Amounts are scaled to your calorie target.",
+  "Die anderen Mahlzeiten an diesem Tag": "The other meals that day",
+  "Zutaten auf die Einkaufsliste": "Ingredients on the shopping list",
+  "Jahreszeit:": "Season:",
+  "← Heute": "← Today",
+  "← Training": "← Training",
+  "← Supplemente": "← Supplements",
+  "← Profil": "← Profile",
 };
 
 /** Deutsch → Spanisch. Aufbau wie DE_EN; fehlt ein Eintrag, bleibt der deutsche Text stehen. */
@@ -4052,6 +4072,26 @@ const DE_ES: Record<string, string> = {
   "Neu starten": "Reiniciar",
   "Im App Store öffnen": "Abrir en la App Store",
   "Version": "Versión",
+
+  // Navigation, Wochen-Tab und Rezeptseite, 22.09.2026.
+  "Alles zu dieser Phase ansehen →": "Ver todo sobre esta fase →",
+  "Deine Mahlzeiten für die nächsten 7 Tage. Tippe ein Gericht an.": "Tus comidas para los próximos 7 días. Toca un plato para abrirlo.",
+  "Einkauf für heute": "Compra para hoy",
+  "Zutaten für die drei Mahlzeiten von heute.": "Ingredientes para las tres comidas de hoy.",
+  "Einkauf für die ganze Woche": "Compra para toda la semana",
+  "Alle sieben Tage zusammengefasst, heute eingeschlossen.": "Los siete días juntos, hoy incluido.",
+  "Eigene Produkte": "Tus propios productos",
+  "Was du selbst hinzufügst, bleibt hier stehen – unabhängig von Tag und Woche.": "Lo que añadas tú se queda aquí, sea cual sea la lista con la que compres.",
+  "Rezept": "Receta",
+  "Dieses Gericht gibt es an diesem Tag nicht mehr.": "Este plato ya no está en el plan de ese día.",
+  "Mengen sind auf dein Kalorienziel umgerechnet.": "Las cantidades están ajustadas a tu objetivo de calorías.",
+  "Die anderen Mahlzeiten an diesem Tag": "Las otras comidas de ese día",
+  "Zutaten auf die Einkaufsliste": "Ingredientes en la lista de la compra",
+  "Jahreszeit:": "Estación:",
+  "← Heute": "← Hoy",
+  "← Training": "← Entrenamiento",
+  "← Supplemente": "← Suplementos",
+  "← Profil": "← Perfil",
 };
 
 const UNIT_EN: Record<string, string> = {

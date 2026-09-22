@@ -65,10 +65,10 @@ function appPageTitle(pathname: string, lang: Language): string | null {
       return label("Einstellungen");
     case "/kalender":
       return label("Kalender");
-    case "/woche":
-      return label("Wochenplan");
     default:
-      return /^\/zyklus\/[^/]+$/.test(pathname) ? label("Zyklusphase") : null;
+      if (/^\/zyklus\/[^/]+$/.test(pathname)) return label("Zyklusphase");
+      if (/^\/rezept\//.test(pathname)) return label("Rezept");
+      return null;
   }
 }
 

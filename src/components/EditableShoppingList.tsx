@@ -3,6 +3,12 @@ import { t } from "../lib/i18n";
 import type { CustomShoppingItem, Language } from "../lib/types";
 
 interface EditableShoppingListProps {
+  /** Ueberschrift der Karte. Vorgabe: "Einkaufsliste". */
+  title?: string;
+  /** Erklaerende Zeile unter der Ueberschrift. */
+  hint?: string;
+  /** Eingabefeld fuer eigene Produkte ausblenden — fuer Listen, die nur anzeigen. */
+  hideInput?: boolean;
   autoItems: string[];
   customItems: CustomShoppingItem[];
   onAddCustomItem: (text: string) => void;
@@ -12,6 +18,9 @@ interface EditableShoppingListProps {
 
 /** Einkaufsliste im Design-System-Stil: Häkchen-Kästchen, „Auto"-Tag, Eingabefeld mit Plus-Button. */
 export function EditableShoppingList({
+  title,
+  hint,
+  hideInput = false,
   autoItems,
   customItems,
   onAddCustomItem,
@@ -38,7 +47,8 @@ export function EditableShoppingList({
 
   return (
     <div className="card shop">
-      <div className="card-h">{t("Einkaufsliste", lang)}</div>
+      <div className="card-h">{title ?? t("Einkaufsliste", lang)}</div>
+      {hint && <div className="shelp" style={{ margin: "0 0 8px", padding: 0 }}>{hint}</div>}
 
       {visibleAuto.map((item) => {
         const key = `auto:${item}`;
@@ -85,6 +95,7 @@ export function EditableShoppingList({
         </p>
       )}
 
+      {!hideInput && (
       <div className="addfield">
         <input
           type="text"
@@ -97,6 +108,7 @@ export function EditableShoppingList({
           +
         </button>
       </div>
+      )}
     </div>
   );
 }

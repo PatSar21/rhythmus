@@ -2,6 +2,7 @@ import { useEffect, useState } from "react";
 import { BrowserRouter, Navigate, Route, Routes, useLocation } from "react-router-dom";
 import { AppStateProvider, useAppState } from "./context/AppState";
 import { BottomNav } from "./components/BottomNav";
+import { useSwipeNavigation } from "./components/useSwipeNavigation";
 import { Walkthrough, walkthroughSeen } from "./components/Walkthrough";
 import { applyPageMeta, metaForPath } from "./lib/pageMeta";
 import { syncReminders } from "./lib/notifications";
@@ -14,7 +15,7 @@ import CyclePage from "./pages/CyclePage";
 import PhaseDetailPage from "./pages/PhaseDetailPage";
 import ProfilePage from "./pages/ProfilePage";
 import SettingsPage from "./pages/SettingsPage";
-import WeeklyPage from "./pages/WeeklyPage";
+import RecipePage from "./pages/RecipePage";
 import SupplementsPage from "./pages/SupplementsPage";
 import PrivacyPage from "./pages/PrivacyPage";
 import HelpPage from "./pages/HelpPage";
@@ -23,11 +24,12 @@ import MigratePage from "./pages/MigratePage";
 import { sichereStillWennFaellig } from "./lib/autoBackup";
 
 /** Unterseiten ohne Tabbar — sie tragen eine eigene Zurück-Leiste. */
-const FULLSCREEN_PATHS = ["/einstellungen", "/hilfe", "/datenschutz", "/impressum", "/woche", "/kalender", "/uebernehmen"];
+const FULLSCREEN_PATHS = ["/einstellungen", "/hilfe", "/datenschutz", "/impressum", "/kalender", "/uebernehmen"];
 
 function Shell() {
   const { profile, loading, periodLogs, completedWorkouts } = useAppState();
   const location = useLocation();
+  useSwipeNavigation();
   const [showTour, setShowTour] = useState(!walkthroughSeen());
 
   /**
@@ -87,7 +89,9 @@ function Shell() {
   }
 
   const hideNav =
-    FULLSCREEN_PATHS.includes(location.pathname) || /^\/zyklus\/[^/]+$/.test(location.pathname);
+    FULLSCREEN_PATHS.includes(location.pathname) ||
+    /^\/zyklus\/[^/]+$/.test(location.pathname) ||
+    /^\/rezept\//.test(location.pathname);
 
   return (
     <div className="app-shell">
@@ -102,7 +106,11 @@ function Shell() {
         <Route path="/profil" element={<ProfilePage />} />
         <Route path="/einstellungen" element={<SettingsPage />} />
         <Route path="/kalender" element={<CalendarPage />} />
-        <Route path="/woche" element={<WeeklyPage />} />
+        <Route path="/rezept/:phaseId/:mealType" element={<RecipePage />} />
+        {/* Die Woche ist jetzt ein Tab der Ernaehrung. Die alte Adresse bleibt
+            gueltig, weil Kalender und Profil dorthin verweisen — und weil sie
+            jemand als Lesezeichen haben koennte. */}
+        <Route path="/woche" element={<Navigate to="/ernaehrung?tab=woche" replace />} />
         <Route path="/datenschutz" element={<PrivacyPage />} />
         <Route path="/hilfe" element={<HelpPage />} />
         <Route path="/impressum" element={<ImpressumPage />} />

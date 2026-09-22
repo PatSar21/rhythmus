@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { Link, useNavigate } from "react-router-dom";
+import { Link, useSearchParams } from "react-router-dom";
 import { useAppState } from "../context/AppState";
 import { getCycleInfo, getEffectiveCycleParams } from "../lib/cycle";
 import {
@@ -24,6 +24,17 @@ import { FocusList } from "../components/FocusList";
 import { t } from "../lib/i18n";
 import type { MealType } from "../lib/types";
 import { SourceNote } from "../components/Sources";
+import { WochenPlan } from "../components/WochenPlan";
+import { useWoche } from "../components/useWoche";
+import { DownloadButton } from "../components/DownloadButton";
+import { downloadTextFile, formatWeeklyExport } from "../lib/download";
+import { getCyclePhase as phaseAusId, translateWorkout } from "../lib/content";
+import { getWeeklyWorkout } from "../lib/content";
+import { getWeekdayIndex } from "../lib/cycle";
+import { mitHerkunft } from "../lib/herkunft";
+import { format } from "date-fns";
+import { de as deLocale, enUS, es as esLocale } from "date-fns/locale";
+import { datePattern } from "../lib/i18n";
 
 const MEAL_TYPES: MealType[] = ["fruehstueck", "mittag", "abendessen"];
 const MEAL_EMOJI: Record<MealType, string> = { fruehstueck: "🥐", mittag: "🍝", abendessen: "🍽" };
@@ -41,8 +52,17 @@ export default function NutritionPage() {
     deleteCustomShoppingItem,
   } = useAppState();
   const lang = profile.language;
-  const navigate = useNavigate();
-  const [tab, setTab] = useState<"heute" | "einkauf">("heute");
+  // Der Tab steht in der Adresse, nicht nur im Zustand: Damit fuehrt die alte
+  // Adresse /woche weiterhin irgendwohin Sinnvolles, der Zurueck-Knopf des
+  // Systems springt zwischen den Tabs, und ein geteilter Link oeffnet den
+  // richtigen.
+  const [searchParams, setSearchParams] = useSearchParams();
+  const tabParam = searchParams.get("tab");
+  const tab: "heute" | "woche" | "einkauf" =
+    tabParam === "woche" || tabParam === "einkauf" ? tabParam : "heute";
+  function setTab(naechster: "heute" | "woche" | "einkauf") {
+    setSearchParams(naechster === "heute" ? {} : { tab: naechster }, { replace: true });
+  }
 
   const [showAddForm, setShowAddForm] = useState(false);
   const [openCustomRecipe, setOpenCustomRecipe] = useState<string | null>(null);
@@ -83,6 +103,33 @@ export default function NutritionPage() {
   const recipes = rawRecipes.map((r) => translateRecipe(r, lang));
   const shoppingList = getShoppingList(rawRecipes, profile.dietType, targets.scaleFactor, lang);
 
+  // Die Woche wird immer berechnet, nicht erst beim Umschalten: Der Einkauf-Tab
+  // braucht dieselben Gerichte, und zweimal rechnen hiesse zweimal die Chance,
+  // dass Wochenplan und Wocheneinkauf auseinanderlaufen.
+  const woche = useWoche();
+  const wochenRezepte = woche.flatMap((tag) => tag.rawRecipes);
+  const wochenEinkauf = getShoppingList(wochenRezepte, profile.dietType, targets.scaleFactor, lang);
+
+  function ladeWocheHerunter() {
+    const locale = lang === "en" ? enUS : lang === "es" ? esLocale : deLocale;
+    const tage = woche.map(({ datum, rawRecipes: rezepte, phaseId: id }) => ({
+      label: format(datum, datePattern("EEEE, d. MMM", lang), { locale }),
+      phaseLabel: translatePhase(phaseAusId(id), lang).label,
+      workout: translateWorkout(
+        getWeeklyWorkout(
+          getWeekdayIndex(datum),
+          profile.trainingDaysPerWeek,
+          profile.customExercisesByDay,
+          profile.customTitleByDay,
+        ),
+        lang,
+      ),
+      recipes: rezepte.map((r) => translateRecipe(r, lang)),
+    }));
+    const volleListe = [...wochenEinkauf, ...customShoppingItems.map((i) => i.text)];
+    downloadTextFile("rhythmus-woche.txt", formatWeeklyExport(tage, volleListe, profile.dietType, lang));
+  }
+
   return (
     <AppScreen
       title={t("Ernährung", lang)}
@@ -92,7 +139,9 @@ export default function NutritionPage() {
         <button className={tab === "heute" ? "on" : ""} onClick={() => setTab("heute")}>
           {t("Heute", lang)}
         </button>
-        <button onClick={() => navigate("/woche")}>{t("Woche", lang)}</button>
+        <button className={tab === "woche" ? "on" : ""} onClick={() => setTab("woche")}>
+          {t("Woche", lang)}
+        </button>
         <button className={tab === "einkauf" ? "on" : ""} onClick={() => setTab("einkauf")}>
           {t("Einkauf", lang)}
         </button>
@@ -108,7 +157,12 @@ export default function NutritionPage() {
               </span>
             </div>
             {recipes.map((recipe) => (
-              <Link key={recipe.title} to={`/zyklus/${phase.id}`} className="row" style={{ textDecoration: "none" }}>
+              <Link
+                key={recipe.title}
+                to={mitHerkunft(`/rezept/${rawPhase.id}/${recipe.mealType}`, "/ernaehrung")}
+                className="row"
+                style={{ textDecoration: "none" }}
+              >
                 <div className={`dot ${MEAL_TINT[recipe.mealType]}`}>{MEAL_EMOJI[recipe.mealType]}</div>
                 <div className="t">
                   <b>{getRecipeTitle(recipe, profile.dietType)}</b>
@@ -144,8 +198,12 @@ export default function NutritionPage() {
                 {t("Heute eher meiden:", lang)} {phase.meiden.join(", ")}
               </div>
             )}
-            <Link to={`/zyklus/${phase.id}`} className="edit" style={{ display: "inline-block", marginTop: 12 }}>
-              {t("Rezepte mit Zutaten & Einkaufsliste ansehen →", lang)}
+            <Link
+              to={mitHerkunft(`/zyklus/${phase.id}`, "/ernaehrung")}
+              className="edit"
+              style={{ display: "inline-block", marginTop: 12 }}
+            >
+              {t("Alles zu dieser Phase ansehen →", lang)}
             </Link>
           </div>
 
@@ -313,13 +371,48 @@ export default function NutritionPage() {
         </>
       )}
 
+      {tab === "woche" && (
+        <>
+          <div className="shelp" style={{ marginTop: 0, display: "flex", alignItems: "center", justifyContent: "space-between", gap: 12 }}>
+            <span>{t("Deine Mahlzeiten für die nächsten 7 Tage. Tippe ein Gericht an.", lang)}</span>
+            <DownloadButton label={t("Herunterladen", lang)} onClick={ladeWocheHerunter} />
+          </div>
+          <WochenPlan tage={woche} />
+        </>
+      )}
+
       {tab === "einkauf" && (
         <>
-          <div className="shelp" style={{ marginTop: 0 }}>
-            {t("Zutaten für deine heutigen Empfehlungen, automatisch zusammengestellt.", lang)}
-          </div>
+          {/* Zwei getrennte Listen statt einer. Vorher stand hier nur der Tagesbedarf,
+              und wer fuer die Woche einkaufen wollte, musste ihn sich auf einer anderen
+              Seite zusammensuchen. Beide Listen sind vollstaendig — je nachdem, fuer
+              welchen Einkauf man losgeht, nimmt man die eine oder die andere. */}
           <EditableShoppingList
+            title={t("Einkauf für heute", lang)}
+            hint={t("Zutaten für die drei Mahlzeiten von heute.", lang)}
             autoItems={shoppingList}
+            customItems={[]}
+            onAddCustomItem={addCustomShoppingItem}
+            onDeleteCustomItem={deleteCustomShoppingItem}
+            hideInput
+            lang={lang}
+          />
+
+          <EditableShoppingList
+            title={t("Einkauf für die ganze Woche", lang)}
+            hint={t("Alle sieben Tage zusammengefasst, heute eingeschlossen.", lang)}
+            autoItems={wochenEinkauf}
+            customItems={[]}
+            onAddCustomItem={addCustomShoppingItem}
+            onDeleteCustomItem={deleteCustomShoppingItem}
+            hideInput
+            lang={lang}
+          />
+
+          <EditableShoppingList
+            title={t("Eigene Produkte", lang)}
+            hint={t("Was du selbst hinzufügst, bleibt hier stehen – unabhängig von Tag und Woche.", lang)}
+            autoItems={[]}
             customItems={customShoppingItems}
             onAddCustomItem={addCustomShoppingItem}
             onDeleteCustomItem={deleteCustomShoppingItem}
