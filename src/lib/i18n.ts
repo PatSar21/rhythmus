@@ -1457,6 +1457,19 @@ const DE_EN: Record<string, string> = {
     "How free apps make their money, how to check it yourself in five minutes — and how we do it. (in German)",
   "Weiterlesen":
     "Read on",
+  // Startseite, Abschnitt "Woher Rhythmus kommt"
+  "Woher Rhythmus kommt":
+    "Where Rhythmus comes from",
+  "Angefangen hat es mit einer einzigen Nutzerin":
+    "It started with a single user",
+  "Fünf Apps nebeneinander: eine für den Zyklus, eine fürs Training, eine fürs Essen, dazu Notizen und ein Kalender. Keine wusste, was die andere anzeigt.":
+    "Five apps side by side: one for the cycle, one for training, one for food, plus notes and a calendar. None of them knew what the others were showing.",
+  "Also haben wir eine gebaut, in der alles zusammenliegt. Benutzt wird sie seitdem jeden Tag, und was sich im Alltag nicht bewährt, fliegt wieder raus.":
+    "So we built one where it all sits together. It has been used every day since, and whatever doesn't hold up in daily life goes back out.",
+  "Die Auswertung „Training nach Zyklusphase“ war zum Beispiel fertig und am selben Tag wieder gelöscht. Bei einem 28-Tage-Zyklus hätte sie ein Muster angezeigt, das nur aus dem Kalender kommt.":
+    "The “Training by cycle phase” chart, for example, was finished and deleted the same day. With a 28-day cycle it would have shown a pattern that comes from the calendar alone.",
+  "Verkaufen war nie der Plan. Deshalb gibt es keine Werbung, kein Abo und kein Konto.":
+    "Selling it was never the plan. That's why there are no ads, no subscription and no account.",
   // ---- Erinnerungen und Benachrichtigungen ----
   "Energie-Check-in":
     "Energy check-in",
@@ -3512,6 +3525,19 @@ const DE_ES: Record<string, string> = {
     "Cómo se financian las apps gratuitas, cómo comprobarlo tú misma en cinco minutos y cómo lo hacemos nosotros. (en alemán)",
   "Weiterlesen":
     "Seguir leyendo",
+  // Startseite, Abschnitt "Woher Rhythmus kommt"
+  "Woher Rhythmus kommt":
+    "De dónde viene Rhythmus",
+  "Angefangen hat es mit einer einzigen Nutzerin":
+    "Empezó con una sola usuaria",
+  "Fünf Apps nebeneinander: eine für den Zyklus, eine fürs Training, eine fürs Essen, dazu Notizen und ein Kalender. Keine wusste, was die andere anzeigt.":
+    "Cinco apps a la vez: una para el ciclo, una para el entrenamiento, una para la comida, más las notas y el calendario. Ninguna sabía lo que mostraban las demás.",
+  "Also haben wir eine gebaut, in der alles zusammenliegt. Benutzt wird sie seitdem jeden Tag, und was sich im Alltag nicht bewährt, fliegt wieder raus.":
+    "Así que hicimos una donde todo está junto. Desde entonces se usa a diario, y lo que no funciona en el día a día vuelve a salir.",
+  "Die Auswertung „Training nach Zyklusphase“ war zum Beispiel fertig und am selben Tag wieder gelöscht. Bei einem 28-Tage-Zyklus hätte sie ein Muster angezeigt, das nur aus dem Kalender kommt.":
+    "El análisis “Entrenamiento por fase del ciclo”, por ejemplo, estaba terminado y se borró el mismo día. Con un ciclo de 28 días habría mostrado un patrón que solo viene del calendario.",
+  "Verkaufen war nie der Plan. Deshalb gibt es keine Werbung, kein Abo und kein Konto.":
+    "Venderla nunca fue el plan. Por eso no hay publicidad, ni suscripción, ni cuenta.",
   // ---- Erinnerungen und Benachrichtigungen ----
   "Energie-Check-in":
     "Registro de energía",

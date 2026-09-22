@@ -57,7 +57,28 @@
     </script>
   </head>
   <body>
-    <div id="root"></div>
+    <!-- Ersatzinhalt fuer Crawler. React ersetzt den Inhalt von #root beim
+         Start, ein Besucher sieht das hier also nie. Ein Crawler, der kein
+         JavaScript ausfuehrt, bekam vorher nur 64 Zeichen Text von der
+         Startseite: Titel und sonst nichts. Der Text unten entspricht genau
+         dem, was die gerenderte Seite zeigt (Ueberschrift, Untertitel und die
+         Footer-Links), damit sich Quelltext und Anzeige nicht widersprechen. -->
+    <div id="root">
+      <h1>Dein Zyklus. Dein Rhythmus.</h1>
+      <p>
+        Kalender, Ernährung, Sport und Zyklus – alles an einem Ort, abgestimmt
+        auf deinen Körper. Kostenlos, ohne Konto, ohne Werbung. Deine Einträge
+        bleiben auf deinem Gerät.
+      </p>
+      <nav>
+        <a href="/wissen/">Wissen: Artikel zu Zyklus, Training und Ernährung</a>
+        <a href="/eisprung-berechnen/">Eisprung berechnen</a>
+        <a href="/zyklus-app-ohne-konto/">Zyklus-App ohne Konto</a>
+        <a href="/hilfe">Hilfe und häufige Fragen</a>
+        <a href="/datenschutz">Datenschutzerklärung</a>
+        <a href="/impressum">Impressum</a>
+      </nav>
+    </div>
     <script type="module" src="/src/main.tsx"></script>
   </body>
 </html>

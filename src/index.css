@@ -1961,6 +1961,29 @@ h2.sec {
   color: var(--lp-coral);
 }
 
+/* Entstehungsgeschichte zwischen dem weissen .free und dem dunklen .phases.
+   Bewusst ohne eigene Hintergrundfarbe, damit das Cremefarbene der Seite
+   durchkommt wie bei .how - sonst stossen zwei weisse Abschnitte aneinander. */
+.lp .origin {
+  padding: 80px 24px;
+}
+.lp .origin .section-head {
+  margin-bottom: 32px;
+}
+.lp .origin-text {
+  max-width: 600px;
+  margin: 0 auto;
+  text-align: center;
+}
+.lp .origin-text p {
+  color: var(--lp-muted);
+  font-size: 17px;
+  line-height: 1.7;
+}
+.lp .origin-text p + p {
+  margin-top: 18px;
+}
+
 .lp .phases {
   padding: 80px 24px;
   background: linear-gradient(135deg, #4a3b5c, #5c4870);

@@ -225,6 +225,44 @@ export default function Landing({
         </a>
       </section>
 
+      {/* Entstehungsgeschichte. Steht bewusst direkt hinter dem
+          Kostenlos-Abschnitt: dort fragt sich der Leser, warum die App nichts
+          kostet, und hier steht die Antwort. Bewusst im "wir" wie alle
+          Aussentexte, und ohne Namen oder Foto - Zyklusdaten sind ein Thema,
+          bei dem Naehe zum Entwickler eher stoert. */}
+      <section className="origin">
+        <div className="section-head">
+          <div className="tag">{t("Woher Rhythmus kommt", lang)}</div>
+          <h2>{t("Angefangen hat es mit einer einzigen Nutzerin", lang)}</h2>
+        </div>
+        <div className="origin-text">
+          <p>
+            {t(
+              "F\u00fcnf Apps nebeneinander: eine f\u00fcr den Zyklus, eine f\u00fcrs Training, eine f\u00fcrs Essen, dazu Notizen und ein Kalender. Keine wusste, was die andere anzeigt.",
+              lang,
+            )}
+          </p>
+          <p>
+            {t(
+              "Also haben wir eine gebaut, in der alles zusammenliegt. Benutzt wird sie seitdem jeden Tag, und was sich im Alltag nicht bew\u00e4hrt, fliegt wieder raus.",
+              lang,
+            )}
+          </p>
+          <p>
+            {t(
+              "Die Auswertung \u201eTraining nach Zyklusphase\u201c war zum Beispiel fertig und am selben Tag wieder gel\u00f6scht. Bei einem 28-Tage-Zyklus h\u00e4tte sie ein Muster angezeigt, das nur aus dem Kalender kommt.",
+              lang,
+            )}
+          </p>
+          <p>
+            {t(
+              "Verkaufen war nie der Plan. Deshalb gibt es keine Werbung, kein Abo und kein Konto.",
+              lang,
+            )}
+          </p>
+        </div>
+      </section>
+
       <section className="phases">
         <div className="section-head">
           <div className="tag">{t("Die vier Zyklusphasen", lang)}</div>
