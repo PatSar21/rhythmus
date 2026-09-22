@@ -83,6 +83,25 @@ SOURCES = {
         "NIH ODS",
         "https://ods.od.nih.gov/factsheets/Iron-HealthProfessional/",
     ),
+    "pasricha2021": (
+        "Pasricha, S.-R., Tye-Din, J., Muckenthaler, M. U. &amp; Swinkels, D. W. (2021)",
+        "Iron deficiency",
+        "The Lancet 397(10270), 233&ndash;248",
+        "https://pubmed.ncbi.nlm.nih.gov/33285139/",
+    ),
+    "pengelly2025": (
+        "Pengelly, M., Pumpa, K., Pyne, D. B. &amp; Etxebarria, N. (2025)",
+        "Iron deficiency, supplementation, and sports performance in female athletes: "
+        "A systematic review",
+        "Journal of Sport and Health Science 14, 101009",
+        "https://pubmed.ncbi.nlm.nih.gov/39536912/",
+    ),
+    "tucker2025": (
+        "Tucker, J. A. L., McCarthy, S. F., Bornath, D. P. D. et al. (2025)",
+        "The Effect of the Menstrual Cycle on Energy Intake: A Systematic Review and Meta-analysis",
+        "Nutrition Reviews 83(3), e866&ndash;e876",
+        "https://pubmed.ncbi.nlm.nih.gov/39008822/",
+    ),
     "acogCycle": (
         "American College of Obstetricians and Gynecologists",
         "The Menstrual Cycle: Menstruation, Ovulation, and How Pregnancy Occurs",
@@ -529,24 +548,30 @@ ARTICLES = [
     },
     {
         "slug": "heisshunger-vor-der-periode",
-        "title": "Heißhunger vor der Periode: woher er kommt und was hilft",
-        "meta_title": "Heißhunger vor der Periode: Ursachen und was wirklich hilft",
-        "description": "In der Woche vor der Periode ist der Appetit oft ein anderer. Was davon "
-        "zum Zyklus gehört, was an zu wenig Essen liegt und was tatsächlich hilft.",
+        "title": "Heißhunger im Zyklus: vor der Periode, um den Eisprung, währenddessen",
+        "meta_title": "Heißhunger vor der Periode und um den Eisprung: was wirklich hilft",
+        "description": "Heißhunger vor der Periode, um den Eisprung und während der Blutung: was "
+        "davon zum Zyklus gehört, was an zu wenig Essen liegt und was tatsächlich hilft.",
         "lead": "Es ist selten der Wunsch nach Brokkoli. In der Woche vor der Periode kippt der "
         "Appetit bei vielen ins Süße oder Salzige – und weil das als Willensschwäche gilt, folgt "
         "am nächsten Tag das Gegensteuern. Genau da fängt das eigentliche Problem an.",
-        "sources": ["clevelandLuteal", "sims2023", "jaeger2017"],
+        "sources": ["clevelandLuteal", "tucker2025", "sohda2017", "sims2023", "jaeger2017"],
         "body": [
             ("h2", "Was zum Zyklus gehört"),
             ("p", "Nach dem Eisprung beginnt die Lutealphase, die zweite Zyklushälfte. Zu den "
                   "Beschwerden, die viele daraus kennen, zählen neben Spannungsgefühl, Blähbauch "
                   "und Stimmungsschwankungen ausdrücklich auch Appetitveränderungen und "
                   "Heißhunger. Das ist beschrieben und verbreitet – du erfindest es dir nicht."),
-            ("warn", "Wie stark das ausfällt und über welchen Mechanismus genau, ist nicht "
-                     "abschließend geklärt. Wer dir eine exakte Kalorienzahl nennt, die dein Körper "
-                     "in der zweiten Zyklushälfte angeblich zusätzlich braucht, geht über das "
-                     "hinaus, was sich seriös sagen lässt."),
+            ("p", "Und es lässt sich beziffern. Eine Meta-Analyse aus 15 Datensätzen mit 330 "
+                  "Teilnehmerinnen fand in der zweiten Zyklushälfte eine im Mittel um "
+                  "<strong>168 Kilokalorien pro Tag</strong> höhere Energieaufnahme als in der "
+                  "ersten. Das ist ungefähr ein Vollkornbrot mit Butter. Der Hunger ist also real "
+                  "und messbar, keine Einbildung und keine Willensschwäche."),
+            ("warn", "<strong>Der Mittelwert ist belegt, dein persönlicher Wert kann deutlich "
+                     "daneben liegen.</strong> 168 kcal sind der Durchschnitt über 330 Frauen, "
+                     "keine Vorgabe für dich. Die Autorinnen weisen selbst auf methodische "
+                     "Unterschiede zwischen den Studien hin. Nimm die Zahl als Größenordnung, nicht "
+                     "als Tagesbudget, das du jetzt zusätzlich einplanen musst."),
             ("h2", "Der häufigere Grund steht woanders"),
             ("p", "Bevor der Zyklus die Erklärung wird, lohnt der Blick auf den Tag davor. "
                   "Heißhunger am Abend ist sehr oft die Rechnung für zu wenig Essen am Morgen und "
@@ -556,6 +581,25 @@ ARTICLES = [
             ("p", "In der Woche vor der Periode fallen beide Dinge zusammen: der ohnehin veränderte "
                   "Appetit und ein Essverhalten, das schon vorher zu knapp war. Was sich dann wie "
                   "ein Zyklusproblem anfühlt, ist zu einem guten Teil ein Versorgungsproblem."),
+            ("h2", "Und der Hunger um den Eisprung?"),
+            ("p", "Danach wird oft gesucht, und die Lage ist hier dünner als viele Beiträge "
+                  "vermuten lassen. Rund um den Eisprung berichten manche von mehr Appetit, andere "
+                  "von weniger. Ein klares, für alle geltendes Muster gibt es nicht."),
+            ("p", "Was dabei hilft, es einzuordnen: Der Eisprung liegt nicht zuverlässig in der "
+                  "Zyklusmitte. Eine Auswertung von über 30.000 Zyklen aus einer Tracking-App zeigte "
+                  "eine erhebliche Streuung des Zeitpunkts. Wer seinen Appetit einem geschätzten "
+                  "Eisprungtag zuordnet, ordnet ihn womöglich dem falschen Tag zu."),
+            ("warn", "Vor dem Zyklus als Erklärung lohnt der banale Blick: Ein Hungertag folgt "
+                     "häufiger auf ein hartes Training, eine kurze Nacht oder ein ausgefallenes "
+                     "Mittagessen als auf einen bestimmten Zyklustag."),
+            ("h2", "Warum es während der Periode anders ist"),
+            ("p", "Mit dem Einsetzen der Blutung verschwindet bei vielen der Heißhunger der Vorwoche "
+                  "ziemlich abrupt. Was dafür häufig bleibt, ist Erschöpfung – und die wird leicht "
+                  "mit Hunger verwechselt, weil beides sich nach Energiebedarf anfühlt."),
+            ("p", "Wenn du in diesen Tagen regelmäßig müde und leistungsschwach bist, ist Essen nicht "
+                  "unbedingt die Antwort. Dann lohnt ein Blick auf den Eisenstatus, denn über die "
+                  "Blutung geht regelmäßig Eisen verloren. Wie man das sinnvoll prüft, steht in "
+                  '<a href="/wissen/eisen-periode-sport/">Eisen, Periode und Sport</a>.'),
             ("h2", "Was tatsächlich hilft"),
             ("ul", [
                 "<strong>Tagsüber genug essen.</strong> Die wirksamste Maßnahme gegen abendlichen "
@@ -822,13 +866,13 @@ ARTICLES = [
     {
         "slug": "eisen-periode-sport",
         "title": "Eisen, Periode und Sport: erst messen, dann schlucken",
-        "meta_title": "Eisenmangel bei Periode und Sport: Was hilft – und was schadet",
+        "meta_title": "Eisenmangel, Periode und Sport: erst Ferritin messen",
         "description": "Menstruierende Sportlerinnen haben ein erhöhtes Risiko für Eisenmangel. "
         "Warum man Eisen trotzdem nicht auf Verdacht nehmen sollte und was stattdessen hilft.",
         "lead": "Müdigkeit, schlechtere Leistung, blasse Haut – bei diesen Zeichen landet man schnell "
         "beim Eisenpräparat aus der Drogerie. Der erhöhte Bedarf ist real, der Griff zur Dose auf "
         "Verdacht trotzdem die falsche Reihenfolge.",
-        "sources": ["odsIron", "sims2023"],
+        "sources": ["odsIron", "pasricha2021", "pengelly2025", "sims2023"],
         "body": [
             ("h2", "Warum der Bedarf erhöht ist"),
             ("p", "Über die Menstruation geht regelmäßig Blut und damit Eisen verloren. Deshalb liegt "
@@ -839,6 +883,20 @@ ARTICLES = [
             ("p", "Die Positionsbestimmung der International Society of Sports Nutrition zur Ernährung "
                   "von Sportlerinnen greift denselben Punkt auf: Eisen gehört zu den Nährstoffen, bei "
                   "denen ein Mangel die Leistung messbar beeinträchtigt."),
+            ("h2", "Bleibt die Periode durch Eisenmangel aus?"),
+            ("p", "Das wird oft vermutet, und die Reihenfolge stimmt meist andersherum. Eine starke "
+                  "Blutung kostet Eisen – ein Eisenmangel bringt aber nicht die Blutung zum "
+                  "Verschwinden. Wenn die Periode ausbleibt, steckt deutlich häufiger etwas anderes "
+                  "dahinter: zu wenig verfügbare Energie über längere Zeit. Der Körper fährt dann "
+                  "herunter, was gerade nicht überlebenswichtig ist, und der Zyklus ist oft das Erste."),
+            ("p", "Die Positionsbestimmung der International Society of Sports Nutrition behandelt "
+                  "beides getrennt: Eisen als Nährstofffrage, den Energiemangel als eigenes und "
+                  "schwerwiegenderes Thema. Wer bei ausbleibender Periode zum Eisenpräparat greift, "
+                  "behandelt in der Regel das Falsche."),
+            ("warn", "<strong>Bleibt deine Periode drei Monate oder länger aus, gehört das ärztlich "
+                     "abgeklärt</strong> – auch wenn du dich gut fühlst, und unabhängig davon, ob "
+                     "dein Eisenwert stimmt. Was dahinterstecken kann, steht in "
+                     '<a href="/wissen/periode-bleibt-aus-sport/">Periode bleibt aus beim Sport</a>.'),
             ("h2", "Warum trotzdem nicht auf Verdacht"),
             ("p", "Müdigkeit ist ein unspezifisches Zeichen. Sie kann von zu wenig Schlaf kommen, von "
                   "zu wenig Energie insgesamt, von der Schilddrüse – oder tatsächlich von Eisenmangel. "
@@ -850,6 +908,27 @@ ARTICLES = [
                      "<em>Ferritin</em> – der Speicherwert. Das Hämoglobin allein fällt erst, wenn die "
                      "Speicher schon leer sind. Lass den Wert bestimmen und die Dosis ärztlich "
                      "festlegen, statt selbst zu dosieren."),
+            ("h2", "Welcher Wert zählt"),
+            ("p", "Im Blutbild steht meist das Hämoglobin, und das wirkt beruhigend, solange es im "
+                  "Rahmen liegt. Es fällt aber erst spät. Der Körper leert zuerst seine Speicher, und "
+                  "erst wenn die leer sind, sinkt das Hämoglobin. Ein normaler Hb-Wert schließt einen "
+                  "Eisenmangel deshalb nicht aus."),
+            ("p", "Aussagekräftig für den Speicher ist das <em>Ferritin</em>. Es gehört ausdrücklich "
+                  "dazu, wenn es um Müdigkeit und Leistungsabfall geht. Frag in der Praxis gezielt "
+                  "danach, statt dich auf das Standardblutbild zu verlassen."),
+            ("p", "Eine systematische Übersicht, die ausschließlich Sportlerinnen betrachtet hat, "
+                  "zog die Grenze bei einem Ferritin <strong>unter 40 µg/l</strong>. Unterhalb davon "
+                  "war die Ausdauerleistung um etwa <strong>3 bis 4 Prozent</strong> schlechter. Das "
+                  "klingt wenig und ist es nicht: Es ist der Unterschied zwischen einem Lauf, der "
+                  "sich richtig anfühlt, und einem, bei dem nichts geht."),
+            ("warn", "Auch diese Zahlen haben Grenzen. 18 der 23 ausgewerteten Studien hatten "
+                     "Gruppen von höchstens 20 Personen. Die Richtung ist belastbar, die genaue "
+                     "Schwelle ist es weniger – und sie gilt für trainierte Sportlerinnen, nicht "
+                     "automatisch für jede."),
+            ("p", "Ein Haken: Ferritin steigt bei Entzündungen an und kann einen Mangel dann "
+                  "verdecken. Deshalb wird es oft zusammen mit einem Entzündungswert beurteilt. Das "
+                  "ist einer der Gründe, warum die Einordnung in die Praxis gehört und nicht in die "
+                  "Drogerie."),
             ("h2", "Was du unabhängig davon tun kannst"),
             ("ul", [
                 "<strong>Eisenreich essen.</strong> Rotes Fleisch, Hülsenfrüchte, Haferflocken, "
