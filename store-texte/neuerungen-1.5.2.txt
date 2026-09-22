@@ -17,41 +17,132 @@ drin. Die native App zeigt NativeWelcome, nicht die Landingpage.
 
 --- DEUTSCH ---
 
-Zwei neue Belege, und beim Eisen steht jetzt der Ferritinwert dabei
+Jedes Gericht hat jetzt eine eigene Seite
 
-Die Quellenliste unter Hilfe & FAQ hat zwei Einträge mehr: eine systematische
-Übersicht von 2025, die ausschließlich Sportlerinnen betrachtet, und eine
-Meta-Analyse zur Energieaufnahme über den Zyklus. Beide stehen auch in den
-aufklappbaren Quellenblocks unter Ernährung und Supplementen.
+Wer unter Ernährung auf eine Mahlzeit tippte, landete bisher bei den
+Zyklusphasen. Oben stand dann „Alle Phasen", und der Weg zurück führte in einen
+ganz anderen Teil der App. Das war unser Fehler, und er ist weg.
 
-Beim Eisen hieß es bisher, ein separates Präparat lohne sich erst nach einem
-Blutbild. Das war zu ungenau. Ein normales Hämoglobin schließt einen leeren
-Speicher nicht aus, dafür braucht es den Ferritinwert. Genau der steht jetzt im
-Hinweis.
+Jedes Gericht hat eine eigene Seite: Zutaten in deiner Menge, Zubereitung, die
+beiden anderen Mahlzeiten des Tages. Und zurück geht es dorthin, wo du
+hergekommen bist.
+
+Die Woche bleibt in der Ernährung
+
+„Woche" sprang bisher auf eine eigene Seite und der Umschalter verschwand. Jetzt
+ist es ein Reiter wie „Heute": sieben Tage, je drei Mahlzeiten, alle antippbar.
+
+Einkauf für heute und für die Woche getrennt
+
+Bisher stand dort nur, was du für heute brauchst. Wer für die Woche einkaufte,
+musste sich das woanders zusammensuchen. Jetzt stehen beide Listen da, jede
+vollständig – du nimmst die, für die du losgehst.
+
+Wischen
+
+Nach links und rechts wischen blättert zwischen den Hauptseiten, in derselben
+Reihenfolge wie die Leiste unten. Senkrechtes Scrollen bleibt Scrollen.
+
+Neues Zeichen
+
+Rhythmus hat ein neues App-Icon.
+
+Kleinigkeiten
+
+Unten in den Einstellungen steht jetzt deine Versionsnummer. Falls du uns mal
+etwas meldest, können wir daran sehen, welchen Stand du hast.
+
+Zwei neue Belege sind in der Quellenliste unter Hilfe & FAQ dazugekommen: eine
+systematische Übersicht von 2025, die ausschließlich Sportlerinnen betrachtet,
+und eine Meta-Analyse zur Energieaufnahme über den Zyklus. Und beim Eisen hieß
+es bisher, ein separates Präparat lohne sich erst nach einem Blutbild. Das war
+zu ungenau. Ein normales Hämoglobin schließt einen leeren Speicher nicht aus,
+dafür braucht es den Ferritinwert. Genau der steht jetzt im Hinweis.
 
 
 --- ENGLISCH ---
 
-Two new references, and the iron note now names ferritin
+Every dish now has its own page
 
-The source list under Help & FAQ has two more entries: a 2025 systematic review
-looking only at female athletes, and a meta-analysis on energy intake across the
-cycle. Both also appear in the source panels under Nutrition and Supplements.
+Tapping a meal under Nutrition used to drop you on the cycle phases. The header
+then said "All phases", and going back led into a different part of the app
+entirely. That was our mistake, and it's gone.
 
-The iron note used to say that a separate supplement is only worth it after a
-blood test. That was too vague. A normal haemoglobin doesn't rule out empty
-stores, that takes ferritin. The note names it now.
+Every dish has its own page now: ingredients in your portion size, the method,
+and the other two meals of that day. And back takes you where you came from.
+
+The week stays inside Nutrition
+
+"Week" used to jump to a separate page, and the switcher disappeared with it.
+It's a tab like "Today" now: seven days, three meals each, all tappable.
+
+Shopping for today and for the week, side by side
+
+It used to show only what you need today. Anyone shopping for the week had to
+piece it together elsewhere. Both lists are there now, each one complete – take
+whichever trip you're making.
+
+Swiping
+
+Swipe left and right to move between the main pages, in the same order as the
+bar at the bottom. Scrolling up and down stays scrolling.
+
+A new mark
+
+Rhythmus has a new app icon.
+
+Smaller things
+
+Your version number now sits at the bottom of Settings. If you ever write to
+us, it tells us which build you're on.
+
+Two new references joined the source list under Help & FAQ: a 2025 systematic
+review looking only at female athletes, and a meta-analysis on energy intake
+across the cycle. And the iron note used to say that a separate supplement is
+only worth it after a blood test. That was too vague. A normal haemoglobin
+doesn't rule out empty stores, that takes ferritin. The note names it now.
 
 
 --- SPANISCH ---
 
-Dos fuentes nuevas, y en el hierro aparece la ferritina
+Cada plato tiene ahora su propia página
+
+Al tocar una comida en Alimentación acababas en las fases del ciclo. Arriba
+ponía «Todas las fases» y volver te llevaba a otra parte de la app. Fue un
+fallo nuestro y ya no está.
+
+Cada plato tiene su página: ingredientes en tu cantidad, la preparación y las
+otras dos comidas del día. Y volver te devuelve al sitio del que venías.
+
+La semana se queda en Alimentación
+
+«Semana» saltaba antes a otra página y el selector desaparecía. Ahora es una
+pestaña como «Hoy»: siete días, tres comidas cada uno, todas se pueden abrir.
+
+Compra de hoy y compra de la semana, por separado
+
+Antes solo estaba lo de hoy. Quien compraba para la semana tenía que reunirlo
+en otro sitio. Ahora están las dos listas, cada una completa: coges la que
+corresponde a tu compra.
+
+Deslizar
+
+Deslizando a izquierda y derecha pasas de una página principal a otra, en el
+mismo orden que la barra de abajo. Deslizar hacia arriba y abajo sigue siendo
+desplazarse.
+
+Nuevo icono
+
+Rhythmus tiene un icono nuevo.
+
+Detalles
+
+Abajo del todo en Ajustes aparece tu número de versión. Si alguna vez nos
+escribes, así sabemos qué versión tienes.
 
 La lista de fuentes en Ayuda y preguntas frecuentes tiene dos entradas más: una
 revisión sistemática de 2025 centrada solo en deportistas, y un metaanálisis
-sobre la ingesta de energía a lo largo del ciclo. Ambas aparecen también en los
-bloques de fuentes de Alimentación y Suplementos.
-
-Sobre el hierro se decía que un preparado aparte solo tiene sentido tras una
-analítica. Era poco preciso. Una hemoglobina normal no descarta las reservas
-vacías, para eso hace falta la ferritina. Ahora se menciona.
+sobre la ingesta de energía a lo largo del ciclo. Y sobre el hierro se decía que
+un preparado aparte solo tiene sentido tras una analítica. Era poco preciso. Una
+hemoglobina normal no descarta las reservas vacías, para eso hace falta la
+ferritina. Ahora se menciona.
