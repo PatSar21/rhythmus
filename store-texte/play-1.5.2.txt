@@ -3,9 +3,13 @@ PLAY STORE — Version 1.5.2 (versionCode 24)            Stand: 22.09.2026
 ================================================================================
 
 BUNDLE
-  Datei:       ~/Desktop/Rhythmus-1.5.2-code24.aab   (7.198.046 Bytes)
+  Datei:       ~/Desktop/Rhythmus-1.5.2-code24.aab   (7.157.668 Bytes)
   Version:     versionName 1.5.2, versionCode 24
   Signatur:    mit android/rhythmus-upload.jks, jarsigner bestätigt
+  Hinweis 2:   Enthält die optimierte Ressourcen-Entfernung, die Play zum
+               Release 1.5.1 empfohlen hat. 381 → 346 Ressourcen, rund 40 KB.
+               res/xml/config.xml steht dabei in res/raw/keep.xml, weil Cordova
+               sie zur Laufzeit über ihren Namen sucht.
   Web-Stand:   assets/index-DIxuODKo.js, nach cap sync identisch in dist,
                der iOS- und der Android-Hülle
   Hinweis:     1.5.1 (code 22) liegt signiert auf dem Schreibtisch und wurde bei

@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Ressourcen, die der Shrinker nicht sehen kann.
+
+  Anlass: Google Play empfahl zum Release 1.5.1 die optimierte Entfernung von
+  Ressourcen (`android.r8.optimizedResourceShrinking`). Eingeschaltet warf sie
+  36 Dateien raus — darunter `res/xml/config.xml`.
+
+  Die wird von niemandem referenziert, sondern zur Laufzeit ueber ihren NAMEN
+  gesucht: `ConfigXmlParser.parse()` in cordova-android ruft
+  `getIdentifier("config", "xml", ...)` auf, und das laeuft bei JEDEM Start,
+  weil Capacitors `Bridge.create()` die Cordova-Bruecke mit aufbaut. Findet er
+  sie nicht, protokolliert er "res/xml/config.xml is missing!" und bricht ab —
+  ohne AllowListPlugin und SplashScreenPlugin zu registrieren.
+
+  Die uebrigen 35 entfernten Dateien sind ungenutzte Benachrichtigungs- und
+  Fragment-Ressourcen aus AndroidX und eine Provider-Pfaddatei aus
+  @capacitor/browser, auf die kein Provider in unserem Manifest zeigt. Die
+  beiden Pfaddateien, die wirklich referenziert werden (file_paths,
+  localnotifications_provider_paths), bleiben ohnehin erhalten.
+
+  Kommt eine weitere Ressource dazu, die nur ueber ihren Namen gefunden wird,
+  gehoert sie hier hinein.
+-->
+<resources xmlns:tools="http://schemas.android.com/tools"
+    tools:keep="@xml/config" />
