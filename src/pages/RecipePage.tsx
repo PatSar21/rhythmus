@@ -128,11 +128,9 @@ export default function RecipePage() {
 
       <div className="card">
         <div className="card-h">{t("Zubereitung", lang)}</div>
-        <ol style={{ paddingLeft: 18, fontSize: 13, color: "var(--ink)", lineHeight: 1.9, margin: 0 }}>
+        <ol className="schritte" style={{ fontSize: 13, color: "var(--ink)", lineHeight: 1.9 }}>
           {recipe.steps.map((step) => (
-            <li key={step} style={{ marginBottom: 6 }}>
-              {step}
-            </li>
+            <li key={step}>{step}</li>
           ))}
         </ol>
       </div>

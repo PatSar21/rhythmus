@@ -128,7 +128,7 @@ export default function PhaseDetailPage() {
                     </div>
                   ))}
                   <div className="card-h" style={{ margin: "12px 0 6px" }}>{t("Zubereitung", lang)}</div>
-                  <ol style={{ paddingLeft: 18, fontSize: 12.5, color: "var(--muted)", lineHeight: 1.7 }}>
+                  <ol className="schritte" style={{ fontSize: 12.5, color: "var(--muted)", lineHeight: 1.7 }}>
                     {recipe.steps.map((step) => (
                       <li key={step}>{step}</li>
                     ))}

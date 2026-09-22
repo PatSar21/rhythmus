@@ -2403,3 +2403,21 @@ h2.sec {
   line-height: 1.55;
   color: var(--muted);
 }
+
+/* ===== Zubereitungsschritte =====
+   Tailwinds Preflight nimmt allen Listen die Aufzaehlungszeichen. Bei einem
+   Rezept ist die Nummer aber kein Schmuck: Sie sagt, was zuerst kommt. Ohne
+   sie standen die Schritte da wie eine Zutatenliste, nur eingerueckt. */
+.schritte {
+  list-style: decimal;
+  padding-left: 20px;
+  margin: 0;
+}
+.schritte li {
+  padding-left: 4px;
+  margin-bottom: 6px;
+}
+.schritte li::marker {
+  color: var(--coral);
+  font-weight: 700;
+}
