@@ -1,0 +1,43 @@
+================================================================================
+PLAY STORE — Version 1.5.1 (versionCode 22)            Stand: 19.09.2026
+================================================================================
+
+BUNDLE
+  Datei:       ~/Desktop/Rhythmus-1.5.1-code22.aab   (7.643.817 Bytes)
+  Version:     versionName 1.5.1, versionCode 22
+  Signatur:    mit android/rhythmus-upload.jks, jarsigner bestätigt
+  Web-Stand:   assets/index-9PhescYD.js, identisch mit dist und der iOS-Hülle
+
+RELEASENAME  (nur in der Console sichtbar, max. 50 Zeichen)
+
+  1.5.1 (22) Zyklusphase und Rezepte
+
+================================================================================
+VERSIONSHINWEISE — Feld „Was ist neu", max. 500 Zeichen je Sprache
+Der Store-Eintrag hat genau zwei Sprachen: de-DE und en-US.
+================================================================================
+
+--- de-DE ---
+
+Was du einträgst, zählt jetzt mehr als der Durchschnitt: Ein offener
+Periodeneintrag heißt Menstruation, auch am achten Tag. Vorher stand auf der
+Startseite schon mal „Periode läuft" und „Follikelphase" gleichzeitig.
+
+Dazu 162 Rezepte statt 90, und sie folgen vier Jahreszeiten statt zwei
+Halbjahren. Im September also Kürbis und Feldsalat statt Sommergerichten. Neu
+sind eisenreiche Frühstücke für die Menstruation und magnesiumbetonte Gerichte
+für die Lutealphase.
+
+
+--- en-US ---
+
+What you log now outweighs the average: an open period entry means
+menstruation, even on day eight. Before, the home screen could say "period
+running" and "follicular phase" at the same time.
+
+Plus 162 recipes instead of 90, following four seasons instead of two
+half-years. So September brings squash and lamb's lettuce, not summer dishes.
+New as well: iron-rich breakfasts for menstruation and magnesium-led dishes for
+the luteal phase.
+
+================================================================================

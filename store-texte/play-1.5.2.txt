@@ -1,0 +1,53 @@
+================================================================================
+PLAY STORE — Version 1.5.2 (versionCode 23)            Stand: 22.09.2026
+================================================================================
+
+BUNDLE
+  Datei:       NOCH NICHT GEBAUT. Android Studio → Build → Generate Signed
+               Bundle (AAB), Signatur android/rhythmus-upload.jks.
+  Version:     versionName 1.5.2, versionCode 23 (gesetzt am 22.09.2026 durch
+               scripts/release.sh, Commit ce67d97)
+  Web-Stand:   assets/index-DG52whfQ.js, nach cap sync identisch in dist,
+               der iOS- und der Android-Hülle
+  Hinweis:     1.5.1 (code 22) liegt signiert als ~/Desktop/Rhythmus-1.5.1-code22.aab
+               auf dem Schreibtisch und wurde nie hochgeladen. Diese Fassung
+               ersetzt sie, der alte Text steht in Rhythmus-Play-1.5.1.txt.
+
+RELEASENAME  (nur in der Console sichtbar, max. 50 Zeichen)
+
+  1.5.2 (23) Zyklusphase, Rezepte, Quellen
+
+================================================================================
+VERSIONSHINWEISE — Feld „Was ist neu", max. 500 Zeichen je Sprache
+Der Store-Eintrag hat genau zwei Sprachen: de-DE und en-US.
+Gezählt am 22.09.2026: de-DE 494, en-US 493 Zeichen.
+================================================================================
+
+--- de-DE ---
+
+Was du einträgst, zählt mehr als der Durchschnitt: Ein offener
+Periodeneintrag heißt Menstruation, auch am achten Tag. Vorher stand dort
+schon mal „Periode läuft" und „Follikelphase" gleichzeitig.
+
+162 Rezepte statt 90, nach vier Jahreszeiten statt zwei Halbjahren. Im
+September also Kürbis und Feldsalat. Neu sind eisenreiche Frühstücke für die
+Menstruation und magnesiumbetonte Gerichte für die Lutealphase.
+
+Dazu zwei neue Belege in der Quellenliste, beim Eisen steht der Ferritinwert
+dabei.
+
+
+--- en-US ---
+
+What you log outweighs the average: an open period entry means
+menstruation, even on day eight. Before, the home screen could say "period
+running" and "follicular phase" at the same time.
+
+162 recipes instead of 90, following four seasons instead of two half-years.
+So September brings squash and lamb's lettuce. New as well: iron-rich
+breakfasts for menstruation and magnesium-led dishes for the luteal phase.
+
+Plus two new references in the source list, and the iron note now names
+ferritin.
+
+================================================================================

@@ -74,6 +74,10 @@ beiden Paketen verifiziert. Build 2 wurde bei Apple aus der Prüfung genommen.
 
 ## 2. Store-Texte zum Kopieren
 
+Hier stehen die Dauertexte: Name, Untertitel, Schlüsselwörter, Beschreibung.
+Sie gelten versionsübergreifend. Was je Version im Feld „Neuerungen" steht,
+liegt getrennt davon in [store-texte/](store-texte/LIESMICH.md).
+
 ### Name (Apple, max. 30 Zeichen)
 `Rhythmus – Zyklus & Training`
 
