@@ -43,6 +43,7 @@ aktuelle_werte() {
        "(versionCode $(grep -o 'versionCode [0-9]*' "$GRADLE" | head -1 | awk '{print $2}'))"
   echo "  iOS      $(grep -o 'MARKETING_VERSION = [^;]*' "$PBXPROJ" | head -1 | cut -d' ' -f3)" \
        "(Build $(grep -o 'CURRENT_PROJECT_VERSION = [0-9]*' "$PBXPROJ" | head -1 | awk '{print $3}'))"
+  echo "  Web      $(grep -o '"version": "[^"]*"' package.json | head -1 | cut -d'"' -f4)" "(package.json)"
 }
 
 echo "=============================================="
@@ -108,6 +109,12 @@ if [ -n "$VERSION" ]; then
 
   # Die Buildnummer zaehlt IMMER hoch, auch bei gleicher Version: Beide Stores
   # nehmen eine Buildnummer kein zweites Mal an.
+  # package.json ist die Quelle fuer die Versionsanzeige im Web (siehe
+  # vite.config.ts). Ohne diese Zeile stuende dort dauerhaft eine alte Nummer,
+  # waehrend die nativen Huellen weiterlaufen — und genau das faellt niemandem
+  # auf, weil nichts kaputtgeht.
+  /usr/bin/sed -i '' -e "s/\"version\": \"[^\"]*\"/\"version\": \"$VERSION\"/" package.json
+
   /usr/bin/sed -i '' \
     -e "s/versionCode [0-9]*/versionCode $ANDROID_CODE/" \
     -e "s/versionName \"[^\"]*\"/versionName \"$VERSION\"/" "$GRADLE"

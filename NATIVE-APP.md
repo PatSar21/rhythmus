@@ -464,3 +464,43 @@ cd ios/App
 xcodebuild -exportArchive -archivePath <archiv> -exportPath <ziel> \
   -exportOptionsPlist ../ExportOptions.plist -allowProvisioningUpdates
 ```
+
+### Updates und Versionsanzeige (22.09.2026)
+
+Die Website und die zum Startbildschirm hinzugefuegte Fassung halten sich selbst
+aktuell: `registerType: 'autoUpdate'` in `vite.config.ts`, dazu der
+`controllerchange`-Listener in `main.tsx`, der offene Tabs neu laedt. **Die App
+aus dem Store tut das nicht** — sie laedt ihr Web-Bundle aus dem installierten
+Paket, der Service Worker greift dort nie. Wer automatische Updates abgeschaltet
+hat, bleibt auf ihrem Stand, ohne es zu merken.
+
+Dafuer gibt es jetzt `@capawesome/capacitor-app-update` (MIT). Die beiden
+Plattformen koennen Unterschiedliches, und das ist keine Laune der Bibliothek:
+
+- **Android**: echtes Update in der App ueber Play Core. "Flexibel" heisst,
+  Google Play laedt im Hintergrund und die App bleibt nutzbar; erst
+  `completeFlexibleUpdate()` tauscht sie aus.
+- **iOS**: Apple erlaubt kein Update innerhalb einer App. Dort bleibt die
+  Abfrage ueber Apples Lookup-Schnittstelle und `openAppStore({ appId })` —
+  die App-ID ist auf iOS Pflicht.
+
+Der Ablauf steht in `src/lib/appUpdate.ts`, die Entscheidung *wann* in
+`src/lib/updatePrompt.ts` (hoechstens alle 24 Stunden fragen; weggewischt gilt
+je Fassung, nicht ein fuer alle Mal). Das Band selbst ist
+`src/components/UpdateHinweis.tsx` auf der Heute-Seite.
+
+**Bewusst kein erzwungenes Update**, obwohl Android das koennte: Wer die App
+aufschlaegt, um schnell einen Periodentag einzutragen, soll keinen
+Fortschrittsbalken vorfinden.
+
+**Bewusst kein Live-Update.** Derselbe Anbieter verkauft ein Produkt, das neue
+Web-Bundles an der Store-Pruefung vorbei ausliefert. Fuer eine App, die wegen
+Richtlinie 1.4.1 schon einmal abgelehnt wurde, waere das das falsche Spiel.
+
+Dazu steht die Versionsnummer jetzt unten in den Einstellungen. Anlass: Am
+19.09.2026 meldete eine Nutzerin einen Fehler, und es liess sich nicht
+feststellen, ob sie die fehlerhafte oder die korrigierte Fassung hatte — die
+Nummer stand nirgends in der App. Nativ kommt sie aus dem Paket
+(`App.getInfo()`), im Web aus `package.json` ueber `define: __APP_VERSION__`.
+`scripts/release.sh` schreibt jetzt alle drei Stellen, und
+`src/lib/appVersion.test.ts` prueft, dass sie uebereinstimmen.

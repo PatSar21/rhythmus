@@ -29,6 +29,7 @@ import { ExerciseLogRow } from "../components/ExerciseLogRow";
 import { AppScreen } from "../components/AppScreen";
 import type { EnergyCheckIn } from "../lib/types";
 import { SourceNote } from "../components/Sources";
+import { UpdateHinweis } from "../components/UpdateHinweis";
 
 const LOW_ENERGY_STREAK_DAYS = 3;
 
@@ -131,6 +132,11 @@ export default function Today() {
       title={t("Heute", lang)}
       greeting={`${t("Hallo", lang)}${profile.name ? ` ${profile.name}` : ""} 👋`}
     >
+      {/* Hinweis auf eine neuere Fassung. Steht ueber allem anderen, weil er
+          sonst unter dem Tagesinhalt verschwindet — aber als wegwischbares Band,
+          nicht als Dialog. */}
+      <UpdateHinweis lang={lang} />
+
       {/* Phasen-Hero */}
       <div className="phasehero" style={{ background: PHASE_FILL_GRADIENT[phaseId] }}>
         <div className="ring" />

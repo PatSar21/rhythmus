@@ -2,6 +2,7 @@ import { useEffect, useRef, useState } from "react";
 import { Link } from "react-router-dom";
 import { useAppState } from "../context/AppState";
 import { t } from "../lib/i18n";
+import { formatiereFassung, ladeFassung, type AppFassung } from "../lib/appVersion";
 import { getActivityFactor } from "../lib/nutrition";
 import { applyPreference, getStoredPreference, type ThemePreference } from "../lib/theme";
 import { Capacitor } from "@capacitor/core";
@@ -107,6 +108,20 @@ export default function SettingsPage() {
   const [theme, setTheme] = useState<ThemePreference>(getStoredPreference());
   const [saved, setSaved] = useState(false);
   const [shareStatus, setShareStatus] = useState<"idle" | "copied">("idle");
+  // Die Fassung wird asynchron geholt: nativ aus dem Paket, im Web aus
+  // package.json. Bis sie da ist, steht die Zeile nicht da — eine halbe Sekunde
+  // ohne Versionsnummer ist unauffaelliger als ein Platzhalter.
+  const [fassung, setFassung] = useState<AppFassung | null>(null);
+  useEffect(() => {
+    let abgemeldet = false;
+    ladeFassung().then((f) => {
+      if (!abgemeldet) setFassung(f);
+    });
+    return () => {
+      abgemeldet = true;
+    };
+  }, []);
+
   const [showDeleteConfirm, setShowDeleteConfirm] = useState(false);
   const [deleteBusy, setDeleteBusy] = useState(false);
   const fileInput = useRef<HTMLInputElement>(null);
@@ -623,6 +638,14 @@ export default function SettingsPage() {
             {t("Impressum", lang)}
           </Link>
         </div>
+
+        {/* Ohne diese Zeile liess sich bei einer Fehlermeldung nicht feststellen,
+            welcher Stand gemeint war — weder von uns noch von der Nutzerin. */}
+        {fassung && (
+          <div className="shelp" style={{ textAlign: "center", paddingTop: 12, paddingBottom: 4 }}>
+            {t("Version", lang)} {formatiereFassung(fassung)}
+          </div>
+        )}
       </div>
     </>
   );

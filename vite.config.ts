@@ -2,6 +2,21 @@ import { defineConfig } from 'vite'
 import react from '@vitejs/plugin-react'
 import tailwindcss from '@tailwindcss/vite'
 import { VitePWA } from 'vite-plugin-pwa'
+import { readFileSync } from 'node:fs'
+import { fileURLToPath } from 'node:url'
+
+// Die Versionsnummer gehoert in die App, nicht nur in den Store: Meldet jemand
+// einen Fehler, muss sich feststellen lassen, welcher Stand gemeint ist. Nativ
+// liest `appVersion.ts` sie aus dem Paket, im Web kommt sie von hier.
+// `scripts/release.sh` schreibt package.json, project.pbxproj und build.gradle
+// in einem Zug — es gibt also keine Nummer, die man einzeln pflegen muesste.
+// Der Pfad haengt bewusst an import.meta.url und nicht am Arbeitsverzeichnis:
+// Vite buendelt diese Datei zum Starten nach node_modules/.vite-temp, und ein
+// relatives './package.json' zeigt dann ins Leere. Der Build lief damit noch
+// durch, der Dev-Server nicht.
+const { version } = JSON.parse(
+  readFileSync(fileURLToPath(new URL('./package.json', import.meta.url)), 'utf8'),
+)
 
 // https://vite.dev/config/
 // Vite liest PORT nicht von selbst. Die Zuweisung von aussen ist noetig, damit
@@ -12,6 +27,7 @@ import { VitePWA } from 'vite-plugin-pwa'
 const port = (fallback: number) => (process.env.PORT ? Number(process.env.PORT) : fallback)
 
 export default defineConfig({
+  define: { __APP_VERSION__: JSON.stringify(version) },
   server: { port: port(5173) },
   preview: { port: port(4173) },
   plugins: [

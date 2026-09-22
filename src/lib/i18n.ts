@@ -1962,6 +1962,17 @@ const DE_EN: Record<string, string> = {
   "Ingwer anbraten, Kurkuma zugeben, Kartoffelwürfel und Linsen einrühren": "Fry the ginger, add the turmeric and stir in the diced potato and lentils",
   "Mit Kokosmilch und 200 ml Wasser 20 Min. köcheln": "Simmer with the coconut milk and 200 ml water for 20 min",
   "Spinat unterrühren und mit Zitrone abschmecken": "Stir in the spinach and season with lemon",
+
+  // Versionsanzeige und Update-Hinweis, 22.09.2026.
+  "Neue Fassung": "New version",
+  "Hinweis ausblenden": "Dismiss notice",
+  "Es gibt eine neuere Fassung von Rhythmus.": "There's a newer version of Rhythmus.",
+  "Wird im Hintergrund geladen. Du kannst weiterarbeiten.": "Downloading in the background. You can carry on.",
+  "Die neue Fassung ist geladen. Ein Neustart schließt sie ab.": "The new version is downloaded. A restart finishes the job.",
+  "Jetzt laden": "Download now",
+  "Neu starten": "Restart",
+  "Im App Store öffnen": "Open in the App Store",
+  "Version": "Version",
 };
 
 /** Deutsch → Spanisch. Aufbau wie DE_EN; fehlt ein Eintrag, bleibt der deutsche Text stehen. */
@@ -4030,6 +4041,17 @@ const DE_ES: Record<string, string> = {
   "Ingwer anbraten, Kurkuma zugeben, Kartoffelwürfel und Linsen einrühren": "Sofreír el jengibre, añadir la cúrcuma e incorporar la patata en dados y las lentejas",
   "Mit Kokosmilch und 200 ml Wasser 20 Min. köcheln": "Cocer con la leche de coco y 200 ml de agua durante 20 min",
   "Spinat unterrühren und mit Zitrone abschmecken": "Incorporar las espinacas y sazonar con limón",
+
+  // Versionsanzeige und Update-Hinweis, 22.09.2026.
+  "Neue Fassung": "Nueva versión",
+  "Hinweis ausblenden": "Ocultar el aviso",
+  "Es gibt eine neuere Fassung von Rhythmus.": "Hay una versión más reciente de Rhythmus.",
+  "Wird im Hintergrund geladen. Du kannst weiterarbeiten.": "Se está descargando en segundo plano. Puedes seguir usando la app.",
+  "Die neue Fassung ist geladen. Ein Neustart schließt sie ab.": "La nueva versión ya está descargada. Al reiniciar se completa.",
+  "Jetzt laden": "Descargar ahora",
+  "Neu starten": "Reiniciar",
+  "Im App Store öffnen": "Abrir en la App Store",
+  "Version": "Versión",
 };
 
 const UNIT_EN: Record<string, string> = {
