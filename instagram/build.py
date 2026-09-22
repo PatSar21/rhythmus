@@ -336,12 +336,12 @@ CAROUSELS = [
             <div class="pad">{HEAD}
               <div class="body">
                 <div class="eyebrow">Was wir daraus machen</div>
-                <div class="h2">Die Phase ist Kontext.<br>Kein Kommando.</div>
+                <div class="h2">Deine Phase erklärt<br>den Plan.</div>
                 <div class="lead">Rhythmus fragt jeden Tag, wie es dir geht, und passt
-                   die Belastung daran an. Deine Phase steht daneben – als Erklärung,
-                   nicht als Vorschrift.</div>
+                   die Belastung daran an. Deine Phase steht daneben und erklärt,
+                   warum sich eine Woche anders anfühlt als die davor.</div>
               </div>
-              <div class="foot">autoregulation statt hormonplan</div>
+              <div class="foot">belastung nach befinden</div>
             </div>
           </div>"""),
 
@@ -430,8 +430,8 @@ CAROUSELS = [
             <div class="count">5/5</div>
             <div class="pad">{HEAD}
               <div class="body">
-                <h1>Rhythmus rechnet<br>in Phasen.</h1>
-                <div class="lead">Nicht in einzelnen Tagen.</div>
+                <h1>Rhythmus vergleicht<br>Zyklus mit Zyklus.</h1>
+                <div class="lead">Immer an derselben Stelle.</div>
               </div>
               <div class="foot" style="font-size:34px;letter-spacing:.04em;text-transform:none">
                 rhythmus.app</div>
@@ -521,9 +521,9 @@ CAROUSELS = [
             <div class="count">6/6</div>
             <div class="pad">{HEAD}
               <div class="body">
-                <h1>Wir gratulieren<br>dir dafür nicht.</h1>
-                <div class="lead">Rhythmus weist dich darauf hin, wenn deine Periode
-                   ausbleibt.</div>
+                <h1>Rhythmus sagt<br>dir Bescheid.</h1>
+                <div class="lead">Wenn deine Periode ausbleibt. Und wohin
+                   du damit gehst.</div>
               </div>
               <div class="foot" style="font-size:34px;letter-spacing:.04em;text-transform:none">
                 rhythmus.app</div>
@@ -589,7 +589,7 @@ CAROUSELS = [
             <div class="pad">{HEAD}
               <div class="body">
                 <div class="eyebrow">Die bessere Schätzung</div>
-                <div class="h2">Rückwärts,<br>nicht vorwärts.</div>
+                <div class="h2">Rechne vom<br>Ende her.</div>
                 <div class="lead">Rechne vom Beginn der <b>nächsten</b> Periode zurück,
                    nicht von der letzten vorwärts. Bei einem 32-Tage-Zyklus liegt der
                    Eisprung dann eher um Tag 18 als um Tag 14 – die Vorwärtsrechnung
@@ -619,7 +619,7 @@ CAROUSELS = [
             <div class="count">6/6</div>
             <div class="pad">{HEAD}
               <div class="body">
-                <h1>Dein Zyklus,<br>nicht Tag 14.</h1>
+                <h1>Rhythmus rechnet<br>mit deinem Zyklus.</h1>
                 <div class="lead">Ganzer Text mit Quellen auf der Website.</div>
               </div>
               <div class="foot" style="font-size:34px;letter-spacing:.04em;text-transform:none">

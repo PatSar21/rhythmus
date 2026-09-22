@@ -394,6 +394,68 @@ verschiedene Tage.
 
 ---
 
+
+## Reel 04 – „Was sammelt deine App?"
+
+`reels/reel04.py` · 1080x1920 · 16,4 s. Eigene Datei wie Reel 02, importiert
+Schriften, Logo und Wellenform aus `reels.py`.
+
+**Das Thema weicht vom Plan ab.** Dort stand „Drei Einstellungen, die deine
+Perioden-App standardmäßig anhat". Zwei Gründe dagegen: Es wäre eine Behauptung über
+fremde Software, die sich nicht belegen lässt, und Rhythmus hat diese Einstellungen
+gar nicht, es gäbe also nichts aufzunehmen. Das Reel zeigt stattdessen, wie man
+selbst nachsieht. Das gilt für jede App, auch für unsere.
+
+Aufbau: Hook, drei Schritte zum Nachschauen, die drei möglichen Angaben und was sie
+bedeuten, dann Rhythmus, dann Abbinder.
+
+### Vor dem Bau im Code geprüft (08.09.2026)
+
+Bevor „Rhythmus sendet nichts" auf eine Kachel kommt:
+
+- Kein `fetch`, kein `XMLHttpRequest`, kein WebSocket in `src/`, ausser in
+  `migrate.ts` — das ist die einmalige Datenübernahme, die nur auf Knopfdruck läuft
+- Supabase wird ausschliesslich dort importiert
+- Die externen Adressen im gebauten Bundle sind Quellen-Links zum Antippen,
+  keine Abrufe
+
+**Nicht behaupten:** dass der Quellcode einsehbar ist. Im Bundle stehen zwar
+github.com-Adressen, die gehören aber zu date-fns und supabase-js. Das Projekt ist
+nicht öffentlich.
+
+### Bildunterschrift
+
+> Was deine Zyklus-App über dich sammelt, steht öffentlich. Du musst nur wissen, wo.
+>
+> So gehst du vor:
+> 1. App Store öffnen, deine App suchen.
+> 2. Runterscrollen bis zum Abschnitt „App-Datenschutz".
+> 3. Dort steht, was die App erhebt.
+>
+> Drei Angaben können dort stehen, und sie bedeuten Unterschiedliches:
+>
+> „Mit dir verknüpfte Daten" hängen an deinem Konto oder Gerät. Bei Zyklusdaten heisst das: jemand kann sie dir zuordnen.
+>
+> „Nicht mit dir verknüpfte Daten" werden erhoben, aber ohne Zuordnung.
+>
+> „Keine Daten erhoben" heisst, es geht gar nichts raus.
+>
+> Bei Rhythmus steht nichts, weil nichts gesendet wird. Kein Konto, kein Server, keine Auswertung. Deine Einträge liegen auf deinem Gerät, und sie gehen nur dann irgendwohin, wenn du selbst eine Sicherung exportierst.
+>
+> Schau nach, bevor du einträgst. Bei uns und überall sonst.
+>
+> Speicher dir das und schick es der Freundin, die gerade eine Zyklus-App installiert.
+>
+> #zyklustracking #periodentracker #zyklusapp #frauengesundheit #datenschutz
+
+### Stories dazu
+
+`10-was-weiss-deine-app` (Teaser, kein Highlight) und `11-app-datenschutz`
+(Selbsttest, gehört ins Highlight WISSEN).
+
+
+---
+
 # Stories
 
 `stories/stories.py` baut Story-Hintergründe (1080×1920). Aufruf: `python3 stories.py`,
@@ -512,3 +574,139 @@ Test; eine Play-Erwähnung wäre zum jetzigen Zeitpunkt falsch.
 
 Reihenfolge: 07 → 08 → 09, am selben Tag. `07` danach ins Highlight **START** –
 sie ist die erste Antwort auf „Gibt es das als App?".
+
+---
+
+# Hashtags und Auffindbarkeit
+
+Stand 08.09.2026: Nach acht Tagen und 14 Beiträgen hatte der Kanal **12 Aufrufe
+insgesamt**, davon einen von außerhalb der Follower. Kontostatus ohne Einschränkung,
+professionelles Konto. Es liegt also keine Sperre vor, es fehlt an Signalen.
+
+Meine Reel- und Karussell-Bildunterschriften hatten bis dahin keinen einzigen
+Hashtag. Nur die neun Startkacheln hatten welche.
+
+## Wie viele
+
+Fünf pro Beitrag, nicht dreißig. Instagram gewichtet Hashtags längst schwächer als
+früher und liest stattdessen die Wörter in der Bildunterschrift. Ein Wall aus dreißig
+Schlagwörtern bringt heute eher weniger als fünf passende.
+
+Wichtiger als die Hashtags: **Die erste Zeile der Bildunterschrift muss die Wörter
+enthalten, nach denen jemand suchen würde.** „Zyklus", „Periode", „Training",
+„Zyklusapp". Die Suche in Instagram durchsucht inzwischen den Text, nicht nur die
+Schlagwörter.
+
+## Die vier Sätze
+
+**Nutzen** (Datenschutz, Tracking, Selbsttests)
+```
+#zyklustracking #periodentracker #zyklusapp #frauengesundheit #datenschutz
+```
+
+**Einordnung** (Wissen, Physiologie)
+```
+#zykluswissen #menstruationszyklus #zyklusphasen #frauengesundheit #periode
+```
+
+**Produkt** (was die App kann)
+```
+#zyklusapp #periodentracker #femtech #frauengesundheit #kostenlos
+```
+
+**Haltung** (Evidenz, keine Versprechen)
+```
+#zyklusbasiertestraining #frauenimsport #zykluswissen #femtech #frauengesundheit
+```
+
+Bei Trainingsthemen zusätzlich passend: `#krafttrainingfrauen`, `#frauenimsport`.
+
+## Zuordnung der bisherigen Beiträge
+
+| Beitrag | Satz |
+|---|---|
+| Reel 01 „Kein Konto" | Produkt |
+| Reel 02 „Der halbe Tag" | Nutzen |
+| K1 Evidenz | Haltung |
+| K2 Wasser | Einordnung |
+| K3 RED-S | Einordnung |
+| K4 Zykluslänge | Einordnung |
+| K5 Eisen | Einordnung |
+| K6 App Store | Produkt |
+| Reel 04 „Was sammelt sie" | Nutzen |
+
+## Was Hashtags nicht können
+
+Sie ersetzen kein Konto-Verhalten. Ein Profil mit zwei Abonnements und null
+Kommentaren sieht für Instagram aus wie ein Automat, egal was unter den Beiträgen
+steht. Fünfzehn Minuten täglich in der Nische unterwegs sein wiegt schwerer als jeder
+Schlagwortsatz.
+
+Und: **Reels brauchen Ton.** Beim Hochladen ein laufendes Audio auswählen und leise
+stellen. Nachträglich lässt es sich nicht mehr ändern.
+
+---
+
+# Redaktionsplan, Stand 08.09.2026
+
+Der Zwölfer-Plan aus dem Strategiepapier stimmt nicht mehr. K4, K5 und K6 sind
+dazugekommen, K6 ging wegen der App-Store-Veröffentlichung ausser der Reihe raus,
+und Beitrag 04 hat ein anderes Thema bekommen. Das hier ist der aktuelle Stand.
+
+## Draussen
+
+| Datum | Beitrag |
+|---|---|
+| 31.08. | Neun Startkacheln (Banner + 6 Textkacheln) |
+| 01.09. | Reel 01 „Kein Konto" |
+| 03.09. | Reel 02 „Der halbe Tag" |
+| 05.09. | K1 Evidenz, 6 Slides |
+| 05.09. | K6 App Store, 4 Slides |
+| 08.09. | Reel 04 „Was sammelt deine App?" |
+
+## Fertig gebaut, noch nicht gepostet
+
+`k2-wasser` (5), `k3-reds` (6), `k4-zykluslaenge` (6), `k5-eisen` (5).
+
+Vier Karussells auf Halde. **Deshalb wird bis auf Weiteres nichts Neues
+produziert** — das Problem ist die Verteilung, nicht der Materialmangel.
+
+## Termine
+
+| Wann | Was | Stand |
+|---|---|---|
+| Do 10.09. | K2 Wasser | gebaut |
+| Sa 12.09. | **Reel 01 neu hochladen**, mit Ton und Hashtags | Datei da |
+| Di 15.09. | K3 RED-S | gebaut |
+| Do 17.09. | K4 Zykluslänge | gebaut |
+| Sa 19.09. | K5 Eisen | gebaut |
+| Di 22.09. | Reel „Datensicherung" | zu bauen |
+| Do 24.09. | Reel „Kein Versprechen" | zu bauen |
+| Sa 26.09. | nach Zahlen entscheiden | offen |
+
+Der 12.09. ist kein neuer Beitrag, sondern ein Test. Dieselbe Datei wie am 01.09.,
+diesmal mit laufendem Audio, mit Hashtags und mit einer Einstiegszeile, die
+Suchwörter enthält. Bekommt sie deutlich mehr Aufrufe als die 0 vom ersten Mal,
+lag es an Ton und Auffindbarkeit. Bleibt sie unten, liegt es am Konto.
+
+## Warum der Plan gebremst wurde
+
+Zahlen vom 08.09., acht Tage nach dem Start: **12 Aufrufe insgesamt**, davon einer
+von ausserhalb der Follower. 2 Betrachter, 1 Profilaufruf, 1 Follower. In der Liste
+„Top-Content nach Aufrufen" steht bei jedem Beitrag eine 0.
+
+Kontostatus ohne Einschränkung, professionelles Konto. Es liegt also keine Sperre
+vor. Die Ursachen sind unspektakulär und alle behebbar:
+
+1. **Die Reels wurden ohne Ton hochgeladen.** Nachträglich lässt sich das nicht
+   ändern, ab jetzt beim Hochladen ein Audio auswählen.
+2. **Keine Hashtags** in den Reel- und Karussell-Texten. Siehe Abschnitt oben.
+3. **Kein Konto-Verhalten.** Zwei Abonnements, null Kommentare in acht Tagen. Für
+   Instagram sieht das aus wie ein Automat. 15 Minuten täglich in der Nische ist
+   der grösste Hebel und der einzige, der sofort wirkt.
+4. **Neun Beiträge in einer Sitzung** auf ein brandneues Konto war ein schwacher
+   Start. Nicht mehr zu ändern.
+
+Nicht die Ursache, entgegen einer verbreiteten Behauptung: die Funktion
+„Beitragsvorschläge im Feed pausieren". Die steuert, was **du** siehst, nicht wie du
+ausgespielt wirst.

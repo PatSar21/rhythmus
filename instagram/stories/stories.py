@@ -276,6 +276,44 @@ STORIES = [
         </div>
       </div>"""),
 
+
+    # --- Tag 8 (Dienstag): Reel 04 „Was sammelt deine App?" ---
+
+    ("10-was-weiss-deine-app", f"""
+      <div class="story">
+        {wave(1080, 1920, 1700, 56, 9, 1).replace('<svg', '<svg class="wave"', 1)}
+        <div class="pad">
+          {BRAND}
+          <div class="eyebrow">Neu im Feed</div>
+          <h1>Was deine App über<br>dich weiß, <span class="soft">steht<br>öffentlich.</span></h1>
+          <p>Du musst nur wissen, wo. Dauert
+             fünfzehn Sekunden.</p>
+          <div class="frei"></div>
+          <div class="hinweis">Das neue Reel zeigt es</div>
+        </div>
+      </div>"""),
+
+    ("11-app-datenschutz", f"""
+      <div class="story sand">
+        {wave(1080, 1920, 1700, 56, 9, 1).replace('<svg', '<svg class="wave"', 1)}
+        <div class="pad">
+          {BRAND}
+          <div class="eyebrow">Selbsttest</div>
+          <h1>Drei Schritte,<br><span class="soft">fünfzehn Sekunden.</span></h1>
+          <div class="schritte">
+            <div class="schritt"><div class="n">1</div>
+              <div>App Store öffnen, deine Zyklus-App suchen.</div></div>
+            <div class="schritt"><div class="n">2</div>
+              <div>Runterscrollen bis „App-Datenschutz“.</div></div>
+            <div class="schritt"><div class="n">3</div>
+              <div>Dort steht, was die App über dich erhebt.</div></div>
+          </div>
+          <div class="merksatz">Steht da „Keine Daten<br>erhoben“, geht nichts raus.</div>
+          <div class="frei"></div>
+          <div class="hinweis">Gilt für jede App, auch für unsere</div>
+        </div>
+      </div>"""),
+
 ]
 
 
