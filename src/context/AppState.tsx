@@ -3,7 +3,7 @@ import { addDays } from "date-fns";
 import { toLocalDateKey } from "../lib/cycle";
 import { cancelAllReminders } from "../lib/notifications";
 import { frageNachBewertung } from "../lib/rate";
-import { setzeAbweichung } from "../lib/supplementList";
+import { setzeAbweichung, uebernimmBisherigeAuswahl } from "../lib/supplementList";
 import type {
   UserProfile,
   EnergyCheckIn,
@@ -108,6 +108,8 @@ const KEYS = {
   supplementIntakeLogs: `${PREFIX}supplementIntakeLogs`,
   customSupplements: `${PREFIX}customSupplements`,
   supplementOverrides: `${PREFIX}supplementOverrides`,
+  /** Gesetzt, sobald die Abweichungen auf die Auswahl-Logik umgezogen sind. */
+  supplementAuswahl: `${PREFIX}supplementAuswahl`,
   completedWorkouts: `${PREFIX}completedWorkouts`,
 } as const;
 
@@ -127,6 +129,24 @@ function writeStored(key: string, value: unknown) {
   } catch {
     // Speicher voll oder blockiert — In-Memory-Zustand bleibt trotzdem konsistent.
   }
+}
+
+/**
+ * Die Abweichungen an der Supplementliste, beim ersten Laden einmalig auf die
+ * Auswahl-Logik umgezogen (siehe `uebernimmBisherigeAuswahl`). Laeuft auch
+ * nach dem Einspielen einer alten Sicherung wieder: Die bringt den Merker
+ * nicht mit.
+ */
+function readSupplementOverrides(): SupplementOverride[] {
+  const gespeichert = readStored<SupplementOverride[]>(KEYS.supplementOverrides, []);
+  if (readStored(KEYS.supplementAuswahl, false)) return gespeichert;
+  const umgezogen = uebernimmBisherigeAuswahl(
+    gespeichert,
+    readStored<SupplementIntakeLog[]>(KEYS.supplementIntakeLogs, []),
+  );
+  writeStored(KEYS.supplementOverrides, umgezogen);
+  writeStored(KEYS.supplementAuswahl, true);
+  return umgezogen;
 }
 
 function readSession(): LocalSession | null {
@@ -163,7 +183,7 @@ export function AppStateProvider({ children }: { children: ReactNode }) {
     readStored(KEYS.customSupplements, []),
   );
   const [supplementOverrides, setSupplementOverrides] = useState<SupplementOverride[]>(() =>
-    readStored(KEYS.supplementOverrides, []),
+    readSupplementOverrides(),
   );
   const [completedWorkouts, setCompletedWorkouts] = useState<string[]>(() => readStored(KEYS.completedWorkouts, []));
 
@@ -403,7 +423,7 @@ export function AppStateProvider({ children }: { children: ReactNode }) {
     setSymptomLogs(readStored(KEYS.symptomLogs, []));
     setSupplementIntakeLogs(readStored(KEYS.supplementIntakeLogs, []));
     setCustomSupplements(readStored(KEYS.customSupplements, []));
-    setSupplementOverrides(readStored(KEYS.supplementOverrides, []));
+    setSupplementOverrides(readSupplementOverrides());
     setCompletedWorkouts(readStored(KEYS.completedWorkouts, []));
   }
 
@@ -429,6 +449,7 @@ export function AppStateProvider({ children }: { children: ReactNode }) {
     setSymptomLogs([]);
     setSupplementIntakeLogs([]);
     setCustomSupplements([]);
+    setSupplementOverrides([]);
     setCompletedWorkouts([]);
     return { error: null };
   }

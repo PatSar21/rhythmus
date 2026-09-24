@@ -14,7 +14,7 @@ import { getCyclePhase, translatePhase } from "../lib/content";
 import { AppScreen } from "../components/AppScreen";
 import { t, datePattern } from "../lib/i18n";
 import { SourceNote } from "../components/Sources";
-import { ausgeblendete, baueListe, sichtbare, type Listeneintrag } from "../lib/supplementList";
+import { baueListe, meineListe, protokollKatalog, type Listeneintrag } from "../lib/supplementList";
 
 export default function SupplementsPage() {
   const {
@@ -36,7 +36,6 @@ export default function SupplementsPage() {
   const [editId, setEditId] = useState<string | null>(null);
   const [entwurfDose, setEntwurfDose] = useState("");
   const [entwurfNotiz, setEntwurfNotiz] = useState("");
-  const [zeigeAusgeblendete, setZeigeAusgeblendete] = useState(false);
   const supplements = SUPPLEMENTS.map((s) => translateSupplement(s, lang));
   const cycleNotes = CYCLE_SUPPLEMENT_NOTES.map((n) => ({
     ...translateCyclePhaseSupplementNote(n, lang),
@@ -54,14 +53,12 @@ export default function SupplementsPage() {
   const currentPhase = translatePhase(getCyclePhase(phaseId), lang);
   const todayKey = toLocalDateKey(new Date());
   const takenToday = supplementIntakeLogs.find((l) => l.date === todayKey)?.takenIds ?? [];
-  // Eine Liste statt zweier Haelften: Vorgaben und eigene Eintraege, versehen
-  // mit dem, was die Nutzerin daran geaendert hat.
+  // Auf ihrer Liste steht nur, was sie selbst eingetragen oder uebernommen
+  // hat. Das Protokoll ist ein Katalog zum Nachschlagen, keine Vorbelegung —
+  // und nichts richtet sich nach der Zyklusphase.
   const liste = baueListe(supplementOverrides, customSupplements, supplements);
-  const offeneListe = sichtbare(liste);
-  const versteckte = ausgeblendete(liste);
-  const phaseSupplements = offeneListe.filter((e) => e.quelle?.cyclePhases?.includes(phaseId));
-  const eigeneEintraege = offeneListe.filter((e) => e.eigen);
-  const activeCount = phaseSupplements.length + eigeneEintraege.length;
+  const meine = meineListe(liste);
+  const katalog = protokollKatalog(liste);
 
   function handleAddCustomSupplement() {
     const name = newSupplementName.trim();
@@ -86,85 +83,85 @@ export default function SupplementsPage() {
     setEditId(null);
   }
 
-  return (
-    <AppScreen title={t("Supplemente", lang)} greeting={`${currentPhase.label} · ${activeCount} ${t("aktiv", lang)}`}>
-      <div className="card">
-        <div className="card-h">
-          {t("Heute einnehmen", lang)}
-          <span style={{ color: currentPhase.color, textTransform: "none", letterSpacing: 0, fontSize: 11 }}>
-            {currentPhase.label}
-          </span>
-        </div>
+  function uebernehmen(e: Listeneintrag) {
+    setSupplementOverride(e.id, { adopted: true });
+    setOpenId(null);
+  }
 
-        {phaseSupplements.length === 0 && eigeneEintraege.length === 0 && (
-          <p style={{ fontSize: 13, color: "var(--muted)" }}>
-            {t("Für deine aktuelle Phase ist nichts aus der Liste vorgemerkt.", lang)}
-          </p>
-        )}
+  function vonListeNehmen(e: Listeneintrag) {
+    setSupplementOverride(e.id, { adopted: false });
+    setOpenId(null);
+    setEditId(null);
+  }
 
-        {phaseSupplements.map((s) => {
-          const taken = takenToday.includes(s.id);
-          return (
-            <div key={s.id} className="row">
-              <div className="dot ic-purple">🌿</div>
-              <div className="t">
-                <b>{s.name}</b>
-                <span>
-                  {s.doseLabel}
-                  {s.vorgabeDose && ` · ${t("deine Angabe", lang)}`}
+  /** Wirkstoffe, Gegenanzeigen und Hinweise — im Katalog wie auf der Liste gleich. */
+  function details(s: Listeneintrag) {
+    return (
+      <>
+        {(s.quelle?.doseGroups ?? [{ label: "", ingredients: s.quelle?.ingredients ?? [] }]).map((group) => (
+          <div key={group.label} style={{ marginBottom: 10 }}>
+            {group.label && (
+              <div className="card-h" style={{ color: "var(--coral)", marginBottom: 6 }}>
+                {group.label}
+              </div>
+            )}
+            {group.ingredients.map((ing) => (
+              <div
+                key={ing.label}
+                style={{
+                  display: "flex",
+                  justifyContent: "space-between",
+                  gap: 12,
+                  fontSize: 12.5,
+                  padding: "5px 0",
+                  borderBottom: "1px solid var(--line)",
+                }}
+              >
+                <span style={{ color: "var(--ink)" }}>{ing.label}</span>
+                <span style={{ color: "var(--muted)", flexShrink: 0 }}>
+                  {ing.amount} {ing.unit}
                 </span>
               </div>
-              <button
-                className={`sup ${taken ? "on" : ""}`}
-                onClick={() => toggleSupplementIntake(todayKey, s.id)}
-                aria-label={t("Als genommen markieren", lang)}
-              >
-                ✓
-              </button>
-            </div>
-          );
-        })}
+            ))}
+          </div>
+        ))}
 
-        {eigeneEintraege.map((s) => {
-          const taken = takenToday.includes(s.id);
-          return (
-            <div key={s.id} className="row">
-              <div className="dot ic-orange">✨</div>
-              <div className="t">
-                <b>{s.name}</b>
-                <span>{s.doseLabel || t("Eigenes Supplement", lang)}</span>
-              </div>
-              <button
-                className={`sup ${taken ? "on" : ""}`}
-                onClick={() => toggleSupplementIntake(todayKey, s.id)}
-                aria-label={t("Als genommen markieren", lang)}
-              >
-                ✓
-              </button>
-              <button className="rm" style={{ marginLeft: 8 }} onClick={() => deleteCustomSupplement(s.id)} aria-label={t("Entfernen", lang)}>
-                ×
-              </button>
-            </div>
-          );
-        })}
+        {s.quelle?.contraindications?.map((c: string) => (
+          <div key={c} className="infobox" style={{ background: "var(--tint-coral)", color: "var(--ink)" }}>
+            <b style={{ color: "var(--coral)" }}>{t("Nicht geeignet bei:", lang)}</b> {c}
+          </div>
+        ))}
 
-        <div className="addfield">
-          <input
-            type="text"
-            value={newSupplementName}
-            onChange={(e) => setNewSupplementName(e.target.value)}
-            onKeyDown={(e) => e.key === "Enter" && handleAddCustomSupplement()}
-            placeholder={t("+ Eigenes Supplement", lang)}
-          />
-          <button onClick={handleAddCustomSupplement} disabled={!newSupplementName.trim()} style={{ opacity: newSupplementName.trim() ? 1 : 0.4 }}>
-            +
-          </button>
-        </div>
-      </div>
+        {s.quelle?.flag && (
+          <div className="infobox">
+            <b>{t("Hinweis:", lang)}</b> {s.quelle.flag}
+          </div>
+        )}
+      </>
+    );
+  }
 
-      {/* Steht bewusst weit oben und nicht im Kleingedruckten: Es ist die eine
-          Aussage auf dieser Seite, die daruber entscheidet, ob jemand etwas
-          Sinnvolles tut oder ins Blaue hinein schluckt. */}
+  const zeilenknopf = {
+    flex: 1,
+    minWidth: 0,
+    background: "none",
+    border: "none",
+    padding: 0,
+    fontFamily: "inherit",
+    cursor: "pointer",
+    textAlign: "left" as const,
+    display: "flex",
+    alignItems: "center",
+    gap: 12,
+    color: "inherit",
+  };
+
+  return (
+    <AppScreen title={t("Supplemente", lang)} greeting={`${currentPhase.label} · ${meine.length} ${t("auf deiner Liste", lang)}`}>
+      {/* Steht bewusst ganz oben: Es ist die eine Aussage auf dieser Seite, die
+          darueber entscheidet, ob jemand etwas Sinnvolles tut oder ins Blaue
+          hinein schluckt. Frueher stand "Heute einnehmen" darueber — mit
+          Praeparaten, ueber die sie nie entschieden hatte. */}
       <div className="card" style={{ background: "var(--tint-coral)" }}>
         <div className="card-h" style={{ color: "var(--coral)" }}>{t("Erst das Blutbild, dann die Dose", lang)}</div>
         <p style={{ fontSize: 12.5, lineHeight: 1.6, color: "var(--ink)" }}>
@@ -187,143 +184,53 @@ export default function SupplementsPage() {
         </div>
       </div>
 
-      <div className="card" style={{ background: "var(--tint-coral)" }}>
-        <div className="card-h" style={{ color: "var(--coral)" }}>{t("Woher diese Auswahl kommt", lang)}</div>
-        <p style={{ fontSize: 12.5, lineHeight: 1.6, color: "var(--ink)" }}>
-          {t(
-            "Diese Auswahl orientiert sich am Blueprint-Protokoll von Bryan Johnson – dem Grundgedanken von Rhythmus seit Projektstart – und überträgt dessen Ansatz einer optimierten, auf Langlebigkeit ausgerichteten Supplement-Aufnahme auf diese App. Keine medizinische Vorgabe und keine individuelle Beratung, sondern ein Ausgangspunkt für dein eigenes Protokoll – besprich ihn mit deiner Ärztin oder deinem Arzt.",
-            lang,
-          )}
-        </p>
-        <p style={{ fontSize: 11.5, lineHeight: 1.6, color: "var(--muted)", marginTop: 8 }}>
-          {t(
-            "Rhythmus verkauft nichts, nennt keine Marke und verlinkt keinen Händler. Was hier steht, sind Wirkstoffe und Mengen – wo du ein Präparat kaufst und welches, entscheidest du.",
-            lang,
-          )}
-        </p>
-      </div>
-
-      <div className="infobox" style={{ marginBottom: 14 }}>
-        <b>
-          {t("Herstellerangaben, Stand", lang)}{" "}
-          {format(new Date(SUPPLEMENTS_SOURCE_DATE), datePattern("d. MMMM yyyy", lang), { locale })}.
-        </b>{" "}
-        {t(
-          "Keine unabhängige Laboranalyse. Bitte vor Einnahme gegen das Etikett deines Präparats prüfen und Rücksprache mit Ärztin oder Arzt halten.",
-          lang,
-        )}
-      </div>
-
-      <div className="card">
-        <div className="card-h">{t("Zyklusrelevanz", lang)}</div>
-        <div className="shelp" style={{ marginTop: -4 }}>
-          {t(
-            "Aus dem Fitnessplan-Projekt: welcher Nährstofffokus in welcher Zyklusphase im Vordergrund steht, und wo die Liste oben das schon abdeckt.",
-            lang,
-          )}
-        </div>
-        {cycleNotes.map((n) => (
-          <div key={n.phase} className="row">
-            <div className="dot" style={{ background: n.phaseInfo.colorSoft, color: n.phaseInfo.color }}>
-              ●
-            </div>
-            <div className="t">
-              <b style={{ color: n.phaseInfo.color }}>{n.phaseInfo.label}</b>
-              <span>{n.focus}</span>
-              <span style={{ display: "block", marginTop: 3 }}>{n.gaps}</span>
-            </div>
-          </div>
-        ))}
-      </div>
-
       <div className="card">
         <div className="card-h">
           {t("Deine Liste", lang)}
           <span style={{ color: "var(--muted)", textTransform: "none", letterSpacing: 0, fontSize: 11 }}>
-            {offeneListe.length} {t("Einträge", lang)}
+            {meine.length} {t("Einträge", lang)}
           </span>
         </div>
         <div className="shelp" style={{ marginTop: -4 }}>
-          {t(
-            "Tippe einen Eintrag an, um Wirkstoffe zu sehen. Dosis und Notiz kannst du überall ändern, Einträge ausblenden und eigene ergänzen.",
-            lang,
-          )}
+          {meine.length === 0
+            ? t(
+                "Hier steht nur, was du selbst einträgst oder unten aus dem Protokoll übernimmst. Solange die Liste leer ist, schlägt dir die App nichts zur Einnahme vor.",
+                lang,
+              )
+            : t("Hake ab, was du heute genommen hast. Tippe auf einen Eintrag für Wirkstoffe, Dosis und Notiz.", lang)}
         </div>
-        {offeneListe.map((s) => {
+
+        {meine.map((s) => {
           const isOpen = openId === s.id;
           const bearbeitet = editId === s.id;
+          const taken = takenToday.includes(s.id);
           return (
             <div key={s.id}>
-              <button
-                className="row"
-                style={{
-                  width: "100%",
-                  background: "none",
-                  border: "none",
-                  borderBottom: "1px solid var(--line)",
-                  fontFamily: "inherit",
-                  cursor: "pointer",
-                  textAlign: "left",
-                }}
-                onClick={() => setOpenId(isOpen ? null : s.id)}
-              >
-                <div className={`dot ${s.eigen ? "ic-orange" : "ic-blue"}`}>{s.eigen ? "✨" : "🌿"}</div>
-                <div className="t">
-                  <b>{s.name}</b>
-                  <span>
-                    {s.doseLabel ? `${s.doseLabel} ${t("/ Tag", lang)}` : t("ohne Mengenangabe", lang)}
-                    {s.quelle?.vegan ? ` · ${t("Vegan", lang)}` : ""}
-                    {s.eigen ? ` · ${t("Eigener Eintrag", lang)}` : ""}
-                  </span>
-                </div>
-                <div className="meta">{isOpen ? "−" : "+"}</div>
-              </button>
+              <div className="row">
+                <button style={zeilenknopf} onClick={() => setOpenId(isOpen ? null : s.id)} aria-expanded={isOpen}>
+                  <div className={`dot ${s.eigen ? "ic-orange" : "ic-purple"}`}>{s.eigen ? "✨" : "🌿"}</div>
+                  <div className="t">
+                    <b>{s.name}</b>
+                    <span>
+                      {s.doseLabel ? `${s.doseLabel} ${t("/ Tag", lang)}` : t("ohne Mengenangabe", lang)}
+                      {s.vorgabeDose && ` · ${t("deine Angabe", lang)}`}
+                      {s.eigen ? ` · ${t("Eigener Eintrag", lang)}` : ""}
+                    </span>
+                  </div>
+                </button>
+                <button
+                  className={`sup ${taken ? "on" : ""}`}
+                  onClick={() => toggleSupplementIntake(todayKey, s.id)}
+                  aria-label={t("Als genommen markieren", lang)}
+                  aria-pressed={taken}
+                >
+                  ✓
+                </button>
+              </div>
 
               {isOpen && (
                 <div style={{ padding: "10px 0 16px" }}>
-                  {(s.quelle?.doseGroups ?? [{ label: "", ingredients: s.quelle?.ingredients ?? [] }]).map((group) => (
-                    <div key={group.label} style={{ marginBottom: 10 }}>
-                      {group.label && (
-                        <div className="card-h" style={{ color: "var(--coral)", marginBottom: 6 }}>
-                          {group.label}
-                        </div>
-                      )}
-                      {group.ingredients.map((ing) => (
-                        <div
-                          key={ing.label}
-                          style={{
-                            display: "flex",
-                            justifyContent: "space-between",
-                            gap: 12,
-                            fontSize: 12.5,
-                            padding: "5px 0",
-                            borderBottom: "1px solid var(--line)",
-                          }}
-                        >
-                          <span style={{ color: "var(--ink)" }}>{ing.label}</span>
-                          <span style={{ color: "var(--muted)", flexShrink: 0 }}>
-                            {ing.amount} {ing.unit}
-                          </span>
-                        </div>
-                      ))}
-                    </div>
-                  ))}
-
-                  {s.quelle?.contraindications?.map((c: string) => (
-                    <div
-                      key={c}
-                      className="infobox"
-                      style={{ background: "var(--tint-coral)", color: "var(--ink)" }}
-                    >
-                      <b style={{ color: "var(--coral)" }}>{t("Nicht geeignet bei:", lang)}</b> {c}
-                    </div>
-                  ))}
-
-                  {s.quelle?.flag && (
-                    <div className="infobox">
-                      <b>{t("Hinweis:", lang)}</b> {s.quelle.flag}
-                    </div>
-                  )}
+                  {details(s)}
 
                   {/* Ab hier gehoert der Eintrag ihr. Die Vorgabe bleibt daneben
                       stehen, damit sich weiter sagen laesst, was aus dem
@@ -379,8 +286,8 @@ export default function SupplementsPage() {
                           {t("Eintrag löschen", lang)}
                         </button>
                       ) : (
-                        <button className="edit" onClick={() => setSupplementOverride(s.id, { hidden: true })}>
-                          {t("Ausblenden", lang)}
+                        <button className="edit" onClick={() => vonListeNehmen(s)}>
+                          {t("Von meiner Liste nehmen", lang)}
                         </button>
                       )}
                     </div>
@@ -390,34 +297,125 @@ export default function SupplementsPage() {
             </div>
           );
         })}
-      </div>
-      {versteckte.length > 0 && (
-        <div className="card">
-          <button
-            className="card-h"
-            style={{ width: "100%", background: "none", border: "none", fontFamily: "inherit", cursor: "pointer", textAlign: "left" }}
-            onClick={() => setZeigeAusgeblendete((v) => !v)}
-          >
-            {t("Ausgeblendet", lang)} ({versteckte.length})
-            <span className="meta">{zeigeAusgeblendete ? "−" : "+"}</span>
+
+        <div className="addfield">
+          <input
+            type="text"
+            value={newSupplementName}
+            onChange={(e) => setNewSupplementName(e.target.value)}
+            onKeyDown={(e) => e.key === "Enter" && handleAddCustomSupplement()}
+            placeholder={t("+ Eigenes Supplement", lang)}
+          />
+          <button onClick={handleAddCustomSupplement} disabled={!newSupplementName.trim()} style={{ opacity: newSupplementName.trim() ? 1 : 0.4 }}>
+            +
           </button>
-          {/* Ausgeblendetes verschwindet nicht, es zieht nur um. Sonst waere ein
-              Fehlgriff endgueltig und die Vorgabe waere weg. */}
-          {zeigeAusgeblendete &&
-            versteckte.map((e) => (
-              <div key={e.id} className="row">
-                <div className="dot ic-blue">🌿</div>
-                <div className="t">
-                  <b>{e.name}</b>
-                  <span>{e.doseLabel}</span>
-                </div>
-                <button className="edit" onClick={() => setSupplementOverride(e.id, { hidden: false })}>
-                  {t("Wieder einblenden", lang)}
+        </div>
+      </div>
+
+      <div className="card" style={{ background: "var(--tint-coral)" }}>
+        <div className="card-h" style={{ color: "var(--coral)" }}>{t("Woher die Vorschläge kommen", lang)}</div>
+        <p style={{ fontSize: 12.5, lineHeight: 1.6, color: "var(--ink)" }}>
+          {t(
+            "Die Einträge unten stammen aus dem Blueprint-Protokoll von Bryan Johnson, dem Grundgedanken von Rhythmus seit Projektstart. Es ist das Protokoll einer einzelnen Person, keine medizinische Vorgabe und keine individuelle Beratung. Auf deine Liste kommt davon nur, was du selbst übernimmst – besprich das vorher mit deiner Ärztin oder deinem Arzt.",
+            lang,
+          )}
+        </p>
+        <p style={{ fontSize: 11.5, lineHeight: 1.6, color: "var(--muted)", marginTop: 8 }}>
+          {t(
+            "Rhythmus verkauft nichts, nennt keine Marke und verlinkt keinen Händler. Was hier steht, sind Wirkstoffe und Mengen – wo du ein Präparat kaufst und welches, entscheidest du.",
+            lang,
+          )}
+        </p>
+      </div>
+
+      <div className="infobox" style={{ marginBottom: 14 }}>
+        <b>
+          {t("Herstellerangaben, Stand", lang)}{" "}
+          {format(new Date(SUPPLEMENTS_SOURCE_DATE), datePattern("d. MMMM yyyy", lang), { locale })}.
+        </b>{" "}
+        {t(
+          "Keine unabhängige Laboranalyse. Bitte vor Einnahme gegen das Etikett deines Präparats prüfen und Rücksprache mit Ärztin oder Arzt halten.",
+          lang,
+        )}
+      </div>
+
+      {katalog.length > 0 && (
+        <div className="card">
+          <div className="card-h">
+            {t("Im Blueprint-Protokoll", lang)}
+            <span style={{ color: "var(--muted)", textTransform: "none", letterSpacing: 0, fontSize: 11 }}>
+              {katalog.length} {t("Einträge", lang)}
+            </span>
+          </div>
+          <div className="shelp" style={{ marginTop: -4 }}>
+            {t("Zum Nachschlagen. Tippe einen Eintrag an, um Wirkstoffe und Gegenanzeigen zu sehen.", lang)}
+          </div>
+          {katalog.map((s) => {
+            const isOpen = openId === s.id;
+            return (
+              <div key={s.id}>
+                <button
+                  className="row"
+                  style={{
+                    width: "100%",
+                    background: "none",
+                    border: "none",
+                    borderBottom: "1px solid var(--line)",
+                    fontFamily: "inherit",
+                    cursor: "pointer",
+                    textAlign: "left",
+                  }}
+                  onClick={() => setOpenId(isOpen ? null : s.id)}
+                  aria-expanded={isOpen}
+                >
+                  <div className="dot ic-blue">🌿</div>
+                  <div className="t">
+                    <b>{s.name}</b>
+                    <span>
+                      {s.doseLabel ? `${s.doseLabel} ${t("/ Tag", lang)}` : t("ohne Mengenangabe", lang)}
+                      {s.quelle?.vegan ? ` · ${t("Vegan", lang)}` : ""}
+                    </span>
+                  </div>
+                  <div className="meta">{isOpen ? "−" : "+"}</div>
                 </button>
+
+                {isOpen && (
+                  <div style={{ padding: "10px 0 16px" }}>
+                    {details(s)}
+                    <div style={{ display: "flex", flexWrap: "wrap", gap: 12, marginTop: 12 }}>
+                      <button className="edit" onClick={() => uebernehmen(s)}>
+                        {t("Auf meine Liste", lang)}
+                      </button>
+                    </div>
+                  </div>
+                )}
               </div>
-            ))}
+            );
+          })}
         </div>
       )}
+
+      <div className="card">
+        <div className="card-h">{t("Zyklusrelevanz", lang)}</div>
+        <div className="shelp" style={{ marginTop: -4 }}>
+          {t(
+            "Aus dem Fitnessplan-Projekt: welcher Nährstofffokus in welcher Zyklusphase im Vordergrund steht. Das ist Ernährungswissen, keine Einnahmeempfehlung – nichts davon landet automatisch auf deiner Liste.",
+            lang,
+          )}
+        </div>
+        {cycleNotes.map((n) => (
+          <div key={n.phase} className="row">
+            <div className="dot" style={{ background: n.phaseInfo.colorSoft, color: n.phaseInfo.color }}>
+              ●
+            </div>
+            <div className="t">
+              <b style={{ color: n.phaseInfo.color }}>{n.phaseInfo.label}</b>
+              <span>{n.focus}</span>
+              <span style={{ display: "block", marginTop: 3 }}>{n.hint}</span>
+            </div>
+          </div>
+        ))}
+      </div>
 
       <SourceNote topic="supplemente" />
     </AppScreen>

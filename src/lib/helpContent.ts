@@ -106,7 +106,7 @@ const DE: HelpContent = {
     },
     {
       title: "Supplemente",
-      text: 'Zeigt eine Blueprint-inspirierte Liste mit Wirkstoffen und Dosierung – herstellerneutral, ohne Markennamen und ohne Links zu einem Händler. Oben kannst du unter "Heute einnehmen" abhaken, was du genommen hast; vorgemerkt ist, was zu deiner aktuellen Zyklusphase passt. Die ganze Liste ist deine: Du kannst eigene Einträge anlegen, Dosis und Notiz überall ändern und Einträge ausblenden, die für dich nicht infrage kommen.',
+      text: 'Oben steht, warum vor jeder Nahrungsergänzung das Blutbild kommt. Darunter ist deine Liste: Sie ist anfangs leer und enthält nur, was du selbst einträgst oder aus dem Blueprint-Protokoll übernimmst. Dort hakst du ab, was du genommen hast, und kannst Dosis und Notiz ändern. Weiter unten stehen die Einträge des Protokolls zum Nachschlagen – herstellerneutral, ohne Markennamen und ohne Links zu einem Händler. Nach der Zyklusphase richtet sich auf dieser Seite nichts automatisch.',
     },
     {
       title: "Symptome",
@@ -146,7 +146,7 @@ const DE: HelpContent = {
     },
     {
       q: "Was hat es mit dem Blueprint-inspirierten Supplement-Stack auf sich?",
-      a: "Die Auswahl orientiert sich am Blueprint-Protokoll von Bryan Johnson – dem ursprünglichen Grundgedanken hinter Rhythmus – und überträgt dessen Ansatz einer auf Langlebigkeit ausgerichteten Supplement-Einnahme auf diese App. Rhythmus nennt dabei keine Marke, verlinkt keinen Händler und verkauft nichts; es stehen nur Wirkstoffe und Mengen da. Welches Präparat du nimmst und wo du es kaufst, entscheidest du. Die Mengenangaben sind nicht unabhängig laboranalysiert – vor Einnahme immer das Etikett deines Präparats prüfen.",
+      a: "Die Auswahl orientiert sich am Blueprint-Protokoll von Bryan Johnson – dem ursprünglichen Grundgedanken hinter Rhythmus – und überträgt dessen Ansatz einer auf Langlebigkeit ausgerichteten Supplement-Einnahme auf diese App. Rhythmus nennt dabei keine Marke, verlinkt keinen Händler und verkauft nichts; es stehen nur Wirkstoffe und Mengen da. Auf deine Liste kommt davon nur, was du selbst übernimmst. Welches Präparat du nimmst und wo du es kaufst, entscheidest du. Die Mengenangaben sind nicht unabhängig laboranalysiert – vor Einnahme immer das Etikett deines Präparats prüfen.",
     },
     {
       q: "Ist das, was Rhythmus vorschlägt, medizinischer Rat?",
@@ -229,7 +229,7 @@ const EN: HelpContent = {
     },
     {
       title: "Supplements",
-      text: 'Shows the full Blueprint-inspired product catalogue with dosage and active ingredients. At the top of the page you can tick off under "Take today" what you have already taken — the products matching your current cycle phase are preselected. Supplements of your own that are not in the catalogue can be added via "+ Custom supplement".',
+      text: 'At the top it explains why a blood test comes before any supplement. Below that is your list: it starts empty and holds only what you add yourself or adopt from the Blueprint protocol. There you tick off what you have taken and can change dose and note. Further down, the entries of the protocol are listed for reference — brand-neutral, with no product names and no links to a retailer. Nothing on this page follows your cycle phase automatically.',
     },
     {
       title: "Symptoms",
@@ -269,7 +269,7 @@ const EN: HelpContent = {
     },
     {
       q: "What is the Blueprint-inspired supplement stack about?",
-      a: "The selection follows the Blueprint protocol by Bryan Johnson — the original founding idea behind Rhythmus — and carries its approach of longevity-oriented supplementation into this app. Rhythmus names no brand, links to no retailer and sells nothing; all you see are active ingredients and amounts. Which preparation you take, and where you buy it, is your decision. The amounts are not independently lab-tested — always check the label of your own product before taking anything.",
+      a: "The selection follows the Blueprint protocol by Bryan Johnson — the original founding idea behind Rhythmus — and carries its approach of longevity-oriented supplementation into this app. Rhythmus names no brand, links to no retailer and sells nothing; all you see are active ingredients and amounts. Only what you adopt yourself ends up on your list. Which preparation you take, and where you buy it, is your decision. The amounts are not independently lab-tested — always check the label of your own product before taking anything.",
     },
     {
       q: "Is what Rhythmus suggests medical advice?",
@@ -352,7 +352,7 @@ const ES: HelpContent = {
     },
     {
       title: "Suplementos",
-      text: 'Muestra el catálogo completo inspirado en Blueprint, con dosis y principios activos. Arriba en la página puedes marcar en "Tomar hoy" lo que ya has tomado — vienen preseleccionados los productos que encajan con tu fase actual. Los suplementos propios que no estén en el catálogo se añaden con "+ Suplemento propio".',
+      text: 'Arriba se explica por qué la analítica va antes que cualquier suplemento. Debajo está tu lista: empieza vacía y solo contiene lo que añades tú o adoptas del protocolo Blueprint. Ahí marcas lo que has tomado y puedes cambiar dosis y nota. Más abajo aparecen las entradas del protocolo para consultar — sin marcas y sin enlaces a ninguna tienda. Nada en esta página se ajusta automáticamente a tu fase del ciclo.',
     },
     {
       title: "Síntomas",
@@ -392,7 +392,7 @@ const ES: HelpContent = {
     },
     {
       q: "¿Qué hay detrás de la pauta de suplementos inspirada en Blueprint?",
-      a: "La selección se orienta en el protocolo Blueprint de Bryan Johnson — la idea original que hay detrás de Rhythmus — y traslada a esta app su enfoque de una suplementación orientada a la longevidad. Rhythmus no nombra ninguna marca, no enlaza a ninguna tienda y no vende nada; solo aparecen principios activos y cantidades. Qué preparado tomas y dónde lo compras lo decides tú. Las cantidades no están analizadas en un laboratorio independiente — antes de tomar nada, revisa siempre la etiqueta de tu producto.",
+      a: "La selección se orienta en el protocolo Blueprint de Bryan Johnson — la idea original que hay detrás de Rhythmus — y traslada a esta app su enfoque de una suplementación orientada a la longevidad. Rhythmus no nombra ninguna marca, no enlaza a ninguna tienda y no vende nada; solo aparecen principios activos y cantidades. A tu lista solo pasa lo que adoptas tú. Qué preparado tomas y dónde lo compras lo decides tú. Las cantidades no están analizadas en un laboratorio independiente — antes de tomar nada, revisa siempre la etiqueta de tu producto.",
     },
     {
       q: "¿Lo que propone Rhythmus es consejo médico?",

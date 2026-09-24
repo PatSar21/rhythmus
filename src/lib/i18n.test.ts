@@ -92,7 +92,7 @@ describe("Supplementliste", () => {
     }
     for (const n of CYCLE_SUPPLEMENT_NOTES) {
       texte.add(n.focus);
-      texte.add(n.gaps);
+      texte.add(n.hint);
     }
     const fehltEn = [...texte].filter((x) => t(x, "en") === x && !GLEICH_EN.has(x));
     const fehltEs = [...texte].filter((x) => t(x, "es") === x && !GLEICH_ES.has(x));
@@ -104,5 +104,24 @@ describe("Supplementliste", () => {
     const alles = JSON.stringify(SUPPLEMENTS);
     expect(alles).not.toContain("sunday");
     expect(alles).not.toContain("http");
+  });
+
+  it("zeigt keine frueheren Produktnamen", () => {
+    // Die IDs tragen sie noch (daran haengen gespeicherte Eintraege), sichtbar
+    // darf keiner davon sein. "Long-Vty" stand nach dem Umbau noch in einem
+    // Hinweis, weil der Test oben nur nach dem Haendler suchte.
+    const sichtbar = SUPPLEMENTS.flatMap((s) => [
+      s.name,
+      s.doseLabel,
+      s.flag ?? "",
+      ...(s.contraindications ?? []),
+      ...s.ingredients.map((i) => i.label),
+      ...(s.doseGroups ?? []).flatMap((g) => [g.label, ...g.ingredients.map((i) => i.label)]),
+    ])
+      .join(" ")
+      .toLowerCase();
+    for (const marke of ["long-vty", "long vty", "bioastin", "sunglow", "23000"]) {
+      expect(sichtbar).not.toContain(marke);
+    }
   });
 });

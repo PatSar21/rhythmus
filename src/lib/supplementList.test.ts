@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { ausgeblendete, baueListe, setzeAbweichung, sichtbare } from "./supplementList";
+import { baueListe, meineListe, protokollKatalog, setzeAbweichung, uebernimmBisherigeAuswahl } from "./supplementList";
 import type { Supplement } from "./supplements";
 import type { CustomSupplement, SupplementOverride } from "./types";
 
@@ -33,10 +33,18 @@ describe("baueListe", () => {
     expect(liste[2].quelle).toBeNull();
   });
 
-  it("trennt Sichtbares von Ausgeblendetem", () => {
-    const liste = baueListe([{ id: "b", hidden: true }], [], VORGABEN);
-    expect(sichtbare(liste).map((e) => e.id)).toEqual(["a"]);
-    expect(ausgeblendete(liste).map((e) => e.id)).toEqual(["b"]);
+  it("setzt ohne ihr Zutun nichts auf ihre Liste", () => {
+    // Das Protokoll ist ein Katalog, keine Vorbelegung.
+    const liste = baueListe([], [], VORGABEN);
+    expect(meineListe(liste)).toEqual([]);
+    expect(protokollKatalog(liste).map((e) => e.id)).toEqual(["a", "b"]);
+  });
+
+  it("trennt Uebernommenes vom Katalog, eigene Eintraege stehen immer auf der Liste", () => {
+    const eigene: CustomSupplement[] = [{ id: "x", name: "Vitamin C" }];
+    const liste = baueListe([{ id: "b", adopted: true }], eigene, VORGABEN);
+    expect(meineListe(liste).map((e) => e.id)).toEqual(["b", "x"]);
+    expect(protokollKatalog(liste).map((e) => e.id)).toEqual(["a"]);
   });
 
   it("behandelt Leerzeichen wie keine Angabe", () => {
@@ -67,8 +75,46 @@ describe("setzeAbweichung", () => {
   });
 
   it("laesst andere Eintraege in Ruhe", () => {
-    const vorher: SupplementOverride[] = [{ id: "a", hidden: true }, { id: "b", note: "x" }];
-    const nachher = setzeAbweichung(vorher, "a", { hidden: false });
+    const vorher: SupplementOverride[] = [{ id: "a", adopted: true }, { id: "b", note: "x" }];
+    const nachher = setzeAbweichung(vorher, "a", { adopted: false });
     expect(nachher).toEqual([{ id: "b", note: "x" }]);
+  });
+
+  it("behaelt die eigene Dosis, wenn sie einen Eintrag von der Liste nimmt", () => {
+    // Uebernimmt sie ihn spaeter wieder, ist ihre Angabe noch da.
+    const vorher: SupplementOverride[] = [{ id: "a", adopted: true, doseLabel: "2 Kapseln" }];
+    expect(setzeAbweichung(vorher, "a", { adopted: false })).toEqual([{ id: "a", doseLabel: "2 Kapseln" }]);
+  });
+});
+
+describe("uebernimmBisherigeAuswahl", () => {
+  const IDS = ["a", "b", "c"];
+
+  it("uebernimmt nichts, wenn sie die Liste nie benutzt hat", () => {
+    expect(uebernimmBisherigeAuswahl([], [], IDS)).toEqual([]);
+  });
+
+  it("uebernimmt, was je abgehakt wurde", () => {
+    const logs = [{ date: "2026-09-01", takenIds: ["b", "eigen-1"] }];
+    expect(uebernimmBisherigeAuswahl([], logs, IDS)).toEqual([{ id: "b", adopted: true }]);
+  });
+
+  it("uebernimmt, was sie in Dosis oder Notiz geaendert hat, und behaelt die Angabe", () => {
+    const vorher: SupplementOverride[] = [{ id: "a", doseLabel: "2 Kapseln" }, { id: "c", note: "abends" }];
+    expect(uebernimmBisherigeAuswahl(vorher, [], IDS)).toEqual([
+      { id: "a", doseLabel: "2 Kapseln", adopted: true },
+      { id: "c", note: "abends", adopted: true },
+    ]);
+  });
+
+  it("laesst Ausgeblendetes draussen, auch wenn es frueher abgehakt war", () => {
+    const vorher: SupplementOverride[] = [{ id: "b", hidden: true }];
+    const logs = [{ date: "2026-08-01", takenIds: ["b"] }];
+    expect(uebernimmBisherigeAuswahl(vorher, logs, IDS)).toEqual([]);
+  });
+
+  it("aendert nichts, wenn es ein zweites Mal laeuft", () => {
+    const einmal = uebernimmBisherigeAuswahl([{ id: "a", note: "x" }], [{ date: "2026-09-01", takenIds: ["b"] }], IDS);
+    expect(uebernimmBisherigeAuswahl(einmal, [], IDS)).toEqual(einmal);
   });
 });

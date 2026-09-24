@@ -57,7 +57,6 @@ const DE_EN: Record<string, string> = {
     "Calcium: 1000 mg/day (dairy, fortified plant drinks, leafy greens)",
   "Kohlenhydrate hoch an Trainingstagen": "Carbs high on training days",
   "Vitamin D3, besonders Herbst/Winter": "Vitamin D3, especially autumn/winter",
-  "Kreatin 3–5 g/Tag": "Creatine 3–5 g/day",
   "Omega-3, falls wenig fetter Fisch": "Omega-3, if you eat little fatty fish",
   "Eisen nur bei nachgewiesenem Mangel": "Iron only if a deficiency is confirmed",
 
@@ -97,7 +96,6 @@ const DE_EN: Record<string, string> = {
   "Kalzium 1200 mg/Tag": "Calcium 1200 mg/day",
   "Ballaststoffe hoch für Blutzuckerstabilität": "Fiber high for blood sugar stability",
   "Vitamin D3 + K2": "Vitamin D3 + K2",
-  "Kreatin, ggf. auf 5 g/Tag": "Creatine, up to 5 g/day if needed",
   "Magnesium – trägt zur normalen Funktion des Nervensystems bei":
     "Magnesium — contributes to the normal functioning of the nervous system",
   "Omega-3, B-Vitamin-Komplex – tragen zur normalen psychischen Funktion bei":
@@ -558,9 +556,6 @@ const DE_EN: Record<string, string> = {
   "kcal": "kcal",
   "Zutaten für deine heutigen Empfehlungen, automatisch zusammengestellt.":
     "Ingredients for today's recommendations, put together automatically.",
-  "Heute einnehmen": "Take today",
-  "Für deine aktuelle Phase ist kein Produkt aus dem Sortiment getaggt.":
-    "No product in the range is tagged for your current phase.",
   "Als genommen markieren": "Mark as taken",
   "+ Eigenes Supplement": "+ Custom supplement",
   "Anpassen": "Adjust",
@@ -620,9 +615,6 @@ const DE_EN: Record<string, string> = {
   "← Ernährung": "← Nutrition",
   "Eigener Bereich, getrennt von den allgemeinen Lebensphasen-Empfehlungen – konkrete Produkte mit Dosierung und Wirkstoffen.":
     "A dedicated area, separate from the general life-stage guidance — specific products with dosage and active ingredients.",
-  "Woher diese Auswahl kommt": "Where this selection comes from",
-  "Diese Auswahl orientiert sich am Blueprint-Protokoll von Bryan Johnson – dem Grundgedanken von Rhythmus seit Projektstart – und überträgt dessen Ansatz einer optimierten, auf Langlebigkeit ausgerichteten Supplement-Aufnahme auf diese App. Keine medizinische Vorgabe und keine individuelle Beratung, sondern ein Ausgangspunkt für dein eigenes Protokoll – besprich ihn mit deiner Ärztin oder deinem Arzt.":
-    "This selection follows Bryan Johnson's Blueprint protocol — the founding idea behind Rhythmus — applying its approach to optimized, longevity-focused supplement intake to this app. Not medical guidance and not individual advice, but a starting point for your own protocol — discuss it with your doctor.",
   "Herstellerangaben, Stand": "Manufacturer data, as of",
   "Keine unabhängige Laboranalyse. Bitte vor Einnahme gegen die aktuelle Produktseite bzw. das Etikett prüfen und Rücksprache mit Ärztin oder Arzt halten.":
     "Not independently lab-tested. Please verify against the current product page or label before taking, and consult your doctor.",
@@ -631,16 +623,11 @@ const DE_EN: Record<string, string> = {
   "Nicht geeignet bei:": "Not suitable for:",
   "Hinweis:": "Note:",
   "Zyklusrelevanz": "Cycle relevance",
-  "Aus dem Fitnessplan-Projekt: welcher Nährstofffokus in welcher Zyklusphase im Vordergrund steht, und wo das aktuelle Sortiment das schon abdeckt.":
-    "From the fitness-plan project: which nutrients are the focus in each cycle phase, and where the current range already covers that.",
   "Protein hoch, komplexe Kohlenhydrate, Fermentiertes für die Darmflora": "High protein, complex carbs, fermented foods for gut health",
   "Antioxidantien, Zink": "Antioxidants, zinc",
   "Kalzium, Vitamin B6 (trägt zur Regulierung der Hormontätigkeit bei), Magnesium":
     "Calcium, vitamin B6 (contributes to the regulation of hormonal activity), magnesium",
-  "Kein spezifisches Supplement nötig – der Fokus liegt hier auf Ernährung, nicht auf Nahrungsergänzung.":
-    "No specific supplement needed here — the focus is on food, not supplementation.",
 
-  "Long-Vty All in One Komplex": "Long-Vty All in One Complex",
   "Vitamin K2 MK7 Tropfen 100µg": "Vitamin K2 MK7 drops 100µg",
   "Lycopin-Kapseln (LycoBeads 20 %)": "Lycopene capsules (LycoBeads 20%)",
   "Astaxanthin BioAstin 8 mg": "Astaxanthin BioAstin 8 mg",
@@ -704,8 +691,6 @@ const DE_EN: Record<string, string> = {
 
   "Schwangerschaft, Stillzeit, unter 18 Jahren. Medikamenteneinnahme nur unter ärztlicher Aufsicht.":
     "Pregnancy, breastfeeding, under 18 years old. Only take alongside other medication under medical supervision.",
-  "In Kombination mit Long-Vty-Komplex ergibt sich eine K2-Gesamtzufuhr von ca. 125 µg/Tag.":
-    "Combined with Long-Vty Complex, total K2 intake is about 125 µg/day.",
   "Säuglinge, Kinder/Jugendliche unter 14 Jahren. Nicht mit weiteren Astaxanthinester-Präparaten am selben Tag kombinieren.":
     "Infants, children/adolescents under 14 years old. Don't combine with other astaxanthin ester products on the same day.",
   "Kinder unter 7 Jahren.": "Children under 7 years old.",
@@ -1996,19 +1981,9 @@ const DE_EN: Record<string, string> = {
   "Notiz, z. B. woher die Empfehlung stammt": "Note, e.g. where the recommendation came from",
   "Dosis & Notiz ändern": "Change dose & note",
   "Eintrag löschen": "Delete entry",
-  "Ausblenden": "Hide",
-  "Ausgeblendet": "Hidden",
-  "Wieder einblenden": "Show again",
-  "Für deine aktuelle Phase ist nichts aus der Liste vorgemerkt.": "Nothing from the list is pencilled in for your current phase.",
   "Keine unabhängige Laboranalyse. Bitte vor Einnahme gegen das Etikett deines Präparats prüfen und Rücksprache mit Ärztin oder Arzt halten.": "Not independently lab-tested. Please check against the label of your own product before taking anything, and talk to your doctor.",
-  "Aus dem Fitnessplan-Projekt: welcher Nährstofffokus in welcher Zyklusphase im Vordergrund steht, und wo die Liste oben das schon abdeckt.": "From the fitness plan project: which nutrients matter in which cycle phase, and where the list above already covers that.",
   "Deine Liste": "Your list",
   "Einträge": "entries",
-  "Tippe einen Eintrag an, um Wirkstoffe zu sehen. Dosis und Notiz kannst du überall ändern, Einträge ausblenden und eigene ergänzen.": "Tap an entry to see its ingredients. You can change dose and note anywhere, hide entries and add your own.",
-  "Eisen und Magnesium deckt der Zyklus-Komplex ab – ein separates Eisenpräparat lohnt sich trotzdem erst nach einem Blutbild mit Ferritinwert.": "The cycle complex covers iron and magnesium — a separate iron supplement is still only worth it after a blood test that includes ferritin.",
-  "Zink steckt im Zyklus-Komplex (Fokus Menstruation und Lutealphase) – etwas eigens für den Eisprung steht nicht auf der Liste.": "Zinc sits in the cycle complex (focused on menstruation and the luteal phase) — there's nothing on the list specifically for ovulation.",
-  "Vitamin B6 und Magnesium deckt der Zyklus-Komplex ab. Kalzium bleibt eine Lücke.": "The cycle complex covers vitamin B6 and magnesium. Calcium remains a gap.",
-  "Deckt Eisen, Magnesium, Vitamin B6 und Zink in einem Produkt ab – separate Einzelpräparate dafür sind bei Einnahme meist nicht zusätzlich nötig. Genaue mg-Angaben stehen auf dem Etikett des jeweiligen Praeparats.": "Covers iron, magnesium, vitamin B6 and zinc in one preparation — separate single supplements for these are usually not needed alongside. Exact mg figures are on the label of your own product.",
   "Basis-Komplex (NR, CAAKG, Coenzym Q10)": "Base complex (NR, CAAKG, coenzyme Q10)",
   "Vitamin K2 (MK7), Tropfen 100 µg": "Vitamin K2 (MK7), drops 100 µg",
   "Astaxanthin 8 mg": "Astaxanthin 8 mg",
@@ -2016,6 +1991,40 @@ const DE_EN: Record<string, string> = {
   "Zyklus-Komplex (Eisen, Magnesium, B6, Zink, Pflanzenextrakte)": "Cycle complex (iron, magnesium, B6, zinc, plant extracts)",
   "Melatonin, pflanzlich 1 mg": "Melatonin, plant-based 1 mg",
   "Kollagenhydrolysat, Pulver": "Collagen hydrolysate, powder",
+  "Enthält Eisen, Magnesium, Vitamin B6 und Zink. Wer daneben ein Multivitamin oder Einzelpräparate nimmt, nimmt diese Stoffe doppelt. Das Protokoll nennt keine Mengen – sie stehen auf dem Etikett des jeweiligen Präparats.":
+    "Contains iron, magnesium, vitamin B6 and zinc. Anyone also taking a multivitamin or single supplements takes these twice. The protocol gives no amounts — they are on the label of your own product.",
+  "Zusammen mit dem Basis-Komplex ergibt sich eine K2-Gesamtzufuhr von ca. 125 µg/Tag.":
+    "Together with the base complex, total K2 intake is about 125 µg/day.",
+  "Ob Eisen fehlt, zeigt der Ferritinwert im Blutbild – erst danach lohnt sich die Frage nach einem Präparat.":
+    "Whether iron is low shows in the ferritin value of a blood test — only then is a supplement worth considering.",
+  "Der Fokus liegt hier auf der Ernährung, nicht auf Nahrungsergänzung.":
+    "The focus here is on food, not supplements.",
+  "Beides kommt gut über die Ernährung: Zink etwa aus Hülsenfrüchten, Nüssen und Vollkorn, Antioxidantien aus Obst und Gemüse.":
+    "Both come easily from food: zinc from pulses, nuts and whole grains, antioxidants from fruit and vegetables.",
+  "Kalzium und Magnesium stecken etwa in Milchprodukten, grünem Gemüse und Nüssen. Ob ein Präparat sinnvoll ist, klärt das Gespräch mit Ärztin oder Arzt.":
+    "Calcium and magnesium are found in dairy, green vegetables and nuts, for example. Whether a supplement makes sense is something to settle with your doctor.",
+  "auf deiner Liste":
+    "on your list",
+  "Hier steht nur, was du selbst einträgst oder unten aus dem Protokoll übernimmst. Solange die Liste leer ist, schlägt dir die App nichts zur Einnahme vor.":
+    "This only shows what you add yourself or adopt from the protocol below. As long as the list is empty, the app suggests nothing for you to take.",
+  "Hake ab, was du heute genommen hast. Tippe auf einen Eintrag für Wirkstoffe, Dosis und Notiz.":
+    "Tick off what you took today. Tap an entry for ingredients, dose and note.",
+  "Von meiner Liste nehmen":
+    "Remove from my list",
+  "Woher die Vorschläge kommen":
+    "Where the entries come from",
+  "Die Einträge unten stammen aus dem Blueprint-Protokoll von Bryan Johnson, dem Grundgedanken von Rhythmus seit Projektstart. Es ist das Protokoll einer einzelnen Person, keine medizinische Vorgabe und keine individuelle Beratung. Auf deine Liste kommt davon nur, was du selbst übernimmst – besprich das vorher mit deiner Ärztin oder deinem Arzt.":
+    "The entries below come from Bryan Johnson's Blueprint protocol, the founding idea behind Rhythmus. It is one person's protocol, not a medical guideline and not individual advice. Only what you adopt yourself ends up on your list — talk it through with your doctor first.",
+  "Im Blueprint-Protokoll":
+    "In the Blueprint protocol",
+  "Zum Nachschlagen. Tippe einen Eintrag an, um Wirkstoffe und Gegenanzeigen zu sehen.":
+    "For reference. Tap an entry to see ingredients and contraindications.",
+  "Auf meine Liste":
+    "Add to my list",
+  "Aus dem Fitnessplan-Projekt: welcher Nährstofffokus in welcher Zyklusphase im Vordergrund steht. Das ist Ernährungswissen, keine Einnahmeempfehlung – nichts davon landet automatisch auf deiner Liste.":
+    "From the fitness plan project: which nutrients are in focus in which cycle phase. This is nutrition knowledge, not a recommendation to take anything — none of it lands on your list automatically.",
+  "Kreatin (Menge laut Herstellerangabe)":
+    "Creatine (amount as stated by the manufacturer)",
 };
 
 /** Deutsch → Spanisch. Aufbau wie DE_EN; fehlt ein Eintrag, bleibt der deutsche Text stehen. */
@@ -2071,7 +2080,6 @@ const DE_ES: Record<string, string> = {
     "Calcio: 1000 mg/día (lácteos, bebidas vegetales enriquecidas, hoja verde)",
   "Kohlenhydrate hoch an Trainingstagen": "Carbohidratos altos en los días de entrenamiento",
   "Vitamin D3, besonders Herbst/Winter": "Vitamina D3, sobre todo en otoño e invierno",
-  "Kreatin 3–5 g/Tag": "Creatina 3–5 g/día",
   "Omega-3, falls wenig fetter Fisch": "Omega-3, si comes poco pescado azul",
   "Eisen nur bei nachgewiesenem Mangel": "Hierro solo con deficiencia confirmada",
   "Kernjahre": "Años centrales",
@@ -2111,7 +2119,6 @@ const DE_ES: Record<string, string> = {
   "Kalzium 1200 mg/Tag": "Calcio 1200 mg/día",
   "Ballaststoffe hoch für Blutzuckerstabilität": "Fibra alta para estabilizar la glucosa",
   "Vitamin D3 + K2": "Vitamina D3 + K2",
-  "Kreatin, ggf. auf 5 g/Tag": "Creatina, si hace falta hasta 5 g/día",
   "Magnesium – trägt zur normalen Funktion des Nervensystems bei":
     "Magnesio — contribuye al funcionamiento normal del sistema nervioso",
   "Omega-3, B-Vitamin-Komplex – tragen zur normalen psychischen Funktion bei":
@@ -2586,9 +2593,6 @@ const DE_ES: Record<string, string> = {
   "kcal": "kcal",
   "Zutaten für deine heutigen Empfehlungen, automatisch zusammengestellt.":
     "Ingredientes de tus recomendaciones de hoy, reunidos automáticamente.",
-  "Heute einnehmen": "Tomar hoy",
-  "Für deine aktuelle Phase ist kein Produkt aus dem Sortiment getaggt.":
-    "No hay ningún producto del catálogo marcado para tu fase actual.",
   "Als genommen markieren": "Marcar como tomado",
   "+ Eigenes Supplement": "+ Suplemento propio",
   "Anpassen": "Ajustar",
@@ -2649,9 +2653,6 @@ const DE_ES: Record<string, string> = {
   "← Ernährung": "← Nutrición",
   "Eigener Bereich, getrennt von den allgemeinen Lebensphasen-Empfehlungen – konkrete Produkte mit Dosierung und Wirkstoffen.":
     "Un apartado propio, separado de las recomendaciones generales por etapa vital — productos concretos con dosis y principios activos.",
-  "Woher diese Auswahl kommt": "De dónde viene esta selección",
-  "Diese Auswahl orientiert sich am Blueprint-Protokoll von Bryan Johnson – dem Grundgedanken von Rhythmus seit Projektstart – und überträgt dessen Ansatz einer optimierten, auf Langlebigkeit ausgerichteten Supplement-Aufnahme auf diese App. Keine medizinische Vorgabe und keine individuelle Beratung, sondern ein Ausgangspunkt für dein eigenes Protokoll – besprich ihn mit deiner Ärztin oder deinem Arzt.":
-    "Esta selección se orienta en el protocolo Blueprint de Bryan Johnson — la idea de fondo de Rhythmus desde el inicio del proyecto — y traslada a esta app su enfoque de una suplementación optimizada y orientada a la longevidad. No es una indicación médica ni un asesoramiento individual, sino un punto de partida para tu propio protocolo: coméntalo con tu médica o médico.",
   "Herstellerangaben, Stand": "Datos del fabricante, a fecha de",
   "Keine unabhängige Laboranalyse. Bitte vor Einnahme gegen die aktuelle Produktseite bzw. das Etikett prüfen und Rücksprache mit Ärztin oder Arzt halten.":
     "Sin análisis de laboratorio independiente. Antes de tomarlos, compruébalo con la página actual del producto o la etiqueta y consulta con tu médica o médico.",
@@ -2660,16 +2661,11 @@ const DE_ES: Record<string, string> = {
   "Nicht geeignet bei:": "No adecuado en caso de:",
   "Hinweis:": "Aviso:",
   "Zyklusrelevanz": "Relevancia para el ciclo",
-  "Aus dem Fitnessplan-Projekt: welcher Nährstofffokus in welcher Zyklusphase im Vordergrund steht, und wo das aktuelle Sortiment das schon abdeckt.":
-    "Del proyecto del plan de fitness: qué foco de nutrientes destaca en cada fase del ciclo y dónde lo cubre ya el catálogo actual.",
   "Protein hoch, komplexe Kohlenhydrate, Fermentiertes für die Darmflora":
     "Proteína alta, carbohidratos complejos, fermentados para la flora intestinal",
   "Antioxidantien, Zink": "Antioxidantes, zinc",
   "Kalzium, Vitamin B6 (trägt zur Regulierung der Hormontätigkeit bei), Magnesium":
     "Calcio, vitamina B6 (contribuye a la regulación de la actividad hormonal), magnesio",
-  "Kein spezifisches Supplement nötig – der Fokus liegt hier auf Ernährung, nicht auf Nahrungsergänzung.":
-    "No hace falta ningún suplemento específico — aquí el foco está en la alimentación, no en la suplementación.",
-  "Long-Vty All in One Komplex": "Long-Vty All in One Komplex",
   "Vitamin K2 MK7 Tropfen 100µg": "Vitamina K2 MK7 gotas 100 µg",
   "Lycopin-Kapseln (LycoBeads 20 %)": "Cápsulas de licopeno (LycoBeads 20 %)",
   "Astaxanthin BioAstin 8 mg": "Astaxantina BioAstin 8 mg",
@@ -2729,8 +2725,6 @@ const DE_ES: Record<string, string> = {
   "Kollagenhydrolysat (Typ I & III, 2000 Da)": "Colágeno hidrolizado (tipo I y III, 2000 Da)",
   "Schwangerschaft, Stillzeit, unter 18 Jahren. Medikamenteneinnahme nur unter ärztlicher Aufsicht.":
     "Embarazo, lactancia, menores de 18 años. Si tomas medicación, solo bajo supervisión médica.",
-  "In Kombination mit Long-Vty-Komplex ergibt sich eine K2-Gesamtzufuhr von ca. 125 µg/Tag.":
-    "Combinado con el complejo Long-Vty resulta una ingesta total de K2 de aprox. 125 µg/día.",
   "Säuglinge, Kinder/Jugendliche unter 14 Jahren. Nicht mit weiteren Astaxanthinester-Präparaten am selben Tag kombinieren.":
     "Lactantes, niñas, niños y adolescentes menores de 14 años. No combinar el mismo día con otros preparados de ésteres de astaxantina.",
   "Kinder unter 7 Jahren.": "Menores de 7 años.",
@@ -4118,19 +4112,9 @@ const DE_ES: Record<string, string> = {
   "Notiz, z. B. woher die Empfehlung stammt": "Nota, p. ej. de dónde viene la recomendación",
   "Dosis & Notiz ändern": "Cambiar dosis y nota",
   "Eintrag löschen": "Eliminar entrada",
-  "Ausblenden": "Ocultar",
-  "Ausgeblendet": "Ocultos",
-  "Wieder einblenden": "Volver a mostrar",
-  "Für deine aktuelle Phase ist nichts aus der Liste vorgemerkt.": "No hay nada de la lista previsto para tu fase actual.",
   "Keine unabhängige Laboranalyse. Bitte vor Einnahme gegen das Etikett deines Präparats prüfen und Rücksprache mit Ärztin oder Arzt halten.": "Sin análisis de laboratorio independiente. Antes de tomar nada, compruébalo con la etiqueta de tu producto y consulta con tu médica o médico.",
-  "Aus dem Fitnessplan-Projekt: welcher Nährstofffokus in welcher Zyklusphase im Vordergrund steht, und wo die Liste oben das schon abdeckt.": "Del proyecto del plan de entrenamiento: qué nutrientes importan en cada fase del ciclo y dónde la lista de arriba ya lo cubre.",
   "Deine Liste": "Tu lista",
   "Einträge": "entradas",
-  "Tippe einen Eintrag an, um Wirkstoffe zu sehen. Dosis und Notiz kannst du überall ändern, Einträge ausblenden und eigene ergänzen.": "Toca una entrada para ver sus principios activos. Puedes cambiar dosis y nota en cualquiera, ocultar entradas y añadir las tuyas.",
-  "Eisen und Magnesium deckt der Zyklus-Komplex ab – ein separates Eisenpräparat lohnt sich trotzdem erst nach einem Blutbild mit Ferritinwert.": "El complejo del ciclo cubre el hierro y el magnesio: un suplemento de hierro aparte solo tiene sentido tras una analítica que incluya la ferritina.",
-  "Zink steckt im Zyklus-Komplex (Fokus Menstruation und Lutealphase) – etwas eigens für den Eisprung steht nicht auf der Liste.": "El zinc está en el complejo del ciclo (centrado en la menstruación y la fase lútea): en la lista no hay nada específico para la ovulación.",
-  "Vitamin B6 und Magnesium deckt der Zyklus-Komplex ab. Kalzium bleibt eine Lücke.": "El complejo del ciclo cubre la vitamina B6 y el magnesio. El calcio sigue siendo una laguna.",
-  "Deckt Eisen, Magnesium, Vitamin B6 und Zink in einem Produkt ab – separate Einzelpräparate dafür sind bei Einnahme meist nicht zusätzlich nötig. Genaue mg-Angaben stehen auf dem Etikett des jeweiligen Praeparats.": "Cubre hierro, magnesio, vitamina B6 y zinc en un solo preparado: normalmente no hacen falta suplementos sueltos además. Las cantidades exactas en mg están en la etiqueta de tu producto.",
   "Basis-Komplex (NR, CAAKG, Coenzym Q10)": "Complejo base (NR, CAAKG, coenzima Q10)",
   "Vitamin K2 (MK7), Tropfen 100 µg": "Vitamina K2 (MK7), gotas 100 µg",
   "Astaxanthin 8 mg": "Astaxantina 8 mg",
@@ -4138,6 +4122,40 @@ const DE_ES: Record<string, string> = {
   "Zyklus-Komplex (Eisen, Magnesium, B6, Zink, Pflanzenextrakte)": "Complejo del ciclo (hierro, magnesio, B6, zinc, extractos vegetales)",
   "Melatonin, pflanzlich 1 mg": "Melatonina vegetal 1 mg",
   "Kollagenhydrolysat, Pulver": "Colágeno hidrolizado en polvo",
+  "Enthält Eisen, Magnesium, Vitamin B6 und Zink. Wer daneben ein Multivitamin oder Einzelpräparate nimmt, nimmt diese Stoffe doppelt. Das Protokoll nennt keine Mengen – sie stehen auf dem Etikett des jeweiligen Präparats.":
+    "Contiene hierro, magnesio, vitamina B6 y zinc. Quien tome además un multivitamínico o suplementos sueltos toma estas sustancias por partida doble. El protocolo no indica cantidades: están en la etiqueta de tu producto.",
+  "Zusammen mit dem Basis-Komplex ergibt sich eine K2-Gesamtzufuhr von ca. 125 µg/Tag.":
+    "Junto con el complejo base resulta una ingesta total de K2 de aprox. 125 µg/día.",
+  "Ob Eisen fehlt, zeigt der Ferritinwert im Blutbild – erst danach lohnt sich die Frage nach einem Präparat.":
+    "Si falta hierro lo muestra la ferritina en una analítica: solo después tiene sentido plantearse un suplemento.",
+  "Der Fokus liegt hier auf der Ernährung, nicht auf Nahrungsergänzung.":
+    "Aquí el foco está en la alimentación, no en los suplementos.",
+  "Beides kommt gut über die Ernährung: Zink etwa aus Hülsenfrüchten, Nüssen und Vollkorn, Antioxidantien aus Obst und Gemüse.":
+    "Ambos llegan bien con la alimentación: el zinc de legumbres, frutos secos e integrales; los antioxidantes de frutas y verduras.",
+  "Kalzium und Magnesium stecken etwa in Milchprodukten, grünem Gemüse und Nüssen. Ob ein Präparat sinnvoll ist, klärt das Gespräch mit Ärztin oder Arzt.":
+    "El calcio y el magnesio están, por ejemplo, en los lácteos, la verdura verde y los frutos secos. Si un suplemento tiene sentido, lo aclaras con tu médica o médico.",
+  "auf deiner Liste":
+    "en tu lista",
+  "Hier steht nur, was du selbst einträgst oder unten aus dem Protokoll übernimmst. Solange die Liste leer ist, schlägt dir die App nichts zur Einnahme vor.":
+    "Aquí solo aparece lo que añades tú o adoptas del protocolo de abajo. Mientras la lista esté vacía, la app no te propone nada para tomar.",
+  "Hake ab, was du heute genommen hast. Tippe auf einen Eintrag für Wirkstoffe, Dosis und Notiz.":
+    "Marca lo que has tomado hoy. Toca una entrada para ver principios activos, dosis y nota.",
+  "Von meiner Liste nehmen":
+    "Quitar de mi lista",
+  "Woher die Vorschläge kommen":
+    "De dónde vienen las entradas",
+  "Die Einträge unten stammen aus dem Blueprint-Protokoll von Bryan Johnson, dem Grundgedanken von Rhythmus seit Projektstart. Es ist das Protokoll einer einzelnen Person, keine medizinische Vorgabe und keine individuelle Beratung. Auf deine Liste kommt davon nur, was du selbst übernimmst – besprich das vorher mit deiner Ärztin oder deinem Arzt.":
+    "Las entradas de abajo proceden del protocolo Blueprint de Bryan Johnson, la idea original de Rhythmus. Es el protocolo de una sola persona, no una pauta médica ni un consejo individual. A tu lista solo pasa lo que adoptas tú; háblalo antes con tu médica o médico.",
+  "Im Blueprint-Protokoll":
+    "En el protocolo Blueprint",
+  "Zum Nachschlagen. Tippe einen Eintrag an, um Wirkstoffe und Gegenanzeigen zu sehen.":
+    "Para consultar. Toca una entrada para ver principios activos y contraindicaciones.",
+  "Auf meine Liste":
+    "Añadir a mi lista",
+  "Aus dem Fitnessplan-Projekt: welcher Nährstofffokus in welcher Zyklusphase im Vordergrund steht. Das ist Ernährungswissen, keine Einnahmeempfehlung – nichts davon landet automatisch auf deiner Liste.":
+    "Del proyecto del plan de entrenamiento: qué nutrientes están en primer plano en cada fase del ciclo. Es conocimiento sobre alimentación, no una recomendación de toma: nada de esto pasa automáticamente a tu lista.",
+  "Kreatin (Menge laut Herstellerangabe)":
+    "Creatina (cantidad según el fabricante)",
 };
 
 const UNIT_EN: Record<string, string> = {

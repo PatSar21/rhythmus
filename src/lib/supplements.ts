@@ -30,43 +30,48 @@ export interface Supplement {
   flag?: string;
   /** Nur beim Omega-3-Sonderfall: Herstellerempfehlung vs. die im Blueprint-Protokoll vorgesehene Dosis. */
   doseGroups?: SupplementDoseGroup[];
-  /** Zyklusphasen, zu deren Ernährungsfokus (aus dem Fitnessplan-Projekt) dieses Supplement inhaltlich passt. */
-  cyclePhases?: CyclePhaseId[];
+  // Frueher stand hier `cyclePhases`: welche Praeparate in welcher Phase unter
+  // "Heute einnehmen" auftauchen. Fuer eine solche Zeitsteuerung gibt es keine
+  // Belege, "Ingwer in der Menstruation" las sich wie ein Mittel gegen
+  // Beschwerden, und mit dem Zyklus-Komplex landeten Moenchspfeffer und Eisen
+  // in der Automatik. Entfernt am 24.09.2026.
 }
 
 /**
  * Zyklusrelevante Erkenntnisse aus dem ursprünglichen Fitnessplan-Projekt (Phasen-Ernährungsfokus,
- * siehe `CYCLE_PHASES` in content.ts): welche Nährstoffe pro Phase im Vordergrund stehen und ob sie
- * in der Liste oben abgedeckt sind, oder als Lücke separat betrachtet werden sollten.
+ * siehe `CYCLE_PHASES` in content.ts): welche Nährstoffe pro Phase im Vordergrund stehen.
+ *
+ * Reine Information. Frueher stand hier, was "der Zyklus-Komplex abdeckt" — das
+ * unterstellte einen Bedarf, den niemand festgestellt hatte.
  */
 export interface CyclePhaseSupplementNote {
   phase: CyclePhaseId;
   /** Nährstofffokus dieser Phase (aus dem Fitnessplan-Projekt). */
   focus: string;
-  /** In der Liste nicht enthaltene, aber für diese Phase relevante Nährstoffe. */
-  gaps: string;
+  /** Wo der Nährstoff herkommt oder was vor einem Präparat zu klären ist. */
+  hint: string;
 }
 
 export const CYCLE_SUPPLEMENT_NOTES: CyclePhaseSupplementNote[] = [
   {
     phase: "menstruation",
     focus: "Eisen, Magnesium, entzündungshemmend",
-    gaps: "Eisen und Magnesium deckt der Zyklus-Komplex ab – ein separates Eisenpräparat lohnt sich trotzdem erst nach einem Blutbild mit Ferritinwert.",
+    hint: "Ob Eisen fehlt, zeigt der Ferritinwert im Blutbild – erst danach lohnt sich die Frage nach einem Präparat.",
   },
   {
     phase: "follikel",
     focus: "Protein hoch, komplexe Kohlenhydrate, Fermentiertes für die Darmflora",
-    gaps: "Kein spezifisches Supplement nötig – der Fokus liegt hier auf Ernährung, nicht auf Nahrungsergänzung.",
+    hint: "Der Fokus liegt hier auf der Ernährung, nicht auf Nahrungsergänzung.",
   },
   {
     phase: "ovulation",
     focus: "Antioxidantien, Zink",
-    gaps: "Zink steckt im Zyklus-Komplex (Fokus Menstruation und Lutealphase) – etwas eigens für den Eisprung steht nicht auf der Liste.",
+    hint: "Beides kommt gut über die Ernährung: Zink etwa aus Hülsenfrüchten, Nüssen und Vollkorn, Antioxidantien aus Obst und Gemüse.",
   },
   {
     phase: "luteal",
     focus: "Kalzium, Vitamin B6 (trägt zur Regulierung der Hormontätigkeit bei), Magnesium",
-    gaps: "Vitamin B6 und Magnesium deckt der Zyklus-Komplex ab. Kalzium bleibt eine Lücke.",
+    hint: "Kalzium und Magnesium stecken etwa in Milchprodukten, grünem Gemüse und Nüssen. Ob ein Präparat sinnvoll ist, klärt das Gespräch mit Ärztin oder Arzt.",
   },
 ];
 
@@ -97,7 +102,6 @@ export const SUPPLEMENTS: Supplement[] = [
     contraindications: [
       "Schwangerschaft, Stillzeit, unter 18 Jahren. Medikamenteneinnahme nur unter ärztlicher Aufsicht.",
     ],
-    cyclePhases: ["menstruation"],
   },
   {
     id: "vitamin-k2-tropfen-100mcg",
@@ -105,7 +109,7 @@ export const SUPPLEMENTS: Supplement[] = [
     doseLabel: "1 Tropfen",
     vegan: true,
     ingredients: [{ label: "Vitamin K2 (MK7)", amount: 100, unit: "µg" }],
-    flag: "In Kombination mit Long-Vty-Komplex ergibt sich eine K2-Gesamtzufuhr von ca. 125 µg/Tag.",
+    flag: "Zusammen mit dem Basis-Komplex ergibt sich eine K2-Gesamtzufuhr von ca. 125 µg/Tag.",
   },
   {
     id: "lycopin-kapseln",
@@ -116,7 +120,6 @@ export const SUPPLEMENTS: Supplement[] = [
       { label: "Lycopin", amount: 15, unit: "mg" },
       { label: "Açaí-Pulver", amount: 100, unit: "mg" },
     ],
-    cyclePhases: ["ovulation"],
   },
   {
     id: "astaxanthin-bioastin-8mg",
@@ -127,7 +130,6 @@ export const SUPPLEMENTS: Supplement[] = [
     contraindications: [
       "Säuglinge, Kinder/Jugendliche unter 14 Jahren. Nicht mit weiteren Astaxanthinester-Präparaten am selben Tag kombinieren.",
     ],
-    cyclePhases: ["ovulation"],
   },
   {
     id: "lutein-zeaxanthin",
@@ -138,7 +140,6 @@ export const SUPPLEMENTS: Supplement[] = [
       { label: "Lutein", amount: 20, unit: "mg" },
       { label: "Zeaxanthin", amount: 4.5, unit: "mg" },
     ],
-    cyclePhases: ["ovulation"],
   },
   {
     id: "glutathion-s-acetyl-100mg",
@@ -147,7 +148,6 @@ export const SUPPLEMENTS: Supplement[] = [
     vegan: true,
     ingredients: [{ label: "S-Acetyl-Glutathion", amount: 100, unit: "mg" }],
     contraindications: ["Kinder unter 7 Jahren."],
-    cyclePhases: ["ovulation"],
   },
   {
     id: "curcuma-23000-forte",
@@ -161,7 +161,6 @@ export const SUPPLEMENTS: Supplement[] = [
       { label: "Piperin", amount: "enthalten", unit: "" },
     ],
     flag: "Piperin ist ein CYP3A4-Hemmer und kann den Medikamenten-Metabolismus beeinflussen.",
-    cyclePhases: ["menstruation"],
   },
   {
     id: "ingwer-fermentiert",
@@ -170,7 +169,6 @@ export const SUPPLEMENTS: Supplement[] = [
     vegan: true,
     ingredients: [{ label: "Fermentiertes Ingwerpulver", amount: 300, unit: "mg" }],
     flag: "Fermentiert mit Koji-Pilz (Aspergillus oryzae) – kein Speise-/Vitalpilz, erscheint nicht als Zutat im Endprodukt.",
-    cyclePhases: ["menstruation"],
   },
   {
     id: "allicin-knoblauchextrakt",
@@ -207,7 +205,6 @@ export const SUPPLEMENTS: Supplement[] = [
       },
     ],
     flag: "Rhythmus folgt der Herstellerempfehlung von 1 Kapsel/Tag. Das Blueprint-Protokoll rechnet mit der doppelten Menge – wer das übernehmen möchte, sollte es vorher ärztlich abklären.",
-    cyclePhases: ["luteal"],
   },
   {
     id: "cycle-complex-botanicals",
@@ -226,8 +223,7 @@ export const SUPPLEMENTS: Supplement[] = [
     contraindications: [
       "Schwangerschaft, Stillzeit. Mönchspfeffer kann den Hormonhaushalt beeinflussen – bei hormoneller Verhütung (z. B. der Pille) vorab ärztlich abklären.",
     ],
-    flag: "Deckt Eisen, Magnesium, Vitamin B6 und Zink in einem Produkt ab – separate Einzelpräparate dafür sind bei Einnahme meist nicht zusätzlich nötig. Genaue mg-Angaben stehen auf dem Etikett des jeweiligen Praeparats.",
-    cyclePhases: ["menstruation", "luteal"],
+    flag: "Enthält Eisen, Magnesium, Vitamin B6 und Zink. Wer daneben ein Multivitamin oder Einzelpräparate nimmt, nimmt diese Stoffe doppelt. Das Protokoll nennt keine Mengen – sie stehen auf dem Etikett des jeweiligen Präparats.",
   },
   {
     id: "melatonin-pflanzlich-1mg",
@@ -268,5 +264,5 @@ export function translateSupplement(s: Supplement, lang: Language): Supplement {
 
 export function translateCyclePhaseSupplementNote(note: CyclePhaseSupplementNote, lang: Language): CyclePhaseSupplementNote {
   if (lang === "de") return note;
-  return { ...note, focus: t(note.focus, lang), gaps: t(note.gaps, lang) };
+  return { ...note, focus: t(note.focus, lang), hint: t(note.hint, lang) };
 }

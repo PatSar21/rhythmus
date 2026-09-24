@@ -215,6 +215,11 @@ export interface SupplementOverride {
   doseLabel?: string;
   /** Eigene Notiz. */
   note?: string;
-  /** Ausgeblendet — kommt fuer sie nicht infrage. */
+  /** Steht auf ihrer Liste. Ohne diese Angabe bleibt die Vorgabe im Katalog. */
+  adopted?: boolean;
+  /**
+   * Frueher: ausgeblendet. Wird nur noch beim einmaligen Umzug gelesen
+   * (`uebernimmBisherigeAuswahl`) und danach nicht mehr geschrieben.
+   */
   hidden?: boolean;
 }

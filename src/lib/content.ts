@@ -36,7 +36,7 @@ export const LIFE_STAGES: LifeStage[] = [
     ],
     supplements: [
       "Vitamin D3, besonders Herbst/Winter",
-      "Kreatin 3–5 g/Tag",
+      "Kreatin (Menge laut Herstellerangabe)",
       "Omega-3, falls wenig fetter Fisch",
       "Eisen nur bei nachgewiesenem Mangel",
     ],
@@ -83,7 +83,7 @@ export const LIFE_STAGES: LifeStage[] = [
     ],
     supplements: [
       "Vitamin D3 + K2",
-      "Kreatin, ggf. auf 5 g/Tag",
+      "Kreatin (Menge laut Herstellerangabe)",
       "Magnesium – trägt zur normalen Funktion des Nervensystems bei",
       "Omega-3, B-Vitamin-Komplex – tragen zur normalen psychischen Funktion bei",
     ],
