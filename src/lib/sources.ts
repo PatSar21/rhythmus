@@ -40,7 +40,10 @@ export type SourceId =
   | "willett2019"
   | "dge2024"
   | "pengelly2025"
-  | "tucker2025";
+  | "tucker2025"
+  | "dgeNem2025"
+  | "uspstf2022"
+  | "geller2015";
 
 export interface Source {
   /** Autorinnen, Autoren oder Herausgeber, mit Jahr. */
@@ -178,6 +181,25 @@ export const SOURCES: Record<SourceId, Source> = {
     publisher: "The Lancet 393(10170), 447–492",
     url: "https://pubmed.ncbi.nlm.nih.gov/30660336/",
   },
+  dgeNem2025: {
+    authors: "Deutsche Gesellschaft für Ernährung",
+    title: "FAQ Nahrungsergänzungsmittel",
+    publisher: "DGE",
+    url: "https://www.dge.de/gesunde-ernaehrung/faq/nahrungsergaenzungsmittel/",
+  },
+  uspstf2022: {
+    authors: "US Preventive Services Task Force; Mangione, C. M., Barry, M. J., Nicholson, W. K. et al. (2022)",
+    title:
+      "Vitamin, Mineral, and Multivitamin Supplementation to Prevent Cardiovascular Disease and Cancer: US Preventive Services Task Force Recommendation Statement",
+    publisher: "JAMA 327(23), 2326–2333",
+    url: "https://pubmed.ncbi.nlm.nih.gov/35727271/",
+  },
+  geller2015: {
+    authors: "Geller, A. I., Shehab, N., Weidle, N. J. et al. (2015)",
+    title: "Emergency Department Visits for Adverse Events Related to Dietary Supplements",
+    publisher: "New England Journal of Medicine 373(16), 1531–1540",
+    url: "https://pubmed.ncbi.nlm.nih.gov/26465986/",
+  },
   dge2024: {
     authors: "Deutsche Gesellschaft für Ernährung (2024)",
     title: "Gut essen und trinken – die DGE-Empfehlungen",
@@ -201,6 +223,9 @@ export const ALL_SOURCE_IDS: SourceId[] = [
   "odsVitaminD",
   "odsOmega3",
   "dge2024",
+  "dgeNem2025",
+  "uspstf2022",
+  "geller2015",
   "reynolds2019",
   "pasricha2021",
   "pengelly2025",

@@ -184,8 +184,37 @@ export interface SupplementIntakeLog {
   takenIds: string[];
 }
 
-/** Frei von der Nutzerin ergänztes Supplement, das im aktuellen Sortiment nicht enthalten ist. */
+/**
+ * Ein von der Nutzerin selbst angelegter Eintrag in der Supplementliste.
+ *
+ * Hatte frueher nur einen Namen. Dosierung und Notiz kamen dazu, weil ohne sie
+ * jeder eigene Eintrag weniger aussagte als die vorgegebenen — und die Liste
+ * soll ihr gehoeren, nicht uns.
+ */
 export interface CustomSupplement {
   id: string;
   name: string;
+  /** Eigene Dosierung, etwa "300 mg abends". */
+  doseLabel?: string;
+  /** Freie Notiz, etwa woher die Empfehlung stammt. */
+  note?: string;
+}
+
+/**
+ * Was die Nutzerin an einem vorgegebenen Listeneintrag geaendert hat.
+ *
+ * Die Vorgabe selbst bleibt unangetastet: Sie stammt aus dem Blueprint-Protokoll
+ * und ist als solche gekennzeichnet. Ueberschrieben wird nur die Anzeige, und
+ * die App zeigt beides nebeneinander — sonst liesse sich spaeter nicht mehr
+ * sagen, welche Menge aus dem Protokoll kommt und welche von ihr.
+ */
+export interface SupplementOverride {
+  /** `id` aus `SUPPLEMENTS`. */
+  id: string;
+  /** Eigene Dosierung. Leer heisst: die vorgegebene gilt. */
+  doseLabel?: string;
+  /** Eigene Notiz. */
+  note?: string;
+  /** Ausgeblendet — kommt fuer sie nicht infrage. */
+  hidden?: boolean;
 }

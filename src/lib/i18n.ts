@@ -621,12 +621,8 @@ const DE_EN: Record<string, string> = {
   "Eigener Bereich, getrennt von den allgemeinen Lebensphasen-Empfehlungen – konkrete Produkte mit Dosierung und Wirkstoffen.":
     "A dedicated area, separate from the general life-stage guidance — specific products with dosage and active ingredients.",
   "Woher diese Auswahl kommt": "Where this selection comes from",
-  "Link zum Hersteller. Keine Werbepartnerschaft, keine Provision.":
-    "Link to the manufacturer. No advertising partnership, no commission.",
   "Diese Auswahl orientiert sich am Blueprint-Protokoll von Bryan Johnson – dem Grundgedanken von Rhythmus seit Projektstart – und überträgt dessen Ansatz einer optimierten, auf Langlebigkeit ausgerichteten Supplement-Aufnahme auf diese App. Keine medizinische Vorgabe und keine individuelle Beratung, sondern ein Ausgangspunkt für dein eigenes Protokoll – besprich ihn mit deiner Ärztin oder deinem Arzt.":
     "This selection follows Bryan Johnson's Blueprint protocol — the founding idea behind Rhythmus — applying its approach to optimized, longevity-focused supplement intake to this app. Not medical guidance and not individual advice, but a starting point for your own protocol — discuss it with your doctor.",
-  "Es besteht keine Werbepartnerschaft mit sunday.de. Das Sortiment passt lediglich ideal zum Protokoll, und die Empfehlung beruht auf eigener Nutzungserfahrung.":
-    "There is no advertising partnership with sunday.de. Their range simply fits the protocol well, and this recommendation is based on personal experience using it.",
   "Herstellerangaben, Stand": "Manufacturer data, as of",
   "Keine unabhängige Laboranalyse. Bitte vor Einnahme gegen die aktuelle Produktseite bzw. das Etikett prüfen und Rücksprache mit Ärztin oder Arzt halten.":
     "Not independently lab-tested. Please verify against the current product page or label before taking, and consult your doctor.",
@@ -634,7 +630,6 @@ const DE_EN: Record<string, string> = {
   "/ Tag": "/ day",
   "Nicht geeignet bei:": "Not suitable for:",
   "Hinweis:": "Note:",
-  "Produktseite ansehen ↗": "View product page ↗",
   "Zyklusrelevanz": "Cycle relevance",
   "Aus dem Fitnessplan-Projekt: welcher Nährstofffokus in welcher Zyklusphase im Vordergrund steht, und wo das aktuelle Sortiment das schon abdeckt.":
     "From the fitness-plan project: which nutrients are the focus in each cycle phase, and where the current range already covers that.",
@@ -642,14 +637,8 @@ const DE_EN: Record<string, string> = {
   "Antioxidantien, Zink": "Antioxidants, zinc",
   "Kalzium, Vitamin B6 (trägt zur Regulierung der Hormontätigkeit bei), Magnesium":
     "Calcium, vitamin B6 (contributes to the regulation of hormonal activity), magnesium",
-  "Eisen und Magnesium sind jetzt über den Cycle Complex Botanicals abgedeckt – ein separates Eisenpräparat lohnt sich trotzdem erst nach einem Blutbild mit Ferritinwert.":
-    "Iron and magnesium are now covered by the Cycle Complex Botanicals — a separate iron supplement is still only worth it after a blood test that includes ferritin.",
   "Kein spezifisches Supplement nötig – der Fokus liegt hier auf Ernährung, nicht auf Nahrungsergänzung.":
     "No specific supplement needed here — the focus is on food, not supplementation.",
-  "Zink ist über den Cycle Complex Botanicals im Sortiment enthalten (Fokus Menstruation/Luteal) – ein eigenständiges Ovulations-Produkt gibt es dafür nicht.":
-    "Zinc is included via the Cycle Complex Botanicals (focused on menstruation/luteal) — there's no standalone ovulation-phase product for it.",
-  "Vitamin B6 und Magnesium sind über den Cycle Complex Botanicals abgedeckt. Kalzium bleibt im aktuellen Sortiment eine Lücke.":
-    "Vitamin B6 and magnesium are covered by the Cycle Complex Botanicals. Calcium remains a gap in the current range.",
 
   "Long-Vty All in One Komplex": "Long-Vty All in One Complex",
   "Vitamin K2 MK7 Tropfen 100µg": "Vitamin K2 MK7 drops 100µg",
@@ -730,8 +719,6 @@ const DE_EN: Record<string, string> = {
     "Rhythmus follows the manufacturer's recommendation of 1 capsule/day. The Blueprint protocol works with twice that amount — if you want to follow it, check with a doctor first.",
   "Schwangerschaft, Stillzeit. Mönchspfeffer kann den Hormonhaushalt beeinflussen – bei hormoneller Verhütung (z. B. der Pille) vorab ärztlich abklären.":
     "Pregnancy, breastfeeding. Chasteberry can affect hormone balance — check with a doctor beforehand if using hormonal contraception (e.g. the pill).",
-  "Deckt Eisen, Magnesium, Vitamin B6 und Zink in einem Produkt ab – separate Einzelpräparate dafür sind bei Einnahme meist nicht zusätzlich nötig. Genaue mg-Angaben stehen auf der Produktseite.":
-    "Covers iron, magnesium, vitamin B6, and zinc in one product — separate individual supplements for these usually aren't needed on top of it. Exact mg amounts are on the product page.",
   "Schwangerschaft, Stillzeit, Kinder und Jugendliche. Nur zur kurzfristigen Anwendung, abends vor dem Schlafengehen.":
     "Pregnancy, breastfeeding, children and adolescents. For short-term use only, in the evening before bed.",
   "Johanniskraut-Extrakt ist ein starker CYP3A4-Induktor und kann die Wirkung hormoneller Verhütungsmittel (z. B. der Pille), Antidepressiva und Blutverdünnern abschwächen – vor Einnahme unbedingt ärztlich abklären.":
@@ -1993,6 +1980,42 @@ const DE_EN: Record<string, string> = {
   "← Training": "← Training",
   "← Supplemente": "← Supplements",
   "← Profil": "← Profile",
+
+  // Supplementseite herstellerneutral und editierbar, 24.09.2026.
+  "Erst das Blutbild, dann die Dose": "Blood test first, capsule second",
+  "Nahrungsergänzung ergänzt – sie ersetzt keine Diagnostik. Ob dir etwas fehlt, zeigt ein Laborwert, nicht ein Gefühl: Bei Eisen ist das der Ferritinwert, bei anderen Nährstoffen sind es andere Marker. Besprich das mit deiner Ärztin oder deinem Arzt, bevor du etwas nimmst.": "Supplements supplement — they don't replace a diagnosis. Whether you're short of something shows up in a lab value, not in a feeling: for iron that's ferritin, for other nutrients it's other markers. Talk it through with your doctor before you take anything.",
+  "Die Deutsche Gesellschaft für Ernährung hält fest, dass gesunde Menschen mit ausgewogener Ernährung in der Regel versorgt sind und ein Verdacht auf einen Mangel abgeklärt gehört – bei einigen Nährstoffen über eine Blutuntersuchung.": "The German Nutrition Society states that healthy people eating a balanced diet are usually well supplied, and that a suspected deficiency belongs in front of a professional — for some nutrients via a blood test.",
+  "Auf gut Glück eingenommen bringt es wenig und ist nicht harmlos: Die US-Präventionskommission fand 2022 keine ausreichende Evidenz, dass Multivitaminpräparate Herz-Kreislauf-Erkrankungen oder Krebs vorbeugen. In den USA führen Nahrungsergänzungsmittel jährlich zu schätzungsweise 23.000 Notaufnahmebesuchen. Die Belege stehen unten auf dieser Seite.": "Taken on the off-chance it does little, and it isn't harmless: in 2022 the US Preventive Services Task Force found insufficient evidence that multivitamins prevent cardiovascular disease or cancer. In the US, supplements lead to an estimated 23,000 emergency department visits a year. The references are at the bottom of this page.",
+  "Rhythmus verkauft nichts, nennt keine Marke und verlinkt keinen Händler. Was hier steht, sind Wirkstoffe und Mengen – wo du ein Präparat kaufst und welches, entscheidest du.": "Rhythmus sells nothing, names no brand and links to no retailer. What you see here are active ingredients and amounts — which preparation you buy, and where, is your call.",
+  "deine Angabe": "your entry",
+  "Eigener Eintrag": "Your own entry",
+  "ohne Mengenangabe": "no amount given",
+  "Deine Notiz:": "Your note:",
+  "Im Protokoll steht:": "The protocol says:",
+  "Dosierung, z. B. 300 mg abends": "Dose, e.g. 300 mg in the evening",
+  "Notiz, z. B. woher die Empfehlung stammt": "Note, e.g. where the recommendation came from",
+  "Dosis & Notiz ändern": "Change dose & note",
+  "Eintrag löschen": "Delete entry",
+  "Ausblenden": "Hide",
+  "Ausgeblendet": "Hidden",
+  "Wieder einblenden": "Show again",
+  "Für deine aktuelle Phase ist nichts aus der Liste vorgemerkt.": "Nothing from the list is pencilled in for your current phase.",
+  "Keine unabhängige Laboranalyse. Bitte vor Einnahme gegen das Etikett deines Präparats prüfen und Rücksprache mit Ärztin oder Arzt halten.": "Not independently lab-tested. Please check against the label of your own product before taking anything, and talk to your doctor.",
+  "Aus dem Fitnessplan-Projekt: welcher Nährstofffokus in welcher Zyklusphase im Vordergrund steht, und wo die Liste oben das schon abdeckt.": "From the fitness plan project: which nutrients matter in which cycle phase, and where the list above already covers that.",
+  "Deine Liste": "Your list",
+  "Einträge": "entries",
+  "Tippe einen Eintrag an, um Wirkstoffe zu sehen. Dosis und Notiz kannst du überall ändern, Einträge ausblenden und eigene ergänzen.": "Tap an entry to see its ingredients. You can change dose and note anywhere, hide entries and add your own.",
+  "Eisen und Magnesium deckt der Zyklus-Komplex ab – ein separates Eisenpräparat lohnt sich trotzdem erst nach einem Blutbild mit Ferritinwert.": "The cycle complex covers iron and magnesium — a separate iron supplement is still only worth it after a blood test that includes ferritin.",
+  "Zink steckt im Zyklus-Komplex (Fokus Menstruation und Lutealphase) – etwas eigens für den Eisprung steht nicht auf der Liste.": "Zinc sits in the cycle complex (focused on menstruation and the luteal phase) — there's nothing on the list specifically for ovulation.",
+  "Vitamin B6 und Magnesium deckt der Zyklus-Komplex ab. Kalzium bleibt eine Lücke.": "The cycle complex covers vitamin B6 and magnesium. Calcium remains a gap.",
+  "Deckt Eisen, Magnesium, Vitamin B6 und Zink in einem Produkt ab – separate Einzelpräparate dafür sind bei Einnahme meist nicht zusätzlich nötig. Genaue mg-Angaben stehen auf dem Etikett des jeweiligen Praeparats.": "Covers iron, magnesium, vitamin B6 and zinc in one preparation — separate single supplements for these are usually not needed alongside. Exact mg figures are on the label of your own product.",
+  "Basis-Komplex (NR, CAAKG, Coenzym Q10)": "Base complex (NR, CAAKG, coenzyme Q10)",
+  "Vitamin K2 (MK7), Tropfen 100 µg": "Vitamin K2 (MK7), drops 100 µg",
+  "Astaxanthin 8 mg": "Astaxanthin 8 mg",
+  "Curcuma-Extrakt mit Piperin": "Turmeric extract with piperine",
+  "Zyklus-Komplex (Eisen, Magnesium, B6, Zink, Pflanzenextrakte)": "Cycle complex (iron, magnesium, B6, zinc, plant extracts)",
+  "Melatonin, pflanzlich 1 mg": "Melatonin, plant-based 1 mg",
+  "Kollagenhydrolysat, Pulver": "Collagen hydrolysate, powder",
 };
 
 /** Deutsch → Spanisch. Aufbau wie DE_EN; fehlt ein Eintrag, bleibt der deutsche Text stehen. */
@@ -2627,12 +2650,8 @@ const DE_ES: Record<string, string> = {
   "Eigener Bereich, getrennt von den allgemeinen Lebensphasen-Empfehlungen – konkrete Produkte mit Dosierung und Wirkstoffen.":
     "Un apartado propio, separado de las recomendaciones generales por etapa vital — productos concretos con dosis y principios activos.",
   "Woher diese Auswahl kommt": "De dónde viene esta selección",
-  "Link zum Hersteller. Keine Werbepartnerschaft, keine Provision.":
-    "Enlace al fabricante. Sin colaboración publicitaria ni comisión.",
   "Diese Auswahl orientiert sich am Blueprint-Protokoll von Bryan Johnson – dem Grundgedanken von Rhythmus seit Projektstart – und überträgt dessen Ansatz einer optimierten, auf Langlebigkeit ausgerichteten Supplement-Aufnahme auf diese App. Keine medizinische Vorgabe und keine individuelle Beratung, sondern ein Ausgangspunkt für dein eigenes Protokoll – besprich ihn mit deiner Ärztin oder deinem Arzt.":
     "Esta selección se orienta en el protocolo Blueprint de Bryan Johnson — la idea de fondo de Rhythmus desde el inicio del proyecto — y traslada a esta app su enfoque de una suplementación optimizada y orientada a la longevidad. No es una indicación médica ni un asesoramiento individual, sino un punto de partida para tu propio protocolo: coméntalo con tu médica o médico.",
-  "Es besteht keine Werbepartnerschaft mit sunday.de. Das Sortiment passt lediglich ideal zum Protokoll, und die Empfehlung beruht auf eigener Nutzungserfahrung.":
-    "No existe ninguna colaboración publicitaria con sunday.de. Su catálogo simplemente encaja bien con el protocolo, y la recomendación se basa en la experiencia propia de uso.",
   "Herstellerangaben, Stand": "Datos del fabricante, a fecha de",
   "Keine unabhängige Laboranalyse. Bitte vor Einnahme gegen die aktuelle Produktseite bzw. das Etikett prüfen und Rücksprache mit Ärztin oder Arzt halten.":
     "Sin análisis de laboratorio independiente. Antes de tomarlos, compruébalo con la página actual del producto o la etiqueta y consulta con tu médica o médico.",
@@ -2640,7 +2659,6 @@ const DE_ES: Record<string, string> = {
   "/ Tag": "/ día",
   "Nicht geeignet bei:": "No adecuado en caso de:",
   "Hinweis:": "Aviso:",
-  "Produktseite ansehen ↗": "Ver la página del producto ↗",
   "Zyklusrelevanz": "Relevancia para el ciclo",
   "Aus dem Fitnessplan-Projekt: welcher Nährstofffokus in welcher Zyklusphase im Vordergrund steht, und wo das aktuelle Sortiment das schon abdeckt.":
     "Del proyecto del plan de fitness: qué foco de nutrientes destaca en cada fase del ciclo y dónde lo cubre ya el catálogo actual.",
@@ -2649,14 +2667,8 @@ const DE_ES: Record<string, string> = {
   "Antioxidantien, Zink": "Antioxidantes, zinc",
   "Kalzium, Vitamin B6 (trägt zur Regulierung der Hormontätigkeit bei), Magnesium":
     "Calcio, vitamina B6 (contribuye a la regulación de la actividad hormonal), magnesio",
-  "Eisen und Magnesium sind jetzt über den Cycle Complex Botanicals abgedeckt – ein separates Eisenpräparat lohnt sich trotzdem erst nach einem Blutbild mit Ferritinwert.":
-    "El hierro y el magnesio ya están cubiertos por Cycle Complex Botanicals — aun así, un preparado de hierro aparte solo tiene sentido tras una analítica con ferritina.",
   "Kein spezifisches Supplement nötig – der Fokus liegt hier auf Ernährung, nicht auf Nahrungsergänzung.":
     "No hace falta ningún suplemento específico — aquí el foco está en la alimentación, no en la suplementación.",
-  "Zink ist über den Cycle Complex Botanicals im Sortiment enthalten (Fokus Menstruation/Luteal) – ein eigenständiges Ovulations-Produkt gibt es dafür nicht.":
-    "El zinc está incluido en el catálogo a través de Cycle Complex Botanicals (foco en menstruación y fase lútea) — no hay un producto propio para la ovulación.",
-  "Vitamin B6 und Magnesium sind über den Cycle Complex Botanicals abgedeckt. Kalzium bleibt im aktuellen Sortiment eine Lücke.":
-    "La vitamina B6 y el magnesio están cubiertos por Cycle Complex Botanicals. El calcio sigue siendo un hueco en el catálogo actual.",
   "Long-Vty All in One Komplex": "Long-Vty All in One Komplex",
   "Vitamin K2 MK7 Tropfen 100µg": "Vitamina K2 MK7 gotas 100 µg",
   "Lycopin-Kapseln (LycoBeads 20 %)": "Cápsulas de licopeno (LycoBeads 20 %)",
@@ -2732,8 +2744,6 @@ const DE_ES: Record<string, string> = {
     "Rhythmus sigue la recomendación del fabricante de 1 cápsula al día. El protocolo Blueprint cuenta con el doble — si quieres seguirlo, consúltalo antes con tu médica o médico.",
   "Schwangerschaft, Stillzeit. Mönchspfeffer kann den Hormonhaushalt beeinflussen – bei hormoneller Verhütung (z. B. der Pille) vorab ärztlich abklären.":
     "Embarazo, lactancia. El sauzgatillo puede alterar el equilibrio hormonal — si usas anticoncepción hormonal (por ejemplo la píldora), consúltalo antes con tu médica o médico.",
-  "Deckt Eisen, Magnesium, Vitamin B6 und Zink in einem Produkt ab – separate Einzelpräparate dafür sind bei Einnahme meist nicht zusätzlich nötig. Genaue mg-Angaben stehen auf der Produktseite.":
-    "Cubre hierro, magnesio, vitamina B6 y zinc en un solo producto — tomándolo, normalmente no hacen falta preparados sueltos adicionales. Las cantidades exactas en mg están en la página del producto.",
   "Schwangerschaft, Stillzeit, Kinder und Jugendliche. Nur zur kurzfristigen Anwendung, abends vor dem Schlafengehen.":
     "Embarazo, lactancia, niñas, niños y adolescentes. Solo para uso puntual, por la noche antes de dormir.",
   "Johanniskraut-Extrakt ist ein starker CYP3A4-Induktor und kann die Wirkung hormoneller Verhütungsmittel (z. B. der Pille), Antidepressiva und Blutverdünnern abschwächen – vor Einnahme unbedingt ärztlich abklären.":
@@ -4092,6 +4102,42 @@ const DE_ES: Record<string, string> = {
   "← Training": "← Entrenamiento",
   "← Supplemente": "← Suplementos",
   "← Profil": "← Perfil",
+
+  // Supplementseite herstellerneutral und editierbar, 24.09.2026.
+  "Erst das Blutbild, dann die Dose": "Primero la analítica, después la cápsula",
+  "Nahrungsergänzung ergänzt – sie ersetzt keine Diagnostik. Ob dir etwas fehlt, zeigt ein Laborwert, nicht ein Gefühl: Bei Eisen ist das der Ferritinwert, bei anderen Nährstoffen sind es andere Marker. Besprich das mit deiner Ärztin oder deinem Arzt, bevor du etwas nimmst.": "Los suplementos complementan, no sustituyen a un diagnóstico. Si te falta algo lo dice un valor de laboratorio, no una sensación: en el hierro es la ferritina, en otros nutrientes son otros marcadores. Háblalo con tu médica o médico antes de tomar nada.",
+  "Die Deutsche Gesellschaft für Ernährung hält fest, dass gesunde Menschen mit ausgewogener Ernährung in der Regel versorgt sind und ein Verdacht auf einen Mangel abgeklärt gehört – bei einigen Nährstoffen über eine Blutuntersuchung.": "La Sociedad Alemana de Nutrición señala que las personas sanas con una alimentación equilibrada suelen estar bien cubiertas, y que una sospecha de carencia debe evaluarse, en algunos nutrientes mediante un análisis de sangre.",
+  "Auf gut Glück eingenommen bringt es wenig und ist nicht harmlos: Die US-Präventionskommission fand 2022 keine ausreichende Evidenz, dass Multivitaminpräparate Herz-Kreislauf-Erkrankungen oder Krebs vorbeugen. In den USA führen Nahrungsergänzungsmittel jährlich zu schätzungsweise 23.000 Notaufnahmebesuchen. Die Belege stehen unten auf dieser Seite.": "Tomarlos por si acaso sirve de poco y no es inocuo: en 2022 el grupo de trabajo de prevención de EE. UU. no halló evidencia suficiente de que los multivitamínicos prevengan enfermedades cardiovasculares o cáncer. En EE. UU. los suplementos provocan unas 23.000 visitas a urgencias al año. Las fuentes están al final de esta página.",
+  "Rhythmus verkauft nichts, nennt keine Marke und verlinkt keinen Händler. Was hier steht, sind Wirkstoffe und Mengen – wo du ein Präparat kaufst und welches, entscheidest du.": "Rhythmus no vende nada, no nombra ninguna marca y no enlaza a ninguna tienda. Aquí solo hay principios activos y cantidades: qué preparado compras, y dónde, lo decides tú.",
+  "deine Angabe": "tu dato",
+  "Eigener Eintrag": "Entrada propia",
+  "ohne Mengenangabe": "sin cantidad indicada",
+  "Deine Notiz:": "Tu nota:",
+  "Im Protokoll steht:": "El protocolo indica:",
+  "Dosierung, z. B. 300 mg abends": "Dosis, p. ej. 300 mg por la noche",
+  "Notiz, z. B. woher die Empfehlung stammt": "Nota, p. ej. de dónde viene la recomendación",
+  "Dosis & Notiz ändern": "Cambiar dosis y nota",
+  "Eintrag löschen": "Eliminar entrada",
+  "Ausblenden": "Ocultar",
+  "Ausgeblendet": "Ocultos",
+  "Wieder einblenden": "Volver a mostrar",
+  "Für deine aktuelle Phase ist nichts aus der Liste vorgemerkt.": "No hay nada de la lista previsto para tu fase actual.",
+  "Keine unabhängige Laboranalyse. Bitte vor Einnahme gegen das Etikett deines Präparats prüfen und Rücksprache mit Ärztin oder Arzt halten.": "Sin análisis de laboratorio independiente. Antes de tomar nada, compruébalo con la etiqueta de tu producto y consulta con tu médica o médico.",
+  "Aus dem Fitnessplan-Projekt: welcher Nährstofffokus in welcher Zyklusphase im Vordergrund steht, und wo die Liste oben das schon abdeckt.": "Del proyecto del plan de entrenamiento: qué nutrientes importan en cada fase del ciclo y dónde la lista de arriba ya lo cubre.",
+  "Deine Liste": "Tu lista",
+  "Einträge": "entradas",
+  "Tippe einen Eintrag an, um Wirkstoffe zu sehen. Dosis und Notiz kannst du überall ändern, Einträge ausblenden und eigene ergänzen.": "Toca una entrada para ver sus principios activos. Puedes cambiar dosis y nota en cualquiera, ocultar entradas y añadir las tuyas.",
+  "Eisen und Magnesium deckt der Zyklus-Komplex ab – ein separates Eisenpräparat lohnt sich trotzdem erst nach einem Blutbild mit Ferritinwert.": "El complejo del ciclo cubre el hierro y el magnesio: un suplemento de hierro aparte solo tiene sentido tras una analítica que incluya la ferritina.",
+  "Zink steckt im Zyklus-Komplex (Fokus Menstruation und Lutealphase) – etwas eigens für den Eisprung steht nicht auf der Liste.": "El zinc está en el complejo del ciclo (centrado en la menstruación y la fase lútea): en la lista no hay nada específico para la ovulación.",
+  "Vitamin B6 und Magnesium deckt der Zyklus-Komplex ab. Kalzium bleibt eine Lücke.": "El complejo del ciclo cubre la vitamina B6 y el magnesio. El calcio sigue siendo una laguna.",
+  "Deckt Eisen, Magnesium, Vitamin B6 und Zink in einem Produkt ab – separate Einzelpräparate dafür sind bei Einnahme meist nicht zusätzlich nötig. Genaue mg-Angaben stehen auf dem Etikett des jeweiligen Praeparats.": "Cubre hierro, magnesio, vitamina B6 y zinc en un solo preparado: normalmente no hacen falta suplementos sueltos además. Las cantidades exactas en mg están en la etiqueta de tu producto.",
+  "Basis-Komplex (NR, CAAKG, Coenzym Q10)": "Complejo base (NR, CAAKG, coenzima Q10)",
+  "Vitamin K2 (MK7), Tropfen 100 µg": "Vitamina K2 (MK7), gotas 100 µg",
+  "Astaxanthin 8 mg": "Astaxantina 8 mg",
+  "Curcuma-Extrakt mit Piperin": "Extracto de cúrcuma con piperina",
+  "Zyklus-Komplex (Eisen, Magnesium, B6, Zink, Pflanzenextrakte)": "Complejo del ciclo (hierro, magnesio, B6, zinc, extractos vegetales)",
+  "Melatonin, pflanzlich 1 mg": "Melatonina vegetal 1 mg",
+  "Kollagenhydrolysat, Pulver": "Colágeno hidrolizado en polvo",
 };
 
 const UNIT_EN: Record<string, string> = {

@@ -3,6 +3,7 @@ import { addDays } from "date-fns";
 import { toLocalDateKey } from "../lib/cycle";
 import { cancelAllReminders } from "../lib/notifications";
 import { frageNachBewertung } from "../lib/rate";
+import { setzeAbweichung } from "../lib/supplementList";
 import type {
   UserProfile,
   EnergyCheckIn,
@@ -15,6 +16,7 @@ import type {
   SymptomId,
   SupplementIntakeLog,
   CustomSupplement,
+  SupplementOverride,
 } from "../lib/types";
 
 /** Lokale Sitzung — kein Konto, alle Daten bleiben auf diesem Gerät. */
@@ -80,7 +82,10 @@ interface AppStateValue {
   completedWorkouts: string[];
   toggleWorkoutDone: (date: string) => Promise<void>;
   customSupplements: CustomSupplement[];
-  addCustomSupplement: (name: string) => Promise<void>;
+  updateCustomSupplement: (id: string, patch: Partial<Omit<CustomSupplement, "id">>) => Promise<void>;
+  supplementOverrides: SupplementOverride[];
+  setSupplementOverride: (id: string, patch: Partial<Omit<SupplementOverride, "id">>) => Promise<void>;
+  addCustomSupplement: (name: string, doseLabel?: string, note?: string) => Promise<void>;
   deleteCustomSupplement: (id: string) => Promise<void>;
   startLocalSession: () => Promise<void>;
   signOut: () => Promise<void>;
@@ -102,6 +107,7 @@ const KEYS = {
   symptomLogs: `${PREFIX}symptomLogs`,
   supplementIntakeLogs: `${PREFIX}supplementIntakeLogs`,
   customSupplements: `${PREFIX}customSupplements`,
+  supplementOverrides: `${PREFIX}supplementOverrides`,
   completedWorkouts: `${PREFIX}completedWorkouts`,
 } as const;
 
@@ -155,6 +161,9 @@ export function AppStateProvider({ children }: { children: ReactNode }) {
   );
   const [customSupplements, setCustomSupplements] = useState<CustomSupplement[]>(() =>
     readStored(KEYS.customSupplements, []),
+  );
+  const [supplementOverrides, setSupplementOverrides] = useState<SupplementOverride[]>(() =>
+    readStored(KEYS.supplementOverrides, []),
   );
   const [completedWorkouts, setCompletedWorkouts] = useState<string[]>(() => readStored(KEYS.completedWorkouts, []));
 
@@ -337,10 +346,33 @@ export function AppStateProvider({ children }: { children: ReactNode }) {
     });
   }
 
-  async function addCustomSupplement(name: string) {
+  async function addCustomSupplement(name: string, doseLabel?: string, note?: string) {
     setCustomSupplements((prev) => {
-      const next = [...prev, { id: newId(), name }];
+      const next = [...prev, { id: newId(), name, doseLabel, note }];
       writeStored(KEYS.customSupplements, next);
+      return next;
+    });
+  }
+
+  async function updateCustomSupplement(id: string, patch: Partial<Omit<CustomSupplement, "id">>) {
+    setCustomSupplements((prev) => {
+      const next = prev.map((s) => (s.id === id ? { ...s, ...patch } : s));
+      writeStored(KEYS.customSupplements, next);
+      return next;
+    });
+  }
+
+  /**
+   * Eine Abweichung an einem vorgegebenen Listeneintrag.
+   *
+   * `setzeAbweichung` wirft Eintraege weg, an denen nichts mehr abweicht —
+   * sonst wuechse die Liste bei jedem Antippen, und eine spaetere Aenderung an
+   * der Vorgabe kaeme nie mehr bei der Nutzerin an.
+   */
+  async function setSupplementOverride(id: string, patch: Partial<Omit<SupplementOverride, "id">>) {
+    setSupplementOverrides((prev) => {
+      const next = setzeAbweichung(prev, id, patch);
+      writeStored(KEYS.supplementOverrides, next);
       return next;
     });
   }
@@ -371,6 +403,7 @@ export function AppStateProvider({ children }: { children: ReactNode }) {
     setSymptomLogs(readStored(KEYS.symptomLogs, []));
     setSupplementIntakeLogs(readStored(KEYS.supplementIntakeLogs, []));
     setCustomSupplements(readStored(KEYS.customSupplements, []));
+    setSupplementOverrides(readStored(KEYS.supplementOverrides, []));
     setCompletedWorkouts(readStored(KEYS.completedWorkouts, []));
   }
 
@@ -436,6 +469,9 @@ export function AppStateProvider({ children }: { children: ReactNode }) {
         completedWorkouts,
         toggleWorkoutDone,
         customSupplements,
+        updateCustomSupplement,
+        supplementOverrides,
+        setSupplementOverride,
         addCustomSupplement,
         deleteCustomSupplement,
         startLocalSession,

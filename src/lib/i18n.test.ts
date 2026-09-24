@@ -1,6 +1,7 @@
 import { describe, expect, it } from "vitest";
 import { RECIPES } from "./recipes";
 import { CYCLE_PHASES } from "./content";
+import { CYCLE_SUPPLEMENT_NOTES, SUPPLEMENTS } from "./supplements";
 import { t } from "./i18n";
 
 /**
@@ -15,6 +16,7 @@ const GLEICH_EN = new Set([
   "Feta", "Avocado", "Tofu", "Bulgur", "Tahini", "Quinoa", "Tempeh", "Zucchini", "Skyr",
   "Kimchi", "Granola", "Falafel", "Couscous", "Mango", "Orange", "Halloumi", "Polenta",
   "Kohlrabi", "Dill", "Parmesan", "Aubergine", "Amaranth", "Ricotta",
+  "Astaxanthin 8 mg",
 ]);
 const GLEICH_ES = new Set([
   "Feta", "Tofu", "Bulgur", "Tahini", "Quinoa", "Tempeh", "Skyr", "Kimchi", "Tomate",
@@ -69,5 +71,38 @@ describe("Uebersetzungen", () => {
     // Gegenprobe zur Allowlist oben: ein Wort, das sich wirklich uebersetzt, darf nicht
     // versehentlich als "gleich" durchgewunken werden.
     expect(t("Kürbis-Linsen-Suppe mit Ingwer", "es")).not.toBe("Kürbis-Linsen-Suppe mit Ingwer");
+  });
+});
+
+/**
+ * Die Supplementliste traegt seit dem 24.09.2026 beschreibende deutsche Namen
+ * statt Produktbezeichnungen eines Anbieters. Markennamen uebersetzt man nicht,
+ * beschreibende Namen schon — und `t()` faellt still aufs Deutsche zurueck,
+ * wenn der Eintrag fehlt. Auf der spanischen Seite stand deshalb kurzzeitig
+ * "Zyklus-Komplex" mitten im Text.
+ */
+describe("Supplementliste", () => {
+  it("kennt jeden Namen, jede Dosierung und jeden Hinweis in beiden Sprachen", () => {
+    const texte = new Set<string>();
+    for (const s of SUPPLEMENTS) {
+      texte.add(s.name);
+      texte.add(s.doseLabel);
+      if (s.flag) texte.add(s.flag);
+      for (const c of s.contraindications ?? []) texte.add(c);
+    }
+    for (const n of CYCLE_SUPPLEMENT_NOTES) {
+      texte.add(n.focus);
+      texte.add(n.gaps);
+    }
+    const fehltEn = [...texte].filter((x) => t(x, "en") === x && !GLEICH_EN.has(x));
+    const fehltEs = [...texte].filter((x) => t(x, "es") === x && !GLEICH_ES.has(x));
+    expect({ en: fehltEn, es: fehltEs }).toEqual({ en: [], es: [] });
+  });
+
+  it("nennt keinen Haendler und keine Marke", () => {
+    // Die Seite soll Wirkstoffe zeigen, kein Schaufenster sein.
+    const alles = JSON.stringify(SUPPLEMENTS);
+    expect(alles).not.toContain("sunday");
+    expect(alles).not.toContain("http");
   });
 });

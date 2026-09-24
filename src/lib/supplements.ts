@@ -14,8 +14,15 @@ export interface SupplementDoseGroup {
 
 export interface Supplement {
   id: string;
+  /**
+   * Herstellerneutrale Bezeichnung: was drin ist, nicht wie das Produkt heisst.
+   *
+   * Vorher standen hier Produktnamen eines einzelnen Anbieters, jeder mit einem
+   * Link dorthin. Damit las sich die Seite wie ein Schaufenster, obwohl keine
+   * Verbindung zu dem Anbieter besteht. Wer ein Praeparat sucht, vergleicht
+   * jetzt Wirkstoff und Menge — und entscheidet selbst, wo sie es kauft.
+   */
   name: string;
-  url: string;
   doseLabel: string;
   vegan: boolean;
   ingredients: SupplementIngredient[];
@@ -30,13 +37,13 @@ export interface Supplement {
 /**
  * Zyklusrelevante Erkenntnisse aus dem ursprünglichen Fitnessplan-Projekt (Phasen-Ernährungsfokus,
  * siehe `CYCLE_PHASES` in content.ts): welche Nährstoffe pro Phase im Vordergrund stehen und ob sie
- * im aktuellen Blueprint-Sortiment abgedeckt sind, oder als Lücke separat betrachtet werden sollten.
+ * in der Liste oben abgedeckt sind, oder als Lücke separat betrachtet werden sollten.
  */
 export interface CyclePhaseSupplementNote {
   phase: CyclePhaseId;
   /** Nährstofffokus dieser Phase (aus dem Fitnessplan-Projekt). */
   focus: string;
-  /** Im aktuellen Sortiment nicht enthaltene, aber für diese Phase relevante Nährstoffe. */
+  /** In der Liste nicht enthaltene, aber für diese Phase relevante Nährstoffe. */
   gaps: string;
 }
 
@@ -44,7 +51,7 @@ export const CYCLE_SUPPLEMENT_NOTES: CyclePhaseSupplementNote[] = [
   {
     phase: "menstruation",
     focus: "Eisen, Magnesium, entzündungshemmend",
-    gaps: "Eisen und Magnesium sind jetzt über den Cycle Complex Botanicals abgedeckt – ein separates Eisenpräparat lohnt sich trotzdem erst nach einem Blutbild mit Ferritinwert.",
+    gaps: "Eisen und Magnesium deckt der Zyklus-Komplex ab – ein separates Eisenpräparat lohnt sich trotzdem erst nach einem Blutbild mit Ferritinwert.",
   },
   {
     phase: "follikel",
@@ -54,12 +61,12 @@ export const CYCLE_SUPPLEMENT_NOTES: CyclePhaseSupplementNote[] = [
   {
     phase: "ovulation",
     focus: "Antioxidantien, Zink",
-    gaps: "Zink ist über den Cycle Complex Botanicals im Sortiment enthalten (Fokus Menstruation/Luteal) – ein eigenständiges Ovulations-Produkt gibt es dafür nicht.",
+    gaps: "Zink steckt im Zyklus-Komplex (Fokus Menstruation und Lutealphase) – etwas eigens für den Eisprung steht nicht auf der Liste.",
   },
   {
     phase: "luteal",
     focus: "Kalzium, Vitamin B6 (trägt zur Regulierung der Hormontätigkeit bei), Magnesium",
-    gaps: "Vitamin B6 und Magnesium sind über den Cycle Complex Botanicals abgedeckt. Kalzium bleibt im aktuellen Sortiment eine Lücke.",
+    gaps: "Vitamin B6 und Magnesium deckt der Zyklus-Komplex ab. Kalzium bleibt eine Lücke.",
   },
 ];
 
@@ -69,8 +76,7 @@ export const SUPPLEMENTS_SOURCE_DATE = "2026-07-15";
 export const SUPPLEMENTS: Supplement[] = [
   {
     id: "long-vty-all-in-one",
-    name: "Long-Vty All in One Komplex",
-    url: "https://www.sunday.de/long-vty-all-in-one-komplex.html",
+    name: "Basis-Komplex (NR, CAAKG, Coenzym Q10)",
     doseLabel: "3 Kapseln",
     vegan: true,
     ingredients: [
@@ -95,8 +101,7 @@ export const SUPPLEMENTS: Supplement[] = [
   },
   {
     id: "vitamin-k2-tropfen-100mcg",
-    name: "Vitamin K2 MK7 Tropfen 100µg",
-    url: "https://www.sunday.de/vitamin-k2-mk7-tropfen-100mcg-100-prozent-all-trans-vegan.html",
+    name: "Vitamin K2 (MK7), Tropfen 100 µg",
     doseLabel: "1 Tropfen",
     vegan: true,
     ingredients: [{ label: "Vitamin K2 (MK7)", amount: 100, unit: "µg" }],
@@ -104,8 +109,7 @@ export const SUPPLEMENTS: Supplement[] = [
   },
   {
     id: "lycopin-kapseln",
-    name: "Lycopin-Kapseln (LycoBeads 20 %)",
-    url: "https://www.sunday.de/lycopin-kapseln.html",
+    name: "Lycopin",
     doseLabel: "1 Kapsel",
     vegan: true,
     ingredients: [
@@ -116,8 +120,7 @@ export const SUPPLEMENTS: Supplement[] = [
   },
   {
     id: "astaxanthin-bioastin-8mg",
-    name: "Astaxanthin BioAstin 8 mg",
-    url: "https://www.sunday.de/astaxanthin-bioastin-kapseln-8mg.html",
+    name: "Astaxanthin 8 mg",
     doseLabel: "1 Kapsel",
     vegan: true,
     ingredients: [{ label: "Astaxanthin", amount: 8, unit: "mg" }],
@@ -129,7 +132,6 @@ export const SUPPLEMENTS: Supplement[] = [
   {
     id: "lutein-zeaxanthin",
     name: "Lutein + Zeaxanthin",
-    url: "https://www.sunday.de/lutein-zeaxanthin-kapseln.html",
     doseLabel: "1 Kapsel",
     vegan: true,
     ingredients: [
@@ -141,7 +143,6 @@ export const SUPPLEMENTS: Supplement[] = [
   {
     id: "glutathion-s-acetyl-100mg",
     name: "Glutathion (S-Acetyl) 100 mg",
-    url: "https://www.sunday.de/glutathion-kapseln-s-acetylglutathion-100mg.html",
     doseLabel: "1 Kapsel",
     vegan: true,
     ingredients: [{ label: "S-Acetyl-Glutathion", amount: 100, unit: "mg" }],
@@ -150,8 +151,7 @@ export const SUPPLEMENTS: Supplement[] = [
   },
   {
     id: "curcuma-23000-forte",
-    name: "Curcuma 23000 Forte",
-    url: "https://www.sunday.de/curcuma-23000-forte-extrakt-pulver-kapseln.html",
+    name: "Curcuma-Extrakt mit Piperin",
     doseLabel: "1 Kapsel",
     vegan: true,
     ingredients: [
@@ -166,7 +166,6 @@ export const SUPPLEMENTS: Supplement[] = [
   {
     id: "ingwer-fermentiert",
     name: "Ingwer-Extrakt, fermentiert",
-    url: "https://www.sunday.de/ingwer-extrakt-fermentiert-kapseln.html",
     doseLabel: "1 Kapsel",
     vegan: true,
     ingredients: [{ label: "Fermentiertes Ingwerpulver", amount: 300, unit: "mg" }],
@@ -176,7 +175,6 @@ export const SUPPLEMENTS: Supplement[] = [
   {
     id: "allicin-knoblauchextrakt",
     name: "Allicin Knoblauchextrakt",
-    url: "https://www.sunday.de/allicin-knoblauchextrakt-kapseln.html",
     doseLabel: "3 Kapseln",
     vegan: true,
     ingredients: [
@@ -188,7 +186,6 @@ export const SUPPLEMENTS: Supplement[] = [
   {
     id: "omega3-epa-dha-algenoel",
     name: "Omega-3 EPA/DHA Algenöl",
-    url: "https://www.sunday.de/omega-3-epa-dha-kapseln.html",
     doseLabel: "1 Kapsel",
     vegan: true,
     ingredients: [],
@@ -214,8 +211,7 @@ export const SUPPLEMENTS: Supplement[] = [
   },
   {
     id: "cycle-complex-botanicals",
-    name: "Cycle Complex Botanicals",
-    url: "https://www.sunday.de/en/cycle-complex-botanicals-capsules.html",
+    name: "Zyklus-Komplex (Eisen, Magnesium, B6, Zink, Pflanzenextrakte)",
     doseLabel: "1 Kapsel",
     vegan: true,
     ingredients: [
@@ -230,13 +226,12 @@ export const SUPPLEMENTS: Supplement[] = [
     contraindications: [
       "Schwangerschaft, Stillzeit. Mönchspfeffer kann den Hormonhaushalt beeinflussen – bei hormoneller Verhütung (z. B. der Pille) vorab ärztlich abklären.",
     ],
-    flag: "Deckt Eisen, Magnesium, Vitamin B6 und Zink in einem Produkt ab – separate Einzelpräparate dafür sind bei Einnahme meist nicht zusätzlich nötig. Genaue mg-Angaben stehen auf der Produktseite.",
+    flag: "Deckt Eisen, Magnesium, Vitamin B6 und Zink in einem Produkt ab – separate Einzelpräparate dafür sind bei Einnahme meist nicht zusätzlich nötig. Genaue mg-Angaben stehen auf dem Etikett des jeweiligen Praeparats.",
     cyclePhases: ["menstruation", "luteal"],
   },
   {
     id: "melatonin-pflanzlich-1mg",
-    name: "Melatonin Pflanzlich 1mg",
-    url: "https://www.sunday.de/en/melatonin-plant-based-1mg-capsules.html",
+    name: "Melatonin, pflanzlich 1 mg",
     doseLabel: "1 Kapsel",
     vegan: true,
     ingredients: [{ label: "Melatonin (aus Johanniskraut-Extrakt)", amount: 1, unit: "mg" }],
@@ -247,8 +242,7 @@ export const SUPPLEMENTS: Supplement[] = [
   },
   {
     id: "kollagen-sunglow-pure",
-    name: "Kollagen Pulver SunGlow Pure",
-    url: "https://www.sunday.de/en/collagen-powder-sunglow-pure-neutral.html",
+    name: "Kollagenhydrolysat, Pulver",
     doseLabel: "10 g (ca. 1 gehäufter EL)",
     vegan: false,
     ingredients: [{ label: "Kollagenhydrolysat (Typ I & III, 2000 Da)", amount: 10, unit: "g" }],
