@@ -111,7 +111,7 @@ export default function RecipePage() {
 
       <div className="card">
         <div className="card-h">
-          {t("Zutaten", lang)}
+          {t("Zutaten als Ausgangspunkt", lang)}
           <Link to="/einstellungen" className="edit">
             {t("Portionen ändern", lang)}
           </Link>
@@ -121,8 +121,15 @@ export default function RecipePage() {
             · {formatIngredient(ing, profile.dietType, scaleFactor)}
           </div>
         ))}
+        {/* Die Liste nennt keine Gewuerze, kein Salz, kein Oel zum Anbraten —
+            das waere in 162 Rezepten dreimal derselbe Eintrag und wuerde die
+            Einkaufsliste zumuellen. Genau deshalb muss danebenstehen, dass sie
+            unvollstaendig ist und das Absicht hat. */}
         <div className="infobox">
-          {t("Mengen sind auf dein Kalorienziel umgerechnet.", lang)}
+          {t(
+            "Mengen sind auf dein Kalorienziel umgerechnet. Gewürze, Salz, Öl und alles, was du sonst gern dazunimmst, stehen bewusst nicht in der Liste – die ist ein Vorschlag, kein Rezept zum Abarbeiten.",
+            lang,
+          )}
         </div>
       </div>
 
@@ -166,6 +173,23 @@ export default function RecipePage() {
         onDeleteCustomItem={deleteCustomShoppingItem}
         lang={lang}
       />
+
+      <div className="card">
+        <div className="card-h">{t("Mach was draus", lang)}</div>
+        <p style={{ fontSize: 12.5, lineHeight: 1.6, color: "var(--ink)", margin: 0 }}>
+          {t(
+            "Tausch Zutaten, würze anders, nimm mehr oder weniger. Wenn daraus dein Gericht wird, leg es unter Ernährung als eigenes Rezept an – dann steht es dort dauerhaft.",
+            lang,
+          )}
+        </p>
+        <Link
+          to="/ernaehrung"
+          className="addset"
+          style={{ display: "block", textAlign: "center", textDecoration: "none", marginTop: 10 }}
+        >
+          {t("Eigenes Rezept anlegen →", lang)}
+        </Link>
+      </div>
 
       <div className="shelp">
         {t("Jahreszeit:", lang)} {t(SEASON_LABELS[season], lang)}

@@ -151,10 +151,15 @@ export default function NutritionPage() {
         <>
           <div className="card">
             <div className="card-h">
-              {t("Deine Mahlzeiten heute", lang)}
+              {t("Rezeptideen für heute", lang)}
               <span style={{ color: "var(--purple)" }}>
                 {targets.calorieTarget} {t("kcal", lang)}
               </span>
+            </div>
+            {/* Vorher stand hier "Deine Mahlzeiten heute". Das klang nach einem
+                Plan, den man einzuhalten hat. Es sind Vorschlaege. */}
+            <div className="shelp" style={{ marginTop: -4 }}>
+              {t("Vorschläge, kein Plan. Würze nach deinem Geschmack und ergänze, was du magst.", lang)}
             </div>
             {recipes.map((recipe) => (
               <Link
@@ -241,7 +246,7 @@ export default function NutritionPage() {
 
           <div className="card">
             <div className="card-h">
-              {t("Meine Rezepte", lang)}
+              {t("Deine eigenen Rezepte", lang)}
               <button className="edit" onClick={() => setShowAddForm((v) => !v)}>
                 {showAddForm ? t("Abbrechen", lang) : t("+ Wunschgericht", lang)}
               </button>
@@ -374,7 +379,7 @@ export default function NutritionPage() {
       {tab === "woche" && (
         <>
           <div className="shelp" style={{ marginTop: 0, display: "flex", alignItems: "center", justifyContent: "space-between", gap: 12 }}>
-            <span>{t("Deine Mahlzeiten für die nächsten 7 Tage. Tippe ein Gericht an.", lang)}</span>
+            <span>{t("Rezeptideen für die nächsten 7 Tage. Tippe ein Gericht an.", lang)}</span>
             <DownloadButton label={t("Herunterladen", lang)} onClick={ladeWocheHerunter} />
           </div>
           <WochenPlan tage={woche} />

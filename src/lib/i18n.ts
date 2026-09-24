@@ -2025,6 +2025,17 @@ const DE_EN: Record<string, string> = {
     "From the fitness plan project: which nutrients are in focus in which cycle phase. This is nutrition knowledge, not a recommendation to take anything — none of it lands on your list automatically.",
   "Kreatin (Menge laut Herstellerangabe)":
     "Creatine (amount as stated by the manufacturer)",
+
+  // Rezepte sind Ideen, keine Vorschrift — 25.09.2026.
+  "Rezeptideen für heute": "Recipe ideas for today",
+  "Vorschläge, kein Plan. Würze nach deinem Geschmack und ergänze, was du magst.": "Suggestions, not a plan. Season to your taste and add what you like.",
+  "Rezeptideen für die nächsten 7 Tage. Tippe ein Gericht an.": "Recipe ideas for the next 7 days. Tap a dish to open it.",
+  "Deine eigenen Rezepte": "Your own recipes",
+  "Zutaten als Ausgangspunkt": "Ingredients as a starting point",
+  "Mengen sind auf dein Kalorienziel umgerechnet. Gewürze, Salz, Öl und alles, was du sonst gern dazunimmst, stehen bewusst nicht in der Liste – die ist ein Vorschlag, kein Rezept zum Abarbeiten.": "Amounts are scaled to your calorie target. Spices, salt, oil and whatever else you like to add are deliberately missing from the list — it's a suggestion, not a recipe to work through.",
+  "Mach was draus": "Make it yours",
+  "Tausch Zutaten, würze anders, nimm mehr oder weniger. Wenn daraus dein Gericht wird, leg es unter Ernährung als eigenes Rezept an – dann steht es dort dauerhaft.": "Swap ingredients, season differently, take more or less. If it turns into your dish, save it under Nutrition as your own recipe — then it stays there for good.",
+  "Eigenes Rezept anlegen →": "Save your own recipe →",
 };
 
 /** Deutsch → Spanisch. Aufbau wie DE_EN; fehlt ein Eintrag, bleibt der deutsche Text stehen. */
@@ -4156,6 +4167,17 @@ const DE_ES: Record<string, string> = {
     "Del proyecto del plan de entrenamiento: qué nutrientes están en primer plano en cada fase del ciclo. Es conocimiento sobre alimentación, no una recomendación de toma: nada de esto pasa automáticamente a tu lista.",
   "Kreatin (Menge laut Herstellerangabe)":
     "Creatina (cantidad según el fabricante)",
+
+  // Rezepte sind Ideen, keine Vorschrift — 25.09.2026.
+  "Rezeptideen für heute": "Ideas de recetas para hoy",
+  "Vorschläge, kein Plan. Würze nach deinem Geschmack und ergänze, was du magst.": "Sugerencias, no un plan. Condimenta a tu gusto y añade lo que quieras.",
+  "Rezeptideen für die nächsten 7 Tage. Tippe ein Gericht an.": "Ideas de recetas para los próximos 7 días. Toca un plato para abrirlo.",
+  "Deine eigenen Rezepte": "Tus propias recetas",
+  "Zutaten als Ausgangspunkt": "Ingredientes como punto de partida",
+  "Mengen sind auf dein Kalorienziel umgerechnet. Gewürze, Salz, Öl und alles, was du sonst gern dazunimmst, stehen bewusst nicht in der Liste – die ist ein Vorschlag, kein Rezept zum Abarbeiten.": "Las cantidades están ajustadas a tu objetivo de calorías. Las especias, la sal, el aceite y todo lo demás que quieras añadir no están en la lista a propósito: es una sugerencia, no una receta que haya que seguir al pie de la letra.",
+  "Mach was draus": "Hazla tuya",
+  "Tausch Zutaten, würze anders, nimm mehr oder weniger. Wenn daraus dein Gericht wird, leg es unter Ernährung als eigenes Rezept an – dann steht es dort dauerhaft.": "Cambia ingredientes, condimenta de otra forma, pon más o menos. Si acaba siendo tu plato, guárdalo en Alimentación como receta propia: así se queda ahí.",
+  "Eigenes Rezept anlegen →": "Crear una receta propia →",
 };
 
 const UNIT_EN: Record<string, string> = {

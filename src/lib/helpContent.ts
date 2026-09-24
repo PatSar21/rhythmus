@@ -102,7 +102,7 @@ const DE: HelpContent = {
     },
     {
       title: "Ernährung & eigene Rezepte",
-      text: 'Die Ernährungs-Seite schlägt dir passend zu deiner aktuellen Phase drei Mahlzeiten vor, skaliert auf dein Kalorienziel. Über "+ Wunschgericht hinzufügen" kannst du eigene Rezepte ergänzen, die unabhängig von Phase und Jahreszeit immer sichtbar bleiben. Im Reiter "Einkauf" findest du eine Einkaufsliste, die automatisch aus den Zutaten deiner Tagesempfehlungen zusammengestellt wird – eigene Artikel lassen sich manuell ergänzen und einzeln abhaken.',
+      text: 'Die Ernährungs-Seite schlägt dir passend zu deiner aktuellen Phase drei Rezeptideen vor, skaliert auf dein Kalorienziel. Es sind Vorschläge, keine Vorschriften: Gewürze, Salz und Öl stehen bewusst nicht in den Zutatenlisten, und du kannst tauschen und ergänzen, was du magst. Über "+ Wunschgericht hinzufügen" legst du eigene Rezepte an, die unabhängig von Phase und Jahreszeit immer sichtbar bleiben. Im Reiter "Einkauf" findest du eine Einkaufsliste, die automatisch aus den Zutaten deiner Tagesvorschläge entsteht – eigene Artikel lassen sich manuell ergänzen und einzeln abhaken.',
     },
     {
       title: "Supplemente",
@@ -225,7 +225,7 @@ const EN: HelpContent = {
     },
     {
       title: "Nutrition & your own recipes",
-      text: 'The Nutrition page suggests three meals matched to your current phase, scaled to your calorie target. Via "+ Add favourite dish" you can add your own recipes, which stay visible regardless of phase and season. The "Shopping" tab holds a shopping list assembled automatically from the ingredients of your daily recommendations — your own items can be added manually and ticked off individually.',
+      text: 'The Nutrition page suggests three recipe ideas matched to your current phase, scaled to your calorie target. They are suggestions, not instructions: spices, salt and oil are deliberately missing from the ingredient lists, and you can swap and add whatever you like. Via "+ Add favourite dish" you save your own recipes, which stay visible regardless of phase and season. The "Shopping" tab holds a shopping list assembled automatically from the ingredients of your daily suggestions — your own items can be added manually and ticked off individually.',
     },
     {
       title: "Supplements",
@@ -348,7 +348,7 @@ const ES: HelpContent = {
     },
     {
       title: "Nutrición y recetas propias",
-      text: 'La página de Nutrición te propone tres comidas acordes a tu fase actual, ajustadas a tu objetivo calórico. Con "+ Añadir plato favorito" puedes agregar tus propias recetas, que se mantienen visibles al margen de la fase y la estación. En la pestaña "Compra" encontrarás una lista elaborada automáticamente con los ingredientes de tus recomendaciones del día — puedes añadir artículos propios a mano y marcarlos uno a uno.',
+      text: 'La página de Nutrición te propone tres ideas de recetas acordes a tu fase actual, ajustadas a tu objetivo calórico. Son sugerencias, no instrucciones: las especias, la sal y el aceite no aparecen en las listas de ingredientes a propósito, y puedes cambiar y añadir lo que quieras. Con "+ Añadir plato favorito" guardas tus propias recetas, que se mantienen visibles al margen de la fase y la estación. En la pestaña "Compra" encontrarás una lista elaborada automáticamente con los ingredientes de tus sugerencias del día — puedes añadir artículos propios a mano y marcarlos uno a uno.',
     },
     {
       title: "Suplementos",
