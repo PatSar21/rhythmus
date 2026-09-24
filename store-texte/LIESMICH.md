@@ -28,6 +28,8 @@ zählt neu.
 
 ## Stand
 
+`1.5.3` wurde nie eingereicht und durch `1.5.4` ersetzt; die 1.5.4-Texte tragen ihren Inhalt mit.
+
 `1.5.1` liegt bei Apple in Prüfung (Build 23) und wurde bei Play nie
 hochgeladen. Deshalb sind die beiden 1.5.2-Texte unterschiedlich lang: Der
 Apple-Text beschreibt nur, was nach 1.5.1 dazukam, der Play-Text trägt den

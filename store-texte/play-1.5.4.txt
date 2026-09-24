@@ -1,0 +1,52 @@
+================================================================================
+PLAY STORE — Version 1.5.4 (versionCode 26)            Stand: 24.09.2026
+================================================================================
+
+BUNDLE
+  Datei:       ~/Desktop/Rhythmus-1.5.4-code26.aab
+  Version:     versionName 1.5.4, versionCode 26
+  Signatur:    mit android/rhythmus-upload.jks, jarsigner bestätigt
+  Web-Stand:   assets/index-BmO-PAem.js, nach cap sync identisch in dist,
+               der iOS- und der Android-Hülle; die Versionsnummer 1.5.4 steckt
+               nachweislich IM Bundle (Prüfung in scripts/release.sh)
+  Hinweis:     Letzter Produktionsstand bei Play ist 1.5.0 (code 21),
+               inhaltlich 1.4.3. 1.5.1 bis 1.5.3 wurden hier nie hochgeladen.
+               Dieser Text trägt deren Inhalt deshalb mit – anders als der
+               Apple-Text, denn dort liegt 1.5.1 in Prüfung.
+
+RELEASENAME  (nur in der Console sichtbar, max. 50 Zeichen)
+
+  1.5.4 (26) Supplemente, Rezeptseiten, ohne Konto
+
+================================================================================
+VERSIONSHINWEISE — Feld „Was ist neu", max. 500 Zeichen je Sprache
+Der Store-Eintrag hat genau zwei Sprachen: de-DE und en-US.
+Gezählt am 24.09.2026: de-DE 464, en-US 446 Zeichen.
+================================================================================
+
+--- de-DE ---
+
+Die Supplement-Seite nennt keine Marke und verlinkt keinen Händler mehr: nur
+Wirkstoffe und Mengen. Die Liste kannst du selbst bearbeiten. Neu oben: erst das
+Blutbild, dann die Dose.
+
+Jedes Gericht hat eine eigene Seite. Einkauf für heute und für die Woche stehen
+getrennt. Wischen blättert zwischen den Seiten. Neues App-Icon.
+
+Ein offener Periodeneintrag heißt Menstruation, auch am achten Tag. Dazu 162
+Rezepte statt 90. Die Übernahme aus alten Konten entfällt.
+
+
+--- en-US ---
+
+The supplements page no longer names a brand or links to a retailer: just active
+ingredients and amounts. You can edit the list yourself. New at the top: blood
+test first, capsule second.
+
+Every dish now has its own page. Shopping for today and for the week sit
+separately. Swipe to move between pages. New app icon.
+
+An open period entry means menstruation, even on day eight. Plus 162 recipes
+instead of 90. Importing from old accounts is gone.
+
+================================================================================
