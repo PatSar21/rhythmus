@@ -127,6 +127,18 @@ if [ -n "$VERSION" ]; then
   echo
 fi
 
+# ---------- 3b. Nach dem Versionswechsel neu bauen ----------
+# Die Versionsnummer steckt ueber `define: __APP_VERSION__` IM Web-Bundle
+# (siehe vite.config.ts). Der Build aus Abschnitt 2 lief davor und trug noch die
+# alte Nummer. Ohne diesen zweiten Lauf ginge ein Bundle in die App, das sich
+# selbst fuer die Vorgaengerversion haelt — am 24.09.2026 genau so passiert:
+# Huellen auf 1.5.3, Bundle auf 1.5.2.
+if [ -n "$VERSION" ]; then
+  echo "--- Neu bauen mit der neuen Versionsnummer ---"
+  npm run build
+  echo
+fi
+
 # ---------- 4. In die nativen Projekte uebertragen ----------
 echo "--- Uebertragen (cap sync) ------------------"
 npx cap sync
@@ -154,6 +166,16 @@ for ZIEL in ios/App/App/public android/app/src/main/assets/public; do
   echo "  $ZIEL: $BUNDLE_ZIEL"
 done
 echo "Web-Stand in beiden Huellen identisch mit dist."
+
+# Und traegt dieses Bundle auch die Nummer, die in package.json steht? Der
+# Bundle-Name allein sagt darueber nichts.
+PKG_VERSION=$(grep -o '"version": "[^"]*"' package.json | head -1 | cut -d'"' -f4)
+if ! grep -q "\"$PKG_VERSION\"" "dist/$BUNDLE_DIST"; then
+  echo "ABBRUCH: $PKG_VERSION steht nicht im Bundle $BUNDLE_DIST."
+  echo "Das Bundle stammt aus einem Lauf vor dem Versionswechsel."
+  exit 1
+fi
+echo "Versionsnummer $PKG_VERSION steckt im Bundle."
 echo
 
 # ---------- 5. Sicherung auffrischen ----------
