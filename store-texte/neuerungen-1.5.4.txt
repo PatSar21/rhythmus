@@ -12,8 +12,9 @@ Zyklusphase und die 162 Rezepte bereits — deshalb stehen die hier nicht.
 Falls 1.5.1 abgelehnt wird: den Inhalt aus `neuerungen-1.5.1.txt` aufnehmen,
 sonst erfaehrt niemand davon.
 
-Bei Play ist die Lage anders. Dort steht 1.5.0 (code 21) mit dem Inhalt von
-1.4.3, der Text in `play-1.5.4.txt` traegt 1.5.1 deshalb mit.
+Bei Play ist die Lage anders: Dort ging 1.5.3 (code 25) am 24.09.2026 in
+Produktion. Der Text in `play-1.5.4.txt` beschreibt deshalb nur den letzten
+Abschnitt.
 
 --- DEUTSCH ---
 

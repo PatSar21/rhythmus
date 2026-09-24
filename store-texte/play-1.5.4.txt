@@ -9,44 +9,27 @@ BUNDLE
   Web-Stand:   assets/index-BmO-PAem.js, nach cap sync identisch in dist,
                der iOS- und der Android-Hülle; die Versionsnummer 1.5.4 steckt
                nachweislich IM Bundle (Prüfung in scripts/release.sh)
-  Hinweis:     Letzter Produktionsstand bei Play ist 1.5.0 (code 21),
-               inhaltlich 1.4.3. 1.5.1 bis 1.5.3 wurden hier nie hochgeladen.
-               Dieser Text trägt deren Inhalt deshalb mit – anders als der
-               Apple-Text, denn dort liegt 1.5.1 in Prüfung.
+  Hinweis:     1.5.3 (code 25) ging am 24.09.2026 bei Play in Produktion.
+               Dieser Text beschreibt deshalb nur, was danach kam – anders als
+               der Apple-Text, der 1.5.3 mitträgt.
 
 RELEASENAME  (nur in der Console sichtbar, max. 50 Zeichen)
 
-  1.5.4 (26) Supplemente, Rezeptseiten, ohne Konto
+  1.5.4 (26) ohne Konto-Übernahme
 
 ================================================================================
 VERSIONSHINWEISE — Feld „Was ist neu", max. 500 Zeichen je Sprache
 Der Store-Eintrag hat genau zwei Sprachen: de-DE und en-US.
-Gezählt am 24.09.2026: de-DE 464, en-US 446 Zeichen.
+Gezählt am 24.09.2026: de-DE 348, en-US 307 Zeichen.
 ================================================================================
 
 --- de-DE ---
 
-Die Supplement-Seite nennt keine Marke und verlinkt keinen Händler mehr: nur
-Wirkstoffe und Mengen. Die Liste kannst du selbst bearbeiten. Neu oben: erst das
-Blutbild, dann die Dose.
-
-Jedes Gericht hat eine eigene Seite. Einkauf für heute und für die Woche stehen
-getrennt. Wischen blättert zwischen den Seiten. Neues App-Icon.
-
-Ein offener Periodeneintrag heißt Menstruation, auch am achten Tag. Dazu 162
-Rezepte statt 90. Die Übernahme aus alten Konten entfällt.
+Die Übernahme aus Konten der ersten Version ist entfallen, diese Konten gibt es nicht mehr. Deine Daten liegen nur auf deinem Gerät. Sichern und wiederherstellen kannst du sie in den Einstellungen. Im Profil heißt „Abmelden" jetzt „Zum Startbildschirm", denn ohne Konto gibt es nichts abzumelden. Außerdem ist die Datenschutzerklärung überarbeitet.
 
 
 --- en-US ---
 
-The supplements page no longer names a brand or links to a retailer: just active
-ingredients and amounts. You can edit the list yourself. New at the top: blood
-test first, capsule second.
-
-Every dish now has its own page. Shopping for today and for the week sit
-separately. Swipe to move between pages. New app icon.
-
-An open period entry means menstruation, even on day eight. Plus 162 recipes
-instead of 90. Importing from old accounts is gone.
+Importing from first-version accounts is gone, because those accounts no longer exist. Your data lives only on your device; you can back it up and restore it in Settings. In Profile, "Sign out" is now "Back to start screen", since there's no account to sign out of. The privacy policy has also been revised.
 
 ================================================================================
