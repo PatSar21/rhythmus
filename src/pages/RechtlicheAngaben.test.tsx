@@ -18,10 +18,13 @@ import PrivacyPage from "./PrivacyPage";
  * Diese Tests behaupten nicht, dass die Angaben *richtig* sind — das kann kein
  * Test wissen. Sie halten fest, dass sie da sind und dass beide Seiten dieselbe
  * Person und dieselbe Anschrift nennen.
+ *
+ * Am 07.09.2026 auf Diana Sarpen umgestellt, am 24.09.2026 zurück auf
+ * Patrick Sarpen. „Alter Name" meint seitdem Diana.
  */
 
 /** Die verantwortliche Person. Ändert sich das, ändert es sich hier bewusst. */
-const VERANTWORTLICH = "Diana Sarpen";
+const VERANTWORTLICH = "Patrick Sarpen";
 const ANSCHRIFT = ["Sülzhaynerstr. 5-9", "12059 Berlin"];
 const KONTAKT = "contact@rhythmus.app";
 
@@ -58,7 +61,7 @@ describe("Impressum", () => {
 
   it("trägt keinen alten Namen mehr", () => {
     const { container } = zeige(ImpressumPage);
-    expect(container.textContent).not.toMatch(/Patrick/);
+    expect(container.textContent).not.toMatch(/Diana/);
   });
 });
 
@@ -77,6 +80,6 @@ describe("Datenschutzerklärung", () => {
 
   it("trägt keinen alten Namen mehr", () => {
     const { container } = zeige(PrivacyPage);
-    expect(container.textContent).not.toMatch(/Patrick/);
+    expect(container.textContent).not.toMatch(/Diana/);
   });
 });

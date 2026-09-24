@@ -319,15 +319,6 @@ export default function Landing({
           {t("Ohne Konto – deine Daten bleiben lokal auf diesem Gerät.", lang)}
         </p>
 
-        <div style={{ marginTop: 14 }}>
-          <Link
-            to="/uebernehmen"
-            style={{ color: "#fff", textDecoration: "underline", fontSize: 13, fontWeight: 600 }}
-          >
-            {t("Schon ein Konto gehabt? Daten übernehmen", lang)}
-          </Link>
-        </div>
-
         <button
           onClick={() => fileInput.current?.click()}
           style={{

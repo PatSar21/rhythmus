@@ -80,17 +80,10 @@ All user data is stored exclusively in local storage on the device. Nothing is
 transmitted anywhere. The app can therefore be reviewed entirely in airplane
 mode.
 
-Two things involve the network, both optional and neither required for the core
+One thing involves the network, optional and not required for the core
 experience:
 
-1. "Daten übernehmen" / "Import your data" (reachable from the welcome screen
-   and from Settings): a one-time migration feature for users of a previous web
-   version of this app. It signs in to a Supabase database owned by the
-   developer, copies that user's own historical data into local storage, and
-   signs out immediately. Reviewers do not need this — it has no effect without
-   credentials from the previous version, and no app content is behind it.
-
-2. The Supplements screen contains outbound product links to sunday.de, a
+The Supplements screen contains outbound product links to sunday.de, a
    German supplement retailer. These open in the system browser. There is no
    affiliate relationship, no commission and no advertising partnership; this is
    stated openly in the app. They can be ignored during review.

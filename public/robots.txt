@@ -1,5 +1,4 @@
 User-agent: *
 Allow: /
-Disallow: /uebernehmen
 
 Sitemap: https://rhythmus.app/sitemap.xml

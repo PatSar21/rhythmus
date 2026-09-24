@@ -121,7 +121,7 @@ export default function ProfilePage() {
       </div>
 
       <button className="share-btn" onClick={() => signOut()}>
-        {t("Abmelden", lang)}
+        {t("Zum Startbildschirm", lang)}
       </button>
     </AppScreen>
   );

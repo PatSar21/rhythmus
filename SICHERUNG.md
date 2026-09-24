@@ -62,7 +62,7 @@ einem NAS), in das nach jedem Release gepusht wird.
 - **Apple-Distribution-Zertifikat** — Xcode → Einstellungen → Accounts → Team →
   Manage Certificates → „+" → Apple Distribution.
 - **Provisioning-Profile** — legt Xcode beim Archivieren selbst an.
-- **`.env`** — enthält nur die öffentlichen Supabase-Schlüssel des Projekts,
+- **`.env`** — seit 24.09.2026 ungenutzt (Datenübernahme ausgebaut); enthielt nur die öffentlichen Supabase-Schlüssel des Projekts,
   jederzeit im Supabase-Dashboard ablesbar.
 - **Erzeugtes Marketingmaterial** — `instagram/src/*.html`, die Reels und die
   gerenderten PNGs entstehen aus `build.py` neu.

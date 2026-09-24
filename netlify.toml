@@ -1,15 +1,4 @@
 # Es wird bereits gebaute dist hochgeladen - Netlify soll nicht neu bauen.
-# Ein Remote-Build haette keine Supabase-Variablen und wuerde die
-# Datenuebernahme brechen.
-#
-# Am 03.09.2026 beide Alternativen durchprobiert und verworfen:
-# - Umgebungsvariablen ueber die Netlify-Verbindung setzen: der Aufruf meldet
-#   Erfolg, gespeichert wird nichts (Nachlesen liefert eine leere Liste).
-# - `.env` in das hochgeladene Verzeichnis legen: der Uploader filtert
-#   Dotfiles heraus, der Build laeuft ohne die Werte.
-# In beiden Faellen kam ein Bundle ohne Supabase-Zugang heraus. Wer das aendern
-# will, traegt die zwei Variablen von Hand in der Netlify-Oberflaeche ein und
-# setzt hier `command = "npm run build"`.
 [build]
   publish = "dist"
 

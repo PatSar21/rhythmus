@@ -66,18 +66,6 @@
 	</array>
 	<key>UIViewControllerBasedStatusBarAppearance</key>
 	<true/>
-	<key>CFBundleURLTypes</key>
-	<array>
-		<dict>
-			<key>CFBundleURLName</key>
-			<string>de.rhythmus.app</string>
-			<key>CFBundleURLSchemes</key>
-			<array>
-				<!-- Rueckkehr aus der Google-Anmeldung (Datenuebernahme) -->
-				<string>de.rhythmus.app</string>
-			</array>
-		</dict>
-	</array>
 	<!-- Die App nutzt keine eigene Verschluesselung, nur HTTPS ueber die
 	     System-APIs. Das ist nach US-Exportrecht ausgenommen. Ohne diesen
 	     Schluessel fragt App Store Connect bei jedem Build erneut nach. -->

@@ -554,13 +554,6 @@ export default function SettingsPage() {
             )}
           </div>
         )}
-        <Link
-          to="/uebernehmen"
-          className="share-btn"
-          style={{ marginTop: 9, textDecoration: "none" }}
-        >
-          {t("Daten aus altem Konto übernehmen", lang)}
-        </Link>
         <input
           ref={fileInput}
           type="file"

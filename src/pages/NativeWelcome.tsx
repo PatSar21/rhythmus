@@ -102,7 +102,6 @@ export default function NativeWelcome({
       <p className="nw-note">{t("Ohne Konto – deine Daten bleiben lokal auf diesem Gerät.", lang)}</p>
 
       <div className="nw-recover">
-        <Link to="/uebernehmen">{t("Schon ein Konto gehabt? Daten übernehmen", lang)}</Link>
         <button onClick={() => fileInput.current?.click()}>
           {t("Schon eine Sicherung? Daten wiederherstellen", lang)}
         </button>

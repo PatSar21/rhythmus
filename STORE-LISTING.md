@@ -22,12 +22,12 @@ Dieses Dokument enthält (a) den fertigen Text für beide Store-Einträge und
 | Android-Bundle | `~/Desktop/Rhythmus-1.4.2-code18.aab` | **signiert**, versionCode 18 |
 | Store-Screenshots | `store-screenshots/` | 6 Stück, 1320 × 2868 px |
 | App-Icon | Rhythmus-Signet, alle Auflösungen | fertig |
-| Deep Link | `de.rhythmus.app://uebernehmen` | unverändert, passt zur Supabase-Redirect-URL |
+| Deep Link | – | entfällt seit 24.09.2026 mit der Datenübernahme |
 
 ### Zum Namen: Impressum und Signatur sind zweierlei
 
-Seit dem 07.09.2026 nennen Impressum und Datenschutzerklärung **Diana Sarpen**
-als verantwortliche Person. Die **Signaturen tragen weiterhin Patrick Sarpen** –
+Vom 07.09. bis 24.09.2026 nannten Impressum und Datenschutzerklärung Diana
+Sarpen, seit dem 24.09.2026 wieder **Patrick Sarpen** als verantwortliche Person. Die **Signaturen tragen weiterhin Patrick Sarpen** –
 und das ist richtig so, nicht vergessen:
 
 - Der Android-Upload-Schlüssel (`CN=Patrick Sarpen`) ist **unersetzlich**. Wird

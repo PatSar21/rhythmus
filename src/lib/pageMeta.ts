@@ -76,17 +76,6 @@ export function metaForPath(pathname: string, lang: Language): PageMeta {
   const publicPage = PUBLIC_PAGES[pathname];
   if (publicPage) return publicPage;
 
-  // Die Datenübernahme ist eine Werkzeugseite; sie ist bereits in robots.txt
-  // gesperrt, das noindex hält sie auch aus Suchmaschinen heraus, die die
-  // Adresse anderswo aufgeschnappt haben.
-  if (pathname === "/uebernehmen") {
-    return {
-      title: `${t("Daten übernehmen", lang)} – Rhythmus`,
-      description: DEFAULT_DESCRIPTION,
-      noindex: true,
-    };
-  }
-
   const appTitle = appPageTitle(pathname, lang);
   if (appTitle) return { title: appTitle, description: DEFAULT_DESCRIPTION };
 

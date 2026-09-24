@@ -20,11 +20,10 @@ import SupplementsPage from "./pages/SupplementsPage";
 import PrivacyPage from "./pages/PrivacyPage";
 import HelpPage from "./pages/HelpPage";
 import ImpressumPage from "./pages/ImpressumPage";
-import MigratePage from "./pages/MigratePage";
 import { sichereStillWennFaellig } from "./lib/autoBackup";
 
 /** Unterseiten ohne Tabbar — sie tragen eine eigene Zurück-Leiste. */
-const FULLSCREEN_PATHS = ["/einstellungen", "/hilfe", "/datenschutz", "/impressum", "/kalender", "/uebernehmen"];
+const FULLSCREEN_PATHS = ["/einstellungen", "/hilfe", "/datenschutz", "/impressum", "/kalender"];
 
 function Shell() {
   const { profile, loading, periodLogs, completedWorkouts } = useAppState();
@@ -82,7 +81,6 @@ function Shell() {
         <Route path="/datenschutz" element={<PrivacyPage />} />
         <Route path="/hilfe" element={<HelpPage />} />
         <Route path="/impressum" element={<ImpressumPage />} />
-        <Route path="/uebernehmen" element={<MigratePage />} />
         <Route path="*" element={<Onboarding />} />
       </Routes>
     );
@@ -114,7 +112,6 @@ function Shell() {
         <Route path="/datenschutz" element={<PrivacyPage />} />
         <Route path="/hilfe" element={<HelpPage />} />
         <Route path="/impressum" element={<ImpressumPage />} />
-        <Route path="/uebernehmen" element={<MigratePage />} />
         <Route path="*" element={<Navigate to="/" replace />} />
       </Routes>
       {!hideNav && <BottomNav />}

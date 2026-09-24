@@ -94,6 +94,9 @@ und den `versionName` anpassen; in Xcode entsprechend *Version* und *Build*.
 
 ## Einmalig in Supabase freischalten
 
+> **Entfällt seit 24.09.2026.** Die Datenübernahme aus dem alten Konto ist
+> ausgebaut, die App spricht Supabase nicht mehr an.
+
 Damit die Google-Anmeldung in der App zurückkehrt, muss die Adresse als
 Redirect-URL erlaubt sein. Ohne das leitet Supabase auf die Website um statt in
 die App — geprüft am 20.08.2026, aktuell **nicht** freigeschaltet.

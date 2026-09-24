@@ -1,145 +1,204 @@
+import type { ReactNode } from "react";
 import { Link } from "react-router-dom";
 import { SubPage } from "../components/AppScreen";
 
+const LINK = { color: "var(--purple)" };
+
+function Abschnitt({ titel, children }: { titel: string; children: ReactNode }) {
+  return (
+    <section className="card">
+      <h2 className="sec" style={{ fontSize: 15 }}>{titel}</h2>
+      {children}
+    </section>
+  );
+}
+
+function P({ children }: { children: ReactNode }) {
+  return <p className="mt-2 text-sm text-ink-soft">{children}</p>;
+}
+
 export default function PrivacyPage() {
   return (
-    <SubPage backTo="/" backLabel="← Zurück" title="Datenschutzerklärung" subtitle="Stand: 07.09.2026">
-
-      <section className="card">
-        <h2 className="sec" style={{ fontSize: 15 }}>1. Verantwortlicher</h2>
-        <p className="mt-2 text-sm text-ink-soft">
-          Diana Sarpen
+    <SubPage backTo="/" backLabel="← Zurück" title="Datenschutzerklärung" subtitle="Stand: 24.09.2026">
+      <Abschnitt titel="1. Verantwortlicher">
+        <P>
+          Patrick Sarpen
           <br />
           Sülzhaynerstr. 5-9
           <br />
           12059 Berlin
           <br />
           E-Mail:{" "}
-          <a href="mailto:contact@rhythmus.app" style={{ color: "var(--purple)" }}>
+          <a href="mailto:contact@rhythmus.app" style={LINK}>
             contact@rhythmus.app
           </a>
-        </p>
-        <p className="mt-2 text-sm text-ink-soft">
+        </P>
+        <P>
           Vollständige Anbieterangaben stehen im{" "}
-          <Link to="/impressum" style={{ color: "var(--purple)" }}>
+          <Link to="/impressum" style={LINK}>
             Impressum
           </Link>
           .
-        </p>
-      </section>
+        </P>
+      </Abschnitt>
 
-      <section className="card">
-        <h2 className="sec" style={{ fontSize: 15 }}>2. Überblick</h2>
-        <p className="mt-2 text-sm text-ink-soft">
-          Rhythmus ist eine kostenlose Web-App zur Zyklus-, Ernährungs- und Trainingsbegleitung. Diese Erklärung
-          beschreibt, welche personenbezogenen Daten bei der Nutzung verarbeitet werden.
-        </p>
-      </section>
+      <Abschnitt titel="2. Überblick">
+        <P>
+          Rhythmus ist ein kostenloses, privates Angebot zur Zyklus-, Ernährungs- und Trainingsbegleitung. Diese
+          Erklärung gilt für die Web-App unter rhythmus.app sowie für die Apps für iOS und Android. Rhythmus
+          funktioniert ohne Registrierung und ohne Nutzerkonto. Alles, was du in der App eingibst, bleibt auf deinem
+          Gerät. Diese Erklärung beschreibt, welche personenbezogenen Daten trotzdem anfallen und wie damit umgegangen
+          wird.
+        </P>
+      </Abschnitt>
 
-      <section className="card">
-        <h2 className="sec" style={{ fontSize: 15 }}>3. Welche Daten wir verarbeiten</h2>
-        <p className="mt-2 text-sm text-ink-soft">
-          Bei der Nutzung werden folgende Daten ausschließlich lokal in deinem Browser gespeichert:
-        </p>
+      <Abschnitt titel="3. Daten, die nur auf deinem Gerät gespeichert werden">
+        <P>Folgende Daten werden ausschließlich lokal auf deinem Gerät gespeichert:</P>
         <ul className="mt-2 list-disc space-y-1.5 pl-5 text-sm text-ink-soft">
           <li>
-            <strong className="text-ink">Profildaten</strong>: Name, Lebensphase, letzter Periodenbeginn,
-            Zykluslänge, Ernährungsform, Gewicht, Zielgewicht, Größe, Alter, Sprache, Trainingstage/-intensität
+            <strong className="text-ink">Profildaten</strong>: Name, Lebensphase, letzter Periodenbeginn, Zykluslänge,
+            Ernährungsform, Gewicht, Zielgewicht, Größe, Alter, Sprache, Trainingstage und -intensität
           </li>
           <li>
-            <strong className="text-ink">Zyklusdaten</strong>: geloggte Periodenzeiträume (Start-/Enddatum)
+            <strong className="text-ink">Zyklusdaten</strong>: geloggte Periodenzeiträume (Start- und Enddatum)
           </li>
           <li>
-            <strong className="text-ink">Gesundheits- und Trainingsdaten</strong>: tägliche Energie-Check-ins,
-            geloggte Trainingssätze
+            <strong className="text-ink">Gesundheits- und Trainingsdaten</strong>: Symptome, tägliche
+            Energie-Check-ins, geloggte Trainingssätze, Supplement-Einnahmen
           </li>
           <li>
-            <strong className="text-ink">Selbst angelegte Inhalte</strong>: eigene Rezepte, Einkaufslisten-Einträge
+            <strong className="text-ink">Selbst angelegte Inhalte</strong>: eigene Rezepte, eigene Supplemente,
+            Einkaufslisten-Einträge
+          </li>
+          <li>
+            <strong className="text-ink">Einstellungen</strong>: z. B. Farbschema, Erinnerungen und ob die Einführung
+            bereits angezeigt wurde
           </li>
         </ul>
-        <p className="mt-2 text-sm text-ink-soft">
-          Diese Daten werden ausschließlich durch deine aktive Eingabe in der App erzeugt und verlassen dein Gerät
-          nicht. Es gibt kein Nutzerkonto, keine Übertragung an einen Server, kein Tracking, keine Analyse-Software
-          und keinen Werbe-Cookie-Einsatz.
-        </p>
-      </section>
+        <P>
+          Diese Daten entstehen nur durch deine eigene Eingabe. Sie werden nicht an den Anbieter oder an Dritte
+          übertragen; der Anbieter hat keinen Zugriff darauf. Es gibt kein Nutzerkonto, keine Anmeldung, keine
+          Datenbank mit Nutzerdaten, kein Tracking, keine Analyse-Software und keine Werbung.
+        </P>
+        <P>
+          In der Web-App liegen die Daten im lokalen Speicher deines Browsers. Damit die Web-App auch offline
+          funktioniert, speichert dein Browser zusätzlich die Programmdateien; darin sind keine persönlichen Eingaben
+          enthalten.
+        </P>
+        <P>
+          In den Apps für iOS und Android liegen die Daten im Speicher der App. Zusätzlich legt die App regelmäßig
+          eine Sicherungsdatei im eigenen App-Ordner auf deinem Gerät an. Dieser Ordner ist Teil der Gerätesicherung
+          von iOS bzw. Android. Wenn du die Gerätesicherung (z. B. iCloud-Backup oder Google-Sicherung) nutzt, wird
+          die Sicherungsdatei darin von Apple bzw. Google gespeichert – auf Grundlage deiner Vereinbarung mit diesen
+          Anbietern, ohne Beteiligung des Anbieters von Rhythmus. Erinnerungen werden als lokale Benachrichtigungen
+          auf deinem Gerät geplant, ohne Server.
+        </P>
+        <P>
+          <strong className="text-ink">Rechtsgrundlage:</strong> Das Speichern auf deinem Gerät ist technisch
+          erforderlich, damit die App die von dir gewünschte Funktion erbringen kann (§ 25 Abs. 2 Nr. 2 TDDDG).
+          Zyklus-, Symptom- und andere Gesundheitsangaben gehören zu den besonderen Kategorien personenbezogener Daten
+          nach Art. 9 DSGVO. Soweit hierin eine Verarbeitung durch den Anbieter liegt, erfolgt sie auf Grundlage
+          deiner ausdrücklichen Einwilligung (Art. 6 Abs. 1 lit. a, Art. 9 Abs. 2 lit. a DSGVO), die du vor der
+          ersten Nutzung bestätigst. Du kannst sie jederzeit widerrufen, indem du deine Daten löschst (siehe
+          Abschnitt 7).
+        </P>
+      </Abschnitt>
 
-      <section className="card">
-        <h2 className="sec" style={{ fontSize: 15 }}>4. Rechtsgrundlage</h2>
-        <p className="mt-2 text-sm text-ink-soft">
-          Die Verarbeitung erfolgt auf Grundlage deiner Einwilligung (Art. 6 Abs. 1 lit. a DSGVO) sowie zur Erfüllung
-          des Nutzungsvertrags (Art. 6 Abs. 1 lit. b DSGVO). Zyklus- und Gesundheitsdaten sind besondere Kategorien
-          personenbezogener Daten nach Art. 9 DSGVO; ihre Verarbeitung stützt sich auf deine ausdrückliche Einwilligung
-          (Art. 9 Abs. 2 lit. a DSGVO), die du vor der ersten Nutzung bestätigst und durch Eingabe dieser Daten
-          erteilst. Du kannst diese Einwilligung jederzeit widerrufen, indem du in den Einstellungen alle Daten
-          löschst.
-        </p>
-      </section>
+      <Abschnitt titel="4. Hosting der Web-App und Server-Logdaten">
+        <P>
+          Die Web-App und die Website rhythmus.app werden bei Netlify, Inc. (USA) gehostet. Beim Aufruf liefert
+          Netlify nur die Programmdateien aus. Dabei verarbeitet Netlify technisch bedingt Zugriffsdaten, insbesondere
+          IP-Adresse, Datum und Uhrzeit des Zugriffs, aufgerufene Datei, Browsertyp, Betriebssystem und
+          Referrer-URL. Diese Daten werden nicht mit deinen Eingaben in der App zusammengeführt, denn diese liegen nur
+          auf deinem Gerät.
+        </P>
+        <P>
+          <strong className="text-ink">Rechtsgrundlage:</strong> Art. 6 Abs. 1 lit. f DSGVO. Das berechtigte
+          Interesse liegt in der sicheren und fehlerfreien Bereitstellung der App.
+        </P>
+        <P>
+          Mit Netlify besteht ein Vertrag zur Auftragsverarbeitung (Art. 28 DSGVO). Da Netlify seinen Sitz in den USA
+          hat, können Zugriffsdaten in die USA übermittelt werden. Dies erfolgt auf Grundlage geeigneter Garantien
+          nach Art. 44 ff. DSGVO. Die Logdaten werden von Netlify nur für einen begrenzten Zeitraum gespeichert und
+          anschließend gelöscht.
+        </P>
+      </Abschnitt>
 
-      <section className="card">
-        <h2 className="sec" style={{ fontSize: 15 }}>5. Speicherort und Hosting</h2>
-        <p className="mt-2 text-sm text-ink-soft">
-          Alle deine Eingaben werden ausschließlich im lokalen Speicher (localStorage) deines Browsers abgelegt. Es
-          gibt keine Datenbank und keinen Server, an den diese Daten übertragen werden – entsprechend besteht auch
-          keine Auftragsverarbeitung und keine Übermittlung in Drittländer. Beim Aufruf der App werden lediglich die
-          Programmdateien vom Hosting-Anbieter ausgeliefert; dabei fallen technisch bedingt Server-Logdaten wie deine
-          IP-Adresse an, die nicht mit deinen Zyklus- oder Gesundheitsdaten zusammengeführt werden.
-        </p>
-      </section>
+      <Abschnitt titel="5. Apps für iOS und Android">
+        <P>
+          Die Apps werden über den Apple App Store und Google Play bereitgestellt. Für Download, Installation,
+          Updates und Bewertungen gelten die Datenschutzbestimmungen von Apple bzw. Google; der Anbieter von Rhythmus
+          hat darauf keinen Einfluss und erhält von dort keine personenbezogenen Daten über dich. Die App fragt beim
+          Store ab, ob eine neue Version verfügbar ist, und kann dich um eine Bewertung bitten. Beides läuft über die
+          Schnittstellen von Apple bzw. Google.
+        </P>
+        <P>
+          Die Programmdateien sind in der App enthalten; beim normalen Gebrauch baut die App keine Verbindung zu
+          Servern des Anbieters auf. Links auf externe Seiten öffnen sich erst, wenn du sie antippst.
+        </P>
+      </Abschnitt>
 
-      <section className="card">
-        <h2 className="sec" style={{ fontSize: 15 }}>6. Kein Konto, keine Anmeldung</h2>
-        <p className="mt-2 text-sm text-ink-soft">
-          Rhythmus benötigt weder Registrierung noch Anmeldung. Es werden keine Zugangsdaten erhoben und keine Daten
-          an Anmeldedienste Dritter übermittelt. Da deine Daten nur auf diesem Gerät liegen, sind sie in einem anderen
-          Browser oder auf einem anderen Gerät nicht verfügbar – und gehen verloren, wenn du die Browserdaten dieser
-          Seite löschst.
-        </p>
-      </section>
+      <Abschnitt titel="6. Kontakt per E-Mail">
+        <P>
+          Wenn du an contact@rhythmus.app schreibst, werden deine E-Mail-Adresse und der Inhalt deiner Nachricht
+          verarbeitet, um deine Anfrage zu beantworten. Das Postfach wird bei der IONOS SE, Montabaur, betrieben.
+          Rechtsgrundlage ist Art. 6 Abs. 1 lit. f DSGVO; das berechtigte Interesse liegt in der Beantwortung deiner
+          Anfrage. Nachrichten werden gelöscht, sobald die Anfrage erledigt ist, sofern keine gesetzlichen
+          Aufbewahrungspflichten entgegenstehen. Bitte schicke keine Gesundheitsdaten, die für deine Anfrage nicht
+          nötig sind.
+        </P>
+      </Abschnitt>
 
-      <section className="card">
-        <h2 className="sec" style={{ fontSize: 15 }}>7. Speicherdauer und Löschung</h2>
-        <p className="mt-2 text-sm text-ink-soft">
-          Deine Daten bleiben so lange auf deinem Gerät gespeichert, bis du sie löschst. Du kannst sämtliche Daten
-          jederzeit selbst über Einstellungen → Alle Daten löschen entfernen; ebenso werden sie gelöscht, wenn du die
-          Browserdaten dieser Seite leerst. Eine Löschung durch uns ist weder nötig noch möglich, da uns die Daten
-          nicht vorliegen.
-        </p>
-      </section>
+      <Abschnitt titel="7. Speicherdauer und Löschung deiner App-Daten">
+        <P>
+          Deine Eingaben bleiben auf deinem Gerät, bis du sie löschst. Du kannst jederzeit alle Daten über
+          Einstellungen → Alle Daten löschen entfernen. In der Web-App werden sie auch gelöscht, wenn du die
+          Websitedaten von rhythmus.app in deinem Browser löschst; in den Apps, wenn du die App deinstallierst.
+          Sicherungen, die du selbst heruntergeladen hast oder die in deiner Gerätesicherung enthalten sind, löschst
+          du dort.
+        </P>
+        <P>
+          Da deine Daten nur auf deinem Gerät liegen, sind sie auf einem anderen Gerät nur über eine Sicherung
+          verfügbar. Eine Löschung durch den Anbieter ist weder nötig noch möglich, weil ihm diese Daten nicht
+          vorliegen.
+        </P>
+      </Abschnitt>
 
-      <section className="card">
-        <h2 className="sec" style={{ fontSize: 15 }}>8. Deine Rechte</h2>
-        <p className="mt-2 text-sm text-ink-soft">Du hast das Recht auf:</p>
+      <Abschnitt titel="8. Deine Rechte">
+        <P>Soweit personenbezogene Daten von dir verarbeitet werden, etwa bei einer E-Mail-Anfrage, hast du das Recht auf:</P>
         <ul className="mt-2 list-disc space-y-1 pl-5 text-sm text-ink-soft">
-          <li>Auskunft über die zu deiner Person gespeicherten Daten (Art. 15 DSGVO)</li>
-          <li>Berichtigung unrichtiger Daten (Art. 16 DSGVO)</li>
-          <li>Löschung deiner Daten (Art. 17 DSGVO)</li>
+          <li>Auskunft (Art. 15 DSGVO)</li>
+          <li>Berichtigung (Art. 16 DSGVO)</li>
+          <li>Löschung (Art. 17 DSGVO)</li>
           <li>Einschränkung der Verarbeitung (Art. 18 DSGVO)</li>
           <li>Datenübertragbarkeit (Art. 20 DSGVO)</li>
+          <li>Widerspruch gegen Verarbeitungen auf Grundlage von Art. 6 Abs. 1 lit. f DSGVO (Art. 21 DSGVO)</li>
           <li>Widerruf erteilter Einwilligungen mit Wirkung für die Zukunft (Art. 7 Abs. 3 DSGVO)</li>
-          <li>
-            Beschwerde bei einer Datenschutzaufsichtsbehörde, z. B. der Berliner Beauftragten für Datenschutz und
-            Informationsfreiheit
-          </li>
         </ul>
-      </section>
+        <P>
+          Deine App-Daten kannst du jederzeit selbst einsehen, ändern, als Datei sichern (Einstellungen → Sicherung
+          herunterladen) und löschen.
+        </P>
+        <P>
+          Du hast außerdem das Recht, dich bei einer Datenschutzaufsichtsbehörde zu beschweren, z. B. bei der
+          Berliner Beauftragten für Datenschutz und Informationsfreiheit.
+        </P>
+      </Abschnitt>
 
-      <section className="card">
-        <h2 className="sec" style={{ fontSize: 15 }}>9. Keine automatisierte Entscheidungsfindung</h2>
-        <p className="mt-2 text-sm text-ink-soft">
-          Es findet keine automatisierte Entscheidungsfindung oder Profilbildung im Sinne von Art. 22 DSGVO statt.
-          Empfehlungen zu Ernährung, Training und Supplements innerhalb der App basieren auf von dir eingegebenen
-          Werten und festen Regeln, nicht auf einer automatisierten Bewertung deiner Person mit Rechtswirkung.
-        </p>
-      </section>
+      <Abschnitt titel="9. Keine automatisierte Entscheidungsfindung">
+        <P>
+          Es findet keine automatisierte Entscheidungsfindung und kein Profiling im Sinne von Art. 22 DSGVO statt.
+          Empfehlungen zu Ernährung, Training und Supplementen entstehen auf deinem Gerät aus deinen eigenen Eingaben
+          und festen Regeln.
+        </P>
+      </Abschnitt>
 
-      <section className="card">
-        <h2 className="sec" style={{ fontSize: 15 }}>10. Änderungen dieser Erklärung</h2>
-        <p className="mt-2 text-sm text-ink-soft">
-          Diese Datenschutzerklärung kann bei Weiterentwicklung der App angepasst werden. Die jeweils aktuelle Fassung
-          ist in der App abrufbar.
-        </p>
-      </section>
+      <Abschnitt titel="10. Änderungen dieser Erklärung">
+        <P>
+          Diese Datenschutzerklärung wird angepasst, wenn sich die App oder die Rechtslage ändert. Die jeweils
+          aktuelle Fassung ist in der App abrufbar.
+        </P>
+      </Abschnitt>
     </SubPage>
   );
 }
