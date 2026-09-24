@@ -117,10 +117,13 @@ export default function PrivacyPage() {
           Interesse liegt in der sicheren und fehlerfreien Bereitstellung der App.
         </P>
         <P>
-          Mit Netlify besteht ein Vertrag zur Auftragsverarbeitung (Art. 28 DSGVO). Da Netlify seinen Sitz in den USA
-          hat, können Zugriffsdaten in die USA übermittelt werden. Dies erfolgt auf Grundlage geeigneter Garantien
-          nach Art. 44 ff. DSGVO. Die Logdaten werden von Netlify nur für einen begrenzten Zeitraum gespeichert und
-          anschließend gelöscht.
+          Mit Netlify besteht ein Vertrag zur Auftragsverarbeitung nach Art. 28 DSGVO. Er ist Teil von Netlifys
+          Nutzungsbedingungen (Netlify Data Processing Agreement). Da Netlify seinen Sitz in den USA hat, können
+          Zugriffsdaten in die USA übermittelt werden. Netlify ist nach dem EU-US Data Privacy Framework
+          zertifiziert. Die Übermittlung stützt sich deshalb auf den Angemessenheitsbeschluss der EU-Kommission
+          (Art. 45 DSGVO). Fällt dieser weg, gelten laut Vertrag die EU-Standardvertragsklauseln (Art. 46 Abs. 2
+          lit. c DSGVO). Wie lange Netlify die Logdaten aufbewahrt, legt Netlify nicht als feste Frist offen. Der
+          Anbieter von Rhythmus wertet sie nicht aus und speichert sie nicht gesondert.
         </P>
       </Abschnitt>
 
