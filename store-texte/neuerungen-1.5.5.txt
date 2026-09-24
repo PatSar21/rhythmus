@@ -1,0 +1,90 @@
+================================================================================
+NEUERUNGEN — Version 1.5.5        (App Store Connect, je Sprache ein Feld)
+================================================================================
+
+LAGE BEI APPLE (Stand 24.09.2026 abends)
+  live       1.4.3
+  in Pruefung 1.5.3 (Build 26)
+  hochgeladen 1.5.4 (Build 27), nicht eingereicht
+  neu        1.5.5 (Build 28)
+
+Der Text unten beschreibt NUR 1.5.5. Das reicht, wenn 1.5.3 und 1.5.4 vorher
+durchlaufen. Falls du 1.5.4 ueberspringst und direkt 1.5.5 einreichst, gehoert
+der letzte Abschnitt aus `neuerungen-1.5.4.txt` (Konto-Uebernahme,
+Datenschutzerklaerung) davor — sonst erfaehrt niemand davon.
+
+Bei Play ist die Lage einfacher: 1.5.3 ist live, 1.5.4 in Pruefung, dieser Text
+schliesst also direkt an.
+
+--- DEUTSCH ---
+
+Die Supplement-Liste startet jetzt leer
+
+Bisher stand dort schon etwas, bevor du irgendetwas getan hattest – vorgemerkt
+nach deiner Zyklusphase. Das war eine Empfehlung, die wir nicht geben wollen.
+Ab jetzt steht auf deiner Liste nur, was du selbst dort hinlegst. Das
+Blueprint-Protokoll bleibt vollständig erhalten, aber als Katalog zum
+Nachschlagen: Du siehst Wirkstoffe und Mengen und entscheidest, was davon zu
+dir gehört.
+
+Was du bisher abgehakt oder geändert hattest, wird einmalig übernommen – deine
+Liste bleibt also so, wie du sie kennst.
+
+Die Rezepte sind Ideen, keine Vorschrift
+
+Die Zutatenlisten nennen kein Salz, keine Gewürze, kein Öl zum Anbraten. Das
+ist Absicht – sonst stünde in jeder Liste dasselbe und deine Einkaufsliste wäre
+voll davon. Nur stand nirgends, dass sie deshalb unvollständig sind.
+
+Jetzt steht es da: „Rezeptideen für heute", und auf jeder Rezeptseite der
+Hinweis, dass gewürzt, getauscht und ergänzt werden darf. Wenn daraus dein
+Gericht wird, legst du es als eigenes Rezept an.
+
+
+--- ENGLISCH ---
+
+The supplements list now starts empty
+
+It used to hold entries before you'd done anything — pencilled in by your cycle
+phase. That was a recommendation we don't want to make. From now on your list
+holds only what you put there yourself. The Blueprint protocol stays in full,
+but as a catalogue to look things up in: you see active ingredients and amounts
+and decide what belongs to you.
+
+Whatever you'd already ticked off or changed carries over — your list stays the
+way you know it.
+
+The recipes are ideas, not instructions
+
+The ingredient lists name no salt, no spices, no oil for the pan. That's
+deliberate — otherwise every list would say the same thing and your shopping
+list would be full of it. It just never said anywhere that they're incomplete
+for that reason.
+
+Now it does: "Recipe ideas for today", and on every recipe page a note that
+seasoning, swapping and adding are all fine. If it turns into your dish, you
+save it as your own recipe.
+
+
+--- SPANISCH ---
+
+La lista de suplementos empieza vacía
+
+Antes ya había entradas antes de que hicieras nada, previstas según tu fase del
+ciclo. Eso era una recomendación que no queremos dar. A partir de ahora en tu
+lista solo está lo que pongas tú. El protocolo Blueprint sigue entero, pero
+como catálogo para consultar: ves principios activos y cantidades y decides qué
+va contigo.
+
+Lo que ya hubieras marcado o cambiado se conserva: tu lista se queda como la
+conoces.
+
+Las recetas son ideas, no instrucciones
+
+Las listas de ingredientes no incluyen sal, ni especias, ni aceite para la
+sartén. Es a propósito: si no, todas dirían lo mismo y tu lista de la compra
+estaría llena de ello. Lo que faltaba era decir que por eso están incompletas.
+
+Ahora lo pone: «Ideas de recetas para hoy», y en cada receta un aviso de que
+puedes condimentar, cambiar y añadir. Si acaba siendo tu plato, lo guardas como
+receta propia.

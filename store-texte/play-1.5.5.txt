@@ -1,0 +1,53 @@
+================================================================================
+PLAY STORE — Version 1.5.5 (versionCode 27)            Stand: 24.09.2026
+================================================================================
+
+BUNDLE
+  Datei:       ~/Desktop/Rhythmus-1.5.5-code27.aab   (7.108.713 Bytes)
+  Version:     versionName 1.5.5, versionCode 27
+  Signatur:    mit android/rhythmus-upload.jks, jarsigner bestätigt
+  Web-Stand:   assets/index-D8qHwlhJ.js, nach cap sync identisch in dist,
+               der iOS- und der Android-Hülle; die Nummer 1.5.5 steckt
+               nachweislich IM Bundle (Prüfung in scripts/release.sh)
+
+LAGE BEI PLAY
+  live        1.5.3 (code 25)
+  in Prüfung  1.5.4 (code 26), verwaltete Veröffentlichung ist AN
+  neu         1.5.5 (code 27)
+
+  Dieser Text schließt direkt an 1.5.4 an. Erst 1.5.4 freigeben und
+  veröffentlichen, dann 1.5.5 hochladen – sonst überholt 1.5.5 eine Version,
+  die noch in der Prüfung liegt.
+
+RELEASENAME  (nur in der Console sichtbar, max. 50 Zeichen)
+
+  1.5.5 (27) Supplement-Liste leer, Rezeptideen
+
+================================================================================
+VERSIONSHINWEISE — Feld „Was ist neu", max. 500 Zeichen je Sprache
+Der Store-Eintrag hat genau zwei Sprachen: de-DE und en-US.
+Gezählt am 24.09.2026: de-DE 423, en-US 394 Zeichen.
+================================================================================
+
+--- de-DE ---
+
+Die Supplement-Liste startet jetzt leer. Bisher stand dort etwas vorgemerkt,
+bevor du irgendetwas getan hattest – das war eine Empfehlung, die wir nicht
+geben wollen. Das Blueprint-Protokoll bleibt als Katalog zum Nachschlagen.
+Deine bisherige Liste wird übernommen.
+
+Und die Rezepte heißen jetzt, was sie sind: Ideen. Gewürze und Öl fehlen in den
+Zutatenlisten mit Absicht. Würze, tausch und ergänze nach deinem Geschmack.
+
+
+--- en-US ---
+
+The supplements list now starts empty. It used to hold entries before you'd done
+anything – that was a recommendation we don't want to make. The Blueprint
+protocol stays as a catalogue to look things up in. Your existing list carries
+over.
+
+And the recipes are called what they are now: ideas. Spices and oil are missing
+from the ingredient lists on purpose. Season, swap and add to your taste.
+
+================================================================================
