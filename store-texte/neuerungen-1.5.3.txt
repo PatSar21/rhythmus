@@ -1,0 +1,147 @@
+================================================================================
+NEUERUNGEN — Version 1.5.3        (App Store Connect, je Sprache ein Feld)
+================================================================================
+
+1.5.2 ist NIE in einem Store angekommen. Dieser Text traegt ihren Inhalt
+deshalb mit: Rezeptseiten, Wochenreiter, getrennter Einkauf, Wischen, neues
+Icon, Versionsnummer in den Einstellungen.
+
+1.5.1 (Build 23) liegt bei Apple in Pruefung. Wer sie bekommt, hat die
+Zyklusphase und die 162 Rezepte bereits — deshalb stehen die hier nicht.
+Falls 1.5.1 abgelehnt wird: den Inhalt aus `neuerungen-1.5.1.txt` aufnehmen,
+sonst erfaehrt niemand davon.
+
+Bei Play ist die Lage anders. Dort steht 1.5.0 (code 21) mit dem Inhalt von
+1.4.3, der Text in `play-1.5.3.txt` traegt 1.5.1 deshalb mit.
+
+--- DEUTSCH ---
+
+Die Supplement-Seite gehört jetzt dir
+
+Dort standen Produkte eines einzelnen Anbieters, jedes mit einem Link zu dessen
+Shop. Dass darunter „keine Werbepartnerschaft" stand, änderte wenig: Dreizehn
+Links auf denselben Händler sind eine Empfehlung, auch wenn sie nicht so
+gemeint ist. Die Links sind weg, die Markennamen auch. Was bleibt, sind
+Wirkstoffe und Mengen – welches Präparat du nimmst und wo du es kaufst,
+entscheidest du.
+
+Und die Liste lässt sich jetzt bearbeiten. Dosis und Notiz kannst du überall
+ändern, Einträge ausblenden, eigene ergänzen. Wenn du eine Menge überschreibst,
+steht die ursprüngliche daneben – damit du später noch weißt, was aus dem
+Protokoll stammt und was von dir.
+
+Erst das Blutbild, dann die Dose
+
+Neu ganz oben auf der Seite. Ob dir etwas fehlt, zeigt ein Laborwert, nicht ein
+Gefühl. Auf Verdacht eingenommen bringt es wenig und ist nicht harmlos – die
+Belege dazu stehen unter der Seite.
+
+Jedes Gericht hat eine eigene Seite
+
+Wer unter Ernährung auf eine Mahlzeit tippte, landete bei den Zyklusphasen, und
+der Weg zurück führte in einen anderen Teil der App. Das war unser Fehler. Jetzt
+hat jedes Gericht eine eigene Seite mit Zutaten in deiner Menge und der
+Zubereitung – und zurück geht es dorthin, wo du hergekommen bist.
+
+Woche und Einkauf
+
+„Woche" ist ein Reiter wie „Heute": sieben Tage, je drei Mahlzeiten, alle
+antippbar. Und der Einkauf zeigt getrennt, was du für heute brauchst und was für
+die ganze Woche.
+
+Wischen
+
+Nach links und rechts wischen blättert zwischen den Hauptseiten. Senkrechtes
+Scrollen bleibt Scrollen.
+
+Kleinigkeiten
+
+Neues App-Icon. Unten in den Einstellungen steht deine Versionsnummer. Und die
+Zubereitungsschritte sind wieder nummeriert.
+
+
+--- ENGLISCH ---
+
+The supplements page is yours now
+
+It used to list products from a single retailer, each one linking to their shop.
+The line underneath saying "no advertising partnership" didn't change much:
+thirteen links to the same shop are a recommendation, whether they're meant that
+way or not. The links are gone, and so are the brand names. What's left are
+active ingredients and amounts — which preparation you take, and where you buy
+it, is your decision.
+
+And the list is editable now. You can change dose and note anywhere, hide
+entries, add your own. If you overwrite an amount, the original stays beside it —
+so you can still tell later what came from the protocol and what came from you.
+
+Blood test first, capsule second
+
+New, at the top of the page. Whether you're short of something shows up in a lab
+value, not in a feeling. Taken on the off-chance it does little, and it isn't
+harmless — the references are at the bottom of the page.
+
+Every dish has its own page
+
+Tapping a meal under Nutrition used to drop you on the cycle phases, and going
+back led into a different part of the app. That was our mistake. Every dish now
+has its own page with ingredients in your portion size and the method — and back
+takes you where you came from.
+
+Week and shopping
+
+"Week" is a tab like "Today": seven days, three meals each, all tappable. And
+shopping shows separately what you need for today and what for the whole week.
+
+Swiping
+
+Swipe left and right to move between the main pages. Scrolling up and down stays
+scrolling.
+
+Smaller things
+
+New app icon. Your version number now sits at the bottom of Settings. And the
+preparation steps are numbered again.
+
+
+--- SPANISCH ---
+
+La página de suplementos ahora es tuya
+
+Allí había productos de una sola tienda, cada uno con un enlace a ella. Que
+debajo pusiera «sin colaboración publicitaria» cambiaba poco: trece enlaces a la
+misma tienda son una recomendación, aunque no se pretenda. Los enlaces ya no
+están, las marcas tampoco. Queda lo que importa: principios activos y
+cantidades. Qué preparado tomas y dónde lo compras lo decides tú.
+
+Y la lista se puede editar. Puedes cambiar dosis y nota en cualquier entrada,
+ocultar entradas y añadir las tuyas. Si sobrescribes una cantidad, la original
+queda al lado, para que más adelante sepas qué viene del protocolo y qué de ti.
+
+Primero la analítica, después la cápsula
+
+Nuevo, arriba del todo. Si te falta algo lo dice un valor de laboratorio, no una
+sensación. Tomarlos por si acaso sirve de poco y no es inocuo: las fuentes están
+al final de la página.
+
+Cada plato tiene su propia página
+
+Al tocar una comida en Alimentación acababas en las fases del ciclo, y volver te
+llevaba a otra parte de la app. Fue un fallo nuestro. Ahora cada plato tiene su
+página con los ingredientes en tu cantidad y la preparación, y volver te devuelve
+al sitio del que venías.
+
+Semana y compra
+
+«Semana» es una pestaña como «Hoy»: siete días, tres comidas cada uno, todas se
+pueden abrir. Y la compra muestra por separado lo de hoy y lo de toda la semana.
+
+Deslizar
+
+Deslizando a izquierda y derecha pasas de una página principal a otra. Deslizar
+hacia arriba y abajo sigue siendo desplazarse.
+
+Detalles
+
+Icono nuevo. Abajo del todo en Ajustes aparece tu número de versión. Y los pasos
+de preparación vuelven a estar numerados.

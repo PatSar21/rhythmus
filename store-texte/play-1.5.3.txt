@@ -1,0 +1,53 @@
+================================================================================
+PLAY STORE — Version 1.5.3 (versionCode 25)            Stand: 24.09.2026
+================================================================================
+
+BUNDLE
+  Datei:       ~/Desktop/Rhythmus-1.5.3-code25.aab   (7.162.723 Bytes)
+  Version:     versionName 1.5.3, versionCode 25
+  Signatur:    mit android/rhythmus-upload.jks, jarsigner bestätigt
+  Web-Stand:   assets/index-CcsHCTOQ.js, nach cap sync identisch in dist,
+               der iOS- und der Android-Hülle; die Versionsnummer 1.5.3 steckt
+               nachweislich IM Bundle (Prüfung in scripts/release.sh)
+  Hinweis:     Letzter Produktionsstand bei Play ist 1.5.0 (code 21),
+               inhaltlich 1.4.3. 1.5.1 und 1.5.2 wurden hier nie hochgeladen.
+               Dieser Text trägt deren Inhalt deshalb mit – anders als der
+               Apple-Text, denn dort liegt 1.5.1 in Prüfung.
+
+RELEASENAME  (nur in der Console sichtbar, max. 50 Zeichen)
+
+  1.5.3 (25) Supplemente, Rezeptseiten, Icon
+
+================================================================================
+VERSIONSHINWEISE — Feld „Was ist neu", max. 500 Zeichen je Sprache
+Der Store-Eintrag hat genau zwei Sprachen: de-DE und en-US.
+Gezählt am 24.09.2026: de-DE 458, en-US 490 Zeichen.
+================================================================================
+
+--- de-DE ---
+
+Die Supplement-Seite nennt keine Marke und verlinkt keinen Händler mehr: nur
+Wirkstoffe und Mengen. Die Liste kannst du selbst bearbeiten. Neu oben: erst das
+Blutbild, dann die Dose.
+
+Jedes Gericht hat eine eigene Seite. Die Woche bleibt in der Ernährung, Einkauf
+für heute und für die Woche stehen getrennt. Wischen blättert zwischen den
+Seiten. Neues App-Icon.
+
+Ein offener Periodeneintrag heißt Menstruation, auch am achten Tag. Dazu 162
+Rezepte statt 90.
+
+
+--- en-US ---
+
+The supplements page no longer names a brand or links to a retailer: just active
+ingredients and amounts. You can edit the list yourself – dose, note, your own
+entries. New at the top: blood test first, capsule second.
+
+Every dish now has its own page. The week stays inside Nutrition, shopping for
+today and for the week sit separately. Swipe to move between pages. New app icon.
+
+What you log outweighs the average: an open period entry means menstruation.
+Plus 162 recipes instead of 90.
+
+================================================================================
