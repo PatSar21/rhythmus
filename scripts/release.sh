@@ -169,8 +169,11 @@ echo "Web-Stand in beiden Huellen identisch mit dist."
 
 # Und traegt dieses Bundle auch die Nummer, die in package.json steht? Der
 # Bundle-Name allein sagt darueber nichts.
+# Auf die Zeichenkette selbst pruefen, nicht auf eine bestimmte Schreibweise:
+# Rolldown minifiziert `"1.5.3"` zu Backticks. Ein Test, der die
+# Anfuehrungszeichen mitprueft, schlaegt dann fehl, obwohl alles stimmt.
 PKG_VERSION=$(grep -o '"version": "[^"]*"' package.json | head -1 | cut -d'"' -f4)
-if ! grep -q "\"$PKG_VERSION\"" "dist/$BUNDLE_DIST"; then
+if ! grep -qF "$PKG_VERSION" "dist/$BUNDLE_DIST"; then
   echo "ABBRUCH: $PKG_VERSION steht nicht im Bundle $BUNDLE_DIST."
   echo "Das Bundle stammt aus einem Lauf vor dem Versionswechsel."
   exit 1
