@@ -1,0 +1,182 @@
+================================================================================
+NEUERUNGEN — Version 1.5.6 (Build 29)   (App Store Connect, je Sprache ein Feld)
+================================================================================
+
+LAGE BEI APPLE (Stand 27.09.2026)
+  live        1.5.3
+  hochgeladen 1.5.4 (Build 27), nicht eingereicht
+  gebaut      1.5.5 (Build 28), nicht hochgeladen
+  neu         1.5.6 (Build 29)  ~/Desktop/Rhythmus-1.5.6-build29.ipa
+
+EMPFEHLUNG: 1.5.4 und 1.5.5 ueberspringen und direkt 1.5.6 einreichen. Der Text
+unten ist dafuer geschrieben: Er traegt den letzten Abschnitt von 1.5.4
+(Konto-Uebernahme) und den ganzen Inhalt von 1.5.5 mit, weil Nutzerinnen von
+1.5.3 beides noch nicht haben. Neu in 1.5.6 ist der erste Abschnitt je Sprache.
+
+--- DEUTSCH ---
+
+Aufgeräumt nach einer gründlichen Durchsicht
+
+„Periode eintragen" heißt jetzt überall gleich. Auf der Startseite ist der Knopf
+nur rund um den erwarteten Beginn hervorgehoben. Sonst steht dort, wann die
+nächste Periode fällig ist.
+
+Die Supplement-Erinnerung auf der Startseite zeigt nur noch, was auf deiner
+eigenen Liste steht. Vorher erschien dort ein Tipp passend zu deiner
+Lebensphase, also genau die Art Vorschlag, die wir auf der Supplement-Seite
+abgeschafft haben.
+
+Ruhetage bleiben Ruhetage: Dort gibt es nichts mehr zu protokollieren oder
+abzuhaken.
+
+Der Kalender zeigt die Phase zusätzlich als Buchstaben (M, F, O, L) und hat eine
+vollständige Legende. VoiceOver liest jeden Tag mit seiner Phase vor.
+
+Im hellen Design ist kleiner Text besser lesbar. Wer in den Bedienungshilfen
+„Bewegung reduzieren" eingeschaltet hat, sieht keine Animationen mehr.
+
+Das Profil erinnert dich, wenn du länger keine Sicherung heruntergeladen hast.
+Und die Einstellungen zeigen, wenn noch etwas ungespeichert ist.
+
+
+Die Supplement-Liste startet jetzt leer
+
+Bisher stand dort schon etwas, bevor du irgendetwas getan hattest – vorgemerkt
+nach deiner Zyklusphase. Das war eine Empfehlung, die wir nicht geben wollen.
+Ab jetzt steht auf deiner Liste nur, was du selbst dort hinlegst. Das
+Blueprint-Protokoll bleibt vollständig erhalten, aber als Katalog zum
+Nachschlagen: Du siehst Wirkstoffe und Mengen und entscheidest, was davon zu
+dir gehört.
+
+Was du bisher abgehakt oder geändert hattest, wird einmalig übernommen – deine
+Liste bleibt also so, wie du sie kennst.
+
+Die Rezepte sind Ideen, keine Vorschrift
+
+Die Zutatenlisten nennen kein Salz, keine Gewürze, kein Öl zum Anbraten. Das
+ist Absicht – sonst stünde in jeder Liste dasselbe und deine Einkaufsliste wäre
+voll davon. Nur stand nirgends, dass sie deshalb unvollständig sind.
+
+Jetzt steht es da: „Rezeptideen für heute", und auf jeder Rezeptseite der
+Hinweis, dass gewürzt, getauscht und ergänzt werden darf. Wenn daraus dein
+Gericht wird, legst du es als eigenes Rezept an.
+
+
+Keine Übernahme aus alten Konten mehr
+
+Früher ließen sich Daten aus einem Konto der ersten Version holen. Diese Konten
+gibt es nicht mehr, deshalb ist auch die Übernahme verschwunden. Deine Daten
+liegen nur auf deinem Gerät. Sichern und wiederherstellen kannst du sie in den
+Einstellungen. Im Profil heißt „Abmelden" jetzt „Zum Startbildschirm", denn
+abmelden kann man sich ohne Konto nicht.
+
+
+--- ENGLISCH ---
+
+Tidied up after a thorough review
+
+"Log your period" is now called the same everywhere. On the Today page the button
+is only highlighted around the expected start. The rest of the time it tells you
+when your next period is due.
+
+The supplement reminder on the Today page now only shows what's on your own list.
+It used to show a tip based on your life stage, which is exactly the kind of
+suggestion we removed from the supplements page.
+
+Rest days stay rest days: there's nothing to log or tick off on them anymore.
+
+The calendar also shows the phase as a letter (M, F, O, L) and has a complete
+legend. VoiceOver reads each day together with its phase.
+
+Small text is easier to read in the light theme. If you've turned on "Reduce
+Motion" in Accessibility, you won't see animations anymore.
+
+Your profile reminds you when you haven't downloaded a backup in a while. And
+Settings tells you when something hasn't been saved yet.
+
+
+The supplements list now starts empty
+
+It used to hold entries before you'd done anything — pencilled in by your cycle
+phase. That was a recommendation we don't want to make. From now on your list
+holds only what you put there yourself. The Blueprint protocol stays in full,
+but as a catalogue to look things up in: you see active ingredients and amounts
+and decide what belongs to you.
+
+Whatever you'd already ticked off or changed carries over — your list stays the
+way you know it.
+
+The recipes are ideas, not instructions
+
+The ingredient lists name no salt, no spices, no oil for the pan. That's
+deliberate — otherwise every list would say the same thing and your shopping
+list would be full of it. It just never said anywhere that they're incomplete
+for that reason.
+
+Now it does: "Recipe ideas for today", and on every recipe page a note that
+seasoning, swapping and adding are all fine. If it turns into your dish, you
+save it as your own recipe.
+
+
+No more importing from old accounts
+
+You used to be able to pull data from an account in the first version. Those
+accounts no longer exist, so the import is gone too. Your data lives only on
+your device; you can back it up and restore it in Settings. In Profile, "Sign
+out" is now "Back to start screen", since there's no account to sign out of.
+
+
+--- SPANISCH ---
+
+Todo más ordenado tras una revisión a fondo
+
+«Registrar la regla» se llama igual en todas partes. En Hoy, el botón solo se
+destaca en torno al inicio previsto; el resto del tiempo te dice cuándo toca la
+próxima regla.
+
+El recordatorio de suplementos en Hoy solo muestra lo que hay en tu propia lista.
+Antes aparecía un consejo según tu etapa vital, justo el tipo de sugerencia que
+quitamos de la página de suplementos.
+
+Los días de descanso son de descanso: ya no hay nada que registrar ni marcar.
+
+El calendario muestra además la fase con una letra (M, F, O, L) y tiene una
+leyenda completa. VoiceOver lee cada día con su fase.
+
+En el tema claro, el texto pequeño se lee mejor. Si tienes activado «Reducir
+movimiento» en Accesibilidad, ya no verás animaciones.
+
+Tu perfil te avisa cuando hace tiempo que no descargas una copia. Y Ajustes te
+indica si queda algo sin guardar.
+
+
+La lista de suplementos empieza vacía
+
+Antes ya había entradas antes de que hicieras nada, previstas según tu fase del
+ciclo. Eso era una recomendación que no queremos dar. A partir de ahora en tu
+lista solo está lo que pongas tú. El protocolo Blueprint sigue entero, pero
+como catálogo para consultar: ves principios activos y cantidades y decides qué
+va contigo.
+
+Lo que ya hubieras marcado o cambiado se conserva: tu lista se queda como la
+conoces.
+
+Las recetas son ideas, no instrucciones
+
+Las listas de ingredientes no incluyen sal, ni especias, ni aceite para la
+sartén. Es a propósito: si no, todas dirían lo mismo y tu lista de la compra
+estaría llena de ello. Lo que faltaba era decir que por eso están incompletas.
+
+Ahora lo pone: «Ideas de recetas para hoy», y en cada receta un aviso de que
+puedes condimentar, cambiar y añadir. Si acaba siendo tu plato, lo guardas como
+receta propia.
+
+
+Ya no se importan datos de cuentas antiguas
+
+Antes podías traer datos de una cuenta de la primera versión. Esas cuentas ya
+no existen, así que la importación también ha desaparecido. Tus datos solo
+están en tu dispositivo; puedes hacer una copia y restaurarla en Ajustes. En
+Perfil, «Cerrar sesión» ahora se llama «Volver a la pantalla de inicio»: sin
+cuenta no hay sesión que cerrar.
+

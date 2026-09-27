@@ -1,0 +1,44 @@
+================================================================================
+PLAY STORE — Version 1.5.6 (versionCode 28)            Stand: 27.09.2026
+================================================================================
+
+BUNDLE
+  Datei:       ~/Desktop/Rhythmus-1.5.6-code28.aab   (7.123.854 Bytes)
+  Version:     versionName 1.5.6, versionCode 28
+  Signatur:    mit android/rhythmus-upload.jks, jarsigner bestätigt
+  Web-Stand:   assets/index-DqKj3Fc9.js, identisch in dist, der iOS- und der
+               Android-Hülle und live auf rhythmus.app; 1.5.6 steht in
+               SettingsPage-CBICCz_q.js (seit 1.5.6 werden Seiten nachgeladen)
+
+LAGE BEI PLAY
+  live        1.5.3 (code 25)
+  in Prüfung  1.5.4 (code 26), verwaltete Veröffentlichung ist AN
+  gebaut      1.5.5 (code 27), nie hochgeladen
+  neu         1.5.6 (code 28)
+
+  1.5.5 NICHT mehr hochladen, 1.5.6 enthält sie. Dieser Text trägt deshalb den
+  Inhalt von 1.5.5 mit. Erst 1.5.4 freigeben und veröffentlichen, dann 1.5.6.
+
+RELEASENAME  (nur in der Console sichtbar, max. 50 Zeichen)
+
+  1.5.6 (28) Supps leer, Rezeptideen, Durchsicht
+
+================================================================================
+VERSIONSHINWEISE — Feld „Was ist neu", max. 500 Zeichen je Sprache
+Gezählt am 27.09.2026: de-DE 393, en-US 385 Zeichen.
+================================================================================
+
+--- de-DE ---
+
+Die Supplement-Liste startet leer: Dort steht nur, was du selbst einträgst. Die Rezepte heißen jetzt, was sie sind: Ideen zum Würzen und Tauschen.
+
+Dazu aufgeräumt: „Periode eintragen" heißt überall gleich, an Ruhetagen gibt es nichts mehr abzuhaken, der Kalender zeigt die Phase auch als Buchstaben, kleiner Text ist im hellen Design besser lesbar, und das Profil erinnert an deine Sicherung.
+
+
+--- en-US ---
+
+The supplements list now starts empty: it only holds what you add yourself. And the recipes are called what they are: ideas to season and swap.
+
+Also tidied up: "Log your period" is named the same everywhere, rest days have nothing left to tick off, the calendar shows the phase as a letter too, small text is easier to read in the light theme, and your profile reminds you to back up.
+
+================================================================================
