@@ -101,7 +101,7 @@ export default function HelpPage() {
           <div className="card-h">{c.contactHeading}</div>
           <p className="text-[13px] leading-relaxed text-ink-soft">
             {c.contactText}
-            <a href="mailto:contact@rhythmus.app" style={{ color: "var(--purple)" }}>
+            <a href="mailto:contact@rhythmus.app" style={{ color: "var(--purple-text)" }}>
               contact@rhythmus.app
             </a>
           </p>

@@ -6,6 +6,28 @@ import type { Language } from "./types";
  * set to English. Unknown strings fall back to German rather than breaking.
  */
 const DE_EN: Record<string, string> = {
+  "Deine Supplemente:":
+    "Your supplements:",
+  "Hat sie früher begonnen? Einfach eintragen.":
+    "Started early? Just log it.",
+  "Ruhetag – Regeneration zählt auch. Ein Spaziergang tut gut, protokollieren musst du nichts.":
+    "Rest day – recovery counts too. A walk is nice, but there is nothing to log.",
+  "Satz":
+    "set",
+  "Deine Angaben":
+    "Your details",
+  "Dabei seit":
+    "Using Rhythmus since",
+  "Warum wir hier vorsichtig sind":
+    "Why we are careful here",
+  "Änderungen speichern":
+    "Save changes",
+  "Alles gespeichert":
+    "All saved",
+  "Noch keine Sicherung heruntergeladen":
+    "No backup downloaded yet",
+  "Deine Daten liegen nur auf diesem Gerät. Eine Sicherung schützt sie beim Handywechsel.":
+    "Your data lives only on this device. A backup keeps it safe when you switch phones.",
   "Automatisch":
     "Automatic",
   "Automatisch folgt der Einstellung deines Geräts.":
@@ -1384,8 +1406,8 @@ const DE_EN: Record<string, string> = {
   "Portionen ändern": "Change servings",
   "Grobe Schätzung auf Basis deiner Angaben – kein medizinischer Rat. Rezeptmengen oben sind bereits darauf skaliert.":
     "A rough estimate based on your entries — not medical advice. The recipe amounts above are already scaled to it.",
-  "Startwert, bis du deine Periode über „Periode beginnt heute\" auf der Startseite einträgst – danach berechnet Rhythmus Zykluslänge und Periodendauer automatisch aus deiner Historie.":
-    "A starting value until you log your period via \u201CPeriod starts today\u201D on the home screen — after that, Rhythmus calculates cycle length and period duration from your history automatically.",
+  "Startwert, bis du deine Periode über „Periode eintragen\" einträgst – danach berechnet Rhythmus Zykluslänge und Periodendauer automatisch aus deiner Historie.":
+    "A starting value until you log your period via \u201CLog your period\u201D — after that, Rhythmus calculates cycle length and period duration from your history automatically.",
   "Quellen zu diesen Angaben": "Sources for this information",
   "Alle Quellen ansehen": "See all sources",
   "Rhythmus ist kein Medizinprodukt und ersetzt keine ärztliche Beratung.":
@@ -1459,8 +1481,8 @@ const DE_EN: Record<string, string> = {
     "Reminds you once a day to log your energy level — and also shows the note on the home screen.",
   "Meldet sich an deinen Trainingstagen mit dem Training des Tages.":
     "Gets in touch on your training days with the day's workout.",
-  "Erinnert dich täglich an deine Supplemente – und zeigt die Empfehlung deiner Lebensphase auf der Startseite.":
-    "Reminds you daily about your supplements — and shows your life stage's recommendation on the home screen.",
+  "Erinnert dich täglich an deine Supplemente – und zeigt auf der Startseite, was auf deiner Liste steht.":
+    "Reminds you daily about your supplements — and shows what is on your list on the home screen.",
   "Die Erinnerungen kommen als Benachrichtigung auf dein Gerät – auch wenn Rhythmus geschlossen ist.":
     "Reminders arrive as notifications on your device — even when Rhythmus is closed.",
   "Benachrichtigungen sind für Rhythmus ausgeschaltet.":
@@ -2040,6 +2062,28 @@ const DE_EN: Record<string, string> = {
 
 /** Deutsch → Spanisch. Aufbau wie DE_EN; fehlt ein Eintrag, bleibt der deutsche Text stehen. */
 const DE_ES: Record<string, string> = {
+  "Deine Supplemente:":
+    "Tus suplementos:",
+  "Hat sie früher begonnen? Einfach eintragen.":
+    "¿Te ha venido antes? Regístrala sin más.",
+  "Ruhetag – Regeneration zählt auch. Ein Spaziergang tut gut, protokollieren musst du nichts.":
+    "Día de descanso: recuperarse también cuenta. Un paseo sienta bien, pero no hace falta registrar nada.",
+  "Satz":
+    "serie",
+  "Deine Angaben":
+    "Tus datos",
+  "Dabei seit":
+    "Usas Rhythmus desde",
+  "Warum wir hier vorsichtig sind":
+    "Por qué somos prudentes aquí",
+  "Änderungen speichern":
+    "Guardar cambios",
+  "Alles gespeichert":
+    "Todo guardado",
+  "Noch keine Sicherung heruntergeladen":
+    "Aún no has descargado ninguna copia",
+  "Deine Daten liegen nur auf diesem Gerät. Eine Sicherung schützt sie beim Handywechsel.":
+    "Tus datos solo están en este dispositivo. Una copia los protege si cambias de móvil.",
   "Automatisch":
     "Automático",
   "Automatisch folgt der Einstellung deines Geräts.":
@@ -2556,7 +2600,7 @@ const DE_ES: Record<string, string> = {
   "deiner Periode": "de tu regla",
   "Letzten Eintrag rückgängig machen": "Deshacer el último registro",
   "Startwert, bis du deine Periode über \"Periode beginnt heute\" auf der Startseite einträgst – danach berechnet Rhythmus Zykluslänge und Periodendauer automatisch aus deiner Historie.":
-    "Valor inicial hasta que registres tu regla con “La regla empieza hoy” en la pantalla de inicio — a partir de ahí Rhythmus calcula sola la duración del ciclo y de la regla a partir de tu historial.",
+    "Valor inicial hasta que registres tu regla con “Registrar la regla” — a partir de ahí Rhythmus calcula sola la duración del ciclo y de la regla a partir de tu historial.",
   "Aus deiner Historie berechnet": "Calculado a partir de tu historial",
   "Tage Zyklus": "días de ciclo",
   "Tage Periode": "días de regla",
@@ -3526,8 +3570,8 @@ const DE_ES: Record<string, string> = {
   "Portionen ändern": "Cambiar porciones",
   "Grobe Schätzung auf Basis deiner Angaben – kein medizinischer Rat. Rezeptmengen oben sind bereits darauf skaliert.":
     "Estimación aproximada a partir de tus datos — no es consejo médico. Las cantidades de las recetas de arriba ya están ajustadas a ella.",
-  "Startwert, bis du deine Periode über „Periode beginnt heute\" auf der Startseite einträgst – danach berechnet Rhythmus Zykluslänge und Periodendauer automatisch aus deiner Historie.":
-    "Valor inicial hasta que registres tu regla con “La regla empieza hoy” en la pantalla de inicio — a partir de ahí Rhythmus calcula sola la duración del ciclo y de la regla a partir de tu historial.",
+  "Startwert, bis du deine Periode über „Periode eintragen\" einträgst – danach berechnet Rhythmus Zykluslänge und Periodendauer automatisch aus deiner Historie.":
+    "Valor inicial hasta que registres tu regla con “Registrar la regla” — a partir de ahí Rhythmus calcula sola la duración del ciclo y de la regla a partir de tu historial.",
   "Quellen zu diesen Angaben": "Fuentes de esta información",
   "Alle Quellen ansehen": "Ver todas las fuentes",
   "Rhythmus ist kein Medizinprodukt und ersetzt keine ärztliche Beratung.":
@@ -3601,8 +3645,8 @@ const DE_ES: Record<string, string> = {
     "Te recuerda una vez al día que registres tu nivel de energía — y además muestra el aviso en la pantalla de inicio.",
   "Meldet sich an deinen Trainingstagen mit dem Training des Tages.":
     "Te avisa en tus días de entrenamiento con la sesión del día.",
-  "Erinnert dich täglich an deine Supplemente – und zeigt die Empfehlung deiner Lebensphase auf der Startseite.":
-    "Te recuerda a diario tus suplementos — y muestra la recomendación de tu etapa vital en la pantalla de inicio.",
+  "Erinnert dich täglich an deine Supplemente – und zeigt auf der Startseite, was auf deiner Liste steht.":
+    "Te recuerda a diario tus suplementos — y muestra en la pantalla de inicio lo que hay en tu lista.",
   "Die Erinnerungen kommen als Benachrichtigung auf dein Gerät – auch wenn Rhythmus geschlossen ist.":
     "Los recordatorios llegan como notificación a tu dispositivo, incluso con Rhythmus cerrado.",
   "Benachrichtigungen sind für Rhythmus ausgeschaltet.":

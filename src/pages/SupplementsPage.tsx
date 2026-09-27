@@ -101,7 +101,7 @@ export default function SupplementsPage() {
         {(s.quelle?.doseGroups ?? [{ label: "", ingredients: s.quelle?.ingredients ?? [] }]).map((group) => (
           <div key={group.label} style={{ marginBottom: 10 }}>
             {group.label && (
-              <div className="card-h" style={{ color: "var(--coral)", marginBottom: 6 }}>
+              <div className="card-h" style={{ color: "var(--coral-text)", marginBottom: 6 }}>
                 {group.label}
               </div>
             )}
@@ -128,7 +128,7 @@ export default function SupplementsPage() {
 
         {s.quelle?.contraindications?.map((c: string) => (
           <div key={c} className="infobox" style={{ background: "var(--tint-coral)", color: "var(--ink)" }}>
-            <b style={{ color: "var(--coral)" }}>{t("Nicht geeignet bei:", lang)}</b> {c}
+            <b style={{ color: "var(--coral-text)" }}>{t("Nicht geeignet bei:", lang)}</b> {c}
           </div>
         ))}
 
@@ -163,13 +163,18 @@ export default function SupplementsPage() {
           hinein schluckt. Frueher stand "Heute einnehmen" darueber — mit
           Praeparaten, ueber die sie nie entschieden hatte. */}
       <div className="card" style={{ background: "var(--tint-coral)" }}>
-        <div className="card-h" style={{ color: "var(--coral)" }}>{t("Erst das Blutbild, dann die Dose", lang)}</div>
+        <div className="card-h" style={{ color: "var(--coral-text)" }}>{t("Erst das Blutbild, dann die Dose", lang)}</div>
         <p style={{ fontSize: 12.5, lineHeight: 1.6, color: "var(--ink)" }}>
           {t(
             "Nahrungsergänzung ergänzt – sie ersetzt keine Diagnostik. Ob dir etwas fehlt, zeigt ein Laborwert, nicht ein Gefühl: Bei Eisen ist das der Ferritinwert, bei anderen Nährstoffen sind es andere Marker. Besprich das mit deiner Ärztin oder deinem Arzt, bevor du etwas nimmst.",
             lang,
           )}
         </p>
+        {/* Die Begruendung bleibt vollstaendig, steht aber hinter einem Aufklapper:
+            Drei Absaetze Warntext vor der eigentlichen Liste haben die Seite
+            erschlagen. Die Kernaussage oben bleibt immer sichtbar. */}
+        <details className="why">
+          <summary>{t("Warum wir hier vorsichtig sind", lang)}</summary>
         <p style={{ fontSize: 12.5, lineHeight: 1.6, color: "var(--ink)", marginTop: 8 }}>
           {t(
             "Die Deutsche Gesellschaft für Ernährung hält fest, dass gesunde Menschen mit ausgewogener Ernährung in der Regel versorgt sind und ein Verdacht auf einen Mangel abgeklärt gehört – bei einigen Nährstoffen über eine Blutuntersuchung.",
@@ -182,6 +187,7 @@ export default function SupplementsPage() {
             lang,
           )}
         </div>
+        </details>
       </div>
 
       <div className="card">
@@ -282,7 +288,7 @@ export default function SupplementsPage() {
                         {t("Dosis & Notiz ändern", lang)}
                       </button>
                       {s.eigen ? (
-                        <button className="edit" style={{ color: "var(--coral)" }} onClick={() => deleteCustomSupplement(s.id)}>
+                        <button className="edit" style={{ color: "var(--coral-text)" }} onClick={() => deleteCustomSupplement(s.id)}>
                           {t("Eintrag löschen", lang)}
                         </button>
                       ) : (
@@ -313,7 +319,7 @@ export default function SupplementsPage() {
       </div>
 
       <div className="card" style={{ background: "var(--tint-coral)" }}>
-        <div className="card-h" style={{ color: "var(--coral)" }}>{t("Woher die Vorschläge kommen", lang)}</div>
+        <div className="card-h" style={{ color: "var(--coral-text)" }}>{t("Woher die Vorschläge kommen", lang)}</div>
         <p style={{ fontSize: 12.5, lineHeight: 1.6, color: "var(--ink)" }}>
           {t(
             "Die Einträge unten stammen aus dem Blueprint-Protokoll von Bryan Johnson, dem Grundgedanken von Rhythmus seit Projektstart. Es ist das Protokoll einer einzelnen Person, keine medizinische Vorgabe und keine individuelle Beratung. Auf deine Liste kommt davon nur, was du selbst übernimmst – besprich das vorher mit deiner Ärztin oder deinem Arzt.",

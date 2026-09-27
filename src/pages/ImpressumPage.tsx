@@ -10,7 +10,7 @@ import { SubPage } from "../components/AppScreen";
  * Store-Einträgen übereinstimmen – wer hier etwas ändert, muss dort nachziehen.
  */
 export default function ImpressumPage() {
-  const link = { color: "var(--purple)" };
+  const link = { color: "var(--purple-text)" };
 
   return (
     <SubPage backTo="/" backLabel="← Zurück" title="Impressum" subtitle="Stand: 24.09.2026">

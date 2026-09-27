@@ -7,9 +7,15 @@ import { getLifeStage, translateLifeStage } from "../lib/content";
 import { dietLabel, getNutritionTargets } from "../lib/nutrition";
 import { AppScreen } from "../components/AppScreen";
 import { t, datePattern } from "../lib/i18n";
+import { letzteManuelleSicherung, sicherungsHinweis } from "../lib/backup";
 
 export default function ProfilePage() {
-  const { profile, periodLogs, signOut, session } = useAppState();
+  const { profile, periodLogs, checkIns, trainingLogs, signOut, session } = useAppState();
+  const hinweis = sicherungsHinweis(
+    letzteManuelleSicherung(),
+    new Date(),
+    periodLogs.length + checkIns.length + trainingLogs.length,
+  );
   const lang = profile.language;
   const locale = lang === "en" ? enUS : lang === "es" ? es : de;
   const cycleParams = getEffectiveCycleParams(profile.lastPeriodStart, profile.cycleLength, periodLogs);
@@ -19,16 +25,37 @@ export default function ProfilePage() {
   const memberSince = session?.user.created_at ? new Date(session.user.created_at) : null;
 
   return (
-    <AppScreen title={t("Profil", lang)} greeting={t("Dein Konto", lang)}>
+    <AppScreen title={t("Profil", lang)} greeting={t("Deine Angaben", lang)}>
       <div className="profhead">
         <div className="pav">{initial}</div>
         <b>{profile.name || t("Ohne Namen", lang)}</b>
         {memberSince && (
           <span>
-            {t("Mitglied seit", lang)} {format(memberSince, datePattern("MMMM yyyy", lang), { locale })}
+            {t("Dabei seit", lang)} {format(memberSince, datePattern("MMMM yyyy", lang), { locale })}
           </span>
         )}
       </div>
+
+      {hinweis.faellig && (
+        <Link to="/einstellungen#sicherung" className="card backupnote" style={{ display: "block", textDecoration: "none" }}>
+          <div className="row" style={{ borderBottom: "none", padding: 0 }}>
+            <div className="dot ic-orange">💾</div>
+            <div className="t">
+              <b>
+                {hinweis.tage === null
+                  ? t("Noch keine Sicherung heruntergeladen", lang)
+                  : lang === "en"
+                    ? `Last backup ${hinweis.tage} days ago`
+                    : lang === "es"
+                      ? `Última copia hace ${hinweis.tage} días`
+                      : `Letzte Sicherung vor ${hinweis.tage} Tagen`}
+              </b>
+              <span>{t("Deine Daten liegen nur auf diesem Gerät. Eine Sicherung schützt sie beim Handywechsel.", lang)}</span>
+            </div>
+            <div className="meta">→</div>
+          </div>
+        </Link>
+      )}
 
       <div className="card">
         <div className="card-h">{t("Zyklus-Daten", lang)}</div>

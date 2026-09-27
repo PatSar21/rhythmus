@@ -102,7 +102,7 @@ export default function RecipePage() {
           <span style={{ background: phase.color, color: "#fff", borderRadius: 6, padding: "4px 9px", fontSize: 9 }}>
             {phase.label}
           </span>
-          <span style={{ color: "var(--purple)" }}>
+          <span style={{ color: "var(--purple-text)" }}>
             ~{getMealCalories(calorieTarget, recipe)} {t("kcal", lang)}
           </span>
         </div>

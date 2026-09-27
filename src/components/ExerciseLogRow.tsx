@@ -31,7 +31,7 @@ export function ExerciseLogRow({ exercise, loggedSets, onAddSet, onRemoveSet, la
       <div className="exhead">
         <b>{exercise.name}</b>
         <span>
-          {exercise.sets} {t("Sätze", lang)} · {exercise.reps}
+          {exercise.sets} {t(exercise.sets === 1 ? "Satz" : "Sätze", lang)} · {exercise.reps}
         </span>
       </div>
       {note && <div className="exdesc">{note}</div>}

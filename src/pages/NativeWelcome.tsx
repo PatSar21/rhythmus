@@ -119,7 +119,7 @@ export default function NativeWelcome({
       />
       {restoreError && (
         <div className="infobox" style={{ background: "var(--tint-coral)" }}>
-          <b style={{ color: "var(--coral)" }}>{t("Datei konnte nicht gelesen werden.", lang)}</b>{" "}
+          <b style={{ color: "var(--coral-text)" }}>{t("Datei konnte nicht gelesen werden.", lang)}</b>{" "}
           {t("Bitte wähle eine Sicherungsdatei, die du hier exportiert hast.", lang)}
         </div>
       )}

@@ -2,7 +2,7 @@ import type { ReactNode } from "react";
 import { Link } from "react-router-dom";
 import { SubPage } from "../components/AppScreen";
 
-const LINK = { color: "var(--purple)" };
+const LINK = { color: "var(--purple-text)" };
 
 function Abschnitt({ titel, children }: { titel: string; children: ReactNode }) {
   return (

@@ -18,11 +18,11 @@ import {
   getGentleAlternativeWorkout,
   getLifeStage,
   getWeeklyWorkout,
+  isPlainRestDay,
   translatePhase,
-  translateLifeStage,
   translateWorkout,
 } from "../lib/content";
-import { t, datePattern } from "../lib/i18n";
+import { t, datePattern, formatRelativeDays } from "../lib/i18n";
 import { adaptText, getNutritionTargets } from "../lib/nutrition";
 import { ENERGY_LEVELS, ENERGY_EMOJI, ENERGY_LABEL_DE, isLowEnergyStreak } from "../lib/energy";
 import { ExerciseLogRow } from "../components/ExerciseLogRow";
@@ -30,6 +30,8 @@ import { AppScreen } from "../components/AppScreen";
 import type { EnergyCheckIn } from "../lib/types";
 import { SourceNote } from "../components/Sources";
 import { UpdateHinweis } from "../components/UpdateHinweis";
+import { baueListe, meineListe } from "../lib/supplementList";
+import { foodEmoji } from "../lib/emoji";
 
 const LOW_ENERGY_STREAK_DAYS = 3;
 
@@ -48,6 +50,8 @@ export default function Today() {
     removeTrainingSet,
     completedWorkouts,
     toggleWorkoutDone,
+    supplementOverrides,
+    customSupplements,
   } = useAppState();
   const lang = profile.language;
   const cycleParams = getEffectiveCycleParams(profile.lastPeriodStart, profile.cycleLength, periodLogs);
@@ -67,10 +71,12 @@ export default function Today() {
     cycleParams.menstruationLength,
   );
   const activePeriodLog = periodLogs.find((l) => !l.endDate);
+  // Der Knopf ist nur rund um den erwarteten Beginn der auffaellige Hauptknopf.
+  // Mitten im Zyklus las sich "Periode beginnt heute" wie eine Aussage der App.
+  const periodDue = daysUntilNextPeriod <= 3 || dayOfCycle <= 5;
   const periodDayNumber = activePeriodLog
     ? Math.max(1, differenceInCalendarDays(new Date(), parseLocalDateKey(activePeriodLog.startDate)) + 1)
     : 0;
-  const lifeStage = translateLifeStage(getLifeStage(profile.lifeStage), lang);
   const nutritionTargets = getNutritionTargets(profile, getLifeStage(profile.lifeStage));
   const now = new Date();
   const todayKey = toLocalDateKey(now);
@@ -88,6 +94,7 @@ export default function Today() {
   const rawWorkout = usingGentleWorkout ? gentleWorkout : scheduledWorkout;
   const workout = translateWorkout(rawWorkout, lang);
   const isTrainingDay = scheduledWorkout.title !== "Ruhetag";
+  const restOnly = isPlainRestDay(rawWorkout);
   const showLowEnergyHint = isLowEnergyStreak(checkIns, now, LOW_ENERGY_STREAK_DAYS);
 
   // Trainingstage diese Woche, an denen mindestens ein Satz protokolliert wurde.
@@ -110,8 +117,12 @@ export default function Today() {
   if (profile.remindTrainingDay && isTrainingDay) {
     reminders.push(`${t("Heute ist Trainingstag:", lang)} ${workout.title}`);
   }
-  if (profile.remindSupplements && lifeStage.supplements.length > 0) {
-    reminders.push(`${t("Supplement-Tipp:", lang)} ${lifeStage.supplements[0]}`);
+  // Nur was auf ihrer eigenen Liste steht. Frueher stand hier ein
+  // "Supplement-Tipp" aus der Lebensphase (z. B. Kreatin) — genau die
+  // Vorbelegung, die die Supplementseite seit 1.5.5 bewusst nicht mehr macht.
+  const eigeneSupplemente = meineListe(baueListe(supplementOverrides, customSupplements));
+  if (profile.remindSupplements && eigeneSupplemente.length > 0) {
+    reminders.push(`${t("Deine Supplemente:", lang)} ${eigeneSupplemente.map((e) => e.name).join(", ")}`);
   }
 
   const todayLabel = now.toLocaleDateString(
@@ -179,7 +190,7 @@ export default function Today() {
       <div className="card">
         <div className="card-h">
           {t("Deine Periode", lang)}
-          <span style={{ color: "var(--purple)", textTransform: "none", letterSpacing: 0 }}>{todayLabel}</span>
+          <span style={{ color: "var(--purple-text)", textTransform: "none", letterSpacing: 0 }}>{todayLabel}</span>
         </div>
         {activePeriodLog ? (
           <>
@@ -202,9 +213,22 @@ export default function Today() {
             </button>
           </>
         ) : (
-          <button className="pbtn" onClick={() => startPeriodToday()}>
-            🩸 {t("Periode beginnt heute", lang)}
-          </button>
+          <>
+            {!periodDue && (
+              <div className="row">
+                <div className="dot ic-coral">🩸</div>
+                <div className="t">
+                  <b>
+                    {t("Nächste Periode", lang)}: {formatRelativeDays(daysUntilNextPeriod, lang)}
+                  </b>
+                  <span>{t("Hat sie früher begonnen? Einfach eintragen.", lang)}</span>
+                </div>
+              </div>
+            )}
+            <button className={`pbtn ${periodDue ? "" : "ghost"}`} onClick={() => startPeriodToday()}>
+              🩸 {t("Periode eintragen", lang)}
+            </button>
+          </>
         )}
         {periodLogs.length > 0 && (
           <button className="hint" style={{ width: "100%", background: "none", border: "none", cursor: "pointer" }} onClick={() => undoLastPeriodLog()}>
@@ -244,7 +268,7 @@ export default function Today() {
         {showLowEnergyHint && (
           <div className="infobox">
             {t("Deine Energie war die letzten 3 Tage niedrig.", lang)}{" "}
-            <Link to="/einstellungen" style={{ color: "var(--coral)", fontWeight: 700 }}>
+            <Link to="/einstellungen" style={{ color: "var(--coral-text)", fontWeight: 700 }}>
               {t("Trainingsintensität anpassen →", lang)}
             </Link>
           </div>
@@ -266,14 +290,14 @@ export default function Today() {
             {t("Du fühlst dich heute schwächer – hier ein sanfterer Vorschlag.", lang)}{" "}
             <button
               onClick={() => setShowScheduledAnyway(true)}
-              style={{ color: "var(--coral)", fontWeight: 700, background: "none", border: "none", padding: 0, cursor: "pointer", fontFamily: "inherit", fontSize: 11 }}
+              style={{ color: "var(--coral-text)", fontWeight: 700, background: "none", border: "none", padding: 0, cursor: "pointer", fontFamily: "inherit", fontSize: 11 }}
             >
               {t("Trotzdem geplantes Training zeigen", lang)}
             </button>
           </div>
         )}
 
-        {workout.exercises.length === 0 ? (
+        {workout.exercises.length === 0 || restOnly ? (
           <p style={{ fontSize: 13, color: "var(--muted)" }}>{t("Heute ist Ruhetag – Regeneration zählt auch.", lang)}</p>
         ) : (
           workout.exercises.map((ex, i) => {
@@ -294,7 +318,7 @@ export default function Today() {
           })
         )}
 
-        {workout.exercises.length > 0 && (
+        {workout.exercises.length > 0 && !restOnly && (
           <button className={`donebar ${isTodayDone ? "on" : ""}`} onClick={() => toggleWorkoutDone(todayKey)}>
             <span className="box">✓</span>
             {isTodayDone ? t("Training erledigt", lang) : t("Training als erledigt markieren", lang)}
@@ -313,7 +337,7 @@ export default function Today() {
         <h2 className="sec">{phase.ernaehrungFokus}</h2>
         {rawPhase.lebensmittel.slice(0, 3).map((item) => (
           <div key={item} className="row">
-            <div className="dot ic-orange">🥗</div>
+            <div className="dot ic-orange">{foodEmoji(item)}</div>
             <div className="t">
               <b>{t(adaptText(item, profile.dietType), lang)}</b>
             </div>

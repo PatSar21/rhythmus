@@ -85,3 +85,42 @@ export function applyBackup(raw: string): ImportResult {
 
   return { ok: true, entries: incoming.length };
 }
+
+/**
+ * Erinnerung an die eigene Sicherung.
+ *
+ * Die stille Sicherung (autoBackup.ts) liegt im App-Verzeichnis und geht mit
+ * dem Geraet verloren. Beim Handywechsel hilft nur die heruntergeladene Datei –
+ * und an die denkt niemand von selbst. Deshalb merkt sich die App, wann zuletzt
+ * eine heruntergeladen wurde, und das Profil erinnert daran.
+ */
+export const MANUAL_BACKUP_KEY = "rhythmus:lastManualBackup";
+export const HINWEIS_NACH_TAGEN = 30;
+/** Ab so vielen Eintraegen lohnt die erste Sicherung – vorher waere der Hinweis Laerm. */
+export const MINDEST_EINTRAEGE = 5;
+
+export function merkeManuelleSicherung(jetzt: Date = new Date()): void {
+  try {
+    localStorage.setItem(MANUAL_BACKUP_KEY, jetzt.toISOString());
+  } catch {
+    // Speicher voll oder gesperrt: dann eben ohne Merker.
+  }
+}
+
+export function letzteManuelleSicherung(): string | null {
+  try {
+    return localStorage.getItem(MANUAL_BACKUP_KEY);
+  } catch {
+    return null;
+  }
+}
+
+export type SicherungsHinweis = { faellig: false } | { faellig: true; tage: number | null };
+
+export function sicherungsHinweis(letzte: string | null, jetzt: Date, eintraege: number): SicherungsHinweis {
+  if (eintraege < MINDEST_EINTRAEGE) return { faellig: false };
+  const zeit = letzte ? Date.parse(letzte) : NaN;
+  if (Number.isNaN(zeit)) return { faellig: true, tage: null };
+  const tage = Math.floor((jetzt.getTime() - zeit) / 86_400_000);
+  return tage >= HINWEIS_NACH_TAGEN ? { faellig: true, tage } : { faellig: false };
+}

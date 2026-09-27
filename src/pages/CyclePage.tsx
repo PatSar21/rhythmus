@@ -77,7 +77,9 @@ function CycleRing({
   const my = 90 + r * Math.sin(angle);
 
   return (
-    <svg viewBox="0 0 180 180" width={180} height={180}>
+    // Rein schmueckend: Zyklustag und Phase stehen als Text in der Mitte
+    // (.ringctr) und werden von dort vorgelesen.
+    <svg viewBox="0 0 180 180" width={180} height={180} aria-hidden="true" focusable="false">
       <defs>
         {PHASE_ORDER.map((id) => (
           <linearGradient key={id} id={`ring-${id}`} x1="0" y1="0" x2="1" y2="1">
@@ -175,7 +177,7 @@ export default function CyclePage() {
           <div className="card">
             <div className="ringwrap">
               <CycleRing dayOfCycle={dayOfCycle} cycleLength={cycleParams.cycleLength} segments={segments} />
-              <div className="ringctr">
+              <div className="ringctr" role="group" aria-label={`${t("Zyklustag", lang)} ${dayOfCycle} ${t("von", lang)} ${cycleParams.cycleLength}, ${currentPhase.label}`}>
                 <div className="big">{dayOfCycle}</div>
                 <div className="ph" style={{ color: currentPhase.color }}>
                   {currentPhase.label}
@@ -317,7 +319,7 @@ export default function CyclePage() {
                   ›
                 </button>
               </span>
-              <span style={{ color: "var(--purple)" }}>
+              <span style={{ color: "var(--purple-text)" }}>
                 Ø {cycleParams.cycleLength} {t("Tage", lang)}
               </span>
             </div>

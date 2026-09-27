@@ -182,6 +182,8 @@ export const CYCLE_PHASES: CyclePhase[] = [
 ];
 
 // Index 0 = Montag ... 6 = Sonntag
+const REST_EXERCISE = "Kein Training – optional leichter Spaziergang";
+
 export const WEEKLY_WORKOUTS: Workout[] = [
   {
     title: "Krafttraining Unterkörper (schwer)",
@@ -240,9 +242,19 @@ export const WEEKLY_WORKOUTS: Workout[] = [
   },
   {
     title: "Ruhetag",
-    exercises: [{ name: "Kein Training – optional leichter Spaziergang", sets: 1, reps: "frei" }],
+    exercises: [{ name: REST_EXERCISE, sets: 1, reps: "frei" }],
   },
 ];
+
+/**
+ * Ein Ruhetag ohne eigene Uebungen. Der Standard-Ruhetag traegt eine
+ * Platzhalter-Uebung ("optional leichter Spaziergang"), die nie als Satz
+ * protokolliert oder als Training abgehakt werden sollte. Wer an einem Ruhetag
+ * eigene Uebungen eintraegt, bekommt die Erfassung wieder.
+ */
+export function isPlainRestDay(workout: Workout): boolean {
+  return workout.exercises.every((e) => e.name === REST_EXERCISE);
+}
 
 /** Wochentagsnamen, Index 0 = Montag ... 6 = Sonntag. */
 export const WEEKDAY_LABELS_DE = ["Montag", "Dienstag", "Mittwoch", "Donnerstag", "Freitag", "Samstag", "Sonntag"];

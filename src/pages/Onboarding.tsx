@@ -319,7 +319,7 @@ export default function Onboarding() {
               {bodyOutOfRange.length > 0 && (
                 <p
                   className="rounded-lg px-3.5 py-2.5 text-xs"
-                  style={{ background: "var(--tint-coral)", color: "var(--coral)" }}
+                  style={{ background: "var(--tint-coral)", color: "var(--coral-text)" }}
                 >
                   {t("Ein Wert liegt außerhalb des möglichen Bereichs – bitte noch einmal prüfen.", lang)}
                 </p>

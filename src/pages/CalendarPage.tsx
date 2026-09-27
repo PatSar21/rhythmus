@@ -33,6 +33,15 @@ const PHASE_CLASS: Record<string, string> = {
   ovulation: "ovul",
   luteal: "lute",
 };
+/** Kuerzel je Phase: die Phase haengt im Kalender nicht allein an der Farbe.
+ *  M/F/O/L passen in allen drei Sprachen (Menstruación, Folicular, Ovulación, Lútea). */
+const PHASE_LETTER: Record<string, string> = { menstruation: "M", follikel: "F", ovulation: "O", luteal: "L" };
+const PHASE_LEGEND: { id: string; label: string }[] = [
+  { id: "menstruation", label: "Menstruation" },
+  { id: "follikel", label: "Follikelphase" },
+  { id: "ovulation", label: "Ovulation" },
+  { id: "luteal", label: "Lutealphase" },
+];
 const MEAL_EMOJI: Record<MealType, string> = { fruehstueck: "🥐", mittag: "🍝", abendessen: "🍽" };
 
 export default function CalendarPage() {
@@ -114,7 +123,7 @@ export default function CalendarPage() {
               ›
             </button>
           </span>
-          <span style={{ color: "var(--purple)" }}>
+          <span style={{ color: "var(--purple-text)" }}>
             Ø {cycleParams.cycleLength} {t("Tage", lang)}
           </span>
         </div>
@@ -149,6 +158,16 @@ export default function CalendarPage() {
                 key={day.toISOString()}
                 onClick={() => setSelected(day)}
                 className={`d ${PHASE_CLASS[info.phase]} ${isSelected || isToday ? "today" : ""} ${fertile ? "fert" : ""}`}
+                data-ph={PHASE_LETTER[info.phase]}
+                aria-label={[
+                  format(day, datePattern("EEEE, d. MMMM", lang), { locale }),
+                  t(PHASE_LEGEND.find((p) => p.id === info.phase)?.label ?? "", lang),
+                  fertile ? t("Fruchtbares Fenster", lang) : "",
+                  isToday ? t("heute", lang) : "",
+                ]
+                  .filter(Boolean)
+                  .join(", ")}
+                aria-pressed={isSelected}
               >
                 {format(day, "d")}
               </button>
@@ -156,9 +175,15 @@ export default function CalendarPage() {
           })}
         </div>
 
-        <div className="legend" style={{ marginTop: 12, justifyContent: "flex-start" }}>
+        <div className="legend callegend" style={{ marginTop: 12, justifyContent: "flex-start" }}>
+          {PHASE_LEGEND.map((p) => (
+            <span key={p.id}>
+              <b className={`sw ${PHASE_CLASS[p.id]}`}>{PHASE_LETTER[p.id]}</b>
+              {t(p.label, lang)}
+            </span>
+          ))}
           <span>
-            <i style={{ background: "var(--coral)" }} />
+            <b className="sw lute fert" aria-hidden="true" />
             {t("Fruchtbares Fenster", lang)}
           </span>
           <span>

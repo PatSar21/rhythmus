@@ -1,4 +1,4 @@
-import { useEffect, useState } from "react";
+import { lazy, Suspense, useEffect, useState } from "react";
 import { BrowserRouter, Navigate, Route, Routes, useLocation } from "react-router-dom";
 import { AppStateProvider, useAppState } from "./context/AppState";
 import { BottomNav } from "./components/BottomNav";
@@ -6,20 +6,33 @@ import { useSwipeNavigation } from "./components/useSwipeNavigation";
 import { Walkthrough, walkthroughSeen } from "./components/Walkthrough";
 import { applyPageMeta, metaForPath } from "./lib/pageMeta";
 import { syncReminders } from "./lib/notifications";
-import Onboarding from "./pages/Onboarding";
 import Today from "./pages/Today";
-import CalendarPage from "./pages/CalendarPage";
 import SportPage from "./pages/SportPage";
 import NutritionPage from "./pages/NutritionPage";
 import CyclePage from "./pages/CyclePage";
-import PhaseDetailPage from "./pages/PhaseDetailPage";
 import ProfilePage from "./pages/ProfilePage";
-import SettingsPage from "./pages/SettingsPage";
-import RecipePage from "./pages/RecipePage";
 import SupplementsPage from "./pages/SupplementsPage";
-import PrivacyPage from "./pages/PrivacyPage";
-import HelpPage from "./pages/HelpPage";
-import ImpressumPage from "./pages/ImpressumPage";
+
+// Die fuenf Tabs plus Supps bleiben im Hauptpaket: Zwischen ihnen wird
+// gewischt, ein Ladekreisel beim Blaettern waere schlimmer als die Groesse.
+// Alles, was man selten oder nur einmal sieht, kommt bei Bedarf nach –
+// Landingpage und Onboarding lesen wiederkehrende Nutzerinnen nie wieder.
+const Onboarding = lazy(() => import("./pages/Onboarding"));
+const CalendarPage = lazy(() => import("./pages/CalendarPage"));
+const PhaseDetailPage = lazy(() => import("./pages/PhaseDetailPage"));
+const SettingsPage = lazy(() => import("./pages/SettingsPage"));
+const RecipePage = lazy(() => import("./pages/RecipePage"));
+const PrivacyPage = lazy(() => import("./pages/PrivacyPage"));
+const HelpPage = lazy(() => import("./pages/HelpPage"));
+const ImpressumPage = lazy(() => import("./pages/ImpressumPage"));
+
+function Laden() {
+  return (
+    <div className="flex min-h-full items-center justify-center" style={{ padding: 40 }}>
+      <div className="h-8 w-8 animate-spin rounded-full border-2 border-t-transparent" style={{ borderColor: "var(--coral)", borderTopColor: "transparent" }} />
+    </div>
+  );
+}
 import { sichereStillWennFaellig } from "./lib/autoBackup";
 
 /** Unterseiten ohne Tabbar — sie tragen eine eigene Zurück-Leiste. */
@@ -77,12 +90,14 @@ function Shell() {
 
   if (!profile.onboardingComplete) {
     return (
-      <Routes>
-        <Route path="/datenschutz" element={<PrivacyPage />} />
-        <Route path="/hilfe" element={<HelpPage />} />
-        <Route path="/impressum" element={<ImpressumPage />} />
-        <Route path="*" element={<Onboarding />} />
-      </Routes>
+      <Suspense fallback={<Laden />}>
+        <Routes>
+          <Route path="/datenschutz" element={<PrivacyPage />} />
+          <Route path="/hilfe" element={<HelpPage />} />
+          <Route path="/impressum" element={<ImpressumPage />} />
+          <Route path="*" element={<Onboarding />} />
+        </Routes>
+      </Suspense>
     );
   }
 
@@ -94,6 +109,7 @@ function Shell() {
   return (
     <div className="app-shell">
       {showTour && <Walkthrough onClose={() => setShowTour(false)} />}
+      <Suspense fallback={<Laden />}>
       <Routes>
         <Route path="/" element={<Today />} />
         <Route path="/zyklus" element={<CyclePage />} />
@@ -114,6 +130,7 @@ function Shell() {
         <Route path="/impressum" element={<ImpressumPage />} />
         <Route path="*" element={<Navigate to="/" replace />} />
       </Routes>
+      </Suspense>
       {!hideNav && <BottomNav />}
     </div>
   );

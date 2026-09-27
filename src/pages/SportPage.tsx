@@ -5,6 +5,7 @@ import { getCycleInfo, getEffectiveCycleParams, getWeekdayIndex, toLocalDateKey 
 import {
   getCyclePhase,
   getLifeStage,
+  isPlainRestDay,
   buildWeeklyPlan,
   translatePhase,
   translateLifeStage,
@@ -13,6 +14,7 @@ import {
 import { downloadTextFile, formatWorkoutPlanExport } from "../lib/download";
 import { ExerciseLogRow } from "../components/ExerciseLogRow";
 import { AppScreen } from "../components/AppScreen";
+import { sportEmoji } from "../lib/emoji";
 import { FocusList } from "../components/FocusList";
 import { t } from "../lib/i18n";
 import type { Exercise } from "../lib/types";
@@ -109,7 +111,7 @@ export default function SportPage() {
               jedem der vier Labels. Der Doppelpunkt loest das ohne Beugung. */}
           {t("Trainingsfokus", lang)}: {lifeStage.label}
         </div>
-        <FocusList items={lifeStage.sport} icon="🎯" lang={lang} />
+        <FocusList items={getLifeStage(profile.lifeStage).sport} icon={sportEmoji} lang={lang} />
       </div>
 
       <div className="card">
@@ -130,6 +132,7 @@ export default function SportPage() {
             trainingLogs.some((l) => l.date === weekDateKeys[i] && l.exerciseName === ex.name && l.sets.length > 0),
           );
           const isRestDay = weekPlan[i].title === "Ruhetag" || weekPlan[i].exercises.length === 0;
+          const restOnly = isRestDay && isPlainRestDay(weekPlan[i]);
           return (
             <div key={`${i}-${workout.title}`}>
               <div className="row" style={i === 6 ? { borderBottom: "none" } : undefined}>
@@ -153,10 +156,10 @@ export default function SportPage() {
                 >
                   <span style={{ flex: 1, minWidth: 0 }}>
                     <b>{workout.title}</b>
-                    <span style={isToday ? { color: "var(--coral)", fontWeight: 700 } : undefined}>
+                    <span style={isToday ? { color: "var(--coral-text)", fontWeight: 700 } : undefined}>
                       {weekdayLabels[i]}
                       {isToday ? ` · ${t("heute", lang)}` : ""}
-                      {dayHasLogs ? ` · ${loggedSets(i)} ${t("Sätze", lang)}` : ""}
+                      {dayHasLogs ? ` · ${loggedSets(i)} ${t(loggedSets(i) === 1 ? "Satz" : "Sätze", lang)}` : ""}
                     </span>
                   </span>
                   <span className="meta">{isOpen ? "−" : "+"}</span>
@@ -175,9 +178,13 @@ export default function SportPage() {
 
               {isOpen && editingDay !== i && (
                 <div style={{ padding: "12px 0 16px" }}>
-                  {workout.exercises.length === 0 ? (
+                  {/* Am Ruhetag gibt es nichts zu protokollieren. Vorher stand hier
+                      "Kein Training – optional leichter Spaziergang · 1 Sätze · frei"
+                      samt "+ Satz protokollieren". Eigene Uebungen machen den Tag
+                      zum Trainingstag (isRestDay faellt dann weg). */}
+                  {restOnly ? (
                     <p style={{ fontSize: 12.5, color: "var(--muted)" }}>
-                      {t("Heute ist Ruhetag – Regeneration zählt auch.", lang)}
+                      {t("Ruhetag – Regeneration zählt auch. Ein Spaziergang tut gut, protokollieren musst du nichts.", lang)}
                     </p>
                   ) : (
                     workout.exercises.map((ex, j) => {

@@ -20,6 +20,7 @@ import {
 } from "../lib/nutrition";
 import { EditableShoppingList } from "../components/EditableShoppingList";
 import { AppScreen } from "../components/AppScreen";
+import { foodEmoji } from "../lib/emoji";
 import { FocusList } from "../components/FocusList";
 import { t } from "../lib/i18n";
 import type { MealType } from "../lib/types";
@@ -152,7 +153,7 @@ export default function NutritionPage() {
           <div className="card">
             <div className="card-h">
               {t("Rezeptideen für heute", lang)}
-              <span style={{ color: "var(--purple)" }}>
+              <span style={{ color: "var(--purple-text)" }}>
                 {targets.calorieTarget} {t("kcal", lang)}
               </span>
             </div>
@@ -358,7 +359,7 @@ export default function NutritionPage() {
             <div className="card-h">
               {t("Grundsätze für", lang)} {lifeStage.label}
             </div>
-            <FocusList items={lifeStage.ernaehrung} icon="🥗" lang={lang} />
+            <FocusList items={getLifeStage(profile.lifeStage).ernaehrung} icon={foodEmoji} lang={lang} />
           </div>
 
           <div className="card">

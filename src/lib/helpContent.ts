@@ -90,7 +90,7 @@ const DE: HelpContent = {
   how: [
     {
       title: "Periode eintragen",
-      text: 'Auf der Heute- oder Zyklus-Seite: "Periode beginnt heute" antippen, wenn deine Periode einsetzt, und "Periode heute beendet", wenn sie vorbei ist. Vergangene Einträge lassen sich im Kalender nachtragen oder korrigieren. Sobald mindestens zwei Periodenstarts erfasst sind, berechnet Rhythmus deine durchschnittliche Zykluslänge und Periodendauer automatisch aus deiner eigenen Historie – die Werte in den Einstellungen sind nur der Startpunkt, bevor genug Daten vorliegen.',
+      text: 'Auf der Heute- oder Zyklus-Seite: "Periode eintragen" antippen, wenn deine Periode einsetzt, und "Periode heute beendet", wenn sie vorbei ist. Vergangene Einträge lassen sich im Kalender nachtragen oder korrigieren. Sobald mindestens zwei Periodenstarts erfasst sind, berechnet Rhythmus deine durchschnittliche Zykluslänge und Periodendauer automatisch aus deiner eigenen Historie – die Werte in den Einstellungen sind nur der Startpunkt, bevor genug Daten vorliegen.',
     },
     {
       title: "Energie-Check-in",
@@ -213,7 +213,7 @@ const EN: HelpContent = {
   how: [
     {
       title: "Logging your period",
-      text: 'On the Today or Cycle page: tap "Period starts today" when your period begins, and "Period ended today" when it is over. Past entries can be added or corrected in the calendar. Once at least two period starts are recorded, Rhythmus calculates your average cycle length and period duration from your own history — the values in the settings are only the starting point until there is enough data.',
+      text: 'On the Today or Cycle page: tap "Log your period" when your period begins, and "Period ended today" when it is over. Past entries can be added or corrected in the calendar. Once at least two period starts are recorded, Rhythmus calculates your average cycle length and period duration from your own history — the values in the settings are only the starting point until there is enough data.',
     },
     {
       title: "Energy check-in",
@@ -336,7 +336,7 @@ const ES: HelpContent = {
   how: [
     {
       title: "Registrar la regla",
-      text: 'En la página Hoy o Ciclo: toca "La regla empieza hoy" cuando te venga y "La regla ha terminado hoy" cuando se acabe. Los registros pasados se pueden añadir o corregir en el calendario. En cuanto haya al menos dos inicios de regla registrados, Rhythmus calcula sola la duración media de tu ciclo y de tu regla a partir de tu propio historial — los valores de los ajustes son solo el punto de partida mientras no haya datos suficientes.',
+      text: 'En la página Hoy o Ciclo: toca "Registrar la regla" cuando te venga y "La regla ha terminado hoy" cuando se acabe. Los registros pasados se pueden añadir o corregir en el calendario. En cuanto haya al menos dos inicios de regla registrados, Rhythmus calcula sola la duración media de tu ciclo y de tu regla a partir de tu propio historial — los valores de los ajustes son solo el punto de partida mientras no haya datos suficientes.',
     },
     {
       title: "Registro de energía",

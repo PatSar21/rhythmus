@@ -142,7 +142,7 @@ export function CycleHistory({
       <div className="card">
         <div className="card-h">
           {t("Deine Zyklen", lang)}
-          <span style={{ color: "var(--purple)", textTransform: "none", letterSpacing: 0 }}>
+          <span style={{ color: "var(--purple-text)", textTransform: "none", letterSpacing: 0 }}>
             {stats.count} {t("ausgewertet", lang)}
           </span>
         </div>

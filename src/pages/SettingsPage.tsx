@@ -12,7 +12,7 @@ import { letzteSicherungGelesen, tageSeitSicherung } from "../lib/autoBackup";
 import { resetWalkthrough } from "../components/Walkthrough";
 import { getEffectiveCycleParams, toLocalDateKey } from "../lib/cycle";
 import { IconDownload, IconShare } from "../components/icons";
-import { applyBackup, backupFilename, buildBackup } from "../lib/backup";
+import { applyBackup, backupFilename, buildBackup, merkeManuelleSicherung } from "../lib/backup";
 import { downloadTextFile } from "../lib/download";
 import type { DietType, Language, ReminderKey, TrainingIntensity } from "../lib/types";
 import { reminderTime } from "../lib/reminderPlan";
@@ -62,7 +62,7 @@ const REMINDER_OPTIONS: {
   {
     key: "remindSupplements",
     label: "Supplement-Erinnerung",
-    hint: "Erinnert dich täglich an deine Supplemente – und zeigt die Empfehlung deiner Lebensphase auf der Startseite.",
+    hint: "Erinnert dich täglich an deine Supplemente – und zeigt auf der Startseite, was auf deiner Liste steht.",
   },
 ];
 
@@ -120,6 +120,13 @@ export default function SettingsPage() {
     return () => {
       abgemeldet = true;
     };
+  }, []);
+
+  // Vom Sicherungshinweis im Profil kommend (#sicherung) direkt dorthin springen.
+  useEffect(() => {
+    if (window.location.hash === "#sicherung") {
+      document.getElementById("sicherung")?.scrollIntoView({ block: "start" });
+    }
   }, []);
 
   const [showDeleteConfirm, setShowDeleteConfirm] = useState(false);
@@ -220,6 +227,7 @@ export default function SettingsPage() {
 
   async function handleExport() {
     await downloadTextFile(backupFilename(), JSON.stringify(buildBackup(), null, 2));
+    merkeManuelleSicherung();
   }
 
   async function handleImportFile(file: File) {
@@ -254,6 +262,45 @@ export default function SettingsPage() {
     setSaved(true);
     setTimeout(() => setSaved(false), 2000);
   }
+
+  // Ungespeicherte Aenderungen? Sprache und Darstellung speichern sofort und
+  // zaehlen nicht mit. Ist etwas offen, haengt der Knopf unten am Bildschirm
+  // und sagt es – vorher lag er mitten auf der Seite, und wer vorbeiscrollte,
+  // verlor die Eingaben beim Verlassen ohne Hinweis.
+  const entwurf = {
+    ...resolveBodyData(bodyDraft),
+    dietType,
+    lastPeriodStart,
+    cycleLength,
+    trainingDaysPerWeek,
+    trainingIntensity,
+    remindEnergyCheckin,
+    remindTrainingDay,
+    remindSupplements,
+    reminderTimes,
+  };
+  const gespeichertStand = {
+    weightKg: profile.weightKg,
+    heightCm: profile.heightCm,
+    age: profile.age,
+    targetWeightKg: profile.targetWeightKg,
+    dietType: profile.dietType,
+    lastPeriodStart: profile.lastPeriodStart,
+    cycleLength: profile.cycleLength,
+    trainingDaysPerWeek: profile.trainingDaysPerWeek,
+    trainingIntensity: profile.trainingIntensity,
+    remindEnergyCheckin: profile.remindEnergyCheckin,
+    remindTrainingDay: profile.remindTrainingDay,
+    remindSupplements: profile.remindSupplements,
+    reminderTimes: {
+      remindEnergyCheckin: reminderTime(profile, "remindEnergyCheckin"),
+      remindTrainingDay: reminderTime(profile, "remindTrainingDay"),
+      remindSupplements: reminderTime(profile, "remindSupplements"),
+    },
+  };
+  const ungespeichert = Object.entries(gespeichertStand).some(
+    ([k, v]) => JSON.stringify(v) !== JSON.stringify((entwurf as Record<string, unknown>)[k]),
+  );
 
   // Nur zur Anzeige: der Merker der stillen Sicherung.
   const autoBackupTage = tageSeitSicherung(letzteSicherungGelesen(), new Date());
@@ -326,7 +373,7 @@ export default function SettingsPage() {
         <div className="slabel">{t("Zyklus", lang)}</div>
         <div className="shelp">
           {t(
-            "Startwert, bis du deine Periode über „Periode beginnt heute\" auf der Startseite einträgst – danach berechnet Rhythmus Zykluslänge und Periodendauer automatisch aus deiner Historie.",
+            "Startwert, bis du deine Periode über „Periode eintragen\" einträgst – danach berechnet Rhythmus Zykluslänge und Periodendauer automatisch aus deiner Historie.",
             lang,
           )}
         </div>
@@ -467,7 +514,7 @@ export default function SettingsPage() {
         </div>
         {nativeReminders && notifPermission === "denied" && (
           <div className="infobox" style={{ background: "var(--tint-coral)" }}>
-            <b style={{ color: "var(--coral)" }}>{t("Benachrichtigungen sind für Rhythmus ausgeschaltet.", lang)}</b>{" "}
+            <b style={{ color: "var(--coral-text)" }}>{t("Benachrichtigungen sind für Rhythmus ausgeschaltet.", lang)}</b>{" "}
             {t("Erlaube sie in den Einstellungen deines Geräts. Bis dahin erscheinen die Erinnerungen nur auf der Startseite.", lang)}
           </div>
         )}
@@ -508,20 +555,28 @@ export default function SettingsPage() {
 
         {!bodyUsable && (
           <div className="infobox" style={{ background: "var(--tint-coral)" }}>
-            <b style={{ color: "var(--coral)" }}>{t("Bitte Körperdaten prüfen.", lang)}</b>{" "}
+            <b style={{ color: "var(--coral-text)" }}>{t("Bitte Körperdaten prüfen.", lang)}</b>{" "}
             {t(
               "Gewicht, Größe und Alter müssen ausgefüllt und plausibel sein – sie tragen dein Kalorien- und Proteinziel.",
               lang,
             )}
           </div>
         )}
-        <button className="savebig" onClick={handleSave} disabled={!bodyUsable}>
-          {saved ? t("Gespeichert ✓", lang) : t("Speichern", lang)}
+        <button
+          className={`savebig ${ungespeichert ? "offen" : ""}`}
+          onClick={handleSave}
+          disabled={!bodyUsable || (!ungespeichert && !saved)}
+        >
+          {saved
+            ? t("Gespeichert ✓", lang)
+            : ungespeichert
+              ? t("Änderungen speichern", lang)
+              : t("Alles gespeichert", lang)}
         </button>
 
         <div className="hr" />
 
-        <div className="slabel">{t("Daten sichern", lang)}</div>
+        <div className="slabel" id="sicherung">{t("Daten sichern", lang)}</div>
         <div className="shelp">
           {t(
             "Rhythmus speichert alles nur auf diesem Gerät. Lade dir regelmäßig eine Sicherung herunter – sonst sind deine Daten weg, wenn du die App entfernst oder das Gerät wechselst.",
@@ -570,7 +625,7 @@ export default function SettingsPage() {
         )}
         {importState === "error" && (
           <div className="infobox" style={{ background: "var(--tint-coral)" }}>
-            <b style={{ color: "var(--coral)" }}>
+            <b style={{ color: "var(--coral-text)" }}>
               {t("Datei konnte nicht gelesen werden.", lang)}
             </b>{" "}
             {t("Bitte wähle eine Sicherungsdatei, die du hier exportiert hast.", lang)}

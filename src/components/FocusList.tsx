@@ -18,14 +18,23 @@ const TINTS = ["ic-coral", "ic-orange", "ic-blue", "ic-purple"];
  * ist, also darf sie es auch nicht annehmen. Sie sagt jetzt nur dazu, für wen
  * eine Zeile gilt.
  */
-export function FocusList({ items, icon, lang }: { items: string[]; icon: string; lang: Language }) {
+export function FocusList({
+  items,
+  icon,
+  lang,
+}: {
+  items: string[];
+  /** Festes Symbol oder eines je Zeile (bekommt den deutschen Originaltext). */
+  icon: string | ((text: string) => string);
+  lang: Language;
+}) {
   const { general, conditional } = partitionFocus(items);
 
   return (
     <>
       {general.map((item, i) => (
         <div key={item.text} className="row">
-          <div className={`dot ${TINTS[i % TINTS.length]}`}>{icon}</div>
+          <div className={`dot ${TINTS[i % TINTS.length]}`}>{typeof icon === "function" ? icon(item.text) : icon}</div>
           <div className="t">
             <b style={{ fontWeight: 500, lineHeight: 1.45 }}>{t(item.text, lang)}</b>
           </div>
