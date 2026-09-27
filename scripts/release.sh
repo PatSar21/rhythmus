@@ -172,9 +172,13 @@ echo "Web-Stand in beiden Huellen identisch mit dist."
 # Auf die Zeichenkette selbst pruefen, nicht auf eine bestimmte Schreibweise:
 # Rolldown minifiziert `"1.5.3"` zu Backticks. Ein Test, der die
 # Anfuehrungszeichen mitprueft, schlaegt dann fehl, obwohl alles stimmt.
+# Seit 1.5.6 werden selten besuchte Seiten nachgeladen (React.lazy); die
+# Nummer steht dann in dem Teil, der die Einstellungen traegt, nicht mehr im
+# Einstiegsbundle. Deshalb ueber alle JS-Dateien dieses Laufs suchen – `dist`
+# wird bei jedem Build geleert, alte Teile koennen also nicht mitzaehlen.
 PKG_VERSION=$(grep -o '"version": "[^"]*"' package.json | head -1 | cut -d'"' -f4)
-if ! grep -qF "$PKG_VERSION" "dist/$BUNDLE_DIST"; then
-  echo "ABBRUCH: $PKG_VERSION steht nicht im Bundle $BUNDLE_DIST."
+if ! grep -qlF "$PKG_VERSION" dist/assets/*.js; then
+  echo "ABBRUCH: $PKG_VERSION steht in keinem Bundle-Teil unter dist/assets."
   echo "Das Bundle stammt aus einem Lauf vor dem Versionswechsel."
   exit 1
 fi
