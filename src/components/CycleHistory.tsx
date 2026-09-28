@@ -11,12 +11,14 @@ import {
   buildCycleHistory,
   cycleStats,
   energyByPhase,
-  findInsights,
   symptomsByPhase,
   type Regularity,
 } from "../lib/history";
 import type { CyclePhaseId, EnergyCheckIn, Language, PeriodLog, SymptomId, SymptomLog } from "../lib/types";
 import { SourceNote } from "./Sources";
+import { useMemo } from "react";
+import { deinMuster } from "../lib/muster";
+import { DEIN_MUSTER, KEINE_DIAGNOSE, WAS_GEPRUEFT, WIE_GEPRUEFT, befundSatz, befundTitel, standSatz } from "../lib/musterText";
 
 /** Die letzten Zyklen im Balken – mehr passt auf einem Telefon nicht lesbar untereinander. */
 const MAX_BARS = 12;
@@ -76,7 +78,8 @@ export function CycleHistory({
   const stats = cycleStats(cycles);
   const energy = energyByPhase(checkIns, cycles);
   const symptoms = symptomsByPhase(symptomLogs, cycles);
-  const insights = findInsights(energy, symptoms);
+  // Die Auswertung rechnet ~500 Zufallsvergleiche je Reihe – nur neu, wenn sich Einträge ändern.
+  const muster = useMemo(() => deinMuster(cycles, checkIns, symptomLogs), [periodLogs, checkIns, symptomLogs]); // eslint-disable-line react-hooks/exhaustive-deps
 
   const phaseLabel = (id: CyclePhaseId) => translatePhase(getCyclePhase(id), lang).label;
   const phaseColor = (id: CyclePhaseId) => translatePhase(getCyclePhase(id), lang).color;
@@ -115,29 +118,28 @@ export function CycleHistory({
 
   return (
     <>
-      {insights.length > 0 && (
-        <div className="card">
-          <div className="card-h">{t("Was auffällt", lang)}</div>
-          {insights.map((insight) => (
-            <div key={`${insight.kind}-${insight.phase}-${insight.symptom ?? ""}`} className="row">
-              <div className="dot ic-purple">{insight.kind === "energie_tief" ? "⚡" : "📋"}</div>
+      <div className="card">
+        <div className="card-h">{DEIN_MUSTER[lang]}</div>
+        <p style={{ fontSize: 13, lineHeight: 1.5, color: "var(--ink)" }}>{standSatz(muster, lang)}</p>
+        {muster.stand === "befund" &&
+          muster.befunde.map((b) => (
+            <div key={`${b.reihe.art}-${b.reihe.art === "symptom" ? b.reihe.symptom : ""}`} className="row">
+              <div className="dot ic-purple">{b.reihe.art === "energie" ? "⚡" : "📋"}</div>
               <div className="t">
-                <b style={{ color: phaseColor(insight.phase) }}>{phaseLabel(insight.phase)}</b>
-                <span>
-                  {insight.kind === "energie_tief"
-                    ? t("Hier war deine Energie im Schnitt am niedrigsten.", lang)
-                    : `${t(SYMPTOM_LABEL[insight.symptom as SymptomId], lang)} – ${t("an", lang)} ${Math.round(
-                        (insight.share ?? 0) * 100,
-                      )} % ${t("deiner erfassten Tage in dieser Phase.", lang)}`}
-                </span>
+                <b>{befundTitel(b, lang)}</b>
+                <span>{befundSatz(b, lang)}</span>
               </div>
             </div>
           ))}
-          <div className="hint" style={{ textAlign: "left", paddingLeft: 2 }}>
-            {t("Beobachtungen aus deinen eigenen Einträgen – keine Diagnose.", lang)}
-          </div>
+        {muster.stand === "zu_wenig" && <div className="infobox">{WAS_GEPRUEFT[lang]}</div>}
+        <details className="why">
+          <summary>{WIE_GEPRUEFT[lang].titel}</summary>
+          <p style={{ fontSize: 12.5, lineHeight: 1.6, color: "var(--ink)", marginTop: 8 }}>{WIE_GEPRUEFT[lang].text}</p>
+        </details>
+        <div className="hint" style={{ textAlign: "left", paddingLeft: 2 }}>
+          {KEINE_DIAGNOSE[lang]}
         </div>
-      )}
+      </div>
 
       <div className="card">
         <div className="card-h">
@@ -276,8 +278,7 @@ export function CycleHistory({
           })
         )}
         <div className="hint" style={{ textAlign: "left", paddingLeft: 2 }}>
-          {t("Ab", lang)} {MIN_DAYS_FOR_INSIGHT}{" "}
-          {t("erfassten Tagen je Phase entsteht daraus oben eine Beobachtung.", lang)}
+          {t("Ob etwas davon an derselben Stelle im Zyklus wiederkehrt, prüft „Dein Muster“ oben.", lang)}
         </div>
       </div>
       <SourceNote topic="zyklus" />

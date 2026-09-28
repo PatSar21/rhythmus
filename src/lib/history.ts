@@ -207,52 +207,6 @@ export function energyByPhase(
  */
 export const MIN_DAYS_FOR_INSIGHT = 5;
 
-export interface Insight {
-  kind: "energie_tief" | "symptom_haeufung";
-  phase: CyclePhaseId;
-  symptom?: SymptomId;
-  /** Anteil der Tage mit Eintrag in dieser Phase, 0…1 — nur bei `symptom_haeufung`. */
-  share?: number;
-}
-
-/**
- * Die ein bis zwei Beobachtungen, die eine Rückmeldung wert sind.
- *
- * Bewusst zurückhaltend: nur die Phase mit der niedrigsten Energie (und nur,
- * wenn sie sich sichtbar von den anderen abhebt) und das auffälligste Symptom
- * (nur, wenn es an mindestens der Hälfte der erfassten Tage einer Phase
- * auftrat). Alles Schwächere bleibt in den Tabellen darunter stehen, wo die
- * Nutzerin es selbst einordnen kann.
- */
-export function findInsights(
-  energy: Record<CyclePhaseId, EnergyTally>,
-  symptoms: Record<CyclePhaseId, SymptomTally>,
-): Insight[] {
-  const insights: Insight[] = [];
-
-  const rated = PHASE_IDS.filter((id) => energy[id].days >= MIN_DAYS_FOR_INSIGHT && energy[id].average !== null);
-  if (rated.length >= 2) {
-    const sorted = [...rated].sort((a, b) => (energy[a].average as number) - (energy[b].average as number));
-    const lowest = sorted[0];
-    const rest = sorted.slice(1);
-    const restAverage = rest.reduce((sum, id) => sum + (energy[id].average as number), 0) / rest.length;
-    // Ein Drittel Stufe Unterschied — darunter ist es Rauschen, kein Befund.
-    if (restAverage - (energy[lowest].average as number) >= 0.34) {
-      insights.push({ kind: "energie_tief", phase: lowest });
-    }
-  }
-
-  let best: Insight | null = null;
-  for (const phase of PHASE_IDS) {
-    const tally = symptoms[phase];
-    if (tally.daysWithEntry < MIN_DAYS_FOR_INSIGHT) continue;
-    for (const [symptom, count] of Object.entries(tally.counts) as [SymptomId, number][]) {
-      const share = count / tally.daysWithEntry;
-      if (share < 0.5) continue;
-      if (!best || share > (best.share as number)) best = { kind: "symptom_haeufung", phase, symptom, share };
-    }
-  }
-  if (best) insights.push(best);
-
-  return insights;
-}
+// `findInsights` ist am 28.09.2026 durch `lib/muster.ts` ersetzt worden. Es
+// meldete die Phase mit der niedrigsten Energie ab fünf Tagen – in der
+// Simulation erfand das bei 84–91 % der Nutzerinnen ein Muster.

@@ -1,4 +1,4 @@
-import { useState } from "react";
+import { useMemo, useState } from "react";
 import { Link } from "react-router-dom";
 import { addDays, differenceInCalendarDays, format, startOfWeek } from "date-fns";
 import { de, enUS, es } from "date-fns/locale";
@@ -32,6 +32,9 @@ import { SourceNote } from "../components/Sources";
 import { UpdateHinweis } from "../components/UpdateHinweis";
 import { baueListe, meineListe } from "../lib/supplementList";
 import { foodEmoji } from "../lib/emoji";
+import { buildCycleHistory, cycleStats } from "../lib/history";
+import { deinMuster } from "../lib/muster";
+import { AUS_DEINEN_EINTRAEGEN, KEINE_DIAGNOSE, vorschauSatz } from "../lib/musterText";
 
 const LOW_ENERGY_STREAK_DAYS = 3;
 
@@ -52,6 +55,7 @@ export default function Today() {
     toggleWorkoutDone,
     supplementOverrides,
     customSupplements,
+    symptomLogs,
   } = useAppState();
   const lang = profile.language;
   const cycleParams = getEffectiveCycleParams(profile.lastPeriodStart, profile.cycleLength, periodLogs);
@@ -74,6 +78,20 @@ export default function Today() {
   // Der Knopf ist nur rund um den erwarteten Beginn der auffaellige Hauptknopf.
   // Mitten im Zyklus las sich "Periode beginnt heute" wie eine Aussage der App.
   const periodDue = daysUntilNextPeriod <= 3 || dayOfCycle <= 5;
+
+  // "Dein Muster" als Vorschau: nur eine bestaetigte Energie-Stelle VOR der
+  // Periode, nur bei gleichmaessigem Zyklus (sonst ist "in etwa N Tagen" geraten)
+  // und nur, wenn sie in den naechsten Tagen liegt. Beschreibung, kein Rat.
+  const musterVorschau = useMemo(() => {
+    const { cycles } = buildCycleHistory(periodLogs);
+    const stats = cycleStats(cycles);
+    if (!stats || (stats.regularity !== "sehr_gleichmaessig" && stats.regularity !== "gleichmaessig")) return null;
+    const m = deinMuster(cycles, checkIns, symptomLogs);
+    if (m.stand !== "befund") return null;
+    return m.befunde.find((b) => b.reihe.art === "energie" && b.fenster.art === "vor") ?? null;
+  }, [periodLogs, checkIns, symptomLogs]);
+  const zeigeVorschau =
+    musterVorschau !== null && !activePeriodLog && daysUntilNextPeriod <= musterVorschau.fenster.breite + 2;
   const periodDayNumber = activePeriodLog
     ? Math.max(1, differenceInCalendarDays(new Date(), parseLocalDateKey(activePeriodLog.startDate)) + 1)
     : 0;
@@ -274,6 +292,26 @@ export default function Today() {
           </div>
         )}
       </div>
+
+      {/* Erst NACH dem eigenen Check-in: Stuende der Hinweis "oefter Niedrig"
+          ueber der Frage nach der Energie, faerbte er genau die Einschaetzung,
+          die er auswertet. */}
+      {zeigeVorschau && musterVorschau && todaysCheckIn && (
+        <div className="card">
+          <div className="card-h">{AUS_DEINEN_EINTRAEGEN[lang]}</div>
+          <div className="row" style={{ borderBottom: "none" }}>
+            <div className="dot ic-purple">⚡</div>
+            <div className="t">
+              <span style={{ fontSize: 12.5, lineHeight: 1.5, color: "var(--ink)" }}>
+                {vorschauSatz(musterVorschau, daysUntilNextPeriod, lang)}
+              </span>
+            </div>
+          </div>
+          <div className="hint" style={{ textAlign: "left", paddingLeft: 2 }}>
+            {KEINE_DIAGNOSE[lang]}
+          </div>
+        </div>
+      )}
 
       {/* Heutiges Training */}
       <div className="card">

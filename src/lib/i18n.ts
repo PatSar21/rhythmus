@@ -6,6 +6,8 @@ import type { Language } from "./types";
  * set to English. Unknown strings fall back to German rather than breaking.
  */
 const DE_EN: Record<string, string> = {
+  "Ob etwas davon an derselben Stelle im Zyklus wiederkehrt, prüft „Dein Muster“ oben.":
+    "Whether any of this keeps coming back at the same point in your cycle is checked under “Your pattern” above.",
   "Deine Supplemente:":
     "Your supplements:",
   "Hat sie früher begonnen? Einfach eintragen.":
@@ -2066,6 +2068,8 @@ const DE_EN: Record<string, string> = {
 
 /** Deutsch → Spanisch. Aufbau wie DE_EN; fehlt ein Eintrag, bleibt der deutsche Text stehen. */
 const DE_ES: Record<string, string> = {
+  "Ob etwas davon an derselben Stelle im Zyklus wiederkehrt, prüft „Dein Muster“ oben.":
+    "Si algo de esto se repite en el mismo momento del ciclo lo comprueba «Tu patrón», más arriba.",
   "Deine Supplemente:":
     "Tus suplementos:",
   "Hat sie früher begonnen? Einfach eintragen.":

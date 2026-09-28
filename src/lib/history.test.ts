@@ -1,10 +1,8 @@
 import { describe, expect, it } from "vitest";
 import {
-  MIN_DAYS_FOR_INSIGHT,
   buildCycleHistory,
   cycleStats,
   energyByPhase,
-  findInsights,
   phaseForDate,
   symptomsByPhase,
 } from "./history";
@@ -147,63 +145,15 @@ describe("symptomsByPhase", () => {
   });
 });
 
-describe("findInsights", () => {
-  const cycles = buildCycleHistory(VIER_ZYKLEN).cycles;
-
-  /** Tag im Januar 2026 als Datumsschlüssel — der erste Zyklus beginnt am 01.01. */
-  function tag(nummer: number): string {
-    return `2026-01-${String(nummer).padStart(2, "0")}`;
-  }
-  /** Check-ins in der Lutealphase des ersten Zyklus (Zyklustag 16–28). */
-  function lutealCheckIns(anzahl: number, level: EnergyCheckIn["level"]): EnergyCheckIn[] {
-    return Array.from({ length: anzahl }, (_, i) => ({ date: tag(18 + i), level }));
-  }
-  /** Check-ins in der Follikelphase des ersten Zyklus (Zyklustag 6–12). */
-  function follikelCheckIns(anzahl: number, level: EnergyCheckIn["level"]): EnergyCheckIn[] {
-    return Array.from({ length: anzahl }, (_, i) => ({ date: tag(6 + i), level }));
-  }
-
-  it("schweigt, solange zu wenige Tage erfasst sind", () => {
-    const wenig = [
-      ...lutealCheckIns(MIN_DAYS_FOR_INSIGHT - 1, "niedrig"),
-      ...follikelCheckIns(MIN_DAYS_FOR_INSIGHT - 1, "gut"),
+describe("energyByPhase", () => {
+  it("mittelt je Phase auf der Skala 1–3 und zählt die Tage", () => {
+    const cycles = buildCycleHistory(VIER_ZYKLEN).cycles;
+    const eintraege: EnergyCheckIn[] = [
+      { date: "2026-01-02", level: "niedrig" },
+      { date: "2026-01-03", level: "gut" },
     ];
-    const insights = findInsights(energyByPhase(wenig, cycles), symptomsByPhase([], cycles));
-    expect(insights).toEqual([]);
-  });
-
-  it("nennt die Phase mit deutlich niedrigerer Energie", () => {
-    const genug = [...lutealCheckIns(6, "niedrig"), ...follikelCheckIns(6, "gut")];
-    const insights = findInsights(energyByPhase(genug, cycles), symptomsByPhase([], cycles));
-    expect(insights).toContainEqual({ kind: "energie_tief", phase: "luteal" });
-  });
-
-  it("schweigt, wenn sich die Phasen kaum unterscheiden", () => {
-    const gleich = [...lutealCheckIns(6, "ok"), ...follikelCheckIns(6, "ok")];
-    const insights = findInsights(energyByPhase(gleich, cycles), symptomsByPhase([], cycles));
-    expect(insights.filter((i) => i.kind === "energie_tief")).toEqual([]);
-  });
-
-  it("meldet ein Symptom erst ab der Hälfte der erfassten Tage einer Phase", () => {
-    // Sechs Tage mit Eintrag in der Menstruation, Krämpfe an zwei davon: zu wenig.
-    const selten: SymptomLog[] = Array.from({ length: 6 }, (_, i) => ({
-      date: `2026-01-0${i + 1}`,
-      symptoms: i < 2 ? (["kraempfe"] as const).slice() : (["gute_laune"] as const).slice(),
-    }));
-    expect(
-      findInsights(energyByPhase([], cycles), symptomsByPhase(selten, cycles)).filter(
-        (i) => i.kind === "symptom_haeufung" && i.symptom === "kraempfe",
-      ),
-    ).toEqual([]);
-
-    // Dieselben sechs Tage, Krämpfe an vieren: das ist ein Muster.
-    const haeufig: SymptomLog[] = Array.from({ length: 6 }, (_, i) => ({
-      date: `2026-01-0${i + 1}`,
-      symptoms: i < 4 ? (["kraempfe"] as const).slice() : (["gute_laune"] as const).slice(),
-    }));
-    const insight = findInsights(energyByPhase([], cycles), symptomsByPhase(haeufig, cycles));
-    expect(insight).toContainEqual(
-      expect.objectContaining({ kind: "symptom_haeufung", phase: "menstruation", symptom: "kraempfe" }),
-    );
+    const e = energyByPhase(eintraege, cycles);
+    expect(e.menstruation).toEqual({ days: 2, average: 2 });
+    expect(e.luteal).toEqual({ days: 0, average: null });
   });
 });

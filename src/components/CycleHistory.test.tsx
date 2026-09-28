@@ -97,7 +97,7 @@ describe("CycleHistory — Zurueckhaltung im Text", () => {
 
   it("weist bei jeder Statistik darauf hin, dass es keine Diagnose ist", () => {
     render(<CycleHistory periodLogs={PERIODEN} symptomLogs={[]} checkIns={[]} lang="de" />);
-    expect(screen.getByText(/keine Diagnose/)).toBeTruthy();
+    expect(screen.getAllByText(/keine Diagnose/).length).toBeGreaterThan(0);
     expect(screen.getByText(/aerztlichen Termin|ärztlichen Termin/)).toBeTruthy();
   });
 
@@ -110,16 +110,24 @@ describe("CycleHistory — Zurueckhaltung im Text", () => {
     render(<CycleHistory periodLogs={PERIODEN} symptomLogs={symptome} checkIns={[]} lang="de" />);
     // Die Rohzahl steht in der Tabelle …
     expect(screen.getByText(/Krämpfe 2×/)).toBeTruthy();
-    // … aber oben wird daraus keine Beobachtung.
-    expect(screen.queryByText("Was auffällt")).toBeNull();
+    // … aber oben wird daraus kein Muster.
+    expect(screen.queryByText(/Aus deinen Einträgen von/)).toBeNull();
   });
 
-  it("nennt eine Beobachtung, sobald die Datenlage sie traegt", () => {
+  it("sagt bei vier Zyklen ehrlich, dass sich nichts wiederholt", () => {
+    // Fünf Tage Krämpfe am Anfang EINES Zyklus: Das alte "Was auffällt" machte
+    // daraus eine Häufung. "Dein Muster" verlangt Wiederkehr über mehrere Zyklen.
     const symptome: SymptomLog[] = Array.from({ length: 5 }, (_, i) => ({
       date: tag(i + 1),
       symptoms: ["kraempfe" as const],
     }));
     render(<CycleHistory periodLogs={PERIODEN} symptomLogs={symptome} checkIns={[]} lang="de" />);
-    expect(screen.getByText("Was auffällt")).toBeTruthy();
+    expect(screen.getByText("Dein Muster")).toBeTruthy();
+    expect(screen.getByText(/kehrt nichts erkennbar an derselben Stelle/)).toBeTruthy();
+  });
+
+  it("nennt vor dem vierten Zyklus, wie viele noch fehlen", () => {
+    render(<CycleHistory periodLogs={PERIODEN.slice(0, 3)} symptomLogs={[]} checkIns={[]} lang="de" />);
+    expect(screen.getByText(/Noch 2 abgeschlossene Zyklen/)).toBeTruthy();
   });
 });
