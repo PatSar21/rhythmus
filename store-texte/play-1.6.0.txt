@@ -1,0 +1,42 @@
+================================================================================
+PLAY STORE — Version 1.6.0 (versionCode 29)            Stand: 28.09.2026
+================================================================================
+
+BUNDLE
+  Datei:       ~/Desktop/Rhythmus-1.6.0-code29.aab   (7.146.247 Bytes)
+  Version:     versionName 1.6.0, versionCode 29
+  Signatur:    mit android/rhythmus-upload.jks, jarsigner bestätigt
+  Web-Stand:   assets/index-D6ksnY_6.js, identisch in dist, beiden Hüllen
+               und live auf rhythmus.app
+
+LAGE BEI PLAY
+  live        1.5.6 (code 28), laut Store-Seite aktualisiert am 27.09.2026
+  neu         1.6.0 (code 29) – Text beschreibt nur, was nach 1.5.6 kam
+
+SCREENSHOTS  neu in play-assets/screenshots-annotated{,-en}/ (beschriftet)
+             und play-assets/screenshots{,-en}/ (ohne Beschriftung).
+             Die alten zeigten gestrichene Aussagen – bitte austauschen.
+
+RELEASENAME  (max. 50 Zeichen)
+
+  1.6.0 (29) Sachtexte mit Quellen, Dein Muster
+
+================================================================================
+VERSIONSHINWEISE — Feld „Was ist neu", max. 500 Zeichen je Sprache
+Gezählt am 28.09.2026: de-DE 371, en-US 355 Zeichen.
+================================================================================
+
+--- de-DE ---
+
+Rhythmus beschreibt jetzt, statt anzuweisen: Zu jeder Zyklusphase steht, was die Forschung weiß, mit Quelle und Einstufung. Phasenregeln fürs Training sind raus – eine Studie von 2026 fand dafür keinen Vorteil.
+
+Neu: „Dein Muster“ zeigt nach einigen Zyklen, was bei dir wiederkehrt. Lebensphasen und Proteinziel folgen WHO und DGE; dein Proteinziel ist deshalb niedriger.
+
+
+--- en-US ---
+
+Rhythmus now describes instead of instructing: each cycle phase shows what research knows, with a source and a rating. Phase rules for training are gone – a 2026 study found no benefit.
+
+New: “Your pattern” shows what keeps coming back for you after a few cycles. Life stages and the protein target follow the WHO and DGE, so your protein target is lower.
+
+================================================================================

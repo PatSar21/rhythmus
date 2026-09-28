@@ -1,0 +1,87 @@
+================================================================================
+NEUERUNGEN — Version 1.6.0 (Build 30)   (App Store Connect, je Sprache ein Feld)
+================================================================================
+
+DATEI   ~/Desktop/Rhythmus-1.6.0-build30.ipa  (Apple Distribution, geprüft)
+
+LAGE BEI APPLE (Stand 28.09.2026, per iTunes-API)
+  live        1.5.3
+  unklar      1.5.6 (Build 29) – eingereicht oder nicht?
+
+  FALL A: 1.5.6 ist bei Apple durch (live) → nur den Text unten nehmen.
+  FALL B: 1.5.6 liegt noch in Prüfung → erst durchlaufen lassen, dann 1.6.0
+          mit dem Text unten einreichen.
+  FALL C: 1.5.6 wurde nie eingereicht → 1.5.6 überspringen, 1.6.0 direkt
+          einreichen und UNTER den Text unten den Text aus
+          `neuerungen-1.5.6.txt` setzen (der trägt 1.5.4 und 1.5.5 mit).
+
+Die Neuerungen im Hilfe-Text, auf der Website und im Wissensbereich stehen hier
+bewusst nicht (siehe Release-Gewohnheiten: nur, was in der App ankommt).
+
+--- DEUTSCH ---
+
+Beschreiben statt anweisen
+
+Rhythmus sagt dir nicht mehr, wie du in welcher Zyklusphase trainieren sollst. Eine randomisierte Studie von 2026 hat „schwer in der ersten, leicht in der zweiten Zyklushälfte“ getestet und keinen Vorteil gefunden. Stattdessen steht zu jeder Phase, was die Forschung weiß: mit Einstufung (belegt, kleiner Effekt, nicht belegt) und Quelle zu jeder Aussage. Dein Wochenplan bleibt, wie du ihn eingestellt hast.
+
+Dein Muster
+
+Nach einigen Zyklen zeigt der Verlauf, ob deine Energie oder ein Symptom an derselben Stelle im Zyklus wiederkehrt – mit Zahlen, ohne Deutung. Wochentage werden herausgerechnet, und gemeldet wird nur, was sich zweimal hintereinander bestätigt. Die bisherige Auswertung „Was auffällt“ hat zu schnell Muster gesehen; sie ist ersetzt.
+
+Lebensphasen nach WHO und DGE
+
+Bewegung, Kalzium, Schwangerschaft und Stillzeit stehen jetzt mit den Werten der WHO und der Deutschen Gesellschaft für Ernährung da. Einige frühere Angaben waren zu hoch oder falsch, etwa beim Kalzium und beim Energiebedarf in der Schwangerschaft. Unter Ernährung stehen nur noch die offiziell empfohlenen Ergänzungen: Folsäure, Jod, Vitamin D.
+
+Dein Proteinziel ist niedriger
+
+Es richtet sich jetzt nach der DGE: 0,8 g pro kg, ab 65 Jahren 1,0 g. Vorher haben wir Werte für Leistungssportlerinnen genommen. Wer regelmäßig Kraft trainiert, sieht die höhere Spanne als Hinweis darunter.
+
+Außerdem
+
+Beim errechneten Eisprung steht jetzt deutlich, dass er eine Rechnung ist und nicht zur Verhütung taugt.
+
+
+--- ENGLISCH ---
+
+Describing, not instructing
+
+Rhythmus no longer tells you how to train in each cycle phase. A randomised trial from 2026 tested “train hard in the first half of the cycle, easy in the second” and found no benefit. Instead, each phase shows what research knows, with a rating (established, small effect, not supported) and a source for every statement. Your weekly plan stays the way you set it up.
+
+Your pattern
+
+After a few cycles, History shows whether your energy or a symptom keeps coming back at the same point in your cycle – with numbers, no interpretation. Weekdays are factored out, and only what holds up twice in a row is reported. The previous “What stands out” analysis saw patterns too quickly; it has been replaced.
+
+Life stages based on WHO and DGE
+
+Exercise, calcium, pregnancy and breastfeeding now use the figures of the WHO and the German Nutrition Society. Some earlier numbers were too high or wrong, for example for calcium and for energy needs in pregnancy. Under Nutrition, only the officially recommended supplements remain: folic acid, iodine, vitamin D.
+
+Your protein target is lower
+
+It now follows the DGE: 0.8 g per kg, 1.0 g from age 65. Before, we used figures for competitive athletes. If you do regular strength training, you'll see the higher range as a note below.
+
+Also
+
+The calculated ovulation now clearly says it is a calculation and not suitable for contraception.
+
+
+--- SPANISCH ---
+
+Describir, no dar órdenes
+
+Rhythmus ya no te dice cómo entrenar en cada fase del ciclo. Un ensayo aleatorizado de 2026 probó «entrenar duro en la primera mitad del ciclo y suave en la segunda» y no encontró ninguna ventaja. En su lugar, cada fase muestra lo que sabe la investigación, con una valoración (demostrado, efecto pequeño, sin respaldo) y la fuente de cada afirmación. Tu plan semanal se queda como lo configuraste.
+
+Tu patrón
+
+Tras algunos ciclos, el historial muestra si tu energía o algún síntoma se repite en el mismo momento del ciclo, con cifras y sin interpretaciones. Los días de la semana se descuentan y solo se señala lo que se confirma dos veces seguidas. El análisis anterior, «Lo que destaca», veía patrones demasiado rápido; lo hemos sustituido.
+
+Etapas vitales según la OMS y la DGE
+
+El movimiento, el calcio, el embarazo y la lactancia usan ahora las cifras de la OMS y de la Sociedad Alemana de Nutrición. Algunos datos anteriores eran demasiado altos o incorrectos, por ejemplo el calcio y la energía en el embarazo. En Alimentación solo quedan los suplementos recomendados oficialmente: ácido fólico, yodo y vitamina D.
+
+Tu objetivo de proteína es más bajo
+
+Ahora sigue a la DGE: 0,8 g por kg, 1,0 g a partir de los 65. Antes usábamos valores para deportistas de competición. Si entrenas fuerza con regularidad, verás el rango más alto como nota debajo.
+
+Además
+
+La ovulación calculada indica ahora con claridad que es un cálculo y que no sirve como método anticonceptivo.
