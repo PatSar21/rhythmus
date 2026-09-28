@@ -1,5 +1,5 @@
 ================================================================================
-PLAY STORE — Version 1.6.0 (versionCode 29)            Stand: 28.09.2026
+PLAY STORE — Version 1.6.0 (versionCode 30)            Stand: 28.09.2026
 ================================================================================
 
 BUNDLE
@@ -11,7 +11,7 @@ BUNDLE
 
 LAGE BEI PLAY
   live        1.5.6 (code 28), laut Store-Seite aktualisiert am 27.09.2026
-  neu         1.6.0 (code 29) – Text beschreibt nur, was nach 1.5.6 kam
+  neu         1.6.0 (code 30) – code 29 wurde nie hochgeladen – Text beschreibt nur, was nach 1.5.6 kam
 
 SCREENSHOTS  neu in play-assets/screenshots-annotated{,-en}/ (beschriftet)
              und play-assets/screenshots{,-en}/ (ohne Beschriftung).
@@ -19,24 +19,24 @@ SCREENSHOTS  neu in play-assets/screenshots-annotated{,-en}/ (beschriftet)
 
 RELEASENAME  (max. 50 Zeichen)
 
-  1.6.0 (29) Sachtexte mit Quellen, Dein Muster
+  1.6.0 (30) Wissen, Sachtexte, Dein Muster
 
 ================================================================================
 VERSIONSHINWEISE — Feld „Was ist neu", max. 500 Zeichen je Sprache
-Gezählt am 28.09.2026: de-DE 371, en-US 355 Zeichen.
+Gezählt am 28.09.2026: de-DE 407, en-US 413 Zeichen.
 ================================================================================
 
 --- de-DE ---
 
-Rhythmus beschreibt jetzt, statt anzuweisen: Zu jeder Zyklusphase steht, was die Forschung weiß, mit Quelle und Einstufung. Phasenregeln fürs Training sind raus – eine Studie von 2026 fand dafür keinen Vorteil.
+Neu: der Reiter „Wissen“ mit 20 Artikeln rund um die Frau, auch zu wenig Besprochenem wie Endometriose, PMDS oder Perimenopause – jede Aussage mit Quelle.
 
-Neu: „Dein Muster“ zeigt nach einigen Zyklen, was bei dir wiederkehrt. Lebensphasen und Proteinziel folgen WHO und DGE; dein Proteinziel ist deshalb niedriger.
+Rhythmus beschreibt jetzt, statt anzuweisen: Zu jeder Zyklusphase steht, was die Forschung weiß. „Dein Muster“ zeigt nach einigen Zyklen, was bei dir wiederkehrt. Lebensphasen und Proteinziel folgen WHO und DGE; dein Proteinziel ist deshalb niedriger.
 
 
 --- en-US ---
 
-Rhythmus now describes instead of instructing: each cycle phase shows what research knows, with a source and a rating. Phase rules for training are gone – a 2026 study found no benefit.
+New: the “Knowledge” tab with 20 articles for women (in German for now), including rarely discussed topics like endometriosis, PMDD and perimenopause – every statement sourced.
 
-New: “Your pattern” shows what keeps coming back for you after a few cycles. Life stages and the protein target follow the WHO and DGE, so your protein target is lower.
+Rhythmus now describes instead of instructing: each cycle phase shows what research knows. “Your pattern” shows what keeps coming back for you. Life stages and the protein target follow the WHO and DGE, so your protein target is lower.
 
 ================================================================================

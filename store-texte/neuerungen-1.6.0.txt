@@ -1,12 +1,13 @@
 ================================================================================
-NEUERUNGEN — Version 1.6.0 (Build 30)   (App Store Connect, je Sprache ein Feld)
+NEUERUNGEN — Version 1.6.0 (Build 31)   (App Store Connect, je Sprache ein Feld)
 ================================================================================
 
-DATEI   ~/Desktop/Rhythmus-1.6.0-build30.ipa  (Apple Distribution, geprüft)
+DATEI   ~/Desktop/Rhythmus-1.6.0-build31.ipa  (Apple Distribution, geprüft)
+        Build 30 wurde nie hochgeladen und durch Build 31 ersetzt (mit Wissensbereich).
 
 LAGE BEI APPLE (Stand 28.09.2026, per iTunes-API)
   live        1.5.3
-  unklar      1.5.6 (Build 29) – eingereicht oder nicht?
+  1.5.6 (Build 29) laut Patrick nirgends hochgeladen → FALL C
 
   FALL A: 1.5.6 ist bei Apple durch (live) → nur den Text unten nehmen.
   FALL B: 1.5.6 liegt noch in Prüfung → erst durchlaufen lassen, dann 1.6.0
@@ -19,6 +20,10 @@ Die Neuerungen im Hilfe-Text, auf der Website und im Wissensbereich stehen hier
 bewusst nicht (siehe Release-Gewohnheiten: nur, was in der App ankommt).
 
 --- DEUTSCH ---
+
+Neu: Wissen
+
+Der Reiter „Supps“ heißt jetzt „Wissen“. Dort stehen 20 Artikel rund um die Frau, auch zu Themen, über die selten gesprochen wird: Endometriose, starke Regelblutung, PMDS, Perimenopause, Beckenboden, Schmerzen beim Sex, Herzinfarkt bei Frauen, Eisenmangel ohne Blutarmut. Jede Aussage mit Quelle, alle Artikel auch offline. Deine Supplement-Liste findest du oben in diesem Reiter.
 
 Beschreiben statt anweisen
 
@@ -43,6 +48,10 @@ Beim errechneten Eisprung steht jetzt deutlich, dass er eine Rechnung ist und ni
 
 --- ENGLISCH ---
 
+New: Knowledge
+
+The “Supps” tab is now called “Knowledge”. It holds 20 articles for women, including topics that rarely get talked about: endometriosis, heavy periods, PMDD, perimenopause, the pelvic floor, painful sex, heart attacks in women, iron deficiency without anaemia. Every statement has a source, and all articles work offline. The articles are in German for now. Your supplement list is at the top of this tab.
+
 Describing, not instructing
 
 Rhythmus no longer tells you how to train in each cycle phase. A randomised trial from 2026 tested “train hard in the first half of the cycle, easy in the second” and found no benefit. Instead, each phase shows what research knows, with a rating (established, small effect, not supported) and a source for every statement. Your weekly plan stays the way you set it up.
@@ -65,6 +74,10 @@ The calculated ovulation now clearly says it is a calculation and not suitable f
 
 
 --- SPANISCH ---
+
+Nuevo: Saber
+
+La pestaña «Supps» ahora se llama «Saber». Allí hay 20 artículos sobre la salud de la mujer, también sobre temas de los que se habla poco: endometriosis, regla abundante, TDPM, perimenopausia, suelo pélvico, dolor en las relaciones sexuales, infarto en mujeres, falta de hierro sin anemia. Cada afirmación con su fuente, todos los artículos también sin conexión. Por ahora, los artículos están en alemán. Tu lista de suplementos está arriba del todo en esta pestaña.
 
 Describir, no dar órdenes
 

@@ -25,7 +25,7 @@ TEXTE = {
         (3, "06-kalender", "Zykluskalender", "Phasen in Farbe und Buchstabe"),
         (4, "03-ernaehrung", "Rezeptideen & Einkauf", "Auf dein Kalorienziel skaliert"),
         (5, "04-training", "Was die Forschung weiß", "Zu jeder Phase, mit Quelle und Einstufung"),
-        (6, "05-supplemente", "Deine Supplement-Liste", "Ohne Marken, ohne Vorbelegung"),
+        (6, "05-wissen", "Wissen rund um die Frau", "20 Artikel, jede Aussage mit Quelle"),
     ],
     "en": [
         (1, "01-today", "Your day at a glance", "Cycle phase, energy and training"),
@@ -33,7 +33,7 @@ TEXTE = {
         (3, "06-calendar", "Cycle calendar", "Phases by colour and letter"),
         (4, "03-nutrition", "Recipe ideas & shopping", "Scaled to your calorie target"),
         (5, "04-training", "What research knows", "For every phase, with source and rating"),
-        (6, "05-supplements", "Your supplement list", "No brands, nothing pre-filled"),
+        (6, "05-knowledge", "Knowledge for women", "20 articles, every statement sourced"),
     ],
 }
 

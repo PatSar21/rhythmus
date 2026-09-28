@@ -177,6 +177,7 @@ WAS RHYTHMUS KANN
 • Dein Muster: Nach einigen Zyklen zeigt Rhythmus, ob deine Energie oder ein Symptom an derselben Stelle im Zyklus wiederkehrt. Wochentage werden herausgerechnet, gemeldet wird nur, was sich wiederholt bestätigt
 • Ernährungsplan: Rezeptideen mit Einkaufsliste, auf dein Kalorienziel skaliert – omnivor, vegetarisch, vegan
 • Trainingsplan: dein Wochenplan, Satz für Satz protokollierbar, zum Abhaken. Fühlst du dich schwach, schlägt die App eine sanftere Einheit vor
+• Wissen: 20 Artikel rund um die Frau, auch zu Themen, über die wenig gesprochen wird – Endometriose, PMDS, Perimenopause, Beckenboden, Herzinfarkt bei Frauen und mehr. Jede Aussage mit Quelle
 • Supplemente: deine eigene Liste, ohne Marken und ohne Vorbelegung
 • Symptomtagebuch, Zyklusstatistik aus deiner eigenen Historie
 
@@ -389,7 +390,7 @@ Grund.
 | `02-zyklus.png` | Zyklusrad mit Phasen, Eisprung und nächster Periode |
 | `03-ernaehrung.png` | Rezeptideen des Tages und was zur Ernährung der Phase belegt ist |
 | `04-training.png` | „Was bekannt ist“ zur Phase und zur Lebensphase, mit Einstufung und Quelle |
-| `05-supplemente.png` | Eigene Supplement-Liste, „Erst das Blutbild“ |
+| `05-wissen.png` | Reiter „Wissen“: Supplement-Liste und 20 Artikel mit Quellen |
 | `06-kalender.png` | Zykluskalender mit Phasenfarben und Energieverlauf |
 
 **Neu aufnehmen (seit 1.6.0):** `node store-screenshots/aufnahme.mjs` bei laufendem

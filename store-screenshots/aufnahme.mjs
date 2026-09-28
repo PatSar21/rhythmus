@@ -35,7 +35,7 @@ const SCREENS = [
   { pfad: "/zyklus", name: { de: "02-zyklus", en: "02-cycle", es: "02-ciclo" } },
   { pfad: "/ernaehrung", name: { de: "03-ernaehrung", en: "03-nutrition", es: "03-alimentacion" } },
   { pfad: "/sport", name: { de: "04-training", en: "04-training", es: "04-entrenamiento" } },
-  { pfad: "/supplemente", name: { de: "05-supplemente", en: "05-supplements", es: "05-suplementos" } },
+  { pfad: "/themen", name: { de: "05-wissen", en: "05-knowledge", es: "05-saber" } },
   { pfad: "/kalender", name: { de: "06-kalender", en: "06-calendar", es: "06-calendario" } },
 ];
 
