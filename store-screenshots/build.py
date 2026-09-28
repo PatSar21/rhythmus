@@ -57,7 +57,8 @@ def main():
     for ordner in roh:
         sprache = ordner.name.removesuffix("-raw")
         for name, breite, hoehe in SIZES:
-            ziel = HERE / f"{name}-{sprache}"
+            # Deutsch ist die Hauptsprache und liegt ohne Kuerzel (6.9-zoll/, 6.5-zoll/).
+            ziel = HERE / (name if sprache == "de" else f"{name}-{sprache}")
             ziel.mkdir(exist_ok=True)
             for bild in sorted(ordner.glob("*.png")):
                 aus = ziel / bild.name

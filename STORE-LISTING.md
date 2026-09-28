@@ -387,10 +387,16 @@ Grund.
 | --- | --- |
 | `01-heute.png` | Tagesübersicht mit Zyklusphase, Energielevel und Kalorienziel |
 | `02-zyklus.png` | Zyklusrad mit Phasen, Eisprung und nächster Periode |
-| `03-ernaehrung.png` | Mahlzeiten des Tages und Nährstoff-Schwerpunkte der Phase |
-| `04-training.png` | Wochenplan mit abgehaktem Training |
-| `05-supplemente.png` | Supplement-Liste der aktuellen Phase |
+| `03-ernaehrung.png` | Rezeptideen des Tages und was zur Ernährung der Phase belegt ist |
+| `04-training.png` | „Was bekannt ist“ zur Phase und zur Lebensphase, mit Einstufung und Quelle |
+| `05-supplemente.png` | Eigene Supplement-Liste, „Erst das Blutbild“ |
 | `06-kalender.png` | Zykluskalender mit Phasenfarben und Energieverlauf |
+
+**Neu aufnehmen (seit 1.6.0):** `node store-screenshots/aufnahme.mjs` bei laufendem
+Dev-Server nimmt alle Sprachen mit Demo-Profil „Lena" auf (Web-Oberfläche mit
+nachgebildeter iPhone-Statusleiste), danach `python3 store-screenshots/build.py`
+für die Apple-Größen und `python3 store-screenshots/play-beschriften.py` für die
+beschrifteten Play-Bilder. Die Beschriftungen stehen im Skript.
 
 Reihenfolge für den Store: 01, 02, 06, 03, 04, 05 – die beiden farbigsten
 Bildschirme nach vorn, weil im Store nur die ersten zwei bis drei sichtbar sind,

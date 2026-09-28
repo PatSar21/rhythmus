@@ -54,3 +54,8 @@ instagram/reels/encode
 # Quellordner des Icon-Satzes samt Sicherung der alten Dateien — im Repository
 # stehen die Icons an ihrem Platz, dieser Ordner ist nur die Werkbank.
 icons-neu/
+
+# Screenshot-Aufnahme (store-screenshots/aufnahme.mjs)
+store-screenshots/.chrome-profil/
+store-screenshots/_tmp.html
+store-screenshots/_play.html
