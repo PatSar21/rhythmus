@@ -53,24 +53,56 @@ export const NUR_NATUERLICHER_ZYKLUS: Record<Language, string> = {
   es: "Todo esto se refiere a un ciclo natural. Con la píldora, estas fases no existen de la misma forma.",
 };
 
-/** Institutionen tragen keinen Autorennamen – dort unterscheidet erst der Titel zwei Belege. */
-const KURZ_INSTITUTION: Partial<Record<SourceId, string>> = {
-  clevelandCycle: "Cleveland Clinic: Menstrual Cycle",
-  clevelandLuteal: "Cleveland Clinic: Luteal Phase",
-  dgeEisen: "DGE: Referenzwerte Eisen",
-  dgeCalcium: "DGE: Referenzwerte Calcium",
-  dgeProtein: "DGE: Referenzwerte Protein",
-  dgeEnergie: "DGE: Referenzwerte Energie",
-  dgeFolat: "DGE: Referenzwerte Folat",
-  dgeJod: "DGE: Referenzwerte Jod",
-  dgeVitaminD: "DGE: Referenzwerte Vitamin D",
-  who2020: "WHO-Leitlinie 2020",
-  acog2020: "ACOG 2020",
+/**
+ * Institutionen tragen keinen Autorennamen – dort unterscheidet erst der Titel
+ * zwei Belege. Das ist unser eigener Kurztext, also je Sprache (der Titel der
+ * Quelle selbst bleibt in der Originalsprache).
+ */
+const KURZ_INSTITUTION: Record<Language, Partial<Record<SourceId, string>>> = {
+  de: {
+    clevelandCycle: "Cleveland Clinic: Menstrual Cycle",
+    clevelandLuteal: "Cleveland Clinic: Luteal Phase",
+    dgeEisen: "DGE: Referenzwerte Eisen",
+    dgeCalcium: "DGE: Referenzwerte Calcium",
+    dgeProtein: "DGE: Referenzwerte Protein",
+    dgeEnergie: "DGE: Referenzwerte Energie",
+    dgeFolat: "DGE: Referenzwerte Folat",
+    dgeJod: "DGE: Referenzwerte Jod",
+    dgeVitaminD: "DGE: Referenzwerte Vitamin D",
+    who2020: "WHO-Leitlinie 2020",
+    acog2020: "ACOG 2020",
+  },
+  en: {
+    clevelandCycle: "Cleveland Clinic: Menstrual Cycle",
+    clevelandLuteal: "Cleveland Clinic: Luteal Phase",
+    dgeEisen: "DGE: iron reference values",
+    dgeCalcium: "DGE: calcium reference values",
+    dgeProtein: "DGE: protein reference values",
+    dgeEnergie: "DGE: energy reference values",
+    dgeFolat: "DGE: folate reference values",
+    dgeJod: "DGE: iodine reference values",
+    dgeVitaminD: "DGE: vitamin D reference values",
+    who2020: "WHO guideline 2020",
+    acog2020: "ACOG 2020",
+  },
+  es: {
+    clevelandCycle: "Cleveland Clinic: Menstrual Cycle",
+    clevelandLuteal: "Cleveland Clinic: Luteal Phase",
+    dgeEisen: "DGE: valores de referencia de hierro",
+    dgeCalcium: "DGE: valores de referencia de calcio",
+    dgeProtein: "DGE: valores de referencia de proteína",
+    dgeEnergie: "DGE: valores de referencia de energía",
+    dgeFolat: "DGE: valores de referencia de folato",
+    dgeJod: "DGE: valores de referencia de yodo",
+    dgeVitaminD: "DGE: valores de referencia de vitamina D",
+    who2020: "Guía de la OMS 2020",
+    acog2020: "ACOG 2020",
+  },
 };
 
 /** Kurzbeleg für die Zeile unter einem Absatz: "D'Souza et al. 2026". */
-export function kurzbeleg(id: SourceId): string {
-  const institution = KURZ_INSTITUTION[id];
+export function kurzbeleg(id: SourceId, lang: Language = "de"): string {
+  const institution = KURZ_INSTITUTION[lang][id];
   if (institution) return institution;
   const s = SOURCES[id];
   const jahr = s.authors.match(/\((?:[^)]*?)(\d{4})\)/)?.[1] ?? "";

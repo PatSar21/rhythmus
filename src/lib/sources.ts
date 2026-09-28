@@ -1,3 +1,4 @@
+import type { Language } from "./types";
 /**
  * Wissenschaftliche Belege.
  *
@@ -461,3 +462,26 @@ export const SOURCES_BY_TOPIC: Record<SourceTopic, SourceId[]> = {
     "sims2023",
   ],
 };
+
+/**
+ * Autoren- und Herausgeberzeile in der Sprache der Oberfläche.
+ *
+ * Titel und Zeitschrift bleiben in der Originalsprache (siehe oben). Unsere
+ * eigenen Zusätze aber – "(überarbeitet 2026)", "(Ableitung 2023)",
+ * "(korrigiert …)" – und der Name der DGE werden übersetzt; vorher standen sie
+ * auch in der englischen und spanischen App auf Deutsch.
+ */
+export function quelleZeilen(id: SourceId, lang: Language): { authors: string; publisher: string } {
+  const s = SOURCES[id];
+  if (lang === "de") return { authors: s.authors, publisher: s.publisher };
+  const en = lang === "en";
+  const authors = s.authors
+    .replace(/\(überarbeitet (\d{4})\)/, en ? "(revised $1)" : "(revisado en $1)")
+    .replace(/\(Ableitung (\d{4})\)/, en ? "(reference values, $1)" : "(valores de referencia, $1)")
+    .replace(
+      /^Deutsche Gesellschaft für Ernährung/,
+      en ? "Deutsche Gesellschaft für Ernährung (German Nutrition Society)" : "Deutsche Gesellschaft für Ernährung (Sociedad Alemana de Nutrición)",
+    );
+  const publisher = s.publisher.replace(/\(korrigiert /, en ? "(corrected " : "(corregido ");
+  return { authors, publisher };
+}

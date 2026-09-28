@@ -4,7 +4,7 @@ import { describe, expect, it } from "vitest";
 import { CYCLE_PHASES } from "./content";
 import { t } from "./i18n";
 import { PHASE_FAKTEN, eisenZaehlung, kurzbeleg, rezeptHinweis } from "./phaseFakten";
-import { SOURCES, SOURCES_BY_TOPIC } from "./sources";
+import { SOURCES, SOURCES_BY_TOPIC, quelleZeilen } from "./sources";
 import type { Language } from "./types";
 
 const SPRACHEN: Language[] = ["de", "en", "es"];
@@ -45,6 +45,19 @@ describe("Sachtexte je Phase", () => {
     expect(kurzbeleg("hurtova2026")).toBe("Hurtová et al. 2026");
     expect(kurzbeleg("dgeEisen")).toBe("DGE: Referenzwerte Eisen");
     expect(kurzbeleg("clevelandCycle")).not.toBe(kurzbeleg("clevelandLuteal"));
+    expect(kurzbeleg("dgeEisen", "en")).toBe("DGE: iron reference values");
+    expect(kurzbeleg("who2020", "es")).toBe("Guía de la OMS 2020");
+  });
+
+  it("zeigt in EN und ES keine deutschen Zusätze in Kurzbelegen und Quellenzeilen", () => {
+    const DEUTSCH = /überarbeitet|Ableitung|korrigiert|Referenzwerte|Leitlinie/;
+    for (const lang of ["en", "es"] as const) {
+      for (const id of Object.keys(SOURCES) as (keyof typeof SOURCES)[]) {
+        expect(kurzbeleg(id, lang), `${lang}/${id}`).not.toMatch(DEUTSCH);
+        const z = quelleZeilen(id, lang);
+        expect(`${z.authors} ${z.publisher}`, `${lang}/${id}`).not.toMatch(/überarbeitet|Ableitung|korrigiert/);
+      }
+    }
   });
 });
 

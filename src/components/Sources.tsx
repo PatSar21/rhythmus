@@ -2,7 +2,7 @@ import { Link } from "react-router-dom";
 import { useAppState } from "../context/AppState";
 import { t } from "../lib/i18n";
 import { externalLinkProps } from "../lib/openExternal";
-import { SOURCES, SOURCES_BY_TOPIC, type SourceId, type SourceTopic } from "../lib/sources";
+import { SOURCES, SOURCES_BY_TOPIC, quelleZeilen, type SourceId, type SourceTopic } from "../lib/sources";
 
 /**
  * Belegliste.
@@ -12,17 +12,19 @@ import { SOURCES, SOURCES_BY_TOPIC, type SourceId, type SourceTopic } from "../l
  * Studie oder zum Merkblatt.
  */
 export function SourceList({ ids }: { ids: SourceId[] }) {
+  const { profile } = useAppState();
   return (
     <ul className="quellen-liste">
       {ids.map((id) => {
         const s = SOURCES[id];
+        const z = quelleZeilen(id, profile.language);
         return (
           <li key={id}>
-            {s.authors}:{" "}
+            {z.authors}:{" "}
             <a {...externalLinkProps(s.url)} className="quellen-link">
               {s.title}
             </a>
-            . <span className="quellen-org">{s.publisher}</span>
+            . <span className="quellen-org">{z.publisher}</span>
           </li>
         );
       })}

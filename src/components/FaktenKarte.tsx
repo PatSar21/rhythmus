@@ -46,7 +46,7 @@ export function FaktenKarte({
                 <span key={id}>
                   {i > 0 && " · "}
                   <a {...externalLinkProps(SOURCES[id].url)} className="quellen-link">
-                    {kurzbeleg(id)}
+                    {kurzbeleg(id, lang)}
                   </a>
                 </span>
               ))}
