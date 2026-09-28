@@ -16,6 +16,7 @@ import { ExerciseLogRow } from "../components/ExerciseLogRow";
 import { AppScreen } from "../components/AppScreen";
 import { sportEmoji } from "../lib/emoji";
 import { FocusList } from "../components/FocusList";
+import { PhaseFakten } from "../components/PhaseFakten";
 import { t } from "../lib/i18n";
 import type { Exercise } from "../lib/types";
 import { SourceNote } from "../components/Sources";
@@ -96,14 +97,20 @@ export default function SportPage() {
       title={t("Training", lang)}
       greeting={`${t("Diese Woche", lang)} · ${daysLogged} / ${profile.trainingDaysPerWeek}`}
     >
-      <div className="card" style={{ background: phase.colorSoft }}>
+      {/* Vorher stand hier je Phase eine Intensitaetsanweisung ("Volumen runter",
+          "heute schwere Saetze"). Eine randomisierte Studie von 2026 fand keinen
+          Vorteil phasenbasierten Trainings – jetzt steht hier, was bekannt ist. */}
+      <div className="card" style={{ background: phase.colorSoft, paddingBottom: 4 }}>
         <div className="card-h">
           <span style={{ background: phase.color, color: "#fff", borderRadius: 6, padding: "4px 9px", fontSize: 9 }}>
             {phase.label}
           </span>
         </div>
-        <p style={{ fontSize: 12.5, lineHeight: 1.55, color: "var(--ink)" }}>{phase.intensityNote}</p>
+        <p style={{ fontSize: 12.5, lineHeight: 1.55, color: "var(--ink)" }}>
+          {t("Dein Wochenplan bleibt, wie du ihn eingestellt hast – unabhängig von der Zyklusphase.", lang)}
+        </p>
       </div>
+      <PhaseFakten phase={phase.id} lang={lang} themen={["training"]} />
 
       <div className="card">
         <div className="card-h">
@@ -301,7 +308,7 @@ export default function SportPage() {
       </div>
 
       <div className="hint" style={{ textAlign: "left", padding: "0 2px 8px" }}>
-        {t("Intensität an die Zyklusphase anpassen – siehe Hinweis oben.", lang)}
+        {t("Wie intensiv du trainierst, entscheidest du. Bei niedriger Energie schlägt „Heute“ eine sanftere Einheit vor.", lang)}
       </div>
       <SourceNote topic="training" />
     </AppScreen>

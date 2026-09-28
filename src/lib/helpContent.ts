@@ -65,24 +65,24 @@ const DE: HelpContent = {
 
   phasesHeading: "Die vier Zyklusphasen",
   phasesIntro:
-    "Alle Empfehlungen in Rhythmus richten sich nach diesen vier Phasen. Die genauen Tage verschieben sich mit deiner individuellen Zykluslänge – die Beschreibung unten geht von einem typischen ~28-Tage-Zyklus aus.",
+    "Rhythmus ordnet deine Einträge diesen vier Phasen zu und beschreibt je Phase, was die Forschung weiß. Die genauen Tage verschieben sich mit deiner individuellen Zykluslänge – die Beschreibung unten geht von einem typischen ~28-Tage-Zyklus aus.",
   phaseDays: {
     menstruation: "meist Tag 1–5",
     follikel: "direkt nach der Periode bis kurz vor dem Eisprung",
-    ovulation: "meist um Tag 14 herum, ± wenige Tage",
+    ovulation: "rechnerisch 14 Tage vor der nächsten Periode – tatsächlich schwankt er stark",
     luteal: "vom Eisprung bis zur nächsten Periode, meist ~12–14 Tage",
   },
   phaseText: {
     menstruation:
-      "Östrogen und Progesteron sind auf ihrem Tiefpunkt, die Gebärmutterschleimhaut wird abgestoßen – das ist die Periode selbst. Energie und Kraftgefühl sind bei vielen Frauen in dieser Phase am niedrigsten.",
+      "Östrogen und Progesteron sind auf ihrem Tiefpunkt, die Gebärmutterschleimhaut wird abgestoßen – das ist die Periode selbst. Mit der Blutung geht Eisen verloren; deshalb liegt die empfohlene Zufuhr für Frauen vor den Wechseljahren höher als für Männer.",
     follikel:
-      "Ein Eibläschen (Follikel) reift heran, Östrogen steigt kontinuierlich an. Diese Phase ist in der Länge am variabelsten – bei einem kürzeren oder längeren Zyklus verschiebt sich vor allem sie, nicht die Lutealphase. Energie und Motivation nehmen bei vielen Frauen spürbar zu.",
+      "Ein Eibläschen (Follikel) reift heran, Östrogen steigt kontinuierlich an. Diese Phase ist in der Länge am variabelsten – bei einem kürzeren oder längeren Zyklus verschiebt sich vor allem sie.",
     ovulation:
-      "Östrogen erreicht seinen Höhepunkt, ein LH-Anstieg löst den Eisprung aus – das Ei wird freigesetzt. Wird oft als Phase mit der höchsten Leistungsfähigkeit beschrieben; wie stark das tatsächlich spürbar ist, ist von Frau zu Frau unterschiedlich (siehe FAQ unten).",
+      "Östrogen erreicht seinen Höhepunkt, ein LH-Anstieg löst den Eisprung aus – das Ei wird freigesetzt. Oft wird das als Phase der höchsten Leistungsfähigkeit beschrieben; die aktuelle Forschung bestätigt das nicht (siehe FAQ unten).",
     luteal:
       "Progesteron steigt nach dem Eisprung an und dominiert die zweite Zyklushälfte. Diese Phase ist über Zyklen hinweg deutlich konstanter in der Länge als die Follikelphase – deshalb rechnet Rhythmus den Eisprung von der nächsten Periode aus rückwärts. Findet keine Befruchtung statt, fallen beide Hormone gegen Ende wieder ab – die Tage kurz vor der Periode (PMS) fühlen sich bei vielen Frauen entsprechend anders an.",
   },
-  phasesOutro: "Ausführliche Trainings- und Ernährungsempfehlungen je Phase findest du auf der ",
+  phasesOutro: "Was die Forschung zu Training und Ernährung je Phase weiß, mit Quelle zu jeder Aussage, findest du auf der ",
   phasesLinkLabel: "Zyklus-Seite",
   phasesOutroAfter: " – dort auf eine Phase tippen für Details.",
 
@@ -125,16 +125,16 @@ const DE: HelpContent = {
   faqHeading: "Häufige Fragen",
   faq: [
     {
-      q: "Warum passt sich Rhythmus an meinen Zyklus an?",
-      a: 'Hormonspiegel verändern sich im Verlauf des Zyklus spürbar, und viele Frauen berichten von Unterschieden in Energie, Kraftgefühl und Stimmung zwischen den Phasen – das ist der Ausgangsgedanke von Rhythmus. Die wissenschaftliche Beweislage zu tatsächlichen Leistungsunterschieden ist allerdings uneinheitlich (siehe nächste Frage) – deshalb kombiniert Rhythmus die Phasen-Empfehlung bewusst mit deinem täglichen Energie-Check-in: fühlst du dich unabhängig von der "erwarteten" Phase schwächer, schlägt die App trotzdem eine sanftere Alternative vor.',
+      q: "Warum zeigt Rhythmus Zyklusphasen, aber keine Trainingsregeln?",
+      a: "Hormone verändern sich über den Zyklus, und viele Frauen bemerken Unterschiede bei Energie, Stimmung oder Appetit. Ob daraus Regeln für alle folgen, ist eine andere Frage – und beim Training verneint die aktuelle Forschung das (siehe nächste Frage). Rhythmus beschreibt deshalb je Phase, was bekannt ist, jeweils mit Einstufung und Quelle. Was bei dir selbst wiederkehrt, zeigt „Dein Muster“ im Verlauf, sobald genug Zyklen eingetragen sind. Die sanftere Alternative an Tagen mit niedriger Energie folgt deinem eigenen Check-in, nicht der Phase.",
     },
     {
-      q: "Bedeutet das, meine Leistungsfähigkeit ist in bestimmten Phasen wirklich schlechter?",
-      a: "Nicht zwangsläufig. Aktuelle systematische Übersichtsarbeiten (2024/2025) kommen überwiegend zu dem Schluss, dass hormonelle Schwankungen im Zyklus die sportliche Leistungsfähigkeit im Mittel nur gering oder gar nicht beeinflussen – einzelne Studien finden kleine Unterschiede bei Beweglichkeit (Ovulationsphase), aerober/anaerober Kapazität und Muskelkater-Empfinden (Menstruations- und Prämenstruationsphase), aber die Ergebnisse sind uneinheitlich und die Studienqualität schwankt stark. Eine McMaster-Studie fand z. B. keinen messbaren Unterschied beim Muskelaufbau zwischen den Zyklusphasen. Rhythmus versteht die Phasen-Empfehlungen daher als groben Rahmen und Impuls zur Selbstbeobachtung, nicht als physiologisches Gesetz.",
+      q: "Ist meine Leistungsfähigkeit in bestimmten Phasen wirklich schlechter?",
+      a: "Im Mittel kaum. Eine randomisierte Studie von 2026 (D'Souza et al.) hat über drei Zyklen verglichen, ob es besser ist, in der Follikelphase viel und in der Lutealphase wenig zu trainieren: Muskelaufbau und Kraft nahmen in allen Varianten gleich zu. Eine weitere Studie von 2026 (Munteanu et al.) fand kaum einen Einfluss der Phase auf die Trainingsleistung, wohl aber der Motivation am jeweiligen Tag. Übersichtsarbeiten mit gemessenen Hormonwerten (Schlie et al. 2025; Britton & Duncan 2026) finden kleine, uneinheitliche Effekte in den ersten Periodentagen und in einzelnen Studien eine etwas bessere Koordination um den Eisprung, bei mittlerem bis hohem Verzerrungsrisiko. Rhythmus gibt deshalb keine Trainingsanweisungen je Phase.",
     },
     {
       q: "Wie zuverlässig ist die Phasen- und Eisprung-Vorhersage?",
-      a: 'Rhythmus nutzt die verbreitete Kalendermethode: der Eisprung wird 14 Tage vor der nächsten erwarteten Periode verankert, weil die Lutealphase (die Zeit zwischen Eisprung und Periode) über Zyklen hinweg erfahrungsgemäß deutlich konstanter ist als die Zeit davor. Das ist dieselbe Grundlage, die auch andere Zyklus-Apps verwenden. Wichtig zu wissen: Kalendermethoden sind Schätzungen – Studien zeigen, dass selbst bei einem "klassischen" 28-Tage-Zyklus nur bei einem Bruchteil der Frauen der Eisprung tatsächlich exakt an Tag 14 stattfindet. Je mehr eigene Periodendaten du einträgst, desto genauer wird die Berechnung, weil sie sich dann an deiner echten Historie orientiert statt an einem pauschalen Durchschnittswert. Bei hormoneller Verhütung, unregelmäßigem Zyklus oder in der Perimenopause ist die Vorhersage grundsätzlich weniger zuverlässig.',
+      a: 'Rhythmus nutzt die verbreitete Kalendermethode: der Eisprung wird 14 Tage vor der nächsten erwarteten Periode verankert, weil die Lutealphase (die Zeit zwischen Eisprung und Periode) über Zyklen hinweg erfahrungsgemäß deutlich konstanter ist als die Zeit davor. Das ist dieselbe Grundlage, die auch andere Zyklus-Apps verwenden. Wichtig zu wissen: Das ist eine Rechnung, keine Messung, und zur Verhütung nicht geeignet. Eine Heidelberger Langzeitstudie (Malliou-Becher et al. 2026, 1.051 Frauen mit je zwölf Zyklen) fand, dass sich der Eisprung innerhalb eines Jahres bei mehr als der Hälfte der Frauen um eine Woche oder mehr verschob, bei 96 % um mindestens vier Tage. Je mehr eigene Periodendaten du einträgst, desto besser passt die Rechnung zu deiner Historie – genauer als diese natürliche Schwankung wird sie aber nicht. Bei hormoneller Verhütung, unregelmäßigem Zyklus oder in der Perimenopause ist die Vorhersage grundsätzlich weniger zuverlässig.',
     },
     {
       q: "Woher kommt mein Kalorienziel?",
@@ -188,24 +188,24 @@ const EN: HelpContent = {
 
   phasesHeading: "The four cycle phases",
   phasesIntro:
-    "Every recommendation in Rhythmus follows these four phases. The exact days shift with your own cycle length — the description below assumes a typical ~28-day cycle.",
+    "Rhythmus assigns your entries to these four phases and describes, for each phase, what research knows. The exact days shift with your own cycle length — the description below assumes a typical ~28-day cycle.",
   phaseDays: {
     menstruation: "usually days 1–5",
     follikel: "right after your period until shortly before ovulation",
-    ovulation: "usually around day 14, give or take a few days",
+    ovulation: "calculated as 14 days before the next period – in reality it varies a lot",
     luteal: "from ovulation to the next period, usually ~12–14 days",
   },
   phaseText: {
     menstruation:
-      "Oestrogen and progesterone are at their lowest and the uterine lining is shed — this is the period itself. Many women feel their energy and strength at their lowest during this phase.",
+      "Oestrogen and progesterone are at their lowest and the uterine lining is shed — this is the period itself. Bleeding means losing iron, which is why the recommended intake for women before menopause is higher than for men.",
     follikel:
-      "A follicle matures and oestrogen rises steadily. This phase varies most in length — a shorter or longer cycle mainly shifts this phase, not the luteal one. Many women notice energy and motivation picking up.",
+      "A follicle matures and oestrogen rises steadily. This phase varies most in length — a shorter or longer cycle mainly shifts this phase.",
     ovulation:
-      "Oestrogen peaks and an LH surge triggers ovulation — the egg is released. Often described as the phase of highest performance; how noticeable that actually is differs from woman to woman (see the FAQ below).",
+      "Oestrogen peaks and an LH surge triggers ovulation — the egg is released. It's often described as the phase of highest performance; current research doesn't confirm that (see the FAQ below).",
     luteal:
       "Progesterone rises after ovulation and dominates the second half of the cycle. Across cycles this phase is far more constant in length than the follicular phase — which is why Rhythmus counts ovulation backwards from the next period. If no fertilisation occurs, both hormones drop towards the end — the days just before the period (PMS) feel noticeably different for many women.",
   },
-  phasesOutro: "Detailed training and nutrition recommendations for each phase are on the ",
+  phasesOutro: "What research knows about training and nutrition in each phase, with a source for every statement, is on the ",
   phasesLinkLabel: "Cycle page",
   phasesOutroAfter: " — tap a phase there for details.",
 
@@ -248,16 +248,16 @@ const EN: HelpContent = {
   faqHeading: "Frequently asked questions",
   faq: [
     {
-      q: "Why does Rhythmus adapt to my cycle?",
-      a: 'Hormone levels change noticeably over the course of the cycle, and many women report differences in energy, strength and mood between the phases — that is the founding idea behind Rhythmus. The scientific evidence on actual performance differences is mixed, however (see the next question) — which is why Rhythmus deliberately combines the phase recommendation with your daily energy check-in: if you feel weaker regardless of the "expected" phase, the app still suggests a gentler alternative.',
+      q: "Why does Rhythmus show cycle phases but no training rules?",
+      a: "Hormones change over the cycle, and many women notice differences in energy, mood or appetite. Whether that leads to rules for everyone is another question – and for training, current research says no (see the next question). So for each phase Rhythmus describes what is known, each time with a rating and a source. What keeps coming back for you personally is shown under “Your pattern” in History once enough cycles are logged. The gentler alternative on low-energy days follows your own check-in, not the phase.",
     },
     {
-      q: "Does that mean my performance really is worse in certain phases?",
-      a: "Not necessarily. Recent systematic reviews (2024/2025) largely conclude that hormonal fluctuations across the cycle affect athletic performance little or not at all on average — individual studies find small differences in flexibility (ovulatory phase), aerobic and anaerobic capacity, and perceived muscle soreness (menstrual and premenstrual phase), but the results are inconsistent and study quality varies widely. A McMaster study, for instance, found no measurable difference in muscle growth between cycle phases. Rhythmus therefore treats the phase recommendations as a rough framework and a prompt for self-observation, not as a physiological law.",
+      q: "Is my performance really worse in certain phases?",
+      a: "On average, hardly. A 2026 randomised trial (D'Souza et al.) compared over three cycles whether it is better to train a lot in the follicular phase and little in the luteal phase: muscle growth and strength increased equally in every version. Another 2026 study (Munteanu et al.) found that cycle phase had little effect on training performance, while motivation on the day did. Reviews that measured hormone levels (Schlie et al. 2025; Britton & Duncan 2026) find small, inconsistent effects in the first days of the period and, in some studies, slightly better coordination around ovulation, with a medium to high risk of bias. That's why Rhythmus gives no training instructions per phase.",
     },
     {
       q: "How reliable is the phase and ovulation prediction?",
-      a: 'Rhythmus uses the widely used calendar method: ovulation is anchored 14 days before the next expected period, because the luteal phase (the time between ovulation and the period) is experientially far more constant across cycles than the time before it. This is the same basis other cycle apps use. Worth knowing: calendar methods are estimates — studies show that even in a "classic" 28-day cycle, only a fraction of women actually ovulate exactly on day 14. The more of your own period data you enter, the more accurate the calculation becomes, because it then follows your real history instead of a blanket average. With hormonal contraception, an irregular cycle or during perimenopause, the prediction is inherently less reliable.',
+      a: 'Rhythmus uses the widely used calendar method: ovulation is anchored 14 days before the next expected period, because the luteal phase (the time between ovulation and the period) is experientially far more constant across cycles than the time before it. This is the same basis other cycle apps use. Worth knowing: this is a calculation, not a measurement, and it is not suitable for contraception. A long-term study from Heidelberg (Malliou-Becher et al. 2026, 1,051 women over twelve cycles each) found that within a year, ovulation shifted by a week or more in over half of the women, and by at least four days in 96%. The more of your own period data you enter, the better the calculation fits your history – but it can never be more precise than that natural variation. With hormonal contraception, an irregular cycle or during perimenopause, the prediction is inherently less reliable.',
     },
     {
       q: "Where does my calorie target come from?",
@@ -311,24 +311,24 @@ const ES: HelpContent = {
 
   phasesHeading: "Las cuatro fases del ciclo",
   phasesIntro:
-    "Todas las recomendaciones de Rhythmus siguen estas cuatro fases. Los días exactos se desplazan con la duración de tu propio ciclo — la descripción de abajo parte de un ciclo típico de unos 28 días.",
+    "Rhythmus asigna tus registros a estas cuatro fases y describe, para cada una, lo que sabe la investigación. Los días exactos varían según la duración de tu ciclo; la descripción de abajo parte de un ciclo típico de unos 28 días.",
   phaseDays: {
     menstruation: "normalmente días 1–5",
     follikel: "justo después de la regla hasta poco antes de la ovulación",
-    ovulation: "normalmente alrededor del día 14, más o menos unos días",
+    ovulation: "calculada 14 días antes de la siguiente regla; en realidad varía mucho",
     luteal: "desde la ovulación hasta la siguiente regla, normalmente unos 12–14 días",
   },
   phaseText: {
     menstruation:
-      "El estrógeno y la progesterona están en su punto más bajo y se desprende el endometrio — eso es la regla en sí. Muchas mujeres notan aquí su energía y su fuerza en el punto más bajo.",
+      "El estrógeno y la progesterona están en su punto más bajo y se desprende el revestimiento del útero: es la regla en sí. Con el sangrado se pierde hierro; por eso la ingesta recomendada para mujeres antes de la menopausia es mayor que para los hombres.",
     follikel:
-      "Madura un folículo y el estrógeno sube de forma continua. Esta es la fase más variable en duración — un ciclo más corto o más largo desplaza sobre todo esta fase, no la lútea. Muchas mujeres notan cómo suben la energía y la motivación.",
+      "Madura un folículo y el estrógeno sube de forma continua. Es la fase de duración más variable: si el ciclo es más corto o más largo, cambia sobre todo esta fase.",
     ovulation:
-      "El estrógeno alcanza su máximo y un pico de LH desencadena la ovulación — se libera el óvulo. Se describe a menudo como la fase de mayor rendimiento; hasta qué punto se nota de verdad varía de una mujer a otra (ver las preguntas frecuentes más abajo).",
+      "El estrógeno alcanza su máximo y un pico de LH desencadena la ovulación: se libera el óvulo. A menudo se describe como la fase de máximo rendimiento; la investigación actual no lo confirma (ver las preguntas frecuentes).",
     luteal:
       "La progesterona sube tras la ovulación y domina la segunda mitad del ciclo. De un ciclo a otro, esta fase es bastante más constante en duración que la folicular — por eso Rhythmus calcula la ovulación hacia atrás desde la siguiente regla. Si no hay fecundación, ambas hormonas caen hacia el final — los días justo antes de la regla (SPM) se sienten distintos para muchas mujeres.",
   },
-  phasesOutro: "Encontrarás recomendaciones detalladas de entrenamiento y nutrición por fase en la ",
+  phasesOutro: "Lo que sabe la investigación sobre entrenamiento y alimentación en cada fase, con la fuente de cada afirmación, está en la ",
   phasesLinkLabel: "página del ciclo",
   phasesOutroAfter: " — toca allí una fase para ver los detalles.",
 
@@ -371,16 +371,16 @@ const ES: HelpContent = {
   faqHeading: "Preguntas frecuentes",
   faq: [
     {
-      q: "¿Por qué Rhythmus se adapta a mi ciclo?",
-      a: 'Los niveles hormonales cambian de forma perceptible a lo largo del ciclo, y muchas mujeres refieren diferencias de energía, fuerza y ánimo entre las fases — esa es la idea de partida de Rhythmus. Ahora bien, la evidencia científica sobre diferencias reales de rendimiento no es homogénea (ver la siguiente pregunta) — por eso Rhythmus combina a propósito la recomendación por fase con tu registro diario de energía: si te sientes más floja al margen de la fase "esperada", la app te propone igualmente una alternativa más suave.',
+      q: "¿Por qué Rhythmus muestra fases del ciclo pero no reglas de entrenamiento?",
+      a: "Las hormonas cambian a lo largo del ciclo y muchas mujeres notan diferencias en la energía, el ánimo o el apetito. Que de eso salgan reglas para todas es otra cuestión, y en el entrenamiento la investigación actual dice que no (ver la siguiente pregunta). Por eso Rhythmus describe para cada fase lo que se sabe, siempre con una valoración y una fuente. Lo que se repite en tu caso lo muestra «Tu patrón» en el historial cuando haya suficientes ciclos registrados. La alternativa más suave en días de poca energía sigue tu propio registro, no la fase.",
     },
     {
-      q: "¿Significa eso que mi rendimiento es realmente peor en ciertas fases?",
-      a: "No necesariamente. Las revisiones sistemáticas recientes (2024/2025) concluyen mayoritariamente que las oscilaciones hormonales del ciclo influyen poco o nada en el rendimiento deportivo de media — algunos estudios encuentran pequeñas diferencias en flexibilidad (fase ovulatoria), capacidad aeróbica y anaeróbica y percepción de agujetas (fase menstrual y premenstrual), pero los resultados son dispares y la calidad de los estudios varía mucho. Un estudio de McMaster, por ejemplo, no halló ninguna diferencia medible en el desarrollo muscular entre fases. Por eso Rhythmus entiende las recomendaciones por fase como un marco aproximado y un estímulo para observarte, no como una ley fisiológica.",
+      q: "¿De verdad rindo peor en ciertas fases?",
+      a: "En promedio, apenas. Un ensayo aleatorizado de 2026 (D'Souza et al.) comparó durante tres ciclos si es mejor entrenar mucho en la fase folicular y poco en la lútea: la masa muscular y la fuerza aumentaron igual en todas las variantes. Otro estudio de 2026 (Munteanu et al.) halló que la fase del ciclo influyó poco en el rendimiento, pero la motivación de cada día sí. Las revisiones que midieron las hormonas (Schlie et al. 2025; Britton y Duncan 2026) encuentran efectos pequeños e inconsistentes en los primeros días de la regla y, en algunos estudios, una coordinación algo mejor en torno a la ovulación, con un riesgo de sesgo medio o alto. Por eso Rhythmus no da instrucciones de entrenamiento por fase.",
     },
     {
       q: "¿Hasta qué punto es fiable la predicción de fase y ovulación?",
-      a: 'Rhythmus usa el extendido método del calendario: la ovulación se ancla 14 días antes de la siguiente regla prevista, porque la fase lútea (el tiempo entre la ovulación y la regla) es, por experiencia, bastante más constante de un ciclo a otro que el tramo anterior. Es la misma base que emplean otras apps de ciclo. Conviene saberlo: los métodos de calendario son estimaciones — los estudios muestran que, incluso en un ciclo "clásico" de 28 días, solo en una parte de las mujeres la ovulación cae exactamente en el día 14. Cuantos más datos propios de regla introduzcas, más precisa será la cuenta, porque entonces se guía por tu historial real y no por una media general. Con anticoncepción hormonal, un ciclo irregular o en la perimenopausia, la predicción es de por sí menos fiable.',
+      a: 'Rhythmus usa el extendido método del calendario: la ovulación se ancla 14 días antes de la siguiente regla prevista, porque la fase lútea (el tiempo entre la ovulación y la regla) es, por experiencia, bastante más constante de un ciclo a otro que el tramo anterior. Es la misma base que emplean otras apps de ciclo. Conviene saberlo: es un cálculo, no una medición, y no sirve como método anticonceptivo. Un estudio a largo plazo de Heidelberg (Malliou-Becher et al. 2026, 1.051 mujeres con doce ciclos cada una) halló que en un año la ovulación se desplazó una semana o más en más de la mitad de las mujeres, y al menos cuatro días en el 96 %. Cuantos más datos propios de regla introduzcas, mejor se ajusta la cuenta a tu historial, pero nunca será más precisa que esa variación natural. Con anticoncepción hormonal, un ciclo irregular o en la perimenopausia, la predicción es de por sí menos fiable.',
     },
     {
       q: "¿De dónde sale mi objetivo calórico?",

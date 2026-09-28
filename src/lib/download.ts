@@ -1,3 +1,4 @@
+import { rezeptHinweis } from "./phaseFakten";
 import { Capacitor } from "@capacitor/core";
 import { Directory, Encoding, Filesystem } from "@capacitor/filesystem";
 import { Share } from "@capacitor/share";
@@ -88,7 +89,7 @@ export function formatPhaseExport(
   lines.push(`Rhythmus – ${phase.label} (${seasonLabel})`);
   lines.push("=".repeat(40));
   lines.push("");
-  lines.push(`${t("Trainingsintensität:", lang)} ${phase.intensityNote}`);
+  lines.push(rezeptHinweis(phase.id, lang));
   lines.push("");
   lines.push(t("REZEPTE", lang));
   lines.push("-".repeat(40));

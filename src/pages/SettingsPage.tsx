@@ -194,7 +194,7 @@ export default function SettingsPage() {
     // `capacitor://localhost` bzw. `https://localhost`. Weiterempfohlen wurde
     // also eine Adresse, die auf keinem anderen Geraet existiert.
     const url = SHARE_URL;
-    const text = t("Sport, Ernährung und Energie abgestimmt auf deine Lebensphase und deinen Zyklus.", lang);
+    const text = t("Zyklus, Training und Ernährung in einer App, zu jeder Phase mit Quellen. Kostenlos und ohne Konto.", lang);
 
     // In der App das native Teilen-Blatt ueber das Plugin. Die Web-Share-API
     // steht in der WKWebView nicht zuverlaessig bereit.

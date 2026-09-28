@@ -5,6 +5,7 @@ import { getCycleInfo, getEffectiveCycleParams } from "../lib/cycle";
 import {
   getCyclePhase,
   getLifeStage,
+  phaseLebensmittel,
   getPhaseRecipes,
   getShoppingList,
   translatePhase,
@@ -12,7 +13,6 @@ import {
   translateRecipe,
 } from "../lib/content";
 import {
-  adaptText,
   getMealCalories,
   getNutritionTargets,
   getRecipeTitle,
@@ -21,6 +21,7 @@ import {
 import { EditableShoppingList } from "../components/EditableShoppingList";
 import { AppScreen } from "../components/AppScreen";
 import { foodEmoji } from "../lib/emoji";
+import { rezeptHinweis } from "../lib/phaseFakten";
 import { FocusList } from "../components/FocusList";
 import { t } from "../lib/i18n";
 import type { MealType } from "../lib/types";
@@ -193,23 +194,21 @@ export default function NutritionPage() {
                 {t("Heute ·", lang)} {phase.label}
               </span>
             </div>
-            <h2 className="sec">{phase.ernaehrungFokus}</h2>
-            {rawPhase.lebensmittel.map((item) => (
+            <h2 className="sec">{phase.ernaehrungKurz}</h2>
+            {phaseLebensmittel(rawPhase, profile.dietType).map((item) => (
               <div key={item} style={{ fontSize: 12.5, color: "var(--ink)", lineHeight: 1.8 }}>
-                · {t(adaptText(item, profile.dietType), lang)}
+                · {t(item, lang)}
               </div>
             ))}
-            {phase.meiden.length > 0 && (
-              <div className="hint" style={{ textAlign: "left", marginTop: 10 }}>
-                {t("Heute eher meiden:", lang)} {phase.meiden.join(", ")}
-              </div>
-            )}
+            <div className="hint" style={{ textAlign: "left", marginTop: 10 }}>
+              {rezeptHinweis(rawPhase.id, lang)}
+            </div>
             <Link
               to={mitHerkunft(`/zyklus/${phase.id}`, "/ernaehrung")}
               className="edit"
               style={{ display: "inline-block", marginTop: 12 }}
             >
-              {t("Alles zu dieser Phase ansehen →", lang)}
+              {t("Was über diese Phase bekannt ist →", lang)}
             </Link>
           </div>
 

@@ -207,13 +207,12 @@ export default function CalendarPage() {
           </span>
         </div>
 
-        <h2 className="sec">{selectedPhase.ernaehrungFokus}</h2>
+        <h2 className="sec">{selectedPhase.ernaehrungKurz}</h2>
 
         <div className="row">
           <div className="dot ic-blue">💪</div>
           <div className="t">
             <b>{selectedWorkout.title}</b>
-            <span>{selectedPhase.intensityNote}</span>
           </div>
         </div>
         {selectedWorkout.exercises.map((ex) => (

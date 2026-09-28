@@ -44,7 +44,7 @@ const STEPS: { emoji: string; title: string; text: string }[] = [
   {
     emoji: "🥗",
     title: "Ernährung und Supplemente",
-    text: "„Ernährung“ schlägt drei Mahlzeiten passend zu deiner Phase vor, skaliert auf dein Kalorienziel – mit Einkaufsliste. Unter „Supps“ siehst du, welche Nährstoffe in dieser Phase eine Rolle spielen.",
+    text: "„Ernährung“ schlägt drei Rezeptideen vor, skaliert auf dein Kalorienziel – mit Einkaufsliste. Unter „Supps“ führst du deine eigene Supplement-Liste.",
   },
   {
     emoji: "💪",

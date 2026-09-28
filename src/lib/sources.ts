@@ -22,13 +22,11 @@
 
 export type SourceId =
   | "hackney2025"
-  | "mcnulty2020"
   | "sims2023"
   | "jaeger2017"
   | "mifflin1990"
   | "clevelandLuteal"
   | "sohda2017"
-  | "acogCycle"
   | "odsIron"
   | "odsMagnesium"
   | "odsVitaminD"
@@ -43,7 +41,17 @@ export type SourceId =
   | "tucker2025"
   | "dgeNem2025"
   | "uspstf2022"
-  | "geller2015";
+  | "geller2015"
+  | "dsouza2026"
+  | "munteanu2026"
+  | "mallioubecher2026"
+  | "hurtova2026"
+  | "britton2026"
+  | "schlie2025"
+  | "loefberg2024"
+  | "cochraneTimed2023"
+  | "dgeEisen"
+  | "clevelandCycle";
 
 export interface Source {
   /** Autorinnen, Autoren oder Herausgeber, mit Jahr. */
@@ -60,13 +68,6 @@ export const SOURCES: Record<SourceId, Source> = {
     title: "Menstrual Cycle Effects on Sports Performance and Adaptations to Training: A Historical Perspective",
     publisher: "Scandinavian Journal of Medicine & Science in Sports 35(8), e70107",
     url: "https://pubmed.ncbi.nlm.nih.gov/40704904/",
-  },
-  mcnulty2020: {
-    authors: "McNulty, K. L. et al. (2020)",
-    title:
-      "The Effects of Menstrual Cycle Phase on Exercise Performance in Eumenorrheic Women: A Systematic Review and Meta-Analysis",
-    publisher: "Sports Medicine 50, 1813–1827",
-    url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC7497427/",
   },
   sims2023: {
     authors: "Sims, S. T., Kerksick, C. M., Smith-Ryan, A. E. et al. (2023)",
@@ -87,7 +88,7 @@ export const SOURCES: Record<SourceId, Source> = {
     url: "https://pubmed.ncbi.nlm.nih.gov/2305711/",
   },
   clevelandLuteal: {
-    authors: "Cleveland Clinic",
+    authors: "Cleveland Clinic (überarbeitet 2026)",
     title: "Luteal Phase of the Menstrual Cycle: Symptoms & Length",
     publisher: "Cleveland Clinic — Health Library",
     url: "https://my.clevelandclinic.org/health/articles/24417-luteal-phase",
@@ -98,12 +99,6 @@ export const SOURCES: Record<SourceId, Source> = {
       "Relationship Between the Menstrual Cycle and Timing of Ovulation Revealed by New Protocols: Analysis of Data from a Self-Tracking Health App",
     publisher: "Journal of Medical Internet Research 19(11), e391",
     url: "https://www.jmir.org/2017/11/e391/",
-  },
-  acogCycle: {
-    authors: "American College of Obstetricians and Gynecologists",
-    title: "The Menstrual Cycle: Menstruation, Ovulation, and How Pregnancy Occurs",
-    publisher: "ACOG",
-    url: "https://www.acog.org/womens-health/infographics/the-menstrual-cycle",
   },
   odsIron: {
     authors: "National Institutes of Health, Office of Dietary Supplements",
@@ -206,17 +201,85 @@ export const SOURCES: Record<SourceId, Source> = {
     publisher: "DGE",
     url: "https://www.dge.de/gesunde-ernaehrung/gut-essen-und-trinken/dge-empfehlungen/",
   },
+  dsouza2026: {
+    authors: "D'Souza, A. C., Van Every, D. W., Bhinder, A. et al. (2026)",
+    title: "Menstrual Cycle Phase Does Not Influence Training-Induced Muscle Hypertrophy or Strength: A Randomized Controlled Trial",
+    publisher: "Medicine & Science in Sports & Exercise 58(10), 2255–2273",
+    url: "https://pubmed.ncbi.nlm.nih.gov/42160459/",
+  },
+  munteanu2026: {
+    authors: "Munteanu, G., Halson, S. L., Huynh, M. et al. (2026)",
+    title: "The Effect of Menstrual Cycle Phase, Symptoms, Motivation, and Readiness to Perform on Resistance Training Performance",
+    publisher: "Sports Medicine 56(9), 2325–2339",
+    url: "https://pubmed.ncbi.nlm.nih.gov/42177355/",
+  },
+  mallioubecher2026: {
+    authors: "Malliou-Becher, M. N., Herrmann, P. M., Freis, A. et al. (2026)",
+    title: "Variations in ovulation time and menstrual cycle characteristics: analysis of a prospective long-term cohort study",
+    publisher: "Human Reproduction 41(6), 959–968",
+    url: "https://pubmed.ncbi.nlm.nih.gov/41968388/",
+  },
+  hurtova2026: {
+    authors: "Hurtová, A., Gimunová, M. & Beníčková, M. (2026)",
+    title: "Resting metabolic rate fluctuations across the menstrual cycle: a systematic review",
+    publisher: "Frontiers in Physiology 17, 1778735 (korrigiert 17, 1854612)",
+    url: "https://pubmed.ncbi.nlm.nih.gov/41971666/",
+  },
+  britton2026: {
+    authors: "Britton, I. I. & Duncan, W. C. (2026)",
+    title: "The effects of hormone changes over the menstrual cycle on elite athlete performance: meta-analysis and suggested standardised protocol",
+    publisher: "Reproduction and Fertility 7(3), RAF250131",
+    url: "https://pubmed.ncbi.nlm.nih.gov/42455790/",
+  },
+  schlie2025: {
+    authors: "Schlie, J., Krassowski, V. & Schmidt, A. (2025)",
+    title: "Effects of menstrual cycle phases on athletic performance and related physiological outcomes: a systematic review of studies using high methodological standards",
+    publisher: "Journal of Applied Physiology 139(3), 650–667",
+    url: "https://pubmed.ncbi.nlm.nih.gov/40695607/",
+  },
+  loefberg2024: {
+    authors: "Löfberg, I. E., Karppinen, J. E., Laatikainen-Raussi, V. et al. (2024)",
+    title: "Resting Energy Expenditure, Metabolic and Sex Hormones in Two Phases of the Menstrual and Hormonal Contraceptive Cycles",
+    publisher: "Medicine & Science in Sports & Exercise 56(12), 2285–2295",
+    url: "https://pubmed.ncbi.nlm.nih.gov/39086066/",
+  },
+  cochraneTimed2023: {
+    authors: "Gibbons, T., Reavey, J., Georgiou, E. X. & Becker, C. M. (2023)",
+    title: "Timed intercourse for couples trying to conceive",
+    publisher: "Cochrane Database of Systematic Reviews 9, CD011345",
+    url: "https://pubmed.ncbi.nlm.nih.gov/37709293/",
+  },
+  dgeEisen: {
+    authors: "Deutsche Gesellschaft für Ernährung (Ableitung 2023)",
+    title: "Referenzwerte für die Nährstoffzufuhr: Eisen",
+    publisher: "DGE",
+    url: "https://www.dge.de/wissenschaft/referenzwerte/eisen/",
+  },
+  clevelandCycle: {
+    authors: "Cleveland Clinic (überarbeitet 2026)",
+    title: "Menstrual Cycle (Normal Menstruation): Overview & Phases",
+    publisher: "Cleveland Clinic",
+    url: "https://my.clevelandclinic.org/health/articles/10132-menstrual-cycle",
+  },
 };
 
 /** Reihenfolge der vollstaendigen Liste auf der Hilfe-Seite. */
 export const ALL_SOURCE_IDS: SourceId[] = [
+  "dsouza2026",
+  "munteanu2026",
+  "britton2026",
+  "schlie2025",
   "hackney2025",
-  "mcnulty2020",
+  "mallioubecher2026",
+  "cochraneTimed2023",
+  "hurtova2026",
+  "loefberg2024",
+  "clevelandCycle",
+  "dgeEisen",
   "sims2023",
   "jaeger2017",
   "mifflin1990",
   "sohda2017",
-  "acogCycle",
   "clevelandLuteal",
   "odsIron",
   "odsMagnesium",
@@ -239,7 +302,22 @@ export type SourceTopic = "zyklus" | "ernaehrung" | "supplemente" | "training";
 
 /** Welche Belege unter welcher Seite stehen. */
 export const SOURCES_BY_TOPIC: Record<SourceTopic, SourceId[]> = {
-  zyklus: ["hackney2025", "acogCycle", "clevelandLuteal", "sohda2017"],
+  zyklus: [
+    "clevelandCycle",
+    "clevelandLuteal",
+    "mallioubecher2026",
+    "cochraneTimed2023",
+    "dsouza2026",
+    "munteanu2026",
+    "schlie2025",
+    "britton2026",
+    "hackney2025",
+    "hurtova2026",
+    "loefberg2024",
+    "dgeEisen",
+    "pasricha2021",
+    "sims2023",
+  ],
   ernaehrung: [
     "dge2024",
     "reynolds2019",
@@ -252,7 +330,9 @@ export const SOURCES_BY_TOPIC: Record<SourceTopic, SourceId[]> = {
     "sims2023",
     "jaeger2017",
     "mifflin1990",
-    "hackney2025",
+    "dgeEisen",
+    "hurtova2026",
+    "loefberg2024",
   ],
   supplemente: [
     "odsIron",
@@ -264,5 +344,5 @@ export const SOURCES_BY_TOPIC: Record<SourceTopic, SourceId[]> = {
     "robinson2025",
     "sims2023",
   ],
-  training: ["mcnulty2020", "hackney2025", "jaeger2017"],
+  training: ["dsouza2026", "munteanu2026", "schlie2025", "hackney2025", "jaeger2017"],
 };

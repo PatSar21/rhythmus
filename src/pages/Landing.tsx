@@ -38,22 +38,22 @@ export default function Landing({
 
   const features = [
     { cls: "f-cycle", icon: "🌙", title: "Zyklus-Tracking", text: "Erkenne Muster, Phasen und Symptome auf einen Blick." },
-    { cls: "f-nutrition", icon: "🥗", title: "Ernährung", text: "Empfehlungen, die zu deiner aktuellen Phase passen." },
+    { cls: "f-nutrition", icon: "🥗", title: "Ernährung", text: "Rezeptideen mit Einkaufsliste, auf dein Kalorienziel skaliert." },
     { cls: "f-sport", icon: "💪", title: "Sport & Training", text: "Trainingspläne, angepasst an dein Energielevel." },
     { cls: "f-calendar", icon: "📅", title: "Kalender", text: "Alles an einem Ort – Termine, Zyklus, Ziele." },
   ];
 
   const phases = [
-    { cls: "p-mens", label: "Menstruation", text: "Ruhe & Regeneration" },
-    { cls: "p-foll", label: "Follikelphase", text: "Energie steigt" },
-    { cls: "p-ovul", label: "Ovulation", text: "Höchstleistung" },
-    { cls: "p-lute", label: "Lutealphase", text: "Rückzug & Fokus" },
+    { cls: "p-mens", label: "Menstruation", text: "Die Schleimhaut wird abgestoßen" },
+    { cls: "p-foll", label: "Follikelphase", text: "Östrogen steigt" },
+    { cls: "p-ovul", label: "Ovulation", text: "LH löst den Eisprung aus" },
+    { cls: "p-lute", label: "Lutealphase", text: "Progesteron steigt" },
   ];
 
   const steps = [
     { icon: "📝", title: "Profil anlegen", text: "Ein paar Angaben zu deinem Zyklus – fertig in 2 Minuten." },
-    { icon: "🔍", title: "Muster entdecken", text: "Rhythmus lernt deinen Körper kennen und erkennt Phasen." },
-    { icon: "✨", title: "Passende Tipps erhalten", text: "Ernährung & Training, genau abgestimmt auf heute." },
+    { icon: "🔍", title: "Muster entdecken", text: "Nach einigen Zyklen zeigt „Dein Muster“, was bei dir wiederkehrt." },
+    { icon: "✨", title: "Sehen, was bekannt ist", text: "Zu jeder Zyklusphase, was die Forschung weiß – mit Quelle." },
   ];
 
   function scrollTo(id: string) {
@@ -116,7 +116,7 @@ export default function Landing({
           <br />
           <span className="grad">{t("Dein Rhythmus.", lang)}</span>
         </h1>
-        <p>{t("Kalender, Ernährung, Sport und Zyklus – alles an einem Ort, abgestimmt auf deinen Körper.", lang)}</p>
+        <p>{t("Kalender, Ernährung, Sport und Zyklus an einem Ort: was über deinen Zyklus bekannt ist, und was deine eigenen Einträge zeigen.", lang)}</p>
         <div className="hero-ctas">
           <button className="btn-primary" onClick={() => scrollTo("cta")}>
             {t("Jetzt kostenlos starten", lang)}

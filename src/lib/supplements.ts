@@ -52,26 +52,30 @@ export interface CyclePhaseSupplementNote {
   hint: string;
 }
 
+// Seit 1.6.0 deckungsgleich mit `lib/phaseFakten.ts`: Nur Eisen in der
+// Menstruation ist als phasenbezogener Bedarf belegt (DGE-Referenzwerte).
+// Vorher standen hier "entzündungshemmend", "Antioxidantien" und B6 in der
+// Lutealphase – ohne Beleg und mit verdecktem PMS-Bezug.
 export const CYCLE_SUPPLEMENT_NOTES: CyclePhaseSupplementNote[] = [
   {
     phase: "menstruation",
-    focus: "Eisen, Magnesium, entzündungshemmend",
+    focus: "Eisen",
     hint: "Ob Eisen fehlt, zeigt der Ferritinwert im Blutbild – erst danach lohnt sich die Frage nach einem Präparat.",
   },
   {
     phase: "follikel",
-    focus: "Protein hoch, komplexe Kohlenhydrate, Fermentiertes für die Darmflora",
-    hint: "Der Fokus liegt hier auf der Ernährung, nicht auf Nahrungsergänzung.",
+    focus: "Kein besonderer Nährstoffbedarf belegt",
+    hint: "Für diese Phase ist kein eigener Bedarf an Nährstoffen oder Präparaten belegt.",
   },
   {
     phase: "ovulation",
-    focus: "Antioxidantien, Zink",
-    hint: "Beides kommt gut über die Ernährung: Zink etwa aus Hülsenfrüchten, Nüssen und Vollkorn, Antioxidantien aus Obst und Gemüse.",
+    focus: "Kein besonderer Nährstoffbedarf belegt",
+    hint: "Für diese Phase ist kein eigener Bedarf an Nährstoffen oder Präparaten belegt.",
   },
   {
     phase: "luteal",
-    focus: "Kalzium, Vitamin B6 (trägt zur Regulierung der Hormontätigkeit bei), Magnesium",
-    hint: "Kalzium und Magnesium stecken etwa in Milchprodukten, grünem Gemüse und Nüssen. Ob ein Präparat sinnvoll ist, klärt das Gespräch mit Ärztin oder Arzt.",
+    focus: "Kein besonderer Nährstoffbedarf belegt",
+    hint: "Der Ruheumsatz ist leicht höher, etwa 3–5 %. Einen Bedarf an Präparaten ergibt das nicht.",
   },
 ];
 

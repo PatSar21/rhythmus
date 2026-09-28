@@ -20,6 +20,8 @@ import { t } from "../lib/i18n";
 import { leseHerkunft } from "../lib/herkunft";
 import type { MealType, Season } from "../lib/types";
 import { SourceNote } from "../components/Sources";
+import { PhaseFakten } from "../components/PhaseFakten";
+import { rezeptHinweis } from "../lib/phaseFakten";
 
 const MEAL_EMOJI: Record<MealType, string> = { fruehstueck: "🥐", mittag: "🍝", abendessen: "🍽" };
 const MEAL_TINT: Record<MealType, string> = { fruehstueck: "ic-orange", mittag: "ic-blue", abendessen: "ic-coral" };
@@ -75,16 +77,10 @@ export default function PhaseDetailPage() {
         <div className="ring" />
         <div className="day">{t("Zyklusphase", lang)}</div>
         <div className="phase">{phase.label}</div>
-        <div className="desc">{phase.trainingFokus}</div>
+        <div className="desc">{phase.kurz}</div>
       </div>
 
-      <div className="card">
-        <div className="card-h">{t("Trainingsintensität in dieser Phase", lang)}</div>
-        <p style={{ fontSize: 12.5, lineHeight: 1.6, color: "var(--ink)" }}>{phase.intensityNote}</p>
-        <Link to="/sport" className="addset" style={{ display: "block", textAlign: "center", textDecoration: "none" }}>
-          {t("Wochenplan mit Übungen je Tag ansehen →", lang)}
-        </Link>
-      </div>
+      <PhaseFakten phase={phase.id} lang={lang} />
 
       <div className="card">
         <div className="card-h">
@@ -93,6 +89,7 @@ export default function PhaseDetailPage() {
             {t("Portionen ändern", lang)}
           </Link>
         </div>
+        <div className="shelp" style={{ marginTop: -4 }}>{rezeptHinweis(phase.id, lang)}</div>
         {recipes.map((recipe) => {
           const isOpen = openRecipe === recipe.title;
           return (

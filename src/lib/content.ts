@@ -26,7 +26,6 @@ export const LIFE_STAGES: LifeStage[] = [
       "Krafttraining 4x/Woche, Gewicht und Wiederholungen stetig steigern",
       "2x/Woche gezielt Stoßbelastung: Sprünge, Seilspringen, schwere Kniebeugen",
       "2x Zone-2-Cardio (30–40 Min) + optional 1x HIIT",
-      "Schwerste Einheiten in die Follikelphase und Ovulation legen",
     ],
     ernaehrung: [
       "Kalorien mindestens auf Erhaltungsniveau, kein Dauer-Defizit",
@@ -116,70 +115,58 @@ export const LIFE_STAGES: LifeStage[] = [
   },
 ];
 
+// Seit 1.6.0 beschreibend statt anweisend – siehe `lib/phaseFakten.ts` und
+// docs/sachtexte-1.6.0-entwurf.md. Vorher standen hier "Volumen runter",
+// "heute der beste Tag für schwere Sätze", "+100–300 kcal" und "Salz verstärkt
+// PMS"; nichts davon trägt die Studienlage 2020–2026.
 export const CYCLE_PHASES: CyclePhase[] = [
   {
     id: "menstruation",
     label: "Menstruation",
     color: "var(--color-phase-menstruation)",
     colorSoft: "var(--color-phase-menstruation-soft)",
-    trainingFokus: "Leicht bis moderat: Mobility und leichtes Krafttraining",
-    ernaehrungFokus: "Eisen, Magnesium, entzündungshemmend",
-    intensityNote: "Gewicht und Sätze heute um ca. 20 % reduzieren – Fokus auf Technik statt Maximalkraft.",
+    kurz: "Die Schleimhaut wird abgestoßen, die Hormone sind niedrig.",
+    ernaehrungKurz: "Mit der Periode geht Eisen verloren – empfohlen sind 16 mg am Tag",
     lebensmittel: [
-      "Rotes Fleisch, Linsen, Kichererbsen, Spinat",
-      "Dazu Vitamin C: Paprika, Zitrone, Orange",
-      "Ingwer- und Kurkumatee",
-      "Kürbiskerne, dunkle Schokolade (≥70 %)",
+      "Hülsenfrüchte wie Linsen und Kichererbsen",
+      "Vollkornprodukte",
+      "Fleisch",
+      "Dazu Vitamin C, etwa aus Paprika oder Zitrusfrüchten",
     ],
-    meiden: ["Stark salzige, verarbeitete Lebensmittel", "Exzessiv Kaffee"],
   },
   {
     id: "follikel",
     label: "Follikelphase",
     color: "var(--color-phase-follikel)",
     colorSoft: "var(--color-phase-follikel-soft)",
-    trainingFokus: "Hier die intensivsten Krafteinheiten und PR-Versuche",
-    ernaehrungFokus: "Protein hoch, komplexe Kohlenhydrate",
-    intensityNote: "Höchste Belastbarkeit im Zyklus – heute ist der beste Tag für schwere Sätze und mehr Gewicht.",
-    lebensmittel: [
-      "Vollkorn, Quinoa, Süßkartoffel",
-      "Mageres Protein: Hähnchen, Fisch, Tofu",
-      "Fermentiertes: Kimchi, Joghurt, Sauerkraut",
-    ],
-    meiden: [],
+    kurz: "Östrogen steigt, in den Eierstöcken reifen Follikel heran.",
+    ernaehrungKurz: "Für diese Phase ist keine eigene Ernährungsregel belegt",
+    lebensmittel: [],
   },
   {
     id: "ovulation",
     label: "Ovulation",
     color: "var(--color-phase-ovulation)",
     colorSoft: "var(--color-phase-ovulation-soft)",
-    trainingFokus: "Höchste Leistungsfähigkeit – HIIT, schwere Sätze",
-    ernaehrungFokus: "Antioxidantien, viel Wasser",
-    intensityNote: "Spitzenleistung rund um den Eisprung möglich – heute sind PR-Versuche und explosive Übungen gut geeignet.",
-    lebensmittel: [
-      "Beeren, Zitrusfrüchte",
-      "Grünes Blattgemüse",
-      "Nüsse und Kürbiskerne (Zink)",
-    ],
-    meiden: [],
+    kurz: "Ein Anstieg des Hormons LH löst den Eisprung aus.",
+    ernaehrungKurz: "Für diese Phase ist keine eigene Ernährungsregel belegt",
+    lebensmittel: [],
   },
   {
     id: "luteal",
     label: "Lutealphase",
     color: "var(--color-phase-luteal)",
     colorSoft: "var(--color-phase-luteal-soft)",
-    trainingFokus: "Volumen runter, Fokus auf Ausdauer und Technik",
-    ernaehrungFokus: "Mehr Kalorien (+100–300 kcal), Kalzium, Vitamin B6",
-    intensityNote: "Volumen und Gewicht heute etwas reduzieren – Fokus auf saubere Technik und Ausdauer statt Maximalkraft.",
-    lebensmittel: [
-      "Vollkornprodukte, Hülsenfrüchte",
-      "Milchprodukte oder angereicherte Alternativen (Kalzium)",
-      "Bananen (B6, Kalium)",
-      "Kürbiskerne, Spinat (Magnesium)",
-    ],
-    meiden: ["Zu viel Salz, Alkohol, Koffein – verstärken PMS-Symptome"],
+    kurz: "Der Gelbkörper bildet Progesteron.",
+    ernaehrungKurz: "Ruheumsatz leicht höher, etwa 3–5 % – ein kleiner, unsicherer Effekt",
+    lebensmittel: [],
   },
 ];
+
+/** Die Lebensmittelzeilen einer Phase, ohne Fleisch bei vegetarischer oder veganer Ernährung. */
+export function phaseLebensmittel(phase: CyclePhase, diet: DietType): string[] {
+  return diet === "omnivor" ? phase.lebensmittel : phase.lebensmittel.filter((l) => l !== "Fleisch");
+}
 
 // Index 0 = Montag ... 6 = Sonntag
 const REST_EXERCISE = "Kein Training – optional leichter Spaziergang";
@@ -408,11 +395,9 @@ export function translatePhase(phase: CyclePhase, lang: Language): CyclePhase {
   return {
     ...phase,
     label: t(phase.label, lang),
-    trainingFokus: t(phase.trainingFokus, lang),
-    ernaehrungFokus: t(phase.ernaehrungFokus, lang),
-    intensityNote: t(phase.intensityNote, lang),
+    kurz: t(phase.kurz, lang),
+    ernaehrungKurz: t(phase.ernaehrungKurz, lang),
     lebensmittel: phase.lebensmittel.map((s) => t(s, lang)),
-    meiden: phase.meiden.map((s) => t(s, lang)),
   };
 }
 

@@ -6,6 +6,70 @@ import type { Language } from "./types";
  * set to English. Unknown strings fall back to German rather than breaking.
  */
 const DE_EN: Record<string, string> = {
+  "Rezeptideen mit Einkaufsliste, auf dein Kalorienziel skaliert.":
+    "Recipe ideas with a shopping list, scaled to your calorie target.",
+  "Die Schleimhaut wird abgestoßen":
+    "The uterine lining is shed",
+  "Östrogen steigt":
+    "Oestrogen rises",
+  "LH löst den Eisprung aus":
+    "LH triggers ovulation",
+  "Progesteron steigt":
+    "Progesterone rises",
+  "Nach einigen Zyklen zeigt „Dein Muster“, was bei dir wiederkehrt.":
+    "After a few cycles, “Your pattern” shows what keeps coming back for you.",
+  "Sehen, was bekannt ist":
+    "See what is known",
+  "Zu jeder Zyklusphase, was die Forschung weiß – mit Quelle.":
+    "For every cycle phase, what research knows – with a source.",
+  "Kalender, Ernährung, Sport und Zyklus an einem Ort: was über deinen Zyklus bekannt ist, und was deine eigenen Einträge zeigen.":
+    "Calendar, nutrition, exercise and cycle in one place: what is known about your cycle, and what your own entries show.",
+  "„Ernährung“ schlägt drei Rezeptideen vor, skaliert auf dein Kalorienziel – mit Einkaufsliste. Unter „Supps“ führst du deine eigene Supplement-Liste.":
+    "“Nutrition” suggests three recipe ideas, scaled to your calorie target — with a shopping list. Under “Supps” you keep your own supplement list.",
+  "Zyklus, Training und Ernährung in einer App, zu jeder Phase mit Quellen. Kostenlos und ohne Konto.":
+    "Cycle, training and nutrition in one app, with sources for every phase. Free and without an account.",
+  "Eisen":
+    "Iron",
+  "Kein besonderer Nährstoffbedarf belegt":
+    "No specific nutrient need established",
+  "Für diese Phase ist kein eigener Bedarf an Nährstoffen oder Präparaten belegt.":
+    "No specific need for nutrients or supplements is established for this phase.",
+  "Der Ruheumsatz ist leicht höher, etwa 3–5 %. Einen Bedarf an Präparaten ergibt das nicht.":
+    "Resting metabolism is slightly higher, about 3–5%. That doesn't create a need for supplements.",
+  "Die Schleimhaut wird abgestoßen, die Hormone sind niedrig.":
+    "The uterine lining is shed and hormone levels are low.",
+  "Östrogen steigt, in den Eierstöcken reifen Follikel heran.":
+    "Oestrogen rises and follicles mature in the ovaries.",
+  "Ein Anstieg des Hormons LH löst den Eisprung aus.":
+    "A rise in the hormone LH triggers ovulation.",
+  "Der Gelbkörper bildet Progesteron.":
+    "The corpus luteum produces progesterone.",
+  "Mit der Periode geht Eisen verloren – empfohlen sind 16 mg am Tag":
+    "Your period means losing iron – 16 mg a day is recommended",
+  "Für diese Phase ist keine eigene Ernährungsregel belegt":
+    "No separate nutrition rule is established for this phase",
+  "Ruheumsatz leicht höher, etwa 3–5 % – ein kleiner, unsicherer Effekt":
+    "Resting metabolism slightly higher, about 3–5% – a small, uncertain effect",
+  "Hülsenfrüchte wie Linsen und Kichererbsen":
+    "Pulses such as lentils and chickpeas",
+  "Vollkornprodukte":
+    "Wholegrain products",
+  "Fleisch":
+    "Meat",
+  "Dazu Vitamin C, etwa aus Paprika oder Zitrusfrüchten":
+    "Plus vitamin C, for example from peppers or citrus fruit",
+  "Was über diese Phase bekannt ist →":
+    "What is known about this phase →",
+  "Im Körper:":
+    "In the body:",
+  "Eine Rechnung, keine Messung – nicht zur Verhütung geeignet.":
+    "A calculation, not a measurement – not suitable for contraception.",
+  "Die Phasen sind aus deinen Periodendaten errechnet. Bei hormoneller Verhütung oder unregelmäßigem Zyklus (z. B. in der Perimenopause) sind sie nur eine grobe Rechnung. Tippe auf eine Phase für das, was die Forschung dazu weiß.":
+    "The phases are calculated from your period data. With hormonal contraception or an irregular cycle (e.g. in perimenopause) they are only a rough calculation. Tap a phase to see what research knows about it.",
+  "Dein Wochenplan bleibt, wie du ihn eingestellt hast – unabhängig von der Zyklusphase.":
+    "Your weekly plan stays the way you set it up – regardless of cycle phase.",
+  "Wie intensiv du trainierst, entscheidest du. Bei niedriger Energie schlägt „Heute“ eine sanftere Einheit vor.":
+    "How hard you train is your call. When your energy is low, “Today” suggests a gentler session.",
   "Ob etwas davon an derselben Stelle im Zyklus wiederkehrt, prüft „Dein Muster“ oben.":
     "Whether any of this keeps coming back at the same point in your cycle is checked under “Your pattern” above.",
   "Deine Supplemente:":
@@ -2068,6 +2132,70 @@ const DE_EN: Record<string, string> = {
 
 /** Deutsch → Spanisch. Aufbau wie DE_EN; fehlt ein Eintrag, bleibt der deutsche Text stehen. */
 const DE_ES: Record<string, string> = {
+  "Rezeptideen mit Einkaufsliste, auf dein Kalorienziel skaliert.":
+    "Ideas de recetas con lista de la compra, ajustadas a tu objetivo calórico.",
+  "Die Schleimhaut wird abgestoßen":
+    "Se desprende el revestimiento del útero",
+  "Östrogen steigt":
+    "Los estrógenos suben",
+  "LH löst den Eisprung aus":
+    "La LH desencadena la ovulación",
+  "Progesteron steigt":
+    "La progesterona sube",
+  "Nach einigen Zyklen zeigt „Dein Muster“, was bei dir wiederkehrt.":
+    "Tras algunos ciclos, «Tu patrón» muestra lo que se repite en tu caso.",
+  "Sehen, was bekannt ist":
+    "Ver lo que se sabe",
+  "Zu jeder Zyklusphase, was die Forschung weiß – mit Quelle.":
+    "Para cada fase del ciclo, lo que sabe la investigación, con su fuente.",
+  "Kalender, Ernährung, Sport und Zyklus an einem Ort: was über deinen Zyklus bekannt ist, und was deine eigenen Einträge zeigen.":
+    "Calendario, alimentación, deporte y ciclo en un solo lugar: lo que se sabe de tu ciclo y lo que muestran tus propios registros.",
+  "„Ernährung“ schlägt drei Rezeptideen vor, skaliert auf dein Kalorienziel – mit Einkaufsliste. Unter „Supps“ führst du deine eigene Supplement-Liste.":
+    "«Alimentación» te propone tres ideas de recetas, ajustadas a tu objetivo calórico, con lista de la compra. En «Supps» llevas tu propia lista de suplementos.",
+  "Zyklus, Training und Ernährung in einer App, zu jeder Phase mit Quellen. Kostenlos und ohne Konto.":
+    "Ciclo, entrenamiento y alimentación en una app, con fuentes para cada fase. Gratis y sin cuenta.",
+  "Eisen":
+    "Hierro",
+  "Kein besonderer Nährstoffbedarf belegt":
+    "No hay una necesidad de nutrientes específica demostrada",
+  "Für diese Phase ist kein eigener Bedarf an Nährstoffen oder Präparaten belegt.":
+    "Para esta fase no está demostrada una necesidad propia de nutrientes ni de suplementos.",
+  "Der Ruheumsatz ist leicht höher, etwa 3–5 %. Einen Bedarf an Präparaten ergibt das nicht.":
+    "El metabolismo en reposo es algo más alto, un 3–5 %. Eso no implica necesitar suplementos.",
+  "Die Schleimhaut wird abgestoßen, die Hormone sind niedrig.":
+    "Se desprende el revestimiento del útero y las hormonas están bajas.",
+  "Östrogen steigt, in den Eierstöcken reifen Follikel heran.":
+    "Los estrógenos suben y en los ovarios maduran los folículos.",
+  "Ein Anstieg des Hormons LH löst den Eisprung aus.":
+    "Una subida de la hormona LH desencadena la ovulación.",
+  "Der Gelbkörper bildet Progesteron.":
+    "El cuerpo lúteo produce progesterona.",
+  "Mit der Periode geht Eisen verloren – empfohlen sind 16 mg am Tag":
+    "Con la regla se pierde hierro: se recomiendan 16 mg al día",
+  "Für diese Phase ist keine eigene Ernährungsregel belegt":
+    "Para esta fase no hay una regla de alimentación propia demostrada",
+  "Ruheumsatz leicht höher, etwa 3–5 % – ein kleiner, unsicherer Effekt":
+    "Metabolismo en reposo algo más alto, un 3–5 %: un efecto pequeño e incierto",
+  "Hülsenfrüchte wie Linsen und Kichererbsen":
+    "Legumbres como lentejas y garbanzos",
+  "Vollkornprodukte":
+    "Productos integrales",
+  "Fleisch":
+    "Carne",
+  "Dazu Vitamin C, etwa aus Paprika oder Zitrusfrüchten":
+    "Con vitamina C, por ejemplo de pimiento o cítricos",
+  "Was über diese Phase bekannt ist →":
+    "Lo que se sabe de esta fase →",
+  "Im Körper:":
+    "En el cuerpo:",
+  "Eine Rechnung, keine Messung – nicht zur Verhütung geeignet.":
+    "Un cálculo, no una medición: no sirve como método anticonceptivo.",
+  "Die Phasen sind aus deinen Periodendaten errechnet. Bei hormoneller Verhütung oder unregelmäßigem Zyklus (z. B. in der Perimenopause) sind sie nur eine grobe Rechnung. Tippe auf eine Phase für das, was die Forschung dazu weiß.":
+    "Las fases se calculan a partir de tus datos de regla. Con anticoncepción hormonal o un ciclo irregular (p. ej., en la perimenopausia) son solo un cálculo aproximado. Toca una fase para ver lo que sabe la investigación.",
+  "Dein Wochenplan bleibt, wie du ihn eingestellt hast – unabhängig von der Zyklusphase.":
+    "Tu plan semanal se queda como lo configuraste, sea cual sea la fase del ciclo.",
+  "Wie intensiv du trainierst, entscheidest du. Bei niedriger Energie schlägt „Heute“ eine sanftere Einheit vor.":
+    "Tú decides con qué intensidad entrenas. Si tu energía está baja, «Hoy» te propone una sesión más suave.",
   "Ob etwas davon an derselben Stelle im Zyklus wiederkehrt, prüft „Dein Muster“ oben.":
     "Si algo de esto se repite en el mismo momento del ciclo lo comprueba «Tu patrón», más arriba.",
   "Deine Supplemente:":

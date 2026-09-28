@@ -15,7 +15,7 @@ import { t } from "./i18n";
  */
 const DEFAULT_TITLE = "Rhythmus – Zyklus & Training: Zyklus-App mit Ernährung und Sport";
 const DEFAULT_DESCRIPTION =
-  "Kostenlose Zyklus-App: Tracking, Ernährung und Training abgestimmt auf deine Zyklusphase. Ohne Konto, deine Daten bleiben auf deinem Gerät.";
+  "Kostenlose Zyklus-App: Tracking, Ernährung und Training, dazu was die Forschung zu jeder Zyklusphase weiß – mit Quellen. Ohne Konto, deine Daten bleiben auf deinem Gerät.";
 
 export type PageMeta = {
   title: string;

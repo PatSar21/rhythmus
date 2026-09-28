@@ -19,11 +19,12 @@ import {
   getLifeStage,
   getWeeklyWorkout,
   isPlainRestDay,
+  phaseLebensmittel,
   translatePhase,
   translateWorkout,
 } from "../lib/content";
 import { t, datePattern, formatRelativeDays } from "../lib/i18n";
-import { adaptText, getNutritionTargets } from "../lib/nutrition";
+import { getNutritionTargets } from "../lib/nutrition";
 import { ENERGY_LEVELS, ENERGY_EMOJI, ENERGY_LABEL_DE, isLowEnergyStreak } from "../lib/energy";
 import { ExerciseLogRow } from "../components/ExerciseLogRow";
 import { AppScreen } from "../components/AppScreen";
@@ -32,6 +33,7 @@ import { SourceNote } from "../components/Sources";
 import { UpdateHinweis } from "../components/UpdateHinweis";
 import { baueListe, meineListe } from "../lib/supplementList";
 import { foodEmoji } from "../lib/emoji";
+import { mitHerkunft } from "../lib/herkunft";
 import { buildCycleHistory, cycleStats } from "../lib/history";
 import { deinMuster } from "../lib/muster";
 import { AUS_DEINEN_EINTRAEGEN, KEINE_DIAGNOSE, vorschauSatz } from "../lib/musterText";
@@ -173,7 +175,7 @@ export default function Today() {
           {t("Zyklustag", lang)} {dayOfCycle}
         </div>
         <div className="phase">{phase.label}</div>
-        <div className="desc">{phase.trainingFokus}</div>
+        <div className="desc">{phase.kurz}</div>
       </div>
 
       {/* Kennzahlen */}
@@ -349,7 +351,6 @@ export default function Today() {
                   onAddSet={(set) => addTrainingSet(todayKey, rawName, set)}
                   onRemoveSet={(idx) => removeTrainingSet(todayKey, rawName, idx)}
                   lang={lang}
-                  note={i === 0 ? phase.intensityNote : undefined}
                 />
               </div>
             );
@@ -372,15 +373,18 @@ export default function Today() {
             {t("Alle ansehen", lang)}
           </Link>
         </div>
-        <h2 className="sec">{phase.ernaehrungFokus}</h2>
-        {rawPhase.lebensmittel.slice(0, 3).map((item) => (
+        <h2 className="sec">{phase.ernaehrungKurz}</h2>
+        {phaseLebensmittel(rawPhase, profile.dietType).map((item) => (
           <div key={item} className="row">
             <div className="dot ic-orange">{foodEmoji(item)}</div>
             <div className="t">
-              <b>{t(adaptText(item, profile.dietType), lang)}</b>
+              <b>{t(item, lang)}</b>
             </div>
           </div>
         ))}
+        <Link to={mitHerkunft(`/zyklus/${rawPhase.id}`, "/")} className="edit" style={{ display: "inline-block", marginTop: 8 }}>
+          {t("Was über diese Phase bekannt ist →", lang)}
+        </Link>
       </div>
 
       {/* Tagesziele */}

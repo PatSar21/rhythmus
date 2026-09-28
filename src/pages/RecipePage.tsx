@@ -21,6 +21,7 @@ import {
 } from "../lib/nutrition";
 import { SubPage } from "../components/AppScreen";
 import { EditableShoppingList } from "../components/EditableShoppingList";
+import { rezeptHinweis } from "../lib/phaseFakten";
 import { SourceNote } from "../components/Sources";
 import { leseHerkunft, mitHerkunft } from "../lib/herkunft";
 import { datePattern, t } from "../lib/i18n";
@@ -106,7 +107,7 @@ export default function RecipePage() {
             ~{getMealCalories(calorieTarget, recipe)} {t("kcal", lang)}
           </span>
         </div>
-        <p style={{ fontSize: 12.5, lineHeight: 1.6, color: "var(--ink)", margin: 0 }}>{phase.ernaehrungFokus}</p>
+        <p style={{ fontSize: 12.5, lineHeight: 1.6, color: "var(--ink)", margin: 0 }}>{rezeptHinweis(phase.id, lang)}</p>
       </div>
 
       <div className="card">

@@ -191,7 +191,7 @@ export default function PrivacyPage() {
       <Abschnitt titel="9. Keine automatisierte Entscheidungsfindung">
         <P>
           Es findet keine automatisierte Entscheidungsfindung und kein Profiling im Sinne von Art. 22 DSGVO statt.
-          Empfehlungen zu Ernährung, Training und Supplementen entstehen auf deinem Gerät aus deinen eigenen Eingaben
+          Angaben zu Ernährung, Training und Supplementen entstehen auf deinem Gerät aus deinen eigenen Eingaben
           und festen Regeln.
         </P>
       </Abschnitt>

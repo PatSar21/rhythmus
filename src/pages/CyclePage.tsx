@@ -217,6 +217,9 @@ export default function CyclePage() {
               <div className="t">
                 <b>{t("Errechneter Eisprung", lang)}</b>
                 <span>{format(prediction.ovulationDate, datePattern("d. MMMM", lang), { locale })}</span>
+                {/* Malliou-Becher et al. 2026: Der Eisprung verschob sich innerhalb eines
+                    Jahres bei mehr als der Haelfte der Frauen um eine Woche oder mehr. */}
+                <span style={{ fontSize: 11 }}>{t("Eine Rechnung, keine Messung – nicht zur Verhütung geeignet.", lang)}</span>
               </div>
               <div className="meta">{formatRelativeDays(prediction.daysUntilOvulation, lang)}</div>
             </div>
@@ -275,14 +278,14 @@ export default function CyclePage() {
                 </div>
                 <div className="row">
                   <div className="t">
-                    <b>{t("Training:", lang)}</b>
-                    <span>{phase.trainingFokus}</span>
+                    <b>{t("Im Körper:", lang)}</b>
+                    <span>{phase.kurz}</span>
                   </div>
                 </div>
                 <div className="row">
                   <div className="t">
                     <b>{t("Ernährung:", lang)}</b>
-                    <span>{phase.ernaehrungFokus}</span>
+                    <span>{phase.ernaehrungKurz}</span>
                   </div>
                 </div>
               </Link>
@@ -291,7 +294,7 @@ export default function CyclePage() {
 
           <div className="hint" style={{ textAlign: "left", padding: "0 2px 8px" }}>
             {t(
-              "Bei hormoneller Verhütung oder unregelmäßigem Zyklus (z. B. in der Perimenopause) sind diese Phasen eine grobe Orientierung – höre auf deine Tagesform.",
+              "Die Phasen sind aus deinen Periodendaten errechnet. Bei hormoneller Verhütung oder unregelmäßigem Zyklus (z. B. in der Perimenopause) sind sie nur eine grobe Rechnung. Tippe auf eine Phase für das, was die Forschung dazu weiß.",
               lang,
             )}
           </div>
@@ -393,8 +396,8 @@ export default function CyclePage() {
             <div className="row">
               <div className="dot ic-orange">🥗</div>
               <div className="t">
-                <b>{selectedPhase.ernaehrungFokus}</b>
-                <span>{selectedPhase.intensityNote}</span>
+                <b>{selectedPhase.ernaehrungKurz}</b>
+                <span>{selectedPhase.kurz}</span>
               </div>
             </div>
             <Link to={`/zyklus/${selectedPhase.id}?date=${toLocalDateKey(selected)}`} className="addset" style={{ display: "block", textAlign: "center", textDecoration: "none" }}>

@@ -62,7 +62,7 @@ export default function NativeWelcome({
       <div className="nw-brand">
         <img src="/logo-mark.png" alt="" />
         <h1>{t("Dein Zyklus. Dein Rhythmus.", lang)}</h1>
-        <p>{t("Kalender, Ernährung, Sport und Zyklus – alles an einem Ort, abgestimmt auf deinen Körper.", lang)}</p>
+        <p>{t("Kalender, Ernährung, Sport und Zyklus an einem Ort: was über deinen Zyklus bekannt ist, und was deine eigenen Einträge zeigen.", lang)}</p>
       </div>
 
       <label className="nw-consent">

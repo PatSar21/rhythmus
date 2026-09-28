@@ -81,11 +81,12 @@ export interface CyclePhase {
   label: string;
   color: string;
   colorSoft: string;
-  trainingFokus: string;
-  ernaehrungFokus: string;
-  intensityNote: string;
+  /** Ein Satz, was im Körper passiert – ohne Anweisung. Ausführlich in `lib/phaseFakten.ts`. */
+  kurz: string;
+  /** Die Ernährungslage in einer Zeile, deckungsgleich mit `phaseFakten`. */
+  ernaehrungKurz: string;
+  /** Nur wo belegt (Menstruation: Eisen). Leer heißt: keine Phasenregel. */
   lebensmittel: string[];
-  meiden: string[];
 }
 
 export interface UserProfile {

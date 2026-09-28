@@ -90,8 +90,8 @@ export default function ImpressumPage() {
       <section className="card">
         <h2 className="sec" style={{ fontSize: 15 }}>Kein Ersatz für ärztlichen Rat</h2>
         <p className="mt-2 text-sm text-ink-soft">
-          Rhythmus ist kein Medizinprodukt und stellt keine Diagnosen. Alle Empfehlungen zu Training, Ernährung und
-          Supplementen sind allgemeine Hinweise und ersetzen keine ärztliche oder therapeutische Beratung. Bei
+          Rhythmus ist kein Medizinprodukt und stellt keine Diagnosen. Alle Angaben zu Training, Ernährung und
+          Supplementen sind allgemeine Informationen und ersetzen keine ärztliche oder therapeutische Beratung. Bei
           Beschwerden, ausbleibender Periode, in der Schwangerschaft oder bei bestehenden Erkrankungen wende dich
           bitte an eine Ärztin oder einen Arzt.
         </p>
