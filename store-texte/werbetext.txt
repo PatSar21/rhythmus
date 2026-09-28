@@ -1,0 +1,96 @@
+================================================================================
+WERBETEXT (Promotional Text) — max. 170 Zeichen, je Sprache ein Feld
+Stand: 27.09.2026
+================================================================================
+
+Das Feld sitzt in App Store Connect ÜBER der Beschreibung. Es ist das einzige,
+das sich ohne neue Version und ohne Prüfung ändern lässt — was du hier
+einträgst, steht binnen Minuten auf der Produktseite.
+
+Von Apples Suche wird dieses Feld NICHT gelesen. Hier gehören keine Suchbegriffe
+hin, sondern der eine Grund, warum jemand die App lädt.
+
+Aufbau, dreiteilig:
+  wofür die App da ist → der Unterschied zu Flo und Clue → das Neueste.
+
+Nur der letzte Teil („Neu: …") wird je Release getauscht.
+
+**Nenne dort nur, was LIVE ist.** Ein Werbetext, der etwas ankündigt, das noch
+in Prüfung liegt, verspricht etwas, das niemand laden kann.
+
+
+################################################################################
+# JETZT EINTRAGEN — live ist 1.5.3 in beiden Stores
+################################################################################
+
+Der bisherige Text nennt noch „eine Sicherung, die von selbst läuft" (1.4.2).
+Das ist zwei Veröffentlichungen alt.
+
+--- DEUTSCH (166 von 170) ---
+
+Zyklus, Training und Essen in einer App – kostenlos, ohne Konto, ohne Werbung. Jede Gesundheitsangabe mit Quelle zum Nachlesen. Neu: Rezeptseiten und Wischnavigation.
+
+--- ENGLISCH (167 von 170) ---
+
+Cycle, training and food in one app — free, no account, no ads. Every health statement comes with a source you can open. New: a page per recipe, and swipe to navigate.
+
+--- SPANISCH (162 von 170) ---
+
+Ciclo, entrenamiento y comida en una app — gratis, sin cuenta, sin anuncios. Cada afirmación con su fuente. Nuevo: una página por receta y navegación al deslizar.
+
+
+################################################################################
+# BEREIT FÜR SPÄTER — erst eintragen, wenn 1.5.6 LIVE ist
+################################################################################
+
+1.5.6 bringt keine neue Funktion, sondern räumt auf: klarere Texte, keine
+ungefragten Vorschläge mehr, Kalender mit Phasenkürzeln und Legende, höherer
+Kontrast im hellen Modus. Das Ehrlichste daran ist, dass nichts mehr
+vorgeschlagen wird — und genau das unterscheidet die App von Flo und Clue.
+
+--- DEUTSCH (163 von 170) ---
+
+Zyklus, Training und Essen in einer App – kostenlos, ohne Konto, ohne Werbung. Jede Gesundheitsangabe mit Quelle zum Nachlesen. Neu: nichts wird dir vorgeschlagen.
+
+--- ENGLISCH (158 von 170) ---
+
+Cycle, training and food in one app — free, no account, no ads. Every health statement comes with a source you can open. New: nothing gets recommended to you.
+
+--- SPANISCH (143 von 170) ---
+
+Ciclo, entrenamiento y comida en una app — gratis, sin cuenta, sin anuncios. Cada afirmación con su fuente. Nuevo: ya no se te recomienda nada.
+
+
+################################################################################
+# GOOGLE PLAY
+################################################################################
+
+Play hat kein Gegenstück zu diesem Feld. Die Kurzbeschreibung (80 Zeichen)
+steht in STORE-LISTING.md, ist auf Suchbegriffe ausgelegt und wird NICHT je
+Release getauscht:
+
+  Zyklustracker mit Periodenkalender, Ernährungsplan und Trainingsplan.
+
+Was bei Play je Version wechselt, ist allein das Feld „Was ist neu" —
+siehe `play-<version>.txt`.
+
+
+################################################################################
+# ABGELÖST — nur als Rückfallebene
+################################################################################
+
+Fassung zu 1.4.2 (automatische Sicherung), galt vom 11.09. bis 27.09.2026:
+
+  DE  … Neu: eine Sicherung, die von selbst läuft.
+  EN  … New: a backup that runs on its own.
+  ES  … Nuevo: una copia de seguridad automática.
+
+Fassung zu 1.4.1 (Erinnerungen und Zyklusverlauf), 08.09. bis 11.09.2026:
+
+  DE  … Neu: Erinnerungen und dein Zyklusverlauf.
+  EN  … New: reminders and your cycle history.
+  ES  … Nuevo: recordatorios e historial de tus ciclos.
+
+Fassung zu 1.0.1, ganz ohne „Neu"-Teil:
+
+  DE  Zyklus, Training und Essen in einer App – kostenlos, ohne Konto, ohne Werbung. Jede Gesundheitsangabe mit Quelle zum Nachlesen, anklickbar direkt zur Studie.

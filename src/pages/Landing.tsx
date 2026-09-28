@@ -4,7 +4,7 @@ import { applyBackup } from "../lib/backup";
 import { useAppState } from "../context/AppState";
 import { t } from "../lib/i18n";
 import { externalLinkProps, wissenLinkProps } from "../lib/openExternal";
-import { APP_STORE_URL } from "../lib/rate";
+import { APP_STORE_URL, PLAY_URL } from "../lib/rate";
 import type { Language } from "../lib/types";
 
 /**
@@ -125,20 +125,27 @@ export default function Landing({
             {t("So funktioniert's", lang)}
           </button>
         </div>
-        {/* Seit dem 05.09.2026 im App Store. Android laeuft noch im
-            geschlossenen Test, deshalb steht hier bewusst nur Apple – eine
-            Play-Schaltflaeche wuerde ins Leere fuehren.
-            Bewusst kein Nachbau des offiziellen Apple-Abzeichens: dessen
+        {/* Seit dem 05.09.2026 im App Store, seit dem 28.09.2026 auch
+            oeffentlich bei Google Play — vorher lief Android im geschlossenen
+            Test, deshalb stand hier lange nur Apple.
+            Bewusst kein Nachbau der offiziellen Store-Abzeichen: deren
             Gestaltung darf nur im Original verwendet werden, ein aehnlich
-            aussehender Eigenbau verstiesse gegen Apples Markenrichtlinien. */}
+            aussehender Eigenbau verstiesse gegen die Markenrichtlinien von
+            Apple und Google. */}
         <div className="storebar">
-          <a className="store-btn" {...externalLinkProps(APP_STORE_URL)}>
-            <span className="store-new">{t("Neu", lang)}</span>
-            {t("Jetzt im App Store laden", lang)}
-            <span aria-hidden="true">→</span>
-          </a>
+          <div className="store-btns">
+            <a className="store-btn" {...externalLinkProps(APP_STORE_URL)}>
+              {t("Jetzt im App Store laden", lang)}
+              <span aria-hidden="true">→</span>
+            </a>
+            <a className="store-btn" {...externalLinkProps(PLAY_URL)}>
+              <span className="store-new">{t("Neu", lang)}</span>
+              {t("Jetzt bei Google Play laden", lang)}
+              <span aria-hidden="true">→</span>
+            </a>
+          </div>
           <p className="store-note">
-            {t("Für Android in Vorbereitung. Im Browser läuft Rhythmus schon jetzt auf jedem Gerät.", lang)}
+            {t("Im Browser läuft Rhythmus ohne Installation auf jedem Gerät.", lang)}
           </p>
         </div>
 

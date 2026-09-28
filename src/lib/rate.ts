@@ -16,7 +16,8 @@ import { REVIEW_ASKED_KEY, sollNachBewertungFragen, tageSeit } from "./reviewPro
 /** Von Apple mit der Veroeffentlichung am 05.09.2026 vergeben. */
 export const APP_STORE_ID = "6804829452";
 
-const PLAY_URL = "https://play.google.com/store/apps/details?id=de.arhythmus.app";
+/** Seit dem 28.09.2026 oeffentlich im Play Store, vorher geschlossener Test. */
+export const PLAY_URL = "https://play.google.com/store/apps/details?id=de.arhythmus.app";
 export const APP_STORE_URL = `https://apps.apple.com/de/app/rhythmus-zyklus-training/id${APP_STORE_ID}`;
 
 /** Die Store-Seite. */

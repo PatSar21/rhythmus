@@ -1740,8 +1740,16 @@ h2.sec {
    zu verdraengen — die Web-App bleibt der Hauptweg. */
 .lp .storebar {
   margin: -34px auto 46px;
-  max-width: 560px;
+  /* 560 reichten fuer einen Knopf. Seit dem 28.09.2026 stehen hier zwei:
+     zusammen 601 px, sie waeren also auch auf dem Desktop umgebrochen. */
+  max-width: 680px;
   text-align: center;
+}
+.lp .store-btns {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  justify-content: center;
 }
 .lp .store-btn {
   display: inline-flex;

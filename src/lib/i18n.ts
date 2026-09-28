@@ -2058,6 +2058,10 @@ const DE_EN: Record<string, string> = {
   "Mach was draus": "Make it yours",
   "Tausch Zutaten, würze anders, nimm mehr oder weniger. Wenn daraus dein Gericht wird, leg es unter Ernährung als eigenes Rezept an – dann steht es dort dauerhaft.": "Swap ingredients, season differently, take more or less. If it turns into your dish, save it under Nutrition as your own recipe — then it stays there for good.",
   "Eigenes Rezept anlegen →": "Save your own recipe →",
+
+  // Play-Store-Schaltflaeche auf der Landingpage, 28.09.2026.
+  "Jetzt bei Google Play laden": "Get it on Google Play",
+  "Im Browser läuft Rhythmus ohne Installation auf jedem Gerät.": "In the browser, Rhythmus runs on any device without installing anything.",
 };
 
 /** Deutsch → Spanisch. Aufbau wie DE_EN; fehlt ein Eintrag, bleibt der deutsche Text stehen. */
@@ -4222,6 +4226,10 @@ const DE_ES: Record<string, string> = {
   "Mach was draus": "Hazla tuya",
   "Tausch Zutaten, würze anders, nimm mehr oder weniger. Wenn daraus dein Gericht wird, leg es unter Ernährung als eigenes Rezept an – dann steht es dort dauerhaft.": "Cambia ingredientes, condimenta de otra forma, pon más o menos. Si acaba siendo tu plato, guárdalo en Alimentación como receta propia: así se queda ahí.",
   "Eigenes Rezept anlegen →": "Crear una receta propia →",
+
+  // Play-Store-Schaltflaeche auf der Landingpage, 28.09.2026.
+  "Jetzt bei Google Play laden": "Descárgala en Google Play",
+  "Im Browser läuft Rhythmus ohne Installation auf jedem Gerät.": "En el navegador, Rhythmus funciona en cualquier dispositivo sin instalar nada.",
 };
 
 const UNIT_EN: Record<string, string> = {
