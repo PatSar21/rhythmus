@@ -1,29 +1,32 @@
 ================================================================================
-PLAY STORE — Version 1.6.0 (versionCode 32)            Stand: 28.09.2026
+PLAY STORE — Version 1.6.0 (versionCode 33)            Stand: 28.09.2026
 ================================================================================
 
 BUNDLE
-  Datei:       ~/Desktop/Rhythmus-1.6.0-code32.aab   (7.216.672 Bytes)
-  Version:     versionName 1.6.0, versionCode 32
+  Datei:       ~/Desktop/Rhythmus-1.6.0-code33.aab   (7.486.986 Bytes)
+  Version:     versionName 1.6.0, versionCode 33
   Signatur:    mit android/rhythmus-upload.jks, jarsigner bestätigt
-  Web-Stand:   assets/index-BXGvYjoJ.js, identisch in dist, beiden Hüllen
+  Web-Stand:   assets/index-_TZnl9yl.js, identisch in dist, beiden Hüllen
                und live auf rhythmus.app
 
 LAGE BEI PLAY
   live        1.5.6 (code 28), laut Store-Seite aktualisiert am 27.09.2026
-  neu         1.6.0 (code 32) – code 29 bis 31 wurden nie hochgeladen – Text beschreibt nur, was nach 1.5.6 kam
+  neu         1.6.0 (code 33) – code 29 bis 32 wurden nie hochgeladen – Text beschreibt nur, was nach 1.5.6 kam
 
-SCREENSHOTS  (Satz 06 zeigt jetzt „Wissen“) neu in play-assets/screenshots-annotated{,-en}/ (beschriftet)
-             und play-assets/screenshots{,-en}/ (ohne Beschriftung).
+SCREENSHOTS  (Satz 06 zeigt jetzt „Wissen“) neu in play-assets/screenshots-annotated{,-en,-es}/ (beschriftet)
+             und play-assets/screenshots{,-en,-es}/ (ohne Beschriftung).
+FEATURE-GRAFIK  neu in allen drei Sprachen: play-assets/feature-graphic-1024x500-{de,en,es}.png
+             (die alte versprach „passend zur Zyklusphase“ – bitte austauschen)
+SPANISCH     neuer Eintrag es-ES: store-texte/play-eintrag-es-ES.txt
              Die alten zeigten gestrichene Aussagen – bitte austauschen.
 
 RELEASENAME  (max. 50 Zeichen)
 
-  1.6.0 (32) Wissen, Sachtexte, Dein Muster
+  1.6.0 (33) Wissen, Sachtexte, Dein Muster
 
 ================================================================================
 VERSIONSHINWEISE — Feld „Was ist neu", max. 500 Zeichen je Sprache
-Gezählt am 28.09.2026: de-DE 407, en-US 413 Zeichen.
+Gezählt am 28.09.2026: de-DE 407, en-US 393, es-ES 482 Zeichen.
 ================================================================================
 
 --- de-DE ---
@@ -35,8 +38,14 @@ Rhythmus beschreibt jetzt, statt anzuweisen: Zu jeder Zyklusphase steht, was die
 
 --- en-US ---
 
-New: the “Knowledge” tab with 20 articles for women (in German for now), including rarely discussed topics like endometriosis, PMDD and perimenopause – every statement sourced.
+New: the “Knowledge” tab with 20 articles for women, including rarely discussed topics like endometriosis, PMDD and perimenopause – every statement sourced.
 
 Rhythmus now describes instead of instructing: each cycle phase shows what research knows. “Your pattern” shows what keeps coming back for you. Life stages and the protein target follow the WHO and DGE, so your protein target is lower.
+
+--- es-ES ---
+
+Nuevo: la pestaña «Conocimiento», con 20 artículos sobre la salud de la mujer, también sobre temas de los que se habla poco, como la endometriosis, el TDPM o la perimenopausia. Cada afirmación con su fuente.
+
+Rhythmus ahora describe en lugar de dar órdenes: cada fase del ciclo muestra lo que sabe la investigación. «Tu patrón» muestra lo que se repite en tu caso. Las etapas vitales y el objetivo de proteína siguen a la OMS y a la DGE, por eso tu objetivo de proteína es más bajo.
 
 ================================================================================

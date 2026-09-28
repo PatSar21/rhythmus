@@ -1,9 +1,10 @@
 ================================================================================
-NEUERUNGEN — Version 1.6.0 (Build 33)   (App Store Connect, je Sprache ein Feld)
+NEUERUNGEN — Version 1.6.0 (Build 34)   (App Store Connect, je Sprache ein Feld)
 ================================================================================
 
-DATEI   ~/Desktop/Rhythmus-1.6.0-build33.ipa  (Apple Distribution, geprüft)
-        Build 30 bis 32 wurden nie hochgeladen (Build 33: mit Wissensbereich und übersetzten Quellenangaben).
+DATEI   ~/Desktop/Rhythmus-1.6.0-build34.ipa  (Apple Distribution, geprüft, 28.09.2026)
+        Build 30 bis 33 wurden nie hochgeladen. Build 34: alle 20 Artikel auch auf
+        Englisch und Spanisch, fachlich durchgesehen, Quellenangaben übersetzt.
 SCREENSHOTS  store-screenshots/6.9-zoll*/ und 6.5-zoll*/ – alle neu, Satz 05 = Wissen
 
 LAGE BEI APPLE (Stand 28.09.2026, per iTunes-API)
@@ -24,7 +25,7 @@ bewusst nicht (siehe Release-Gewohnheiten: nur, was in der App ankommt).
 
 Neu: Wissen
 
-Der Reiter „Supps“ heißt jetzt „Wissen“. Dort stehen 20 Artikel rund um die Frau, auch zu Themen, über die selten gesprochen wird: Endometriose, starke Regelblutung, PMDS, Perimenopause, Beckenboden, Schmerzen beim Sex, Herzinfarkt bei Frauen, Eisenmangel ohne Blutarmut. Jede Aussage mit Quelle, alle Artikel auch offline. Deine Supplement-Liste findest du oben in diesem Reiter.
+Der Reiter „Supps“ heißt jetzt „Wissen“. Dort stehen 20 Artikel rund um die Frau, auch zu Themen, über die selten gesprochen wird: Endometriose, starke Regelblutung, PMDS, Perimenopause, Beckenboden, Schmerzen beim Sex, Herzinfarkt bei Frauen, Eisenmangel ohne Blutarmut. Jede Aussage mit Quelle, alle Artikel auch offline und auch auf Englisch und Spanisch. Deine Supplement-Liste findest du oben in diesem Reiter.
 
 Beschreiben statt anweisen
 
@@ -51,7 +52,7 @@ Beim errechneten Eisprung steht jetzt deutlich, dass er eine Rechnung ist und ni
 
 New: Knowledge
 
-The “Supps” tab is now called “Knowledge”. It holds 20 articles for women, including topics that rarely get talked about: endometriosis, heavy periods, PMDD, perimenopause, the pelvic floor, painful sex, heart attacks in women, iron deficiency without anaemia. Every statement has a source, and all articles work offline. The articles are in German for now. Your supplement list is at the top of this tab.
+The “Supps” tab is now called “Knowledge”. It holds 20 articles for women, including topics that rarely get talked about: endometriosis, heavy periods, PMDD, perimenopause, the pelvic floor, painful sex, heart attacks in women, iron deficiency without anaemia. Every statement has a source, and all articles work offline, in English, German and Spanish. Your supplement list is at the top of this tab.
 
 Describing, not instructing
 
@@ -78,7 +79,7 @@ The calculated ovulation now clearly says it is a calculation and not suitable f
 
 Nuevo: Conocimiento
 
-La pestaña «Supps» ahora se llama «Conocimiento». Allí hay 20 artículos sobre la salud de la mujer, también sobre temas de los que se habla poco: endometriosis, regla abundante, TDPM, perimenopausia, suelo pélvico, dolor en las relaciones sexuales, infarto en mujeres, falta de hierro sin anemia. Cada afirmación con su fuente, todos los artículos también sin conexión. Por ahora, los artículos están en alemán. Tu lista de suplementos está arriba del todo en esta pestaña.
+La pestaña «Supps» ahora se llama «Conocimiento». Allí hay 20 artículos sobre la salud de la mujer, también sobre temas de los que se habla poco: endometriosis, regla abundante, TDPM, perimenopausia, suelo pélvico, dolor en las relaciones sexuales, infarto en mujeres, falta de hierro sin anemia. Cada afirmación con su fuente, todos los artículos también sin conexión y en español, alemán e inglés. Tu lista de suplementos está arriba del todo en esta pestaña.
 
 Describir, no dar órdenes
 

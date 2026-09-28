@@ -6,7 +6,7 @@ eine Datei je Version und Store.
 | Datei | Store | Sprachen |
 | --- | --- | --- |
 | `neuerungen-<version>.txt` | App Store Connect | Deutsch, Englisch, Spanisch |
-| `play-<version>.txt` | Google Play Console | de-DE, en-US |
+| `play-<version>.txt` | Google Play Console | de-DE, en-US, ab 1.6.0 es-ES |
 
 **Warum sie hier liegen und nicht auf dem Schreibtisch:** Ein Versionstext
 beschreibt einen bestimmten Stand des Codes. Liegt er daneben statt darin,
