@@ -1,0 +1,118 @@
+================================================================================
+NEUERUNGEN — Version 1.6.0 (Build 34), App Store Connect, FERTIG FÜR FALL C
+================================================================================
+
+Bei Apple ist 1.5.3 live, 1.5.4–1.5.6 wurden nie eingereicht (Stand 28.09.2026).
+Deshalb trägt jedes Feld den 1.6.0-Text plus eine Kurzfassung von 1.5.4–1.5.6.
+Der volle 1.5.6-Text hätte das Apple-Limit von 4000 Zeichen überschritten.
+
+--- DEUTSCH --- (Deutsch, 3071 / 4000 Zeichen)
+
+Neu: Wissen
+
+Der Reiter „Supps“ heißt jetzt „Wissen“. Dort stehen 20 Artikel rund um die Frau, auch zu Themen, über die selten gesprochen wird: Endometriose, starke Regelblutung, PMDS, Perimenopause, Beckenboden, Schmerzen beim Sex, Herzinfarkt bei Frauen, Eisenmangel ohne Blutarmut. Jede Aussage mit Quelle, alle Artikel auch offline und auch auf Englisch und Spanisch. Deine Supplement-Liste findest du oben in diesem Reiter.
+
+Beschreiben statt anweisen
+
+Rhythmus sagt dir nicht mehr, wie du in welcher Zyklusphase trainieren sollst. Eine randomisierte Studie von 2026 hat „schwer in der ersten, leicht in der zweiten Zyklushälfte“ getestet und keinen Vorteil gefunden. Stattdessen steht zu jeder Phase, was die Forschung weiß: mit Einstufung (belegt, kleiner Effekt, nicht belegt) und Quelle zu jeder Aussage. Dein Wochenplan bleibt, wie du ihn eingestellt hast.
+
+Dein Muster
+
+Nach einigen Zyklen zeigt der Verlauf, ob deine Energie oder ein Symptom an derselben Stelle im Zyklus wiederkehrt – mit Zahlen, ohne Deutung. Wochentage werden herausgerechnet, und gemeldet wird nur, was sich zweimal hintereinander bestätigt. Die bisherige Auswertung „Was auffällt“ hat zu schnell Muster gesehen; sie ist ersetzt.
+
+Lebensphasen nach WHO und DGE
+
+Bewegung, Kalzium, Schwangerschaft und Stillzeit stehen jetzt mit den Werten der WHO und der Deutschen Gesellschaft für Ernährung da. Einige frühere Angaben waren zu hoch oder falsch, etwa beim Kalzium und beim Energiebedarf in der Schwangerschaft. Unter Ernährung stehen nur noch die offiziell empfohlenen Ergänzungen: Folsäure, Jod, Vitamin D.
+
+Dein Proteinziel ist niedriger
+
+Es richtet sich jetzt nach der DGE: 0,8 g pro kg, ab 65 Jahren 1,0 g. Vorher haben wir Werte für Leistungssportlerinnen genommen. Wer regelmäßig Kraft trainiert, sieht die höhere Spanne als Hinweis darunter.
+
+Außerdem
+
+Beim errechneten Eisprung steht jetzt deutlich, dass er eine Rechnung ist und nicht zur Verhütung taugt.
+
+
+Außerdem neu seit Version 1.5.3
+
+• Die Supplement-Liste startet leer: Dort steht nur, was du selbst hinlegst. Das Blueprint-Protokoll bleibt als Katalog zum Nachschlagen. Was du schon abgehakt oder geändert hattest, bleibt erhalten. Auch die Erinnerung auf der Startseite zeigt nur noch deine eigene Liste.
+• Die Rezepte sind Ideen: Salz, Gewürze und Öl stehen bewusst nicht in den Zutatenlisten, und jede Rezeptseite sagt jetzt, dass du würzen, tauschen und ergänzen darfst.
+• Der Kalender zeigt die Phase auch als Buchstaben (M, F, O, L) und hat eine Legende. VoiceOver liest jeden Tag mit seiner Phase vor.
+• „Periode eintragen“ heißt überall gleich und ist nur rund um den erwarteten Beginn hervorgehoben. An Ruhetagen gibt es nichts mehr abzuhaken.
+• Kleiner Text ist im hellen Design besser lesbar. Mit „Bewegung reduzieren“ in den Bedienungshilfen gibt es keine Animationen mehr.
+• Das Profil erinnert dich an die Sicherung, die Einstellungen zeigen, was noch nicht gespeichert ist.
+• Die Übernahme aus alten Konten ist entfallen, denn diese Konten gibt es nicht mehr. „Abmelden“ heißt jetzt „Zum Startbildschirm“.
+
+--- ENGLISCH --- (Englisch (USA), 2894 / 4000 Zeichen)
+
+New: Knowledge
+
+The “Supps” tab is now called “Knowledge”. It holds 20 articles for women, including topics that rarely get talked about: endometriosis, heavy periods, PMDD, perimenopause, the pelvic floor, painful sex, heart attacks in women, iron deficiency without anaemia. Every statement has a source, and all articles work offline, in English, German and Spanish. Your supplement list is at the top of this tab.
+
+Describing, not instructing
+
+Rhythmus no longer tells you how to train in each cycle phase. A randomised trial from 2026 tested “train hard in the first half of the cycle, easy in the second” and found no benefit. Instead, each phase shows what research knows, with a rating (established, small effect, not supported) and a source for every statement. Your weekly plan stays the way you set it up.
+
+Your pattern
+
+After a few cycles, History shows whether your energy or a symptom keeps coming back at the same point in your cycle – with numbers, no interpretation. Weekdays are factored out, and only what holds up twice in a row is reported. The previous “What stands out” analysis saw patterns too quickly; it has been replaced.
+
+Life stages based on WHO and DGE
+
+Exercise, calcium, pregnancy and breastfeeding now use the figures of the WHO and the German Nutrition Society. Some earlier numbers were too high or wrong, for example for calcium and for energy needs in pregnancy. Under Nutrition, only the officially recommended supplements remain: folic acid, iodine, vitamin D.
+
+Your protein target is lower
+
+It now follows the DGE: 0.8 g per kg, 1.0 g from age 65. Before, we used figures for competitive athletes. If you do regular strength training, you'll see the higher range as a note below.
+
+Also
+
+The calculated ovulation now clearly says it is a calculation and not suitable for contraception.
+
+
+Also new since version 1.5.3
+
+• The supplements list starts empty: it only holds what you put there yourself. The Blueprint protocol stays as a catalogue to look things up in. Anything you had already ticked off or changed carries over. The reminder on the Today page now only shows your own list, too.
+• The recipes are ideas: salt, spices and oil are left out of the ingredient lists on purpose, and every recipe page now says you can season, swap and add.
+• The calendar also shows the phase as a letter (M, F, O, L) and has a legend. VoiceOver reads each day together with its phase.
+• “Log your period” is called the same everywhere and is only highlighted around the expected start. Rest days have nothing left to tick off.
+• Small text is easier to read in the light theme. With “Reduce Motion” turned on in Accessibility, there are no more animations.
+• Your profile reminds you to back up, and Settings shows what hasn't been saved yet.
+• Importing from old accounts is gone, because those accounts no longer exist. “Sign out” is now “Back to start screen”.
+
+--- SPANISCH --- (Spanisch (Spanien), 3083 / 4000 Zeichen)
+
+Nuevo: Conocimiento
+
+La pestaña «Supps» ahora se llama «Conocimiento». Allí hay 20 artículos sobre la salud de la mujer, también sobre temas de los que se habla poco: endometriosis, regla abundante, TDPM, perimenopausia, suelo pélvico, dolor en las relaciones sexuales, infarto en mujeres, falta de hierro sin anemia. Cada afirmación con su fuente, todos los artículos también sin conexión y en español, alemán e inglés. Tu lista de suplementos está arriba del todo en esta pestaña.
+
+Describir, no dar órdenes
+
+Rhythmus ya no te dice cómo entrenar en cada fase del ciclo. Un ensayo aleatorizado de 2026 probó «entrenar duro en la primera mitad del ciclo y suave en la segunda» y no encontró ninguna ventaja. En su lugar, cada fase muestra lo que sabe la investigación, con una valoración (demostrado, efecto pequeño, sin respaldo) y la fuente de cada afirmación. Tu plan semanal se queda como lo configuraste.
+
+Tu patrón
+
+Tras algunos ciclos, el historial muestra si tu energía o algún síntoma se repite en el mismo momento del ciclo, con cifras y sin interpretaciones. Los días de la semana se descuentan y solo se señala lo que se confirma dos veces seguidas. El análisis anterior, «Lo que destaca», veía patrones demasiado rápido; lo hemos sustituido.
+
+Etapas vitales según la OMS y la DGE
+
+El movimiento, el calcio, el embarazo y la lactancia usan ahora las cifras de la OMS y de la Sociedad Alemana de Nutrición. Algunos datos anteriores eran demasiado altos o incorrectos, por ejemplo el calcio y la energía en el embarazo. En Alimentación solo quedan los suplementos recomendados oficialmente: ácido fólico, yodo y vitamina D.
+
+Tu objetivo de proteína es más bajo
+
+Ahora sigue a la DGE: 0,8 g por kg, 1,0 g a partir de los 65. Antes usábamos valores para deportistas de competición. Si entrenas fuerza con regularidad, verás el rango más alto como nota debajo.
+
+Además
+
+La ovulación calculada indica ahora con claridad que es un cálculo y que no sirve como método anticonceptivo.
+
+
+Además, novedades desde la versión 1.5.3
+
+• La lista de suplementos empieza vacía: solo contiene lo que pongas tú. El protocolo Blueprint sigue como catálogo de consulta. Lo que ya hubieras marcado o cambiado se conserva. El recordatorio en Hoy también muestra solo tu propia lista.
+• Las recetas son ideas: la sal, las especias y el aceite no aparecen a propósito en los ingredientes, y cada receta indica ahora que puedes condimentar, cambiar y añadir.
+• El calendario muestra además la fase con una letra (M, F, O, L) y tiene leyenda. VoiceOver lee cada día con su fase.
+• «Registrar la regla» se llama igual en todas partes y solo se destaca en torno al inicio previsto. Los días de descanso ya no tienen nada que marcar.
+• En el tema claro, el texto pequeño se lee mejor. Con «Reducir movimiento» activado en Accesibilidad ya no hay animaciones.
+• Tu perfil te recuerda hacer una copia de seguridad y Ajustes muestra lo que queda sin guardar.
+• Ya no se importan datos de cuentas antiguas, porque esas cuentas ya no existen. «Cerrar sesión» ahora se llama «Volver a la pantalla de inicio».
