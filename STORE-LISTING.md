@@ -157,28 +157,32 @@ Cycle tracker with period calendar, nutrition plan and training plan.
 Rastreador de ciclo con calendario menstrual, dieta y entrenamiento.
 ```
 
-### Beschreibung (deutsch, 1529 / 4000)
+### Beschreibung (deutsch, 1984 / 4000)
 
-Auf Suchbegriffe hin überarbeitet – der Tester-Bericht bemängelte fehlende
-ASO-Optimierung. Die Begriffe stehen dort, wo sie auch inhaltlich hingehören:
-Zyklustracker, Periodenkalender, Zykluskalender, Ernährungsplan, Trainingsplan,
-Menstruation, Follikelphase, Ovulation, Lutealphase, Eisprung.
+Stand 1.6.0 (28.09.2026): „beschreiben statt anweisen". Die frühere Fassung
+versprach „ein Trainingsplan, der sich mit deinem Zyklus verändert" und
+„Menstruation … brauchen Unterschiedliches – Rhythmus rechnet das mit"; das
+trägt die Studienlage nicht (siehe `docs/sachtexte-1.6.0-entwurf.md`). Die
+Suchbegriffe Zyklustracker, Periodenkalender, Zykluskalender, Ernährungsplan,
+Trainingsplan, Menstruation, Follikelphase, Ovulation, Lutealphase, Eisprung
+stehen weiter drin.
 
 ```
-Rhythmus ist dein Zyklustracker mit Periodenkalender – und dazu ein Ernährungs- und Trainingsplan, der sich mit deinem Zyklus verändert.
+Rhythmus ist dein Zyklustracker mit Periodenkalender, dazu Ernährungs- und Trainingsplan. Zu jeder Zyklusphase steht in der App, was die Forschung weiß, mit Quelle und ehrlicher Einstufung.
 
 WAS RHYTHMUS KANN
 
 • Zykluskalender & Periodenkalender: Periode eintragen, Zyklustag und Phase immer im Blick, Eisprung und fruchtbares Fenster berechnet
-• Ernährungsplan: Mahlzeiten und Nährstoffe passend zur Zyklusphase – omnivor, vegetarisch, vegan – mit Einkaufsliste
-• Trainingsplan: Workouts nach Intensität und Trainingstagen, Satz für Satz protokollierbar, zum Abhaken
-• Supplemente: welche Nährstoffe in welcher Phase eine Rolle spielen
-• Energie-Check-in: fühlst du dich schwach, schlägt die App ein sanfteres Training vor
-• Wochenübersicht, Symptomtagebuch, Zyklusstatistik aus deiner eigenen Historie
+• Was bekannt ist: Menstruation, Follikelphase, Ovulation und Lutealphase mit Studienlage bis 2026, jede Aussage mit Quelle – auch dort, wo verbreitete Regeln nicht belegt sind
+• Dein Muster: Nach einigen Zyklen zeigt Rhythmus, ob deine Energie oder ein Symptom an derselben Stelle im Zyklus wiederkehrt. Wochentage werden herausgerechnet, gemeldet wird nur, was sich wiederholt bestätigt
+• Ernährungsplan: Rezeptideen mit Einkaufsliste, auf dein Kalorienziel skaliert – omnivor, vegetarisch, vegan
+• Trainingsplan: dein Wochenplan, Satz für Satz protokollierbar, zum Abhaken. Fühlst du dich schwach, schlägt die App eine sanftere Einheit vor
+• Supplemente: deine eigene Liste, ohne Marken und ohne Vorbelegung
+• Symptomtagebuch, Zyklusstatistik aus deiner eigenen Historie
 
 FÜR WEN
 
-Für Frauen, die Sport machen und merken, dass dieselbe Einheit in der einen Woche leicht fällt und in der nächsten nicht. Menstruation, Follikelphase, Ovulation und Lutealphase brauchen Unterschiedliches – Rhythmus rechnet das mit.
+Für Frauen, die Sport machen und wissen wollen, was über ihren Zyklus tatsächlich bekannt ist – und was ihre eigenen Einträge zeigen. Rhythmus schreibt dir nicht vor, wie du in welcher Phase trainieren sollst: Eine randomisierte Studie von 2026 fand dafür keinen Vorteil.
 
 OHNE KONTO, OHNE TRACKING
 
@@ -188,7 +192,7 @@ Deutsch, Englisch und Spanisch.
 
 Rhythmus ist ein kostenfreies Liebhaberprojekt.
 
-Hinweis: Rhythmus ist kein Medizinprodukt, keine Verhütungsmethode und ersetzt keine ärztliche Beratung.
+Hinweis: Rhythmus ist kein Medizinprodukt, keine Verhütungsmethode und ersetzt keine ärztliche Beratung. Der Eisprung ist eine Rechnung, keine Messung.
 ```
 
 ### Annotierte Store-Screenshots
