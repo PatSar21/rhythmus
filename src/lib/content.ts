@@ -16,103 +16,14 @@ import { t, translateUnit } from "./i18n";
 import { RECIPES } from "./recipes";
 import { tagesnummer, waehleAusPool } from "./mealRotation";
 
+// Nur noch Name und Altersspanne. Die Anweisungslisten ("Krafttraining 4x/Woche",
+// "Kalzium 1200–1500 mg", "+300 kcal ab 2. Trimester", Supplemente nach Profil)
+// sind am 28.09.2026 durch `lib/lebensphasenFakten.ts` ersetzt worden.
 export const LIFE_STAGES: LifeStage[] = [
-  {
-    id: "aufbau",
-    label: "Aufbaujahre",
-    ageRange: "ca. 15–29",
-    tagline: "Knochendichte und Kraft aufbauen, solange das Fenster offen ist.",
-    sport: [
-      "Krafttraining 4x/Woche, Gewicht und Wiederholungen stetig steigern",
-      "2x/Woche gezielt Stoßbelastung: Sprünge, Seilspringen, schwere Kniebeugen",
-      "2x Zone-2-Cardio (30–40 Min) + optional 1x HIIT",
-    ],
-    ernaehrung: [
-      "Kalorien mindestens auf Erhaltungsniveau, kein Dauer-Defizit",
-      "Protein: 1,6–1,8 g pro kg Körpergewicht",
-      "Kalzium: 1000 mg/Tag (Milchprodukte, angereicherte Pflanzendrinks, grünes Blattgemüse)",
-      "Kohlenhydrate hoch an Trainingstagen",
-    ],
-    supplements: [
-      "Vitamin D3, besonders Herbst/Winter",
-      "Kreatin (Menge laut Herstellerangabe)",
-      "Omega-3, falls wenig fetter Fisch",
-      "Eisen nur bei nachgewiesenem Mangel",
-    ],
-    proteinPerKg: 1.7,
-  },
-  {
-    id: "familie",
-    label: "Kernjahre",
-    ageRange: "ca. 28–40",
-    tagline: "Wie die Aufbaujahre, plus Beckenboden- und Belastungsanpassung, falls Schwangerschaft oder Stillzeit ansteht.",
-    sport: [
-      "Ohne Kinderwunsch: wie Aufbaujahre, Volumen an Alltag anpassen",
-      "Schwangerschaft: moderates Krafttraining, keine neuen Höchstlasten, Beckenboden Pflicht – mit Ärztin/Hebamme abstimmen",
-      "Postpartum: erst Rückbildung, dann 6–12 Wochen Beckenboden-/Rumpfreha, danach schrittweiser Aufbau",
-    ],
-    ernaehrung: [
-      "Ohne Schwangerschaft/Stillzeit: wie Aufbaujahre",
-      "Schwangerschaft: ca. +300 kcal ab 2. Trimester, Folsäure, mehr Eisen, kein Alkohol",
-      "Stillzeit: ca. +500 kcal, mehr Flüssigkeit, Folat/Eisen/DHA weiterführen",
-    ],
-    supplements: [
-      "Kinderwunsch/Schwangerschaft: Folsäure, Jod, DHA – mit Ärztin abstimmen",
-      "Kreatin & hochdosierte Supplements in Schwangerschaft pausieren",
-      "Stillzeit: Vitamin D3, DHA, Jod fortführen",
-    ],
-    proteinPerKg: 1.7,
-  },
-  {
-    id: "perimenopause",
-    label: "Perimenopause",
-    ageRange: "ca. 38–50",
-    tagline: "Jetzt intensivieren statt kürzertreten – das schützt Muskeln und Knochen am wirksamsten.",
-    sport: [
-      "Krafttraining 4x/Woche, Gewichte eher steigern als reduzieren",
-      "Fokus auf Grundübungen: Kniebeugen, Kreuzheben, Rudern, Drücken",
-      "Stoßbelastung für Knochendichte beibehalten",
-      "Deload-Wochen häufiger einplanen, Regeneration ernster nehmen",
-    ],
-    ernaehrung: [
-      "Protein hoch: 1,8–2,0 g pro kg Körpergewicht",
-      "Fokus auf Nährstoffdichte statt Kalorienreduktion",
-      "Kalzium 1200 mg/Tag",
-      "Ballaststoffe hoch für Blutzuckerstabilität",
-    ],
-    supplements: [
-      "Vitamin D3 + K2",
-      "Kreatin (Menge laut Herstellerangabe)",
-      "Magnesium – trägt zur normalen Funktion des Nervensystems bei",
-      "Omega-3, B-Vitamin-Komplex – tragen zur normalen psychischen Funktion bei",
-    ],
-    proteinPerKg: 1.9,
-  },
-  {
-    id: "menopause",
-    label: "Menopause & danach",
-    ageRange: "50+",
-    tagline: "Knochendichte und Herz-Kreislauf werden gleichrangig zur Priorität Nummer eins.",
-    sport: [
-      "Krafttraining 3–4x/Woche, schwer, große Muskelgruppen",
-      "Stoßbelastung soweit gelenkgesund vertretbar",
-      "Cardio hochfahren: 150 Min/Woche moderat + 2x Zone-2 lang",
-      "Gleichgewichtstraining aktiv einbauen",
-    ],
-    ernaehrung: [
-      "Protein sehr hoch: 1,8–2,2 g pro kg Körpergewicht",
-      "Kalzium 1200–1500 mg/Tag",
-      "Herzgesunde Fette priorisieren (Omega-3, Olivenöl)",
-      "Nährstoffdichte pro Kalorie erhöhen, nicht nur weniger essen",
-    ],
-    supplements: [
-      "Vitamin D3 + K2",
-      "Kalzium, falls Ernährung nicht ausreicht",
-      "Kreatin und Vitamin B12",
-      "Hormonersatztherapie ist ärztliche Entscheidung, kein Supplement – als Thema mit der Gynäkologin ansprechen",
-    ],
-    proteinPerKg: 2.0,
-  },
+  { id: "aufbau", label: "Aufbaujahre", ageRange: "ca. 15–29" },
+  { id: "familie", label: "Kernjahre", ageRange: "ca. 28–40" },
+  { id: "perimenopause", label: "Perimenopause", ageRange: "ca. 38–50" },
+  { id: "menopause", label: "Menopause & danach", ageRange: "50+" },
 ];
 
 // Seit 1.6.0 beschreibend statt anweisend – siehe `lib/phaseFakten.ts` und
@@ -383,10 +294,6 @@ export function translateLifeStage(stage: LifeStage, lang: Language): LifeStage 
     ...stage,
     label: t(stage.label, lang),
     ageRange: t(stage.ageRange, lang),
-    tagline: t(stage.tagline, lang),
-    sport: stage.sport.map((s) => t(s, lang)),
-    ernaehrung: stage.ernaehrung.map((s) => t(s, lang)),
-    supplements: stage.supplements.map((s) => t(s, lang)),
   };
 }
 

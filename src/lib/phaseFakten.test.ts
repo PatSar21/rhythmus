@@ -83,6 +83,14 @@ describe("Gestrichene Anweisungen bleiben gestrichen", () => {
     /entzündungshemmend/,
     /Schwerste Einheiten in die Follikelphase/,
     /um ca\. 20 % reduzieren/,
+    // Lebensphasen, gestrichen am 28.09.2026 (docs/lebensphasen-1.6.0-entwurf.md)
+    /Krafttraining 4x\/Woche/,
+    /Kalzium:? 1200/,
+    /1200–1500 mg/,
+    /\+300 kcal ab 2\. Trimester/,
+    /Beckenboden Pflicht/,
+    /6–12 Wochen Beckenboden/,
+    /Jetzt intensivieren statt kürzertreten/,
   ];
 
   function dateien(dir: string): string[] {

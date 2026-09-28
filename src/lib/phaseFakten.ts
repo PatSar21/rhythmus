@@ -58,6 +58,14 @@ const KURZ_INSTITUTION: Partial<Record<SourceId, string>> = {
   clevelandCycle: "Cleveland Clinic: Menstrual Cycle",
   clevelandLuteal: "Cleveland Clinic: Luteal Phase",
   dgeEisen: "DGE: Referenzwerte Eisen",
+  dgeCalcium: "DGE: Referenzwerte Calcium",
+  dgeProtein: "DGE: Referenzwerte Protein",
+  dgeEnergie: "DGE: Referenzwerte Energie",
+  dgeFolat: "DGE: Referenzwerte Folat",
+  dgeJod: "DGE: Referenzwerte Jod",
+  dgeVitaminD: "DGE: Referenzwerte Vitamin D",
+  who2020: "WHO-Leitlinie 2020",
+  acog2020: "ACOG 2020",
 };
 
 /** Kurzbeleg für die Zeile unter einem Absatz: "D'Souza et al. 2026". */

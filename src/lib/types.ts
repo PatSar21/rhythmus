@@ -15,12 +15,8 @@ export interface LifeStage {
   id: LifeStageId;
   label: string;
   ageRange: string;
-  tagline: string;
-  sport: string[];
-  ernaehrung: string[];
-  supplements: string[];
-  /** Mittelwert aus der empfohlenen Proteinspanne dieser Phase, in g pro kg Körpergewicht. */
-  proteinPerKg: number;
+  // Beschreibung, Bewegung, Ernährung und Nährstoffe stehen seit 1.6.0 mit
+  // Quellen in `lib/lebensphasenFakten.ts`; das Proteinziel rechnet nach DGE.
 }
 
 export interface Exercise {

@@ -1,8 +1,7 @@
 /**
  * Symbol zu einer Listenzeile, nach Stichwort statt immer dasselbe.
  *
- * Vorher trug jede Zeile unter "Ernaehrung heute" ein 🥗 und jede Zeile im
- * Trainingsfokus ein 🎯 — drei-, viermal untereinander. Das las sich wie ein
+ * Vorher trug jede Zeile unter "Ernaehrung heute" ein 🥗 — drei-, viermal untereinander. Das las sich wie ein
  * Platzhalter. Gesucht wird im deutschen Originaltext (vor der Uebersetzung),
  * die erste passende Regel gewinnt; ohne Treffer bleibt das bisherige Symbol.
  */
@@ -28,14 +27,6 @@ const ESSEN: Regel[] = [
   [/schwangerschaft|stillzeit|folsäure/i, "🤰"],
 ];
 
-const SPORT: Regel[] = [
-  [/zone-2|cardio|hiit|ausdauer/i, "🏃‍♀️"],
-  [/sprünge|seilspringen|stoßbelastung/i, "🦘"],
-  [/gleichgewicht|balance/i, "🧘‍♀️"],
-  [/deload|regeneration|rückbildung|beckenboden/i, "🌙"],
-  [/follikelphase|ovulation|zyklus/i, "🗓️"],
-  [/kraft|kniebeugen|kreuzheben|grundübungen|gewicht/i, "🏋️‍♀️"],
-];
 
 function finde(text: string, regeln: Regel[], rueckfall: string): string {
   for (const [muster, symbol] of regeln) if (muster.test(text)) return symbol;
@@ -43,4 +34,3 @@ function finde(text: string, regeln: Regel[], rueckfall: string): string {
 }
 
 export const foodEmoji = (text: string) => finde(text, ESSEN, "🥗");
-export const sportEmoji = (text: string) => finde(text, SPORT, "🎯");

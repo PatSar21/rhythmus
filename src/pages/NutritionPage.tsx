@@ -1,3 +1,4 @@
+import { PROTEIN_HINWEIS } from "../lib/lebensphasenFakten";
 import { useState } from "react";
 import { Link, useSearchParams } from "react-router-dom";
 import { useAppState } from "../context/AppState";
@@ -20,9 +21,8 @@ import {
 } from "../lib/nutrition";
 import { EditableShoppingList } from "../components/EditableShoppingList";
 import { AppScreen } from "../components/AppScreen";
-import { foodEmoji } from "../lib/emoji";
 import { rezeptHinweis } from "../lib/phaseFakten";
-import { FocusList } from "../components/FocusList";
+import { LebensphaseFakten } from "../components/LebensphaseFakten";
 import { t } from "../lib/i18n";
 import type { MealType } from "../lib/types";
 import { SourceNote } from "../components/Sources";
@@ -225,6 +225,7 @@ export default function NutritionPage() {
               <div className="gi ic-coral">🫘</div>
               <div className="gt">
                 <b>{t("Protein / Tag", lang)}</b>
+                <span style={{ fontSize: 11, color: "var(--muted)", lineHeight: 1.4 }}>{PROTEIN_HINWEIS[lang]}</span>
               </div>
               <div className="gv">{targets.proteinTargetG} g</div>
             </div>
@@ -354,25 +355,28 @@ export default function NutritionPage() {
             )}
           </div>
 
-          <div className="card">
-            <div className="card-h">
-              {t("Grundsätze für", lang)} {lifeStage.label}
-            </div>
-            <FocusList items={getLifeStage(profile.lifeStage).ernaehrung} icon={foodEmoji} lang={lang} />
-          </div>
+          <LebensphaseFakten
+            stage={profile.lifeStage}
+            lang={lang}
+            themen={["ernaehrung"]}
+            titel={`${t("Lebensphase", lang)}: ${lifeStage.label}`}
+          />
 
-          <div className="card">
-            <div className="card-h">
-              {t("Supplemente", lang)}
-              <Link to="/supplemente" className="edit">
-                {t("Alle ansehen", lang)}
+          {/* Nur, was eine offizielle Stelle als Ergaenzung empfiehlt (Folsaeure,
+              Jod, Vitamin D bei fehlender Eigenbildung). Vorher standen hier
+              Kreatin, Omega-3, B-Komplex … nach Profil – das widersprach dem
+              Grundsatz der Supplementseite "keine Vorbelegung". */}
+          <LebensphaseFakten
+            stage={profile.lifeStage}
+            lang={lang}
+            themen={["naehrstoffe", "vitamind", "hormontherapie"]}
+            titel={t("Supplemente", lang)}
+            kinder={
+              <Link to="/supplemente" className="edit" style={{ display: "inline-block", margin: "4px 0 8px" }}>
+                {t("Zu deiner Supplement-Liste →", lang)}
               </Link>
-            </div>
-            <FocusList items={lifeStage.supplements} icon="🌿" lang={lang} />
-            <div className="infobox">
-              {t("Vor der Einnahme mit Ärztin oder Arzt absprechen, idealerweise nach Blutbild.", lang)}
-            </div>
-          </div>
+            }
+          />
         </>
       )}
 

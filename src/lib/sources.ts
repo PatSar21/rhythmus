@@ -51,7 +51,19 @@ export type SourceId =
   | "loefberg2024"
   | "cochraneTimed2023"
   | "dgeEisen"
-  | "clevelandCycle";
+  | "clevelandCycle"
+  | "who2020"
+  | "acog2020"
+  | "hejazi2025"
+  | "gonzalezgalvez2024"
+  | "woodley2020"
+  | "weaver2016"
+  | "dgeCalcium"
+  | "dgeProtein"
+  | "dgeEnergie"
+  | "dgeFolat"
+  | "dgeJod"
+  | "dgeVitaminD";
 
 export interface Source {
   /** Autorinnen, Autoren oder Herausgeber, mit Jahr. */
@@ -261,6 +273,78 @@ export const SOURCES: Record<SourceId, Source> = {
     publisher: "Cleveland Clinic",
     url: "https://my.clevelandclinic.org/health/articles/10132-menstrual-cycle",
   },
+  who2020: {
+    authors: "Bull, F. C., Al-Ansari, S. S., Biddle, S. et al. (2020)",
+    title: "World Health Organization 2020 guidelines on physical activity and sedentary behaviour",
+    publisher: "British Journal of Sports Medicine 54(24), 1451–1462",
+    url: "https://pubmed.ncbi.nlm.nih.gov/33239350/",
+  },
+  acog2020: {
+    authors: "American College of Obstetricians and Gynecologists (2020)",
+    title: "Physical Activity and Exercise During Pregnancy and the Postpartum Period: ACOG Committee Opinion, Number 804",
+    publisher: "Obstetrics & Gynecology 135(4), e178–e188",
+    url: "https://pubmed.ncbi.nlm.nih.gov/32217980/",
+  },
+  hejazi2025: {
+    authors: "Hejazi, K., Rahimi, G. R. M. & Hofmeister, M. (2025)",
+    title: "Impact of exercise modalities on bone health: a meta-analysis of aerobic, resistance, and combined training on bone mineral density in postmenopausal women",
+    publisher: "Archives of Osteoporosis 20(1), 105",
+    url: "https://pubmed.ncbi.nlm.nih.gov/40715912/",
+  },
+  gonzalezgalvez2024: {
+    authors: "González-Gálvez, N., Moreno-Torres, J. M. & Vaquero-Cristóbal, R. (2024)",
+    title: "Resistance training effects on healthy postmenopausal women: a systematic review with meta-analysis",
+    publisher: "Climacteric 27(3), 296–304",
+    url: "https://pubmed.ncbi.nlm.nih.gov/38353251/",
+  },
+  woodley2020: {
+    authors: "Woodley, S. J., Lawrenson, P., Boyle, R. et al. (2020)",
+    title: "Pelvic floor muscle training for preventing and treating urinary and faecal incontinence in antenatal and postnatal women",
+    publisher: "Cochrane Database of Systematic Reviews 5, CD007471",
+    url: "https://pubmed.ncbi.nlm.nih.gov/32378735/",
+  },
+  weaver2016: {
+    authors: "Weaver, C. M., Gordon, C. M., Janz, K. F. et al. (2016)",
+    title: "The National Osteoporosis Foundation's position statement on peak bone mass development and lifestyle factors",
+    publisher: "Osteoporosis International 27(4), 1281–1386",
+    url: "https://pubmed.ncbi.nlm.nih.gov/26856587/",
+  },
+  dgeCalcium: {
+    authors: "Deutsche Gesellschaft für Ernährung (Ableitung 2013)",
+    title: "Referenzwerte für die Nährstoffzufuhr: Calcium",
+    publisher: "DGE",
+    url: "https://www.dge.de/wissenschaft/referenzwerte/calcium/",
+  },
+  dgeProtein: {
+    authors: "Deutsche Gesellschaft für Ernährung (Ableitung 2017)",
+    title: "Referenzwerte für die Nährstoffzufuhr: Protein",
+    publisher: "DGE",
+    url: "https://www.dge.de/wissenschaft/referenzwerte/protein/",
+  },
+  dgeEnergie: {
+    authors: "Deutsche Gesellschaft für Ernährung (Ableitung 2015)",
+    title: "Referenzwerte für die Nährstoffzufuhr: Energie",
+    publisher: "DGE",
+    url: "https://www.dge.de/wissenschaft/referenzwerte/energie/",
+  },
+  dgeFolat: {
+    authors: "Deutsche Gesellschaft für Ernährung (Ableitung 2015)",
+    title: "Referenzwerte für die Nährstoffzufuhr: Folat",
+    publisher: "DGE",
+    url: "https://www.dge.de/wissenschaft/referenzwerte/folat/",
+  },
+  dgeJod: {
+    authors: "Deutsche Gesellschaft für Ernährung (Ableitung 2025)",
+    title: "Referenzwerte für die Nährstoffzufuhr: Jod",
+    publisher: "DGE",
+    url: "https://www.dge.de/wissenschaft/referenzwerte/jod/",
+  },
+  dgeVitaminD: {
+    authors: "Deutsche Gesellschaft für Ernährung (Ableitung 2012)",
+    title: "Referenzwerte für die Nährstoffzufuhr: Vitamin D",
+    publisher: "DGE",
+    url: "https://www.dge.de/wissenschaft/referenzwerte/vitamin-d/",
+  },
 };
 
 /** Reihenfolge der vollstaendigen Liste auf der Hilfe-Seite. */
@@ -276,6 +360,18 @@ export const ALL_SOURCE_IDS: SourceId[] = [
   "loefberg2024",
   "clevelandCycle",
   "dgeEisen",
+  "who2020",
+  "acog2020",
+  "hejazi2025",
+  "gonzalezgalvez2024",
+  "woodley2020",
+  "weaver2016",
+  "dgeCalcium",
+  "dgeProtein",
+  "dgeEnergie",
+  "dgeFolat",
+  "dgeJod",
+  "dgeVitaminD",
   "sims2023",
   "jaeger2017",
   "mifflin1990",
@@ -330,6 +426,13 @@ export const SOURCES_BY_TOPIC: Record<SourceTopic, SourceId[]> = {
     "sims2023",
     "jaeger2017",
     "mifflin1990",
+    "dgeProtein",
+    "dgeCalcium",
+    "dgeEnergie",
+    "dgeFolat",
+    "dgeJod",
+    "dgeVitaminD",
+    "weaver2016",
     "dgeEisen",
     "hurtova2026",
     "loefberg2024",
@@ -344,5 +447,17 @@ export const SOURCES_BY_TOPIC: Record<SourceTopic, SourceId[]> = {
     "robinson2025",
     "sims2023",
   ],
-  training: ["dsouza2026", "munteanu2026", "schlie2025", "hackney2025", "jaeger2017"],
+  training: [
+    "dsouza2026",
+    "munteanu2026",
+    "schlie2025",
+    "hackney2025",
+    "who2020",
+    "acog2020",
+    "hejazi2025",
+    "gonzalezgalvez2024",
+    "woodley2020",
+    "weaver2016",
+    "sims2023",
+  ],
 };

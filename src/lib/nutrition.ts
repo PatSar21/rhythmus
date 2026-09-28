@@ -64,7 +64,26 @@ export function getBmiCategory(bmi: number, lang: Language): string {
   return t("Adipositas", lang);
 }
 
-export function getNutritionTargets(profile: UserProfile, lifeStage: LifeStage): NutritionTargets {
+/**
+ * Proteinziel nach DGE (Referenzwerte Protein, Ableitung 2017): 0,8 g pro kg,
+ * ab 65 Jahren 1,0 g. Bei einem BMI über 25 rechnet die DGE mit dem
+ * Normalgewicht (Fußnote a) – hier das Gewicht bei BMI 25.
+ *
+ * Bis 1.5.x stand hier der Wert der Lebensphase (1,7–2,0 g/kg). Das ist die
+ * Spanne der Sportfachgesellschaft ISSN für Kraftsportlerinnen; laut DGE
+ * braucht Breitensport keine erhöhte Zufuhr. Die ISSN-Spanne steht jetzt als
+ * Hinweis unter dem Ziel (`PROTEIN_HINWEIS`), statt als Zahl für alle.
+ */
+export function proteinZielG(weightKg: number, heightCm: number, age: number): number {
+  const proKg = age >= 65 ? 1.0 : 0.8;
+  const hoeheM = heightCm / 100;
+  const bezugsgewicht = getBmi(weightKg, heightCm) > 25 ? 25 * hoeheM * hoeheM : weightKg;
+  return proKg * bezugsgewicht;
+}
+
+// Der zweite Parameter ist seit 1.6.0 ungenutzt (Protein hing an der Lebensphase)
+// und bleibt, damit die Aufrufer unveraendert bleiben.
+export function getNutritionTargets(profile: UserProfile, _lifeStage?: LifeStage): NutritionTargets {
   const { weightKg, heightCm, age, targetWeightKg, language, trainingDaysPerWeek, trainingIntensity } = profile;
   const bmi = getBmi(weightKg, heightCm);
   const activityFactor = getActivityFactor(trainingDaysPerWeek, trainingIntensity);
@@ -82,7 +101,7 @@ export function getNutritionTargets(profile: UserProfile, lifeStage: LifeStage):
     calorieTarget = tdee;
   }
 
-  const proteinTargetG = lifeStage.proteinPerKg * weightKg;
+  const proteinTargetG = proteinZielG(weightKg, heightCm, age);
 
   const scaleFactor = Math.min(1.4, Math.max(0.7, calorieTarget / 2000));
 

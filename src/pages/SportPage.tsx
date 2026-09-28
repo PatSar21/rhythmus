@@ -14,8 +14,7 @@ import {
 import { downloadTextFile, formatWorkoutPlanExport } from "../lib/download";
 import { ExerciseLogRow } from "../components/ExerciseLogRow";
 import { AppScreen } from "../components/AppScreen";
-import { sportEmoji } from "../lib/emoji";
-import { FocusList } from "../components/FocusList";
+import { LebensphaseFakten } from "../components/LebensphaseFakten";
 import { PhaseFakten } from "../components/PhaseFakten";
 import { t } from "../lib/i18n";
 import type { Exercise } from "../lib/types";
@@ -112,14 +111,12 @@ export default function SportPage() {
       </div>
       <PhaseFakten phase={phase.id} lang={lang} themen={["training"]} />
 
-      <div className="card">
-        <div className="card-h">
-          {/* Vorher "Dein Trainingsfokus in Kernjahre" – grammatisch schief bei
-              jedem der vier Labels. Der Doppelpunkt loest das ohne Beugung. */}
-          {t("Trainingsfokus", lang)}: {lifeStage.label}
-        </div>
-        <FocusList items={getLifeStage(profile.lifeStage).sport} icon={sportEmoji} lang={lang} />
-      </div>
+      <LebensphaseFakten
+        stage={profile.lifeStage}
+        lang={lang}
+        themen={["worum", "bewegung", "beckenboden"]}
+        titel={`${t("Lebensphase", lang)}: ${lifeStage.label}`}
+      />
 
       <div className="card">
         <div className="card-h">

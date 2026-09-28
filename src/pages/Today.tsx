@@ -1,3 +1,4 @@
+import { PROTEIN_HINWEIS } from "../lib/lebensphasenFakten";
 import { useMemo, useState } from "react";
 import { Link } from "react-router-dom";
 import { addDays, differenceInCalendarDays, format, startOfWeek } from "date-fns";
@@ -413,6 +414,7 @@ export default function Today() {
           <div className="gi ic-coral">🫘</div>
           <div className="gt">
             <b>{t("Protein / Tag", lang)}</b>
+            <span style={{ fontSize: 11, color: "var(--muted)", lineHeight: 1.4 }}>{PROTEIN_HINWEIS[lang]}</span>
           </div>
           <div className="gv">{nutritionTargets.proteinTargetG} g</div>
         </div>

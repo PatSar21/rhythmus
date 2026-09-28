@@ -6,6 +6,8 @@ import type { Language } from "./types";
  * set to English. Unknown strings fall back to German rather than breaking.
  */
 const DE_EN: Record<string, string> = {
+  "Zu deiner Supplement-Liste →":
+    "To your supplement list →",
   "Rezeptideen mit Einkaufsliste, auf dein Kalorienziel skaliert.":
     "Recipe ideas with a shopping list, scaled to your calorie target.",
   "Die Schleimhaut wird abgestoßen":
@@ -2132,6 +2134,8 @@ const DE_EN: Record<string, string> = {
 
 /** Deutsch → Spanisch. Aufbau wie DE_EN; fehlt ein Eintrag, bleibt der deutsche Text stehen. */
 const DE_ES: Record<string, string> = {
+  "Zu deiner Supplement-Liste →":
+    "A tu lista de suplementos →",
   "Rezeptideen mit Einkaufsliste, auf dein Kalorienziel skaliert.":
     "Ideas de recetas con lista de la compra, ajustadas a tu objetivo calórico.",
   "Die Schleimhaut wird abgestoßen":

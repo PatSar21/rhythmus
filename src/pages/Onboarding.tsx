@@ -1,3 +1,4 @@
+import { LP_UNTERTITEL } from "../lib/lebensphasenFakten";
 import { useState } from "react";
 import { useNavigate } from "react-router-dom";
 import { useAppState } from "../context/AppState";
@@ -171,7 +172,7 @@ export default function Onboarding() {
                     {t(s.label, lang)}
                     <span style={{ fontSize: 11, color: "var(--muted)", fontWeight: 500 }}>{t(s.ageRange, lang)}</span>
                   </b>
-                  <span>{t(s.tagline, lang)}</span>
+                  <span>{LP_UNTERTITEL[lang][s.id]}</span>
                 </button>
               ))}
             </div>
