@@ -2163,7 +2163,7 @@ const DE_ES: Record<string, string> = {
   "Jede Aussage mit Quelle. Rhythmus ist kein Medizinprodukt und ersetzt keine ärztliche Beratung.":
     "Cada afirmación con su fuente. Rhythmus no es un producto sanitario y no sustituye el consejo médico.",
   "← Wissen":
-    "← Saber",
+    "← Conocimiento",
   "Diesen Artikel gibt es nicht mehr.":
     "Este artículo ya no existe.",
   "Aktualisiert:":
@@ -2171,9 +2171,9 @@ const DE_ES: Record<string, string> = {
   "Quellen":
     "Fuentes",
   "Ernährung und Wissen":
-    "Alimentación y Saber",
+    "Alimentación y Conocimiento",
   "„Ernährung“ schlägt drei Rezeptideen vor, skaliert auf dein Kalorienziel – mit Einkaufsliste. Unter „Wissen“ findest du Artikel mit Quellen und deine eigene Supplement-Liste.":
-    "«Alimentación» te propone tres ideas de recetas, ajustadas a tu objetivo calórico, con lista de la compra. En «Saber» encontrarás artículos con fuentes y tu propia lista de suplementos.",
+    "«Alimentación» te propone tres ideas de recetas, ajustadas a tu objetivo calórico, con lista de la compra. En «Conocimiento» encontrarás artículos con fuentes y tu propia lista de suplementos.",
   "Zu deiner Supplement-Liste →":
     "A tu lista de suplementos →",
   "Rezeptideen mit Einkaufsliste, auf dein Kalorienziel skaliert.":

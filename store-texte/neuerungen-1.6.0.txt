@@ -75,9 +75,9 @@ The calculated ovulation now clearly says it is a calculation and not suitable f
 
 --- SPANISCH ---
 
-Nuevo: Saber
+Nuevo: Conocimiento
 
-La pestaña «Supps» ahora se llama «Saber». Allí hay 20 artículos sobre la salud de la mujer, también sobre temas de los que se habla poco: endometriosis, regla abundante, TDPM, perimenopausia, suelo pélvico, dolor en las relaciones sexuales, infarto en mujeres, falta de hierro sin anemia. Cada afirmación con su fuente, todos los artículos también sin conexión. Por ahora, los artículos están en alemán. Tu lista de suplementos está arriba del todo en esta pestaña.
+La pestaña «Supps» ahora se llama «Conocimiento». Allí hay 20 artículos sobre la salud de la mujer, también sobre temas de los que se habla poco: endometriosis, regla abundante, TDPM, perimenopausia, suelo pélvico, dolor en las relaciones sexuales, infarto en mujeres, falta de hierro sin anemia. Cada afirmación con su fuente, todos los artículos también sin conexión. Por ahora, los artículos están en alemán. Tu lista de suplementos está arriba del todo en esta pestaña.
 
 Describir, no dar órdenes
 
