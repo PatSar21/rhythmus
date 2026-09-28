@@ -1,12 +1,11 @@
 ================================================================================
-NEUERUNGEN — Version 1.6.0 (Build 34), App Store Connect, FERTIG FÜR FALL C
+NEUERUNGEN — Version 1.6.0 (Build 34), App Store Connect — FALL A
 ================================================================================
 
-Bei Apple ist 1.5.3 live, 1.5.4–1.5.6 wurden nie eingereicht (Stand 28.09.2026).
-Deshalb trägt jedes Feld den 1.6.0-Text plus eine Kurzfassung von 1.5.4–1.5.6.
-Der volle 1.5.6-Text hätte das Apple-Limit von 4000 Zeichen überschritten.
+1.5.6 ist bei Apple live seit 28.09.2026, 17:04 (iTunes-API). Deshalb steht hier
+nur, was nach 1.5.6 kam. Je Sprache ein Feld „Neuerungen“.
 
---- DEUTSCH --- (Deutsch, 3071 / 4000 Zeichen)
+--- DEUTSCH --- (Deutsch, 1947 / 4000 Zeichen)
 
 Neu: Wissen
 
@@ -32,18 +31,7 @@ Außerdem
 
 Beim errechneten Eisprung steht jetzt deutlich, dass er eine Rechnung ist und nicht zur Verhütung taugt.
 
-
-Außerdem neu seit Version 1.5.3
-
-• Die Supplement-Liste startet leer: Dort steht nur, was du selbst hinlegst. Das Blueprint-Protokoll bleibt als Katalog zum Nachschlagen. Was du schon abgehakt oder geändert hattest, bleibt erhalten. Auch die Erinnerung auf der Startseite zeigt nur noch deine eigene Liste.
-• Die Rezepte sind Ideen: Salz, Gewürze und Öl stehen bewusst nicht in den Zutatenlisten, und jede Rezeptseite sagt jetzt, dass du würzen, tauschen und ergänzen darfst.
-• Der Kalender zeigt die Phase auch als Buchstaben (M, F, O, L) und hat eine Legende. VoiceOver liest jeden Tag mit seiner Phase vor.
-• „Periode eintragen“ heißt überall gleich und ist nur rund um den erwarteten Beginn hervorgehoben. An Ruhetagen gibt es nichts mehr abzuhaken.
-• Kleiner Text ist im hellen Design besser lesbar. Mit „Bewegung reduzieren“ in den Bedienungshilfen gibt es keine Animationen mehr.
-• Das Profil erinnert dich an die Sicherung, die Einstellungen zeigen, was noch nicht gespeichert ist.
-• Die Übernahme aus alten Konten ist entfallen, denn diese Konten gibt es nicht mehr. „Abmelden“ heißt jetzt „Zum Startbildschirm“.
-
---- ENGLISCH --- (Englisch (USA), 2894 / 4000 Zeichen)
+--- ENGLISCH --- (Englisch (USA), 1825 / 4000 Zeichen)
 
 New: Knowledge
 
@@ -69,18 +57,7 @@ Also
 
 The calculated ovulation now clearly says it is a calculation and not suitable for contraception.
 
-
-Also new since version 1.5.3
-
-• The supplements list starts empty: it only holds what you put there yourself. The Blueprint protocol stays as a catalogue to look things up in. Anything you had already ticked off or changed carries over. The reminder on the Today page now only shows your own list, too.
-• The recipes are ideas: salt, spices and oil are left out of the ingredient lists on purpose, and every recipe page now says you can season, swap and add.
-• The calendar also shows the phase as a letter (M, F, O, L) and has a legend. VoiceOver reads each day together with its phase.
-• “Log your period” is called the same everywhere and is only highlighted around the expected start. Rest days have nothing left to tick off.
-• Small text is easier to read in the light theme. With “Reduce Motion” turned on in Accessibility, there are no more animations.
-• Your profile reminds you to back up, and Settings shows what hasn't been saved yet.
-• Importing from old accounts is gone, because those accounts no longer exist. “Sign out” is now “Back to start screen”.
-
---- SPANISCH --- (Spanisch (Spanien), 3083 / 4000 Zeichen)
+--- SPANISCH --- (Spanisch (Spanien), 1986 / 4000 Zeichen)
 
 Nuevo: Conocimiento
 
@@ -105,14 +82,3 @@ Ahora sigue a la DGE: 0,8 g por kg, 1,0 g a partir de los 65. Antes usábamos va
 Además
 
 La ovulación calculada indica ahora con claridad que es un cálculo y que no sirve como método anticonceptivo.
-
-
-Además, novedades desde la versión 1.5.3
-
-• La lista de suplementos empieza vacía: solo contiene lo que pongas tú. El protocolo Blueprint sigue como catálogo de consulta. Lo que ya hubieras marcado o cambiado se conserva. El recordatorio en Hoy también muestra solo tu propia lista.
-• Las recetas son ideas: la sal, las especias y el aceite no aparecen a propósito en los ingredientes, y cada receta indica ahora que puedes condimentar, cambiar y añadir.
-• El calendario muestra además la fase con una letra (M, F, O, L) y tiene leyenda. VoiceOver lee cada día con su fase.
-• «Registrar la regla» se llama igual en todas partes y solo se destaca en torno al inicio previsto. Los días de descanso ya no tienen nada que marcar.
-• En el tema claro, el texto pequeño se lee mejor. Con «Reducir movimiento» activado en Accesibilidad ya no hay animaciones.
-• Tu perfil te recuerda hacer una copia de seguridad y Ajustes muestra lo que queda sin guardar.
-• Ya no se importan datos de cuentas antiguas, porque esas cuentas ya no existen. «Cerrar sesión» ahora se llama «Volver a la pantalla de inicio».

@@ -9,14 +9,15 @@ SCREENSHOTS  store-screenshots/6.9-zoll*/ und 6.5-zoll*/ – alle neu, Satz 05 =
 
 LAGE BEI APPLE (Stand 28.09.2026, per iTunes-API)
   live        1.5.3
-  1.5.6 (Build 29) laut Patrick nirgends hochgeladen → FALL C
+  1.5.6 (Build 29) live seit 28.09.2026, 17:04 → FALL A
+  Fertiger Text: `neuerungen-1.6.0-apple.txt`
 
   FALL A: 1.5.6 ist bei Apple durch (live) → nur den Text unten nehmen.
   FALL B: 1.5.6 liegt noch in Prüfung → erst durchlaufen lassen, dann 1.6.0
           mit dem Text unten einreichen.
   FALL C: 1.5.6 wurde nie eingereicht → 1.5.6 überspringen, 1.6.0 direkt
-          einreichen, Text aus `neuerungen-1.6.0-apple.txt` nehmen (fertig
-          zusammengesetzt; 1.6.0 + 1.5.6 in voller Länge wäre über 4000 Zeichen).
+          einreichen und den Text aus `neuerungen-1.5.6.txt` gekürzt anhängen
+          (beides in voller Länge wäre über 4000 Zeichen).
 
 Die Neuerungen im Hilfe-Text, auf der Website und im Wissensbereich stehen hier
 bewusst nicht (siehe Release-Gewohnheiten: nur, was in der App ankommt).
