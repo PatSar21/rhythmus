@@ -2566,3 +2566,38 @@ details.why[open] > summary::after {
   background: var(--tint-coral);
   color: var(--ink);
 }
+
+/* Wissensbereich: Artikel in der App (Texte aus src/content/wissen.json) */
+.artikel .artikel-lead {
+  font-size: 14px;
+  line-height: 1.6;
+  color: var(--muted);
+  margin: 0 0 6px;
+}
+.artikel h2 {
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--ink);
+  margin: 18px 0 6px;
+}
+.artikel p,
+.artikel li {
+  font-size: 13px;
+  line-height: 1.65;
+  color: var(--ink);
+}
+.artikel p {
+  margin: 0 0 8px;
+}
+.artikel ul {
+  margin: 4px 0 10px;
+  padding-left: 18px;
+  list-style: disc;
+}
+.artikel li {
+  margin-bottom: 4px;
+}
+.artikel a {
+  color: var(--coral-text);
+  text-decoration: underline;
+}

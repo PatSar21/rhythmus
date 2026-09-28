@@ -57,6 +57,8 @@ function appPageTitle(pathname: string, lang: Language): string | null {
       return label("Ernährung");
     case "/supplemente":
       return label("Supplemente");
+    case "/themen":
+      return label("Wissen");
     case "/sport":
       return label("Training");
     case "/profil":
@@ -68,6 +70,7 @@ function appPageTitle(pathname: string, lang: Language): string | null {
     default:
       if (/^\/zyklus\/[^/]+$/.test(pathname)) return label("Zyklusphase");
       if (/^\/rezept\//.test(pathname)) return label("Rezept");
+      if (/^\/themen\/[^/]+$/.test(pathname)) return label("Wissen");
       return null;
   }
 }

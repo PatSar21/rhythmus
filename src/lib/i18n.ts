@@ -6,6 +6,26 @@ import type { Language } from "./types";
  * set to English. Unknown strings fall back to German rather than breaking.
  */
 const DE_EN: Record<string, string> = {
+  "Artikel":
+    "articles",
+  "Deine Supplemente":
+    "Your supplements",
+  "Deine eigene Liste, ohne Marken und ohne Vorbelegung.":
+    "Your own list, no brands, nothing pre-filled.",
+  "Jede Aussage mit Quelle. Rhythmus ist kein Medizinprodukt und ersetzt keine ärztliche Beratung.":
+    "Every statement with a source. Rhythmus is not a medical device and does not replace medical advice.",
+  "← Wissen":
+    "← Knowledge",
+  "Diesen Artikel gibt es nicht mehr.":
+    "This article no longer exists.",
+  "Aktualisiert:":
+    "Updated:",
+  "Quellen":
+    "Sources",
+  "Ernährung und Wissen":
+    "Nutrition and Knowledge",
+  "„Ernährung“ schlägt drei Rezeptideen vor, skaliert auf dein Kalorienziel – mit Einkaufsliste. Unter „Wissen“ findest du Artikel mit Quellen und deine eigene Supplement-Liste.":
+    "“Nutrition” suggests three recipe ideas, scaled to your calorie target — with a shopping list. Under “Knowledge” you'll find articles with sources and your own supplement list.",
   "Zu deiner Supplement-Liste →":
     "To your supplement list →",
   "Rezeptideen mit Einkaufsliste, auf dein Kalorienziel skaliert.":
@@ -2134,6 +2154,26 @@ const DE_EN: Record<string, string> = {
 
 /** Deutsch → Spanisch. Aufbau wie DE_EN; fehlt ein Eintrag, bleibt der deutsche Text stehen. */
 const DE_ES: Record<string, string> = {
+  "Artikel":
+    "artículos",
+  "Deine Supplemente":
+    "Tus suplementos",
+  "Deine eigene Liste, ohne Marken und ohne Vorbelegung.":
+    "Tu propia lista, sin marcas y sin nada rellenado de antemano.",
+  "Jede Aussage mit Quelle. Rhythmus ist kein Medizinprodukt und ersetzt keine ärztliche Beratung.":
+    "Cada afirmación con su fuente. Rhythmus no es un producto sanitario y no sustituye el consejo médico.",
+  "← Wissen":
+    "← Saber",
+  "Diesen Artikel gibt es nicht mehr.":
+    "Este artículo ya no existe.",
+  "Aktualisiert:":
+    "Actualizado:",
+  "Quellen":
+    "Fuentes",
+  "Ernährung und Wissen":
+    "Alimentación y Saber",
+  "„Ernährung“ schlägt drei Rezeptideen vor, skaliert auf dein Kalorienziel – mit Einkaufsliste. Unter „Wissen“ findest du Artikel mit Quellen und deine eigene Supplement-Liste.":
+    "«Alimentación» te propone tres ideas de recetas, ajustadas a tu objetivo calórico, con lista de la compra. En «Saber» encontrarás artículos con fuentes y tu propia lista de suplementos.",
   "Zu deiner Supplement-Liste →":
     "A tu lista de suplementos →",
   "Rezeptideen mit Einkaufsliste, auf dein Kalorienziel skaliert.":

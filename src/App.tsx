@@ -25,6 +25,10 @@ const RecipePage = lazy(() => import("./pages/RecipePage"));
 const PrivacyPage = lazy(() => import("./pages/PrivacyPage"));
 const HelpPage = lazy(() => import("./pages/HelpPage"));
 const ImpressumPage = lazy(() => import("./pages/ImpressumPage"));
+// Der Wissensbereich traegt alle Artikel als JSON (~200 KB) – nur laden, wenn
+// jemand hineinschaut.
+const WissenPage = lazy(() => import("./pages/WissenPage"));
+const WissenArtikelPage = lazy(() => import("./pages/WissenArtikelPage"));
 
 function Laden() {
   return (
@@ -104,7 +108,8 @@ function Shell() {
   const hideNav =
     FULLSCREEN_PATHS.includes(location.pathname) ||
     /^\/zyklus\/[^/]+$/.test(location.pathname) ||
-    /^\/rezept\//.test(location.pathname);
+    /^\/rezept\//.test(location.pathname) ||
+    /^\/themen\/[^/]+$/.test(location.pathname);
 
   return (
     <div className="app-shell">
@@ -116,6 +121,8 @@ function Shell() {
         <Route path="/zyklus/:phaseId" element={<PhaseDetailPage />} />
         <Route path="/ernaehrung" element={<NutritionPage />} />
         <Route path="/supplemente" element={<SupplementsPage />} />
+        <Route path="/themen" element={<WissenPage />} />
+        <Route path="/themen/:slug" element={<WissenArtikelPage />} />
         <Route path="/sport" element={<SportPage />} />
         <Route path="/profil" element={<ProfilePage />} />
         <Route path="/einstellungen" element={<SettingsPage />} />

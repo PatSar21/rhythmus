@@ -251,3 +251,17 @@ Prüfen lässt sich das nach dem Deploy so:
 ```bash
 curl -s https://rhythmus.app/wissen/ | grep -c 'href="/eisprung-berechnen/"'
 ```
+
+## Wissensbereich: eine Quelle für Website und App (seit 28.09.2026)
+
+Artikel, Quellen und Übersicht liegen in **`src/content/wissen.json`**.
+`seo/build-wissen.py` erzeugt daraus die statischen Seiten unter `public/wissen/`,
+die App liest dieselbe Datei für den Reiter „Wissen" (`/themen`, offline, per
+Lazy Loading nachgeladen). Ein Artikel wird also nur dort gepflegt.
+
+Neuer Artikel: Eintrag in `wissen.json` (Felder `slug`, `thema`, `title`,
+`meta_title`, `description`, `lead`, `sources`, `body`, `updated`), fehlende
+Quellen unter `sources` ergänzen, dann `python3 seo/build-wissen.py`, Sitemap-
+Eintrag mit Schrägstrich. `src/lib/wissen.test.ts` prüft Quellen, Themen und
+dass Verweise zwischen Artikeln auf existierende Artikel zeigen.
+`thema` ist eines von `koerper`, `zyklus`, `lebensphasen`, `training`, `rhythmus`.

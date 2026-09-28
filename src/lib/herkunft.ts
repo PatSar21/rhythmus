@@ -19,6 +19,7 @@ const BEKANNTE_HERKUNFT: Record<string, string> = {
   "/zyklus": "← Alle Phasen",
   "/sport": "← Training",
   "/supplemente": "← Supplemente",
+  "/themen": "← Wissen",
   "/kalender": "← Kalender",
   "/profil": "← Profil",
 };

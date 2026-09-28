@@ -43,8 +43,8 @@ const STEPS: { emoji: string; title: string; text: string }[] = [
   },
   {
     emoji: "🥗",
-    title: "Ernährung und Supplemente",
-    text: "„Ernährung“ schlägt drei Rezeptideen vor, skaliert auf dein Kalorienziel – mit Einkaufsliste. Unter „Supps“ führst du deine eigene Supplement-Liste.",
+    title: "Ernährung und Wissen",
+    text: "„Ernährung“ schlägt drei Rezeptideen vor, skaliert auf dein Kalorienziel – mit Einkaufsliste. Unter „Wissen“ findest du Artikel mit Quellen und deine eigene Supplement-Liste.",
   },
   {
     emoji: "💪",
