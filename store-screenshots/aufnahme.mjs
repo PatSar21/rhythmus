@@ -12,7 +12,7 @@
 //
 // Ergebnis:
 //   store-screenshots/<sprache>-raw/*.png   1320 x 2868, mit Statusleiste (Apple)
-//   play-assets/screenshots{,-en}/*.png     1320 x 2640, ohne Statusleiste (Play)
+//   play-assets/screenshots{,-en,-es}/*.png 1320 x 2640, ohne Statusleiste (Play)
 // Danach `python3 store-screenshots/build.py` (Apple-Größen, ohne Alpha) und
 // `python3 store-screenshots/play-beschriften.py` (beschriftete Play-Fassung).
 //
@@ -225,8 +225,8 @@ try {
       await warte(2200);
       const name = s.name[lang] + ".png";
       await aufnehmen(c, 956, true, join(HIER, `${lang}-raw`, name));
-      const play = lang === "de" ? "screenshots" : lang === "en" ? "screenshots-en" : null;
-      if (play) await aufnehmen(c, 880, false, join(REPO, "play-assets", play, s.name[lang] + ".png"));
+      const play = lang === "de" ? "screenshots" : `screenshots-${lang}`;
+      await aufnehmen(c, 880, false, join(REPO, "play-assets", play, s.name[lang] + ".png"));
     }
   }
 } finally {

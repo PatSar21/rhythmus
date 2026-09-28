@@ -1,0 +1,53 @@
+================================================================================
+PLAY STORE — Store-Eintrag Spanisch (es-ES)                Stand: 28.09.2026
+================================================================================
+
+WO        Play Console → Rhythmus → Präsenz im Store → Haupteintrag im Store
+          → „Übersetzungen verwalten“ → Spanisch (Spanien) – es-ES hinzufügen.
+          Die Felder unten einfügen; Play übernimmt NICHT automatisch aus dem
+          deutschen Eintrag, ohne eigene Übersetzung zeigt es dort eine
+          Maschinenübersetzung oder Deutsch.
+
+BILDER    Feature-Grafik:  play-assets/feature-graphic-1024x500-es.png
+          Screenshots:     play-assets/screenshots-annotated-es/  (6 Stück, Reihenfolge im Dateinamen)
+          App-Symbol:      unverändert, hat keinen Text
+
+LÄNGEN    App-Name 8/30 · Kurzbeschreibung 68/80 · Beschreibung 2291/4000
+          (gezählt am 28.09.2026)
+
+--- App-Name ---
+
+Rhythmus
+
+--- Kurzbeschreibung ---
+
+Rastreador de ciclo con calendario menstrual, dieta y entrenamiento.
+
+--- Vollständige Beschreibung ---
+
+Rhythmus es tu rastreador de ciclo con calendario menstrual, plan de alimentación y plan de entrenamiento. Para cada fase del ciclo, la app muestra lo que sabe la investigación, con su fuente y una valoración honesta.
+
+QUÉ HACE RHYTHMUS
+
+• Calendario del ciclo y calendario menstrual: anota tu regla, ten siempre a la vista el día y la fase del ciclo, con ovulación y ventana fértil calculadas
+• Lo que se sabe: menstruación, fase folicular, ovulación y fase lútea con los estudios hasta 2026, cada afirmación con su fuente, también allí donde las reglas más extendidas no están demostradas
+• Tu patrón: tras algunos ciclos, Rhythmus muestra si tu energía o algún síntoma se repite en el mismo momento del ciclo. Se descuenta el efecto del día de la semana y solo se señala lo que se confirma varias veces
+• Plan de alimentación: ideas de recetas con lista de la compra, ajustadas a tu objetivo de calorías; omnívora, vegetariana o vegana
+• Plan de entrenamiento: tu plan semanal, con registro serie a serie y para marcar como hecho. Si te sientes floja, la app propone una sesión más suave
+• Conocimiento: 20 artículos sobre la salud de la mujer, también sobre temas de los que se habla poco: endometriosis, TDPM, perimenopausia, suelo pélvico, infarto en mujeres y más. Cada afirmación con su fuente
+• Suplementos: tu propia lista, sin marcas y sin nada rellenado de antemano
+• Diario de síntomas y estadísticas del ciclo a partir de tu propio historial
+
+PARA QUIÉN
+
+Para mujeres que hacen deporte y quieren saber qué se sabe de verdad sobre su ciclo, y qué muestran sus propias anotaciones. Rhythmus no te dice cómo entrenar en cada fase: un ensayo aleatorizado de 2026 no encontró ninguna ventaja en hacerlo.
+
+SIN CUENTA, SIN SEGUIMIENTO
+
+Sin inicio de sesión, sin registro, sin anuncios, sin suscripciones, sin compras dentro de la app. Todo lo que anotas se queda en tu dispositivo y no se envía a ningún sitio. La app funciona por completo sin conexión. En los ajustes puedes exportar una copia de seguridad cuando quieras e importarla en otro dispositivo.
+
+En alemán, inglés y español.
+
+Rhythmus es un proyecto personal y gratuito.
+
+Aviso: Rhythmus no es un producto sanitario ni un método anticonceptivo y no sustituye el consejo médico. La ovulación es un cálculo, no una medición.

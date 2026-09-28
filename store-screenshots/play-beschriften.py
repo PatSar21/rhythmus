@@ -2,8 +2,8 @@
 """Beschriftete Play-Screenshots: Überschrift, Unterzeile, gerahmtes Bildschirmfoto.
 
 Aufruf:  python3 store-screenshots/play-beschriften.py
-Quelle:  play-assets/screenshots/ und play-assets/screenshots-en/  (aus aufnahme.mjs)
-Ziel:    play-assets/screenshots-annotated/ und -annotated-en/     1320 x 2640, ohne Alpha
+Quelle:  play-assets/screenshots{,-en,-es}/            (aus aufnahme.mjs)
+Ziel:    play-assets/screenshots-annotated{,-en,-es}/  1320 x 2640, ohne Alpha
 
 Die Beschriftungen beschreiben, was zu sehen ist – keine Versprechen über den
 Körper (Grundsatz seit 1.6.0). Reihenfolge im Dateinamen: die beiden farbigsten
@@ -35,6 +35,14 @@ TEXTE = {
         (5, "04-training", "What research knows", "For every phase, with source and rating"),
         (6, "05-knowledge", "Knowledge for women", "20 articles, every statement sourced"),
     ],
+    "es": [
+        (1, "01-hoy", "Tu día de un vistazo", "Fase del ciclo, energía y entrenamiento"),
+        (2, "02-ciclo", "Rueda del ciclo y ovulación", "Calculada, y marcada como cálculo"),
+        (3, "06-calendario", "Calendario del ciclo", "Fases por color y letra"),
+        (4, "03-alimentacion", "Recetas y lista de la compra", "Ajustadas a tu objetivo de calorías"),
+        (5, "04-entrenamiento", "Lo que sabe la investigación", "Para cada fase, con fuente y valoración"),
+        (6, "05-conocimiento", "Salud de la mujer", "20 artículos, cada dato con su fuente"),
+    ],
 }
 
 
@@ -61,8 +69,8 @@ def main():
     if not pathlib.Path(CHROME).exists():
         sys.exit("Google Chrome nicht gefunden.")
     for lang, zeilen in TEXTE.items():
-        quelle = REPO / "play-assets" / ("screenshots" if lang == "de" else "screenshots-en")
-        ziel = REPO / "play-assets" / ("screenshots-annotated" if lang == "de" else "screenshots-annotated-en")
+        quelle = REPO / "play-assets" / ("screenshots" if lang == "de" else f"screenshots-{lang}")
+        ziel = REPO / "play-assets" / ("screenshots-annotated" if lang == "de" else f"screenshots-annotated-{lang}")
         ziel.mkdir(exist_ok=True)
         for alt in ziel.glob("*.png"):
             alt.unlink()

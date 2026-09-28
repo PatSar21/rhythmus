@@ -203,6 +203,7 @@ Handy-Abzüge ohne Aussage. Ersatz liegt in:
 
 - `play-assets/screenshots-annotated/` (deutsch)
 - `play-assets/screenshots-annotated-en/` (englisch)
+- `play-assets/screenshots-annotated-es/` (spanisch)
 
 Je sechs Stück, 1320 × 2640, mit Überschrift und Unterzeile über dem gerahmten
 Bildschirmfoto. Reihenfolge ist bereits im Dateinamen (01–06): Tagesübersicht,
@@ -337,8 +338,14 @@ Google verlangt andere Bildformate als Apple. Alles fertig in `play-assets/`:
 | `app-icon-512.png` | 512 × 512 | beide Sprachen – trägt keinen Text |
 | `feature-graphic-1024x500-de.png` | 1024 × 500 | deutscher Eintrag, Pflichtfeld |
 | `feature-graphic-1024x500-en.png` | 1024 × 500 | englischer Eintrag, Pflichtfeld |
+| `feature-graphic-1024x500-es.png` | 1024 × 500 | spanischer Eintrag, Pflichtfeld |
 | `screenshots/*.png` | 1320 × 2640, 6 Stück | deutscher Eintrag |
 | `screenshots-en/*.png` | 1320 × 2640, 6 Stück | englischer Eintrag |
+| `screenshots-es/*.png` | 1320 × 2640, 6 Stück | spanischer Eintrag |
+
+Die Feature-Grafiken entstehen seit 28.09.2026 aus `store-screenshots/feature-grafik.py`.
+Die alte Unterzeile („passend zu deiner Zyklusphase“) widersprach 1.6.0 und ist ersetzt.
+Der vollständige spanische Eintrag (es-ES) steht in `store-texte/play-eintrag-es-ES.txt`.
 
 Die Play-Screenshots sind dieselben Bildschirme wie bei Apple, oben um die
 Statusleiste beschnitten. Grund: Play lässt höchstens 2:1 zu, die
