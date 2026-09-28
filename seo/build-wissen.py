@@ -33,6 +33,34 @@ SITE = "https://rhythmus.app"
 # das Skript soll ohne TypeScript-Werkzeug laufen. Wer dort etwas aendert,
 # aendert es hier mit.
 SOURCES = {
+    "dsouza2026": (
+        "D'Souza, A. C., Van Every, D. W., Bhinder, A. et al. (2026)",
+        "Menstrual Cycle Phase Does Not Influence Training-Induced Muscle Hypertrophy or Strength: "
+        "A Randomized Controlled Trial",
+        "Medicine &amp; Science in Sports &amp; Exercise 58(10), 2255&ndash;2273",
+        "https://pubmed.ncbi.nlm.nih.gov/42160459/",
+    ),
+    "munteanu2026": (
+        "Munteanu, G., Halson, S. L., Huynh, M. et al. (2026)",
+        "The Effect of Menstrual Cycle Phase, Symptoms, Motivation, and Readiness to Perform on "
+        "Resistance Training Performance",
+        "Sports Medicine 56(9), 2325&ndash;2339",
+        "https://pubmed.ncbi.nlm.nih.gov/42177355/",
+    ),
+    "schlie2025": (
+        "Schlie, J., Krassowski, V. &amp; Schmidt, A. (2025)",
+        "Effects of menstrual cycle phases on athletic performance and related physiological outcomes: "
+        "a systematic review of studies using high methodological standards",
+        "Journal of Applied Physiology 139(3), 650&ndash;667",
+        "https://pubmed.ncbi.nlm.nih.gov/40695607/",
+    ),
+    "britton2026": (
+        "Britton, I. I. &amp; Duncan, W. C. (2026)",
+        "The effects of hormone changes over the menstrual cycle on elite athlete performance: "
+        "meta-analysis and suggested standardised protocol",
+        "Reproduction and Fertility 7(3), RAF250131",
+        "https://pubmed.ncbi.nlm.nih.gov/42455790/",
+    ),
     "hackney2025": (
         "Hackney, A. C., Hansen, M. &amp; Melin, A. (2025)",
         "Menstrual Cycle Effects on Sports Performance and Adaptations to Training: A Historical Perspective",
@@ -484,22 +512,26 @@ ARTICLES = [
         "lead": "„Während der Periode soll man sich schonen“ steht in der einen Hälfte des Internets, "
         "„Sport hilft gegen Krämpfe“ in der anderen. Beides wird als Tatsache erzählt. Wir haben "
         "nachgesehen, was sich belegen lässt – und was du daraus für dich machen kannst.",
-        "sources": ["mcnulty2020", "hackney2025", "sims2023"],
+        "updated": ("2026-09-28", "September 2026"),
+        "sources": ["schlie2025", "britton2026", "munteanu2026", "mcnulty2020", "hackney2025", "sims2023"],
         "body": [
             ("h2", "Die kurze Antwort"),
             ("p", "Es spricht nichts dagegen, während der Periode zu trainieren. Es spricht aber "
                   "auch nichts dagegen, an einem Tag mit Krämpfen und schlechtem Schlaf leichter "
                   "zu machen. Beides ist eine Entscheidung über den Tag, nicht über den Zyklus."),
             ("h2", "Was die Studien zur Leistung sagen"),
-            ("p", "Die meistzitierte Meta-Analyse zur körperlichen Leistung über den Zyklus findet "
-                  "für die frühe Phase – also die Tage der Blutung – allenfalls einen sehr kleinen "
-                  "Nachteil gegenüber den übrigen Phasen. „Sehr klein“ heißt hier: kleiner als das, "
-                  "was Schlaf, Ernährung oder die Tagesform ohnehin ausmachen. Die Autorinnen und "
-                  "Autoren stufen die Sicherheit dieser Aussage zudem als gering ein."),
-            ("p", "Genauso wichtig ist die zweite Beobachtung: Die Streuung zwischen einzelnen "
-                  "Frauen ist erheblich größer als der Unterschied zwischen den Zyklusphasen. Ein "
-                  "Durchschnittswert aus Studien sagt dir deshalb wenig darüber, wie dein Dienstag "
-                  "aussieht."),
+            ("p", "Eine systematische Übersicht von 2025 hat nur Studien ausgewertet, in denen die "
+                  "Hormone tatsächlich gemessen wurden. Für die Tage der Blutung fanden einzelne "
+                  "Studien etwas geringere Ausdauer- oder Spitzenleistung, andere nicht; Maximal- und "
+                  "Explosivkraft blieben weitgehend gleich. Eine Meta-Analyse von 2026 zu "
+                  "Spitzensportlerinnen fand beim maximalen Sauerstoffverbrauch keinen signifikanten "
+                  "Unterschied, nur eine kleine, nicht signifikante Tendenz nach unten. Die ältere "
+                  "Meta-Analyse von 2020 kam schon zu „allenfalls sehr klein“, bei geringer "
+                  "Studienqualität."),
+            ("p", "Eine Studie von 2026 hat trainierte Frauen über zwei Trainingsblöcke begleitet: "
+                  "Die Zyklusphase veränderte die Kraftleistung nur minimal, die Motivation am "
+                  "jeweiligen Tag hing dagegen deutlich mit ihr zusammen. Ein Durchschnittswert aus "
+                  "Studien sagt dir deshalb wenig darüber, wie dein Dienstag aussieht."),
             ("warn", "Daraus folgt beides nicht: weder „du kannst währenddessen nichts leisten“ "
                      "noch „die Periode ist völlig egal“. Was folgt, ist eine unbequemere Aussage – "
                      "der Kalender kann es dir nicht vorhersagen, dein Körper am Tag selbst schon."),
@@ -643,28 +675,48 @@ ARTICLES = [
     {
         "slug": "zyklusbasiertes-training-evidenz",
         "title": "Zyklusbasiertes Training: Was davon wirklich belegt ist",
-        "meta_title": "Zyklusbasiertes Training: Was die Studien wirklich zeigen",
-        "description": "„In der Follikelphase baust du mehr Muskeln auf“ – was ist daran belegt? "
-        "Ein ehrlicher Blick auf die Studienlage zum zyklusbasierten Training, mit Quellen.",
+        "meta_title": "Zyklusbasiertes Training: Was die Studien 2026 wirklich zeigen",
+        "description": "„In der Follikelphase baust du mehr Muskeln auf“ – eine randomisierte Studie "
+        "von 2026 hat genau das getestet. Die Studienlage zum zyklusbasierten Training, mit Quellen.",
+        "updated": ("2026-09-28", "September 2026"),
         "lead": "Kaum eine Behauptung wird im Fitnessbereich so selbstsicher wiederholt wie die, "
         "dass die Zyklusphase vorgibt, wie du trainieren sollst. Wir haben nachgesehen, "
-        "was davon in der Forschung wirklich steht – und unsere eigene App danach gebaut.",
-        "sources": ["mcnulty2020", "hackney2025", "sims2023"],
+        "was die Forschung bis 2026 dazu zeigt – und unsere eigene App danach umgebaut.",
+        "sources": ["dsouza2026", "munteanu2026", "schlie2025", "britton2026", "hackney2025",
+                    "mcnulty2020", "sims2023"],
         "body": [
             ("h2", "Was behauptet wird"),
             ("p", "Die Erzählung geht ungefähr so: In der ersten Zyklushälfte steigt Östrogen, "
                   "also sei das die Zeit für schwere Gewichte und harte Intervalle. In der zweiten "
                   "Hälfte dominiere Progesteron, also gehöre dort Regeneration hin. Daraus werden "
                   "Trainingspläne, die dir für jede Woche vorschreiben, was dein Körper angeblich braucht."),
-            ("p", "Das klingt plausibel und ist angenehm konkret. Nur trägt die Studienlage diese "
-                  "Genauigkeit nicht."),
+            ("p", "Das klingt plausibel und ist angenehm konkret. Seit 2026 gibt es dazu einen direkten Test."),
+            ("h2", "Der direkte Test: eine randomisierte Studie von 2026"),
+            ("p", "Eine Arbeitsgruppe der McMaster University hat 24 Frauen über drei Zyklen, also rund "
+                  "zwölf Wochen, Krafttraining machen lassen. Jedes Bein bekam per Los eine eigene "
+                  "Variante: gar kein Training, gleichmäßiges Training über den ganzen Zyklus, viel "
+                  "Volumen in der Follikelphase und wenig in der Lutealphase, oder genau umgekehrt."),
+            ("p", "Das Ergebnis: Alle trainierten Varianten legten deutlich an Muskelmasse und Kraft zu, "
+                  "und zwar alle gleich stark. Ob das Volumen in der ersten oder zweiten Zyklushälfte lag, "
+                  "machte keinen Unterschied. Mit den Anpassungen zusammen hing die Trainingsmenge "
+                  "insgesamt. Die Autorinnen und Autoren halten fest: Wer nach Phase planen möchte, "
+                  "kann das tun, nötig ist es für den Muskelaufbau nicht."),
             ("h2", "Was die Übersichtsarbeiten zeigen"),
-            ("p", "Die meistzitierte Meta-Analyse zu dieser Frage fasst Studien zur körperlichen "
-                  "Leistung über den Zyklus zusammen. Ihr Ergebnis: Ein Einfluss der Zyklusphase "
-                  "lässt sich allenfalls als sehr kleiner Effekt beschreiben, und die Befunde gehen "
-                  "in unterschiedliche Richtungen. Die Autorinnen und Autoren raten ausdrücklich von "
-                  "pauschalen Empfehlungen ab und plädieren für eine individuelle Herangehensweise."),
-            ("p", "Drei Gründe, warum die Befunde so uneinheitlich sind:"),
+            ("p", "Eine systematische Übersicht von 2025 hat nur Studien berücksichtigt, in denen die "
+                  "Hormone tatsächlich im Blut gemessen wurden – 19 Studien mit zusammen 279 Frauen. "
+                  "Maximal- und Explosivkraft blieben über den Zyklus weitgehend gleich. Einzelne Studien "
+                  "fanden in den ersten Periodentagen etwas geringere Ausdauer- oder Spitzenleistung und "
+                  "um den Eisprung eine etwas bessere Koordination. Das Verzerrungsrisiko der Studien "
+                  "war allerdings mittel bis hoch."),
+            ("p", "Eine Meta-Analyse von 2026 zu Spitzensportlerinnen fand beim maximalen "
+                  "Sauerstoffverbrauch keinen signifikanten Unterschied zwischen den Phasen, nur eine "
+                  "kleine, nicht signifikante Tendenz nach unten während der Periode. Eine Einordnung von "
+                  "Übersichtsarbeiten aus 40 Jahren kommt zum selben Bild: Die Mehrheit findet keinen oder "
+                  "nur einen kleinen Einfluss."),
+            ("p", "Die lange meistzitierte Meta-Analyse von 2020 hatte das bereits angedeutet – sehr "
+                  "kleine Effekte bei überwiegend niedriger Studienqualität. Die neueren Arbeiten mit "
+                  "gemessenen Hormonwerten bestätigen es."),
+            ("p", "Drei Gründe, warum ältere Befunde so uneinheitlich waren:"),
             ("ul", [
                 "<strong>Die Stichproben sind klein.</strong> Viele Untersuchungen arbeiten mit "
                 "einer zweistelligen Zahl von Teilnehmerinnen. Bei kleinen Effekten reicht das nicht, "
@@ -676,25 +728,24 @@ ARTICLES = [
                 "einen Arbeit die Tage direkt nach der Periode, in der anderen die Woche vor dem "
                 "Eisprung. Solche Studien lassen sich nur eingeschränkt zusammenrechnen.",
             ]),
-            ("p", "Eine neuere Einordnung derselben Forschungsfrage kommt zu einem ähnlichen Schluss "
-                  "und stellt sie zusätzlich in den historischen Zusammenhang: Die Frage wird seit "
-                  "Jahrzehnten untersucht, ohne dass sich ein einheitliches Bild ergeben hätte."),
             ("warn", "Das heißt nicht, dass der Zyklus egal ist. Es heißt, dass niemand seriös "
                      "vorhersagen kann, wie <em>deine</em> Leistung in einer bestimmten Phase ausfällt."),
-            ("h2", "Was dagegen gut belegt ist"),
-            ("p", "Unstrittig ist, dass sich das Befinden über den Zyklus verändert – Schlaf, "
-                  "Schmerzempfinden, Motivation, wahrgenommene Anstrengung. Ebenfalls gut belegt ist, "
-                  "dass Sportlerinnen besondere Aufmerksamkeit bei der Energie- und "
-                  "Nährstoffversorgung brauchen; die Positionsbestimmung der International Society of "
-                  "Sports Nutrition fasst das zusammen."),
-            ("p", "Der entscheidende Unterschied: Das eine ist eine Vorhersage aus einem Modell, das "
-                  "andere eine Beobachtung an dir selbst. Die Beobachtung ist verlässlicher."),
+            ("h2", "Was stattdessen zählt"),
+            ("p", "Eine zweite Studie von 2026 hat 28 trainierte Frauen über zwei Trainingsblöcke "
+                  "begleitet und bei jeder Wiederholung die Hantelgeschwindigkeit gemessen. Die "
+                  "Zyklusphase veränderte die Leistung nur minimal. Deutlich mit der Leistung zusammen "
+                  "hing dagegen, wie motiviert die Frauen an diesem Tag waren."),
+            ("p", "Die Fachgesellschaft für Sporternährung ISSN empfiehlt Sportlerinnen entsprechend, "
+                  "ihre eigenen Muster über den Zyklus zu beobachten, statt einer allgemeinen Regel zu folgen."),
             ("h2", "Was wir daraus gebaut haben"),
-            ("p", "Rhythmus steuert deshalb über <strong>Autoregulation</strong>, nicht über "
-                  "Hormontheorie. Du gibst täglich an, wie du dich fühlst; fällt der Check-in niedrig "
-                  "aus, schlägt die App eine sanftere Einheit vor – unabhängig davon, was der Plan "
-                  "für diesen Tag vorgesehen hatte. Die Zyklusphase liefert den Kontext und eine "
-                  "sinnvolle Periodisierung über den Monat. Sie gibt keine Befehle."),
+            ("p", "Rhythmus gibt deshalb seit Version 1.6 keine Trainingsanweisungen je Zyklusphase mehr. "
+                  "Dein Wochenplan bleibt, wie du ihn eingestellt hast. Zu jeder Phase steht in der App, "
+                  "was die Forschung weiß, mit Einstufung und Quelle."),
+            ("p", "Du gibst täglich an, wie du dich fühlst; fällt der Check-in niedrig aus, schlägt die "
+                  "App eine sanftere Einheit vor – nach deinem eigenen Eintrag, nicht nach einem Modell. "
+                  "Und nach einigen Zyklen zeigt „Dein Muster“, ob bei dir selbst etwas an derselben "
+                  "Stelle im Zyklus wiederkehrt. Die Auswertung rechnet Wochentage heraus und meldet nur, "
+                  "was sich zweimal hintereinander bestätigt."),
             ("p", "Das ist die unspektakulärere Variante. Sie hat den Vorteil, dass sie auch dann "
                   "funktioniert, wenn dein Zyklus unregelmäßig ist, du hormonell verhütest oder du "
                   "schlicht zu den Frauen gehörst, bei denen die beschriebenen Muster nicht auftreten."),
@@ -1039,6 +1090,7 @@ main{padding:40px 0 8px}
         color:var(--coral);margin-bottom:12px}
 h1{font-size:clamp(27px,5.2vw,38px);line-height:1.22;font-weight:600;letter-spacing:-.4px}
 .lead{margin-top:18px;font-size:17.5px;color:var(--soft);line-height:1.6}
+.stand{margin-top:8px;font-size:13px;color:var(--soft)}
 article h2{font-size:21px;font-weight:600;margin-top:38px;letter-spacing:-.2px}
 article p{margin-top:15px;font-size:16.5px}
 article ul{margin-top:15px;padding-left:20px}
@@ -1189,6 +1241,8 @@ def article_jsonld(art: dict) -> str:
         f'"inLanguage":"de-DE",'
         f'"mainEntityOfPage":"{SITE}/wissen/{art["slug"]}/",'
         f'"image":"{SITE}/og-image.png",'
+        + (f'"dateModified":"{art["updated"][0]}",' if art.get("updated") else "")
+        +
         '"publisher":{"@type":"Organization","name":"Rhythmus",'
         f'"url":"{SITE}"}}}}'
     )
@@ -1200,6 +1254,8 @@ def build_article(art: dict) -> None:
         '<div class="kicker">Wissen</div>'
         f'<h1>{art["title"]}</h1>'
         f'<p class="lead">{art["lead"]}</p>'
+        + (f'<p class="stand">Aktualisiert: {art["updated"][1]}</p>' if art.get("updated") else "")
+        +
         f'<article>{render_body(art["body"])}</article>'
         f'{render_sources(art["sources"])}'
         '<div class="box"><h2>Rhythmus ausprobieren</h2>'
