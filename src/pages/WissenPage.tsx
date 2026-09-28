@@ -3,7 +3,7 @@ import { useAppState } from "../context/AppState";
 import { AppScreen } from "../components/AppScreen";
 import { t } from "../lib/i18n";
 import { mitHerkunft } from "../lib/herkunft";
-import { ARTIKEL, NUR_DEUTSCH, THEMA_LABEL, THEMEN_REIHENFOLGE } from "../lib/wissen";
+import { ARTIKEL, TEILS_DEUTSCH, THEMA_LABEL, THEMEN_REIHENFOLGE, ansicht } from "../lib/wissen";
 
 /**
  * Reiter "Wissen" (seit 1.7.0 an der Stelle von "Supps").
@@ -15,7 +15,8 @@ import { ARTIKEL, NUR_DEUTSCH, THEMA_LABEL, THEMEN_REIHENFOLGE } from "../lib/wi
 export default function WissenPage() {
   const { profile } = useAppState();
   const lang = profile.language;
-  const hinweis = NUR_DEUTSCH[lang];
+  const liste = ARTIKEL.map((a) => ansicht(a, lang));
+  const hinweis = liste.some((a) => !a.uebersetzt) ? TEILS_DEUTSCH[lang] : null;
 
   return (
     <AppScreen title={t("Wissen", lang)} greeting={`${ARTIKEL.length} ${t("Artikel", lang)}`}>
@@ -33,12 +34,13 @@ export default function WissenPage() {
       {hinweis && <div className="infobox" style={{ marginTop: 0, marginBottom: 14 }}>{hinweis}</div>}
 
       {THEMEN_REIHENFOLGE.map((thema) => {
-        const liste = ARTIKEL.filter((a) => a.thema === thema);
-        if (liste.length === 0) return null;
+        // Übersetzte zuerst: Wer Englisch eingestellt hat, sieht oben, was sie lesen kann.
+        const gruppe = liste.filter((a) => a.thema === thema).sort((x, y) => Number(y.uebersetzt) - Number(x.uebersetzt));
+        if (gruppe.length === 0) return null;
         return (
           <div key={thema} className="card">
             <div className="card-h">{THEMA_LABEL[lang][thema]}</div>
-            {liste.map((a) => (
+            {gruppe.map((a) => (
               <Link
                 key={a.slug}
                 to={mitHerkunft(`/themen/${a.slug}`, "/themen")}
@@ -46,7 +48,10 @@ export default function WissenPage() {
                 style={{ textDecoration: "none" }}
               >
                 <div className="t">
-                  <b>{a.title}</b>
+                  <b>
+                    {a.title}
+                    {!a.uebersetzt && <span className="sprachmarke">DE</span>}
+                  </b>
                   <span>{a.description}</span>
                 </div>
                 <div className="meta">→</div>

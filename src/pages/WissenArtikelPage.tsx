@@ -5,7 +5,7 @@ import { SubPage } from "../components/AppScreen";
 import { t } from "../lib/i18n";
 import { leseHerkunft } from "../lib/herkunft";
 import { openExternal } from "../lib/openExternal";
-import { NUR_DEUTSCH, QUELLEN, appZiel, artikel } from "../lib/wissen";
+import { NUR_DEUTSCH, QUELLEN, ansicht, appZiel, artikel } from "../lib/wissen";
 
 /** Innerhalb der App vorhandene Seiten, auf die Artikel verlinken dürfen. */
 const APP_SEITEN = new Set(["/", "/hilfe", "/datenschutz", "/impressum"]);
@@ -23,12 +23,15 @@ export default function WissenArtikelPage() {
   const navigate = useNavigate();
   const { profile } = useAppState();
   const lang = profile.language;
-  const a = artikel(slug ?? "");
+  const roh = artikel(slug ?? "");
+  const a = roh ? ansicht(roh, lang) : undefined;
   const herkunft = leseHerkunft(params.get("von"), { backTo: "/themen", backLabel: "← Wissen" });
 
   // Ein Link zu einem anderen Artikel tauscht nur den Inhalt – ohne das bliebe
   // man mitten im neuen Text stehen.
-  useEffect(() => window.scrollTo(0, 0), [slug]);
+  useEffect(() => {
+    window.scrollTo(0, 0);
+  }, [slug]);
 
   function klick(e: MouseEvent<HTMLDivElement>) {
     const link = (e.target as HTMLElement).closest("a");
@@ -56,7 +59,7 @@ export default function WissenArtikelPage() {
       title={a.title}
       subtitle={a.updated ? `${t("Aktualisiert:", lang)} ${a.updated[1]}` : undefined}
     >
-      {NUR_DEUTSCH[lang] && <div className="infobox" style={{ marginTop: 0, marginBottom: 14 }}>{NUR_DEUTSCH[lang]}</div>}
+      {!a.uebersetzt && NUR_DEUTSCH[lang] && <div className="infobox" style={{ marginTop: 0, marginBottom: 14 }}>{NUR_DEUTSCH[lang]}</div>}
       <div className="card artikel" onClick={klick}>
         <p className="artikel-lead">{a.lead}</p>
         {a.body.map((b, i) => {

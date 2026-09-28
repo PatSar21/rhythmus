@@ -1,0 +1,357 @@
+#!/usr/bin/env python3
+"""Einmalig: englische und spanische Fassungen der 8 Artikel vom 28.09.2026
+in src/content/wissen.json eintragen (Feld "i18n" je Artikel).
+
+Übersetzt aus den geprüften deutschen Fassungen, ohne neue Aussagen. Zahlen,
+Einschränkungen und Quellen sind identisch. Links zeigen weiter auf die
+deutsche Adresse /wissen/<slug>/ – der Generator und die App setzen daraus
+die Adresse in der jeweiligen Sprache.
+"""
+import json, pathlib
+
+HERE = pathlib.Path(__file__).resolve().parent
+DATEI = HERE.parent / "src" / "content" / "wissen.json"
+A = lambda slug, text: f'<a href="/wissen/{slug}/">{text}</a>'
+STAND = {"en": ["2026-09-28", "September 2026"], "es": ["2026-09-28", "septiembre de 2026"]}
+
+T = {
+    "endometriose-symptome-diagnose": {
+        "en": {
+            "slug": "endometriosis-symptoms-diagnosis",
+            "title": "Endometriosis: why diagnosis takes so long",
+            "meta_title": "Endometriosis: signs, diagnosis and the 2025 guideline",
+            "description": "About one in ten women has endometriosis, and diagnosis often takes years. How to recognise it and what the new 2025 guideline changes.",
+            "lead": "Severe period pain is seen as normal by many people, including in doctors' surgeries. With endometriosis, that is exactly why diagnosis often takes years. We have put together what is known and what changed in the 2025 guideline.",
+            "body": [
+                ["h2", "What endometriosis is"],
+                ["p", "In endometriosis, tissue similar to the lining of the womb grows outside the womb, where it causes inflammation and scarring. The WHO estimates that about 10% of women of reproductive age are affected, around 190 million worldwide. There is currently no cure, but the symptoms can be treated."],
+                ["h2", "Typical symptoms"],
+                ["p", "The WHO lists above all:"],
+                ["ul", ["severe pain during periods", "heavy menstrual bleeding", "pelvic pain that doesn't go away outside your period", "pain during sex, bowel movements or urination", "difficulty getting pregnant", "bloating and nausea"]],
+                ["p", "Not everyone affected has all of these. Mental health often suffers too, for example through depression or anxiety."],
+                ["h2", "Why it takes so long"],
+                ["p", "According to the WHO, diagnosis takes 4 to 12 years on average. A 2025 systematic review found times between a few months and 12 years in studies since 2018. Its conclusion: the delay arises mainly on the doctors' side."],
+                ["warn", "Period pain that regularly keeps you from school, work or training, or that painkillers can't control, is not a normal amount of pain. You can say exactly that at the practice and ask specifically about endometriosis."],
+                ["h2", "What the 2025 guideline changes"],
+                ["p", "The German-language guideline of the specialist societies of Germany, Austria and Switzerland was revised in April 2025. It bases diagnosis and treatment more closely on each person's symptoms. Transvaginal ultrasound is now the central examination. As the first treatment it recommends hormone therapy; surgery and other approaches are added depending on the symptoms."],
+                ["p", "Among the treatments, the WHO lists painkillers, hormonal medicines and, for some, surgery. It mentions physiotherapy and cognitive behavioural therapy as part of care involving several specialties."],
+                ["h2", "What you can bring"],
+                ["p", "Notes over a few cycles make the conversation more concrete: when the pain comes, how strong it is, whether it is linked to your period. In Rhythmus you can log cramps and tiredness daily; after a few cycles, “Your pattern” in History shows whether something keeps coming back at the same point. It doesn't replace a diagnosis."],
+            ],
+        },
+        "es": {
+            "slug": "endometriosis-sintomas-diagnostico",
+            "title": "Endometriosis: por qué el diagnóstico tarda tanto",
+            "meta_title": "Endometriosis: señales, diagnóstico y la guía de 2025",
+            "description": "Alrededor de una de cada diez mujeres tiene endometriosis y el diagnóstico suele tardar años. Cómo reconocerla y qué cambia la nueva guía de 2025.",
+            "lead": "Muchas personas consideran normal un dolor de regla intenso, también en las consultas médicas. En la endometriosis, esa es precisamente la razón por la que el diagnóstico tarda a menudo años. Hemos reunido lo que se sabe y lo que cambió en la guía de 2025.",
+            "body": [
+                ["h2", "Qué es la endometriosis"],
+                ["p", "En la endometriosis, un tejido parecido al revestimiento del útero crece fuera del útero, donde provoca inflamación y cicatrices. La OMS calcula que afecta a alrededor del 10 % de las mujeres en edad reproductiva, unos 190 millones en todo el mundo. Por ahora no tiene cura, pero los síntomas se pueden tratar."],
+                ["h2", "Síntomas típicos"],
+                ["p", "La OMS menciona sobre todo:"],
+                ["ul", ["dolor intenso durante la regla", "sangrado menstrual abundante", "dolor pélvico que no desaparece fuera de la regla", "dolor en las relaciones sexuales, al ir al baño o al orinar", "dificultad para quedarse embarazada", "hinchazón abdominal y náuseas"]],
+                ["p", "No todas las afectadas tienen todos estos síntomas. La salud mental también suele resentirse, por ejemplo con depresión o ansiedad."],
+                ["h2", "Por qué tarda tanto"],
+                ["p", "Según la OMS, el diagnóstico tarda de media entre 4 y 12 años. Una revisión sistemática de 2025 encontró, en estudios desde 2018, tiempos de entre unos meses y 12 años. Su conclusión: el retraso se produce sobre todo por parte de los médicos."],
+                ["warn", "Un dolor de regla que te aparta con regularidad de los estudios, el trabajo o el entrenamiento, o que los analgésicos no controlan, no es una medida normal. Puedes decirlo tal cual en la consulta y preguntar expresamente por la endometriosis."],
+                ["h2", "Qué cambia la guía de 2025"],
+                ["p", "La guía en lengua alemana de las sociedades científicas de Alemania, Austria y Suiza se actualizó en abril de 2025. Orienta más el diagnóstico y el tratamiento a los síntomas de cada persona. La ecografía transvaginal es ahora la exploración central. Como primer tratamiento recomienda la terapia hormonal; la cirugía y otros enfoques se añaden según los síntomas."],
+                ["p", "Entre los tratamientos, la OMS menciona analgésicos, medicamentos hormonales y, en algunos casos, cirugía. Cita la fisioterapia y la terapia cognitivo-conductual como parte de una atención en la que participan varias especialidades."],
+                ["h2", "Qué puedes llevar a la consulta"],
+                ["p", "Unas notas de varios ciclos hacen la conversación más concreta: cuándo aparece el dolor, con qué intensidad, si está ligado a la regla. En Rhythmus puedes anotar a diario calambres y cansancio; tras algunos ciclos, «Tu patrón» en el historial muestra si algo se repite en el mismo momento. No sustituye un diagnóstico."],
+            ],
+        },
+    },
+    "starke-regelblutung-wann-zu-viel": {
+        "en": {
+            "slug": "heavy-periods-how-much-is-too-much",
+            "title": "Heavy periods: how much is too much?",
+            "meta_title": "Heavy periods: signs, causes and when to see a doctor",
+            "description": "Changing every two hours, clots, longer than seven days: how to tell if your period is too heavy, what can be behind it and why iron matters.",
+            "lead": "Many people never learn how much bleeding is normal – and then consider normal what isn't. Yet there are clear signs, and the consequences reach beyond the period itself.",
+            "body": [
+                ["h2", "How to recognise heavy bleeding"],
+                ["p", "The UK's National Health Service (NHS) lists these signs:"],
+                ["ul", ["changing your pad or tampon every one to two hours", "needing two period products at the same time", "periods lasting longer than seven days", "blood clots larger than about 2.5 cm", "bleeding through to clothes or bedding", "avoiding exercise or daily activities, or taking time off", "often feeling tired or short of breath"]],
+                ["h2", "Why it's more than a nuisance"],
+                ["p", "Heavy menstrual bleeding is one of the main reasons for iron deficiency in women, with and without anaemia. A 2023 review describes both as common and often dismissed as normal – by those affected as much as in doctors' surgeries. Both cost quality of life: the bleeding on the days of your period, the iron deficiency every day."],
+                ["p", "Why a normal blood count isn't enough is explained in " + A("eisenmangel-ohne-blutarmut", "our article on iron deficiency without anaemia") + "."],
+                ["h2", "What can be behind it"],
+                ["p", "A 2025 meta-analysis looked at which causes are found in heavy bleeding when none is known at first. In 30% it was a bleeding disorder, such as von Willebrand disease – 39% in adolescents, 16% in adults. Thyroid disorders and polycystic ovary syndrome (PCOS) also occurred."],
+                ["p", "Heavy bleeding is also one of the common symptoms of " + A("endometriose-symptome-diagnose", "endometriosis") + "."],
+                ["warn", "See a doctor if heavy periods affect your life or have been going on for some time, if you have severe pain, or if you bleed between periods or after sex."],
+            ],
+        },
+        "es": {
+            "slug": "regla-abundante-cuando-es-demasiado",
+            "title": "Regla abundante: ¿cuándo es demasiado?",
+            "meta_title": "Regla abundante: señales, causas y cuándo ir a la médica",
+            "description": "Cambiar cada dos horas, coágulos, más de siete días: cómo saber si tu regla es demasiado abundante, qué puede haber detrás y por qué importa el hierro.",
+            "lead": "Mucha gente nunca aprende cuánto sangrado es normal, y luego considera normal lo que no lo es. Sin embargo, hay señales claras, y las consecuencias van más allá de la regla.",
+            "body": [
+                ["h2", "Cómo reconocer un sangrado abundante"],
+                ["p", "El Servicio Nacional de Salud británico (NHS) menciona estas señales:"],
+                ["ul", ["cambiar la compresa o el tampón cada una o dos horas", "necesitar dos productos a la vez", "reglas que duran más de siete días", "coágulos de más de unos 2,5 cm", "mancharse la ropa o las sábanas", "evitar el deporte o la vida diaria, o tener que pedirse días libres", "sentirse a menudo cansada o con falta de aire"]],
+                ["h2", "Por qué es más que una molestia"],
+                ["p", "El sangrado menstrual abundante es una de las principales causas de falta de hierro en las mujeres, con y sin anemia. Una revisión de 2023 describe que ambas cosas son frecuentes y a menudo se consideran normales, tanto por las afectadas como en las consultas. Las dos restan calidad de vida: el sangrado en los días de regla, la falta de hierro todos los días."],
+                ["p", "Por qué un análisis de sangre normal no basta lo explicamos en " + A("eisenmangel-ohne-blutarmut", "nuestro artículo sobre la falta de hierro sin anemia") + "."],
+                ["h2", "Qué puede haber detrás"],
+                ["p", "Un metaanálisis de 2025 estudió qué causas se encuentran en el sangrado abundante cuando al principio no se conoce ninguna. En el 30 % era un trastorno de la coagulación, como la enfermedad de von Willebrand: el 39 % en adolescentes, el 16 % en adultas. También aparecieron trastornos de tiroides y el síndrome de ovario poliquístico (SOP)."],
+                ["p", "El sangrado abundante es además uno de los síntomas frecuentes de la " + A("endometriose-symptome-diagnose", "endometriosis") + "."],
+                ["warn", "Acude a la médica si las reglas abundantes afectan a tu vida o duran ya tiempo, si tienes dolor intenso o si sangras entre reglas o después de las relaciones sexuales."],
+            ],
+        },
+    },
+    "pmds-mehr-als-pms": {
+        "en": {
+            "slug": "pmdd-more-than-pms",
+            "title": "PMDD: when it's more than PMS",
+            "meta_title": "PMDD: recognising premenstrual dysphoric disorder",
+            "description": "For a small group, mood before the period tips so far that daily life suffers. What PMDD is, how it is diagnosed and what the evidence says about treatment.",
+            "lead": "Feeling irritable before your period is familiar to many. For a smaller group, mood in the days before tips so far that relationships, work and daily life suffer. There is a name for this, a diagnosis and treatment.",
+            "body": [
+                ["warn", "If you are thinking about suicide: in Germany, the TelefonSeelsorge is free and available around the clock on 0800 111 0 111, 0800 111 0 222 or 116 123. In an emergency, call 112 – it works across the EU."],
+                ["h2", "What PMDD is"],
+                ["p", "Premenstrual dysphoric disorder, PMDD for short, is a severe form of premenstrual symptoms. The symptoms are confined to the days before the period. Since 2013 PMDD has been recognised as a psychiatric diagnosis in its own right."],
+                ["h2", "How common it is"],
+                ["p", "A 2024 meta-analysis with just over 50,000 participants arrives at 3.2% when the diagnosis was confirmed and 7.7% for a provisional diagnosis. In studies from the general population with a confirmed diagnosis, it was 1.6%."],
+                ["h2", "Why writing it down matters"],
+                ["p", "The diagnosis is only confirmed once symptoms have been recorded continuously over two cycles; before that it counts as provisional. The symptom choice in Rhythmus is too small for this assessment; ask at the practice for a diary that covers the diagnostic criteria."],
+                ["h2", "What the studies say about treatment"],
+                ["p", "A 2024 Cochrane review of 34 studies concludes that certain antidepressants, known as SSRIs, probably reduce premenstrual symptoms – with moderate-certainty evidence. Taken continuously, they worked better in the studies than when taken only in the second half of the cycle. Side effects such as nausea, sleep problems and reduced interest in sex were more common. 68% of the studies were funded by pharmaceutical companies; the authors explicitly name this as a reason for caution."],
+                ["p", "Whether and how to treat it is something to discuss with your doctor or psychotherapist."],
+                ["h2", "When it gets dark"],
+                ["p", "According to a 2026 review, people with PMDD have an increased risk of suicidal thoughts. That is a reason to take the days before your period seriously if they feel like this – and to talk about it."],
+            ],
+        },
+        "es": {
+            "slug": "tdpm-mas-que-sindrome-premenstrual",
+            "title": "TDPM: cuando es más que el síndrome premenstrual",
+            "meta_title": "TDPM: reconocer el trastorno disfórico premenstrual",
+            "description": "En un grupo pequeño, el ánimo antes de la regla cambia tanto que la vida diaria se resiente. Qué es el TDPM, cómo se diagnostica y qué dicen los estudios sobre el tratamiento.",
+            "lead": "Estar irritable antes de la regla es algo que conocen muchas. En un grupo más pequeño, el ánimo de esos días cambia tanto que las relaciones, el trabajo y el día a día se resienten. Tiene nombre, diagnóstico y tratamiento.",
+            "body": [
+                ["warn", "Si piensas en el suicidio: en Alemania, la TelefonSeelsorge atiende gratis y a cualquier hora en el 0800 111 0 111, el 0800 111 0 222 o el 116 123. En una emergencia, llama al 112, que funciona en toda la UE."],
+                ["h2", "Qué es el TDPM"],
+                ["p", "El trastorno disfórico premenstrual, TDPM, es una forma grave de síntomas premenstruales. Los síntomas se limitan a los días previos a la regla. Desde 2013 está reconocido como diagnóstico psiquiátrico propio."],
+                ["h2", "Qué frecuencia tiene"],
+                ["p", "Un metaanálisis de 2024 con algo más de 50.000 participantes llega al 3,2 % cuando el diagnóstico estaba confirmado y al 7,7 % con diagnóstico provisional. En estudios de población general con diagnóstico confirmado fue el 1,6 %."],
+                ["h2", "Por qué importa anotarlo"],
+                ["p", "El diagnóstico solo se confirma cuando los síntomas se han anotado de forma continua durante dos ciclos; antes se considera provisional. Los síntomas que ofrece Rhythmus son demasiado pocos para esta evaluación; pide en la consulta un diario que cubra los criterios diagnósticos."],
+                ["h2", "Qué dicen los estudios sobre el tratamiento"],
+                ["p", "Una revisión Cochrane de 2024 con 34 estudios concluye que ciertos antidepresivos, los llamados ISRS, probablemente reducen los síntomas premenstruales, con una evidencia de certeza moderada. Tomados de forma continua funcionaron mejor en los estudios que solo en la segunda mitad del ciclo. Fueron más frecuentes efectos secundarios como náuseas, problemas de sueño y menos deseo sexual. El 68 % de los estudios estaba financiado por farmacéuticas; los autores lo señalan expresamente como motivo de cautela."],
+                ["p", "Si tratarlo y cómo es algo que hablas con tu médica o psicoterapeuta."],
+                ["h2", "Cuando todo se oscurece"],
+                ["p", "Según una revisión de 2026, las personas con TDPM tienen un riesgo mayor de pensamientos suicidas. Es un motivo para tomarse en serio los días antes de la regla si se sienten así, y para hablar de ello."],
+            ],
+        },
+    },
+    "perimenopause-anzeichen": {
+        "en": {
+            "slug": "perimenopause-signs",
+            "title": "Perimenopause: the years hardly anyone talks about",
+            "meta_title": "Perimenopause: signs, duration and why contraception still matters",
+            "description": "Menopause doesn't arrive overnight at 50. Which signs are often overlooked, how long symptoms last and why contraception is still relevant.",
+            "lead": "Menopause is talked about as if it arrived overnight at 50. In fact the change stretches over years – and many signs aren't recognised for what they are at first.",
+            "body": [
+                ["h2", "What perimenopause means"],
+                ["p", "In perimenopause, periods change and eventually stop because hormone levels fall. Menopause usually affects women between 45 and 55, but it can come earlier. Symptoms usually last seven to nine years, sometimes longer, and change during this time."],
+                ["h2", "Signs you might not connect straight away"],
+                ["p", "Besides changing periods and hot flushes, the NHS lists among others:"],
+                ["ul", ["sleep problems and night sweats", "mood swings, low mood, problems with memory and concentration", "vaginal dryness, burning, more frequent urinary tract infections", "palpitations, joint and muscle pain, headaches", "reduced interest in sex", "thinning hair and skin changes"]],
+                ["p", "According to the European Society of Endocrinology's 2025 guideline, about one in four women has debilitating symptoms."],
+                ["h2", "Contraception is still relevant"],
+                ["p", "It is still possible to get pregnant during perimenopause. The NHS advises continuing contraception: from 50, until one year after the last period; between 40 and 49, until two years after."],
+                ["p", "For Rhythmus this also means: as cycles become more irregular, the phase calculation becomes less accurate. The calculated ovulation is not a method of contraception in any case."],
+                ["h2", "What can help"],
+                ["p", "The Lancet's 2024 series on menopause argues for not treating this time merely as a list of symptoms, but for supporting women through it with knowledge and a say in decisions. The European guideline describes treatment options with and without hormones in detail; which one fits is a medical decision."],
+            ],
+        },
+        "es": {
+            "slug": "perimenopausia-senales",
+            "title": "Perimenopausia: los años de los que casi nadie habla",
+            "meta_title": "Perimenopausia: señales, duración y por qué la anticoncepción sigue importando",
+            "description": "La menopausia no llega de golpe a los 50. Qué señales se pasan por alto, cuánto duran los síntomas y por qué la anticoncepción sigue siendo un tema.",
+            "lead": "Se habla de la menopausia como si llegara de golpe a los 50. En realidad, el cambio dura años, y muchas señales no se reconocen al principio.",
+            "body": [
+                ["h2", "Qué significa perimenopausia"],
+                ["p", "En la perimenopausia, la regla cambia y acaba desapareciendo porque bajan los niveles hormonales. La menopausia suele llegar entre los 45 y los 55 años, aunque puede ser antes. Los síntomas suelen durar de siete a nueve años, a veces más, y cambian durante ese tiempo."],
+                ["h2", "Señales que no se relacionan enseguida"],
+                ["p", "Además de los cambios en la regla y los sofocos, el NHS menciona, entre otros:"],
+                ["ul", ["problemas de sueño y sudores nocturnos", "cambios de humor, ánimo bajo, problemas de memoria y concentración", "sequedad vaginal, escozor, infecciones de orina más frecuentes", "palpitaciones, dolor articular y muscular, dolores de cabeza", "menos deseo sexual", "pelo más fino y cambios en la piel"]],
+                ["p", "Según la guía de la Sociedad Europea de Endocrinología de 2025, alrededor de una de cada cuatro mujeres tiene síntomas que le afectan mucho."],
+                ["h2", "La anticoncepción sigue siendo un tema"],
+                ["p", "En la perimenopausia todavía es posible quedarse embarazada. El NHS aconseja seguir usando anticonceptivos: a partir de los 50, hasta un año después de la última regla; entre los 40 y los 49, hasta dos años después."],
+                ["p", "Para Rhythmus esto significa también que, cuando los ciclos se vuelven irregulares, el cálculo de fases pierde precisión. En cualquier caso, la ovulación calculada no es un método anticonceptivo."],
+                ["h2", "Qué puede ayudar"],
+                ["p", "La serie de The Lancet sobre la menopausia de 2024 defiende no tratar esta etapa solo como una lista de síntomas, sino acompañar a las mujeres con conocimiento y capacidad de decisión. La guía europea describe con detalle opciones de tratamiento con y sin hormonas; cuál encaja es una decisión médica."],
+            ],
+        },
+    },
+    "beckenboden-inkontinenz-sport": {
+        "en": {
+            "slug": "pelvic-floor-incontinence-sport",
+            "title": "Pelvic floor: incontinence is common – and very treatable",
+            "meta_title": "Incontinence in sport: the pelvic floor and what is proven to help",
+            "description": "A few drops when jumping or lifting: hardly anyone talks about it, including many athletes. How common it is and which training is proven to help.",
+            "lead": "A few drops when jumping, coughing or lifting heavy weights – very few people talk about it, including many athletes. Yet it is common, and the first treatment is well researched.",
+            "body": [
+                ["h2", "Athletes are affected too"],
+                ["p", "A large 2026 analysis of 32 studies with more than 4,600 athletes aged 18 to 45 found that frequency did not differ clearly between sports – not even between sports with and without jumping. It was most clearly linked to training volume: each additional hour per week raised the likelihood by about 6%."],
+                ["h2", "What helps: pelvic floor training"],
+                ["p", "A 2018 Cochrane review states that targeted pelvic floor muscle training can cure or improve urinary incontinence, both leakage under strain and other forms. The authors see it as part of first-line treatment."],
+                ["p", "A further Cochrane review from 2024 confirms: the International Consultation on Incontinence recommends pelvic floor training as first-line therapy. Whether it is supervised individually or in a group probably makes little difference to quality of life. Targeted, repeated contractions of the pelvic floor did slightly better than indirect training."],
+                ["h2", "Pregnancy and afterwards"],
+                ["p", "Targeted pelvic floor training early in pregnancy can help prevent later incontinence in women without symptoms. As a general programme for everyone after birth its effect is uncertain; if you have symptoms, individual guidance tends to help more than a standard programme."],
+                ["warn", "Leaking urine is not something you have to accept, even if you are young and sporty. Raise it with your gynaecologist and ask about supervised pelvic floor training."],
+            ],
+        },
+        "es": {
+            "slug": "suelo-pelvico-incontinencia-deporte",
+            "title": "Suelo pélvico: la incontinencia es frecuente y tiene buen tratamiento",
+            "meta_title": "Incontinencia en el deporte: el suelo pélvico y lo que ayuda de forma demostrada",
+            "description": "Unas gotas al saltar o al levantar peso: casi nadie habla de ello, tampoco muchas deportistas. Qué frecuencia tiene y qué entrenamiento ayuda de forma demostrada.",
+            "lead": "Unas gotas al saltar, toser o levantar mucho peso: muy pocas hablan de ello, tampoco muchas deportistas. Sin embargo, es frecuente, y el primer tratamiento está bien estudiado.",
+            "body": [
+                ["h2", "También afecta a deportistas"],
+                ["p", "Un gran análisis de 2026 con 32 estudios y más de 4.600 deportistas de 18 a 45 años halló que la frecuencia no variaba claramente entre deportes, ni siquiera entre deportes con y sin saltos. Donde más claramente se relacionaba era con el volumen de entrenamiento: cada hora semanal adicional aumentaba la probabilidad en torno a un 6 %."],
+                ["h2", "Qué ayuda: el entrenamiento del suelo pélvico"],
+                ["p", "Una revisión Cochrane de 2018 afirma que el entrenamiento específico del suelo pélvico puede curar o mejorar la incontinencia urinaria, tanto la pérdida con esfuerzo como otras formas. Los autores lo consideran parte del primer tratamiento."],
+                ["p", "Otra revisión Cochrane de 2024 lo confirma: la Consulta Internacional sobre Incontinencia recomienda el entrenamiento del suelo pélvico como primera terapia. Que se supervise de forma individual o en grupo probablemente apenas cambia la calidad de vida. Las contracciones específicas y repetidas del suelo pélvico dieron un resultado algo mejor que el entrenamiento indirecto."],
+                ["h2", "Embarazo y después"],
+                ["p", "El entrenamiento específico del suelo pélvico al principio del embarazo puede prevenir la incontinencia posterior en mujeres sin molestias. Como programa general para todas tras el parto, su efecto es incierto; si hay molestias, ayuda más una orientación individual que un programa estándar."],
+                ["warn", "Perder orina no es algo que haya que aceptar, aunque seas joven y hagas deporte. Coméntalo en tu consulta ginecológica y pregunta por un entrenamiento del suelo pélvico supervisado."],
+            ],
+        },
+    },
+    "schmerzen-beim-sex": {
+        "en": {
+            "slug": "pain-during-sex",
+            "title": "Pain during sex: common, but not normal",
+            "meta_title": "Pain during sex: possible causes and what is proven to help",
+            "description": "Many stay silent about it, out of embarrassment or because they've been told that's just how it is. Common causes, from after childbirth to endometriosis, and what a physiotherapy trial shows.",
+            "lead": "People who have pain during sex often stay silent – out of embarrassment or because they've heard that's just how it is. It is indeed common. That doesn't make it normal, and some causes can be treated.",
+            "body": [
+                ["h2", "Possible causes"],
+                ["ul", [
+                    "<strong>After childbirth.</strong> A 2021 meta-analysis of more than 11,000 women found pain during sex in 42% two months after birth, 43% between two and six months, and 22% between six and twelve months. So it usually gets better over time, but not for everyone.",
+                    "<strong>Endometriosis.</strong> According to the WHO it can make sex painful, to the point that those affected interrupt or avoid it. More in " + A("endometriose-symptome-diagnose", "our article on endometriosis") + ".",
+                    "<strong>Menopause.</strong> Vaginal dryness, burning and itching are among the symptoms the NHS lists for perimenopause and menopause. More in " + A("perimenopause-anzeichen", "our article on perimenopause") + ".",
+                    "<strong>Pain at the vaginal entrance when touched.</strong> The medical term is provoked vestibulodynia.",
+                ]],
+                ["h2", "What a physiotherapy trial shows"],
+                ["p", "A randomised trial of 212 women with provoked vestibulodynia compared ten weeks of physiotherapy with an anaesthetic ointment. The physiotherapy consisted of education, pelvic floor exercises with biofeedback, manual therapy and dilation. It reduced pain during sex more, and the effect was still there after six months. 79% of women in the physiotherapy group felt much better, compared with 39% in the ointment group. The authors recommend physiotherapy as the first treatment for this form."],
+                ["warn", "If sex keeps hurting, that is a reason for an appointment with your gynaecologist. You don't have to put up with it, and there is nothing embarrassing about it."],
+            ],
+        },
+        "es": {
+            "slug": "dolor-relaciones-sexuales",
+            "title": "Dolor en las relaciones sexuales: frecuente, pero no normal",
+            "meta_title": "Dolor en las relaciones sexuales: posibles causas y lo que ayuda de forma demostrada",
+            "description": "Muchas callan por vergüenza o porque les han dicho que es así. Causas frecuentes, del posparto a la endometriosis, y lo que muestra un estudio sobre fisioterapia.",
+            "lead": "Quien siente dolor en las relaciones sexuales suele callar, por vergüenza o porque le han dicho que es así. Es frecuente, sí. Pero eso no lo hace normal, y hay causas que se pueden tratar.",
+            "body": [
+                ["h2", "Posibles causas"],
+                ["ul", [
+                    "<strong>Después del parto.</strong> Un metaanálisis de 2021 con más de 11.000 mujeres encontró dolor en las relaciones sexuales en el 42 % a los dos meses del parto, en el 43 % entre los dos y los seis meses y en el 22 % entre los seis y los doce meses. Suele mejorar con el tiempo, pero no en todas.",
+                    "<strong>Endometriosis.</strong> Según la OMS puede hacer dolorosas las relaciones, hasta el punto de interrumpirlas o evitarlas. Más en " + A("endometriose-symptome-diagnose", "nuestro artículo sobre la endometriosis") + ".",
+                    "<strong>La menopausia.</strong> La sequedad vaginal, el escozor y el picor están entre los síntomas que el NHS menciona para la perimenopausia y la menopausia. Más en " + A("perimenopause-anzeichen", "nuestro artículo sobre la perimenopausia") + ".",
+                    "<strong>Dolor en la entrada de la vagina al tocarla.</strong> El término médico es vestibulodinia provocada.",
+                ]],
+                ["h2", "Lo que muestra un estudio sobre fisioterapia"],
+                ["p", "Un ensayo aleatorizado con 212 mujeres con vestibulodinia provocada comparó diez semanas de fisioterapia con una pomada anestésica. La fisioterapia incluía información, ejercicios del suelo pélvico con biofeedback, terapia manual y dilatación. Redujo más el dolor en las relaciones y el efecto se mantenía a los seis meses. El 79 % de las mujeres del grupo de fisioterapia se sintió mucho mejor, frente al 39 % del grupo de la pomada. Los autores recomiendan la fisioterapia como primer tratamiento en esta forma."],
+                ["warn", "Si las relaciones duelen una y otra vez, es motivo para pedir cita en tu consulta ginecológica. No tienes por qué aguantarlo, y no hay nada de qué avergonzarse."],
+            ],
+        },
+    },
+    "herzinfarkt-frauen-anzeichen": {
+        "en": {
+            "slug": "heart-attack-women-signs",
+            "title": "Heart attacks in women: the signs are not “atypical”",
+            "meta_title": "Heart attacks in women: recognising the signs, acting faster",
+            "description": "Women with a heart attack reach hospital later than men. Which signs women have more often and when to call the emergency number straight away.",
+            "lead": "Women with a heart attack reach hospital later than men. One reason: many expect the classic chest pain and overlook the rest.",
+            "body": [
+                ["warn", "If pain, pressure or tightness in the chest lasts longer than five minutes, or symptoms occur at rest: call the emergency number straight away – 112 in Germany and across the EU."],
+                ["h2", "What women feel more often"],
+                ["p", "A 2020 meta-analysis of 27 studies compared the symptoms of women and men with acute coronary syndrome, the condition from which a heart attack develops. In women too, chest pain is the most common sign: 74% had it, compared with 79% of men. But women more often had:"],
+                ["ul", ["pain between the shoulder blades – the clearest difference", "nausea or vomiting", "shortness of breath"]],
+                ["p", "Chest pain and sweating were somewhat less common in women. The symptoms overlap a great deal. The authors therefore write that they should no longer be called “typical” and “atypical”."],
+                ["h2", "Why time matters"],
+                ["p", "A 2026 meta-analysis of more than 127,000 patients shows that women take longer to reach hospital. The difference is even clearer in the time until they seek help themselves."],
+                ["p", "The German Heart Foundation writes that every second counts in a heart attack and that many people hesitate too long before calling the emergency number."],
+            ],
+        },
+        "es": {
+            "slug": "infarto-mujeres-senales",
+            "title": "Infarto en mujeres: las señales no son «atípicas»",
+            "meta_title": "Infarto en mujeres: reconocer las señales y actuar antes",
+            "description": "Las mujeres con un infarto llegan al hospital más tarde que los hombres. Qué señales tienen con más frecuencia y cuándo llamar enseguida al número de emergencias.",
+            "lead": "Las mujeres con un infarto llegan al hospital más tarde que los hombres. Una razón: muchas esperan el clásico dolor en el pecho y pasan por alto el resto.",
+            "body": [
+                ["warn", "Si el dolor, la presión o la opresión en el pecho dura más de cinco minutos, o los síntomas aparecen en reposo: llama enseguida al número de emergencias, el 112 en toda la UE."],
+                ["h2", "Lo que las mujeres sienten con más frecuencia"],
+                ["p", "Un metaanálisis de 2020 con 27 estudios comparó los síntomas de mujeres y hombres con síndrome coronario agudo, la situación de la que surge un infarto. También en las mujeres, el dolor en el pecho es la señal más frecuente: lo tuvo el 74 %, frente al 79 % de los hombres. Pero las mujeres tuvieron con más frecuencia:"],
+                ["ul", ["dolor entre los omóplatos, la diferencia más clara", "náuseas o vómitos", "falta de aire"]],
+                ["p", "El dolor en el pecho y la sudoración fueron algo menos frecuentes en ellas. Los síntomas se solapan mucho. Por eso los autores escriben que no deberían seguir llamándose «típicos» y «atípicos»."],
+                ["h2", "Por qué importa el tiempo"],
+                ["p", "Un metaanálisis de 2026 con más de 127.000 pacientes muestra que las mujeres tardan más en llegar al hospital. La diferencia es aún mayor en el tiempo hasta que ellas mismas piden ayuda."],
+                ["p", "La Fundación Alemana del Corazón (Deutsche Herzstiftung) escribe que en un infarto cada segundo cuenta y que mucha gente duda demasiado antes de llamar a emergencias."],
+            ],
+        },
+    },
+    "eisenmangel-ohne-blutarmut": {
+        "en": {
+            "slug": "iron-deficiency-without-anaemia",
+            "title": "Iron deficiency without anaemia: when the blood count is normal",
+            "meta_title": "Iron deficiency without anaemia: ferritin, causes, treatment",
+            "description": "“Blood count normal” – and yet the iron stores are empty. Why this happens so often in women, which value shows it and what the studies say about treatment.",
+            "lead": "“Your blood count is normal” – and yet the iron stores are empty. This happens because haemoglobin only falls late. Why it is especially common in women and which value shows it.",
+            "body": [
+                ["h2", "Stores empty, blood count normal"],
+                ["p", "Iron deficiency particularly affects women before menopause. Anaemia is only one of its consequences; impairments can occur before the blood count becomes abnormal. That is how a 2021 review in The Lancet sums it up."],
+                ["h2", "Which value shows it"],
+                ["p", "Ferritin shows how full the stores are. Exactly where the threshold lies is debated. A 2021 study of more than 1,000 young women measured when the body starts absorbing more iron from food: as soon as ferritin falls below about 50 µg/l. The authors interpret this as the beginning of iron deficiency. Other thresholds are set lower – ask which threshold your lab uses and where your value lies."],
+                ["p", "There is more for athletes in " + A("eisen-periode-sport", "our article on iron, periods and sport (in German)") + "."],
+                ["h2", "The most common cause: periods"],
+                ["p", "Periods mean losing iron; that is why the German Nutrition Society recommends 16 mg a day for women before menopause, compared with 11 mg for men. Heavy menstrual bleeding is one of the most important reasons for iron deficiency and is often not taken seriously. How to recognise it is explained in " + A("starke-regelblutung-wann-zu-viel", "our article on heavy periods") + "."],
+                ["p", "The Lancet review stresses that the cause should always be looked for; considering a test for coeliac disease is part of this routinely."],
+                ["h2", "Treat – but based on test results"],
+                ["p", "In most cases the first choice is iron taken by mouth. High doses are absorbed less well because the body then reduces absorption. The amount is for your doctor to decide; Rhythmus deliberately gives none."],
+                ["p", "An analysis of 21 studies from 2022 found that in iron deficiency without anaemia, iron given as an infusion slightly improved physical performance and slightly reduced tiredness. The quality of the evidence was mostly low; quality of life did not differ."],
+            ],
+        },
+        "es": {
+            "slug": "falta-de-hierro-sin-anemia",
+            "title": "Falta de hierro sin anemia: cuando el análisis sale normal",
+            "meta_title": "Falta de hierro sin anemia: ferritina, causas y tratamiento",
+            "description": "«Análisis de sangre normal» y, aun así, las reservas de hierro vacías. Por qué pasa tanto en mujeres, qué valor lo muestra y qué dicen los estudios sobre el tratamiento.",
+            "lead": "«El análisis de sangre sale normal» y, aun así, las reservas de hierro están vacías. Ocurre porque la hemoglobina baja tarde. Por qué es tan frecuente en las mujeres y qué valor lo muestra.",
+            "body": [
+                ["h2", "Reservas vacías, análisis normal"],
+                ["p", "La falta de hierro afecta sobre todo a las mujeres antes de la menopausia. La anemia es solo una de sus consecuencias; puede haber problemas antes de que el análisis de sangre salga alterado. Así lo resume una revisión publicada en The Lancet en 2021."],
+                ["h2", "Qué valor lo muestra"],
+                ["p", "La ferritina indica cuánto hierro hay en las reservas. Dónde está exactamente el límite es objeto de debate. Un estudio de 2021 con más de 1.000 mujeres jóvenes midió a partir de cuándo el cuerpo empieza a absorber más hierro de los alimentos: en cuanto la ferritina baja de unos 50 µg/l. Los autores lo interpretan como el inicio de la falta de hierro. Otros límites son más bajos: pregunta qué límite usa tu laboratorio y dónde está tu valor."],
+                ["p", "Para deportistas hay más información en " + A("eisen-periode-sport", "nuestro artículo sobre hierro, regla y deporte (en alemán)") + "."],
+                ["h2", "La causa más frecuente: la regla"],
+                ["p", "Con la regla se pierde hierro; por eso la Sociedad Alemana de Nutrición recomienda 16 mg al día para las mujeres antes de la menopausia, frente a 11 mg para los hombres. El sangrado menstrual abundante es una de las causas más importantes de falta de hierro y a menudo no se toma en serio. Cómo reconocerlo lo explicamos en " + A("starke-regelblutung-wann-zu-viel", "nuestro artículo sobre la regla abundante") + "."],
+                ["p", "La revisión de The Lancet subraya que siempre hay que buscar la causa; plantearse una prueba de celiaquía forma parte de ello de forma rutinaria."],
+                ["h2", "Tratar, pero según el resultado"],
+                ["p", "En la mayoría de los casos, la primera opción es el hierro por vía oral. Las dosis altas se absorben peor porque el cuerpo reduce entonces la absorción. La cantidad la decide tu médica; Rhythmus no da ninguna a propósito."],
+                ["p", "Un análisis de 21 estudios de 2022 encontró que, en la falta de hierro sin anemia, el hierro por infusión mejoró algo el rendimiento físico y redujo algo el cansancio. La calidad de la evidencia fue sobre todo baja; la calidad de vida no cambió."],
+            ],
+        },
+    },
+}
+
+daten = json.loads(DATEI.read_text(encoding="utf-8"))
+nach_slug = {a["slug"]: a for a in daten["articles"]}
+for slug, sprachen in T.items():
+    art = nach_slug[slug]
+    art["i18n"] = {}
+    for lang, inhalt in sprachen.items():
+        assert len(inhalt["body"]) == len(art["body"]), f"{slug}/{lang}: Absatzzahl weicht ab"
+        art["i18n"][lang] = {**inhalt, "updated": STAND[lang]}
+DATEI.write_text(json.dumps(daten, ensure_ascii=False, indent=1), encoding="utf-8")
+print("übersetzt:", len(T), "Artikel ×", 2, "Sprachen")

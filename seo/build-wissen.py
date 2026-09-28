@@ -244,6 +244,7 @@ def build_article(art: dict) -> None:
         f'<h1>{art["title"]}</h1>'
         f'<p class="lead">{art["lead"]}</p>'
         + (f'<p class="stand">Aktualisiert: {art["updated"][1]}</p>' if art.get("updated") else "")
+        + sprachzeile(art, "de")
         +
         f'<article>{render_body(art["body"])}</article>'
         f'{render_sources(art["sources"])}'
@@ -264,6 +265,9 @@ def build_article(art: dict) -> None:
         jsonld=article_jsonld(art),
         content=content,
     )
+    if art.get("i18n"):
+        kanon = '<link rel="canonical" href="' + SITE + '/wissen/' + art["slug"] + '/">'
+        page = page.replace(kanon, kanon + "\n" + alternates(art))
     folder = OUT / art["slug"]
     folder.mkdir(parents=True, exist_ok=True)
     (folder / "index.html").write_text(page, encoding="utf-8")
@@ -279,6 +283,9 @@ def build_overview() -> None:
         f'<div class="kicker">Rhythmus</div><h1>{OVERVIEW["title"]}</h1>'
         f'<p class="lead">{OVERVIEW["lead"]}</p>'
         f'<div class="cards">{cards}</div>'
+        '<p style="margin-top:30px">Einige Artikel gibt es auch auf Englisch und Spanisch: '
+        '<a href="/en/knowledge/" hreflang="en" lang="en">English</a> · '
+        '<a href="/es/conocimiento/" hreflang="es" lang="es">Español</a></p>'
         # Die beiden Landeseiten sind keine Artikel, gehoeren aber sichtbar auf
         # den Knotenpunkt -- sonst sind sie nur ueber die Sitemap erreichbar.
         '<h2 style="margin-top:46px;font-size:21px;font-weight:600">Außerdem hier</h2>'
@@ -313,6 +320,173 @@ def build_overview() -> None:
     (OUT / "index.html").write_text(page, encoding="utf-8")
 
 
+# ------------------------------------------------ Übersetzte Fassungen ----
+# Seit dem 28.09.2026 können Artikel ein Feld "i18n" tragen:
+#   {"en": {slug, title, meta_title, description, lead, body, updated}, "es": {...}}
+# Daraus entstehen /en/knowledge/<slug>/ und /es/conocimiento/<slug>/.
+# Die deutsche Seite und ihre Übersetzungen verweisen per hreflang aufeinander.
+# Links im Text zeigen in den Daten immer auf /wissen/<deutscher-slug>/ und
+# werden hier auf die Fassung in derselben Sprache umgebogen, wenn es sie gibt.
+
+SPRACHEN = {
+    "en": {
+        "base": "/en/knowledge/", "out": HERE.parent / "public" / "en" / "knowledge", "html": "en",
+        "locale": "en_GB", "hreflang": "en", "kicker": "Knowledge", "updated": "Updated:",
+        "sources": "Sources", "tosource": "View source",
+        "fulllist": 'The complete list of sources is in the app under <a href="/hilfe">Help &amp; FAQ</a>.',
+        "try_h": "Try Rhythmus",
+        "try_p": "Cycle, training and nutrition in one app. Free, ad-free, no account – your data stays on your device.",
+        "open": "Open now", "back": "← All articles", "more": "Read more →", "app": "Open app",
+        "ov_title": "Knowledge", "ov_meta": "Knowledge for women: articles with sources – Rhythmus",
+        "ov_desc": "Endometriosis, PMDD, heavy periods, perimenopause, the pelvic floor and more – every statement with a source.",
+        "ov_lead": "Articles on women's health, including topics that rarely get talked about. We describe what is known and cite a source for every statement.",
+        "german": "More articles are available in German:", "german_link": "All articles (German)",
+        "nav": [("/", "Home"), ("/en/knowledge/", "Knowledge"), ("/hilfe", "Help &amp; FAQ"),
+                ("/datenschutz", "Privacy (German)"), ("/impressum", "Legal notice (German)"),
+                ("mailto:contact@rhythmus.app", "Contact")],
+        "fine": "Rhythmus is free and ad-free. The content on this page does not replace medical advice.",
+    },
+    "es": {
+        "base": "/es/conocimiento/", "out": HERE.parent / "public" / "es" / "conocimiento", "html": "es",
+        "locale": "es_ES", "hreflang": "es", "kicker": "Conocimiento", "updated": "Actualizado:",
+        "sources": "Fuentes", "tosource": "Ver fuente",
+        "fulllist": 'La lista completa de fuentes está en la app, en <a href="/hilfe">Ayuda y preguntas frecuentes</a>.',
+        "try_h": "Prueba Rhythmus",
+        "try_p": "Ciclo, entrenamiento y alimentación en una app. Gratis, sin publicidad y sin cuenta: tus datos se quedan en tu dispositivo.",
+        "open": "Abrir ahora", "back": "← Todos los artículos", "more": "Leer más →", "app": "Abrir la app",
+        "ov_title": "Conocimiento", "ov_meta": "Salud de la mujer: artículos con fuentes – Rhythmus",
+        "ov_desc": "Endometriosis, TDPM, regla abundante, perimenopausia, suelo pélvico y más, cada afirmación con su fuente.",
+        "ov_lead": "Artículos sobre la salud de la mujer, también sobre temas de los que se habla poco. Describimos lo que se sabe y citamos una fuente para cada afirmación.",
+        "german": "Hay más artículos en alemán:", "german_link": "Todos los artículos (en alemán)",
+        "nav": [("/", "Inicio"), ("/es/conocimiento/", "Conocimiento"), ("/hilfe", "Ayuda"),
+                ("/datenschutz", "Privacidad (en alemán)"), ("/impressum", "Aviso legal (en alemán)"),
+                ("mailto:contact@rhythmus.app", "Contacto")],
+        "fine": "Rhythmus es gratuito y sin publicidad. El contenido de esta página no sustituye el consejo médico.",
+    },
+}
+
+_NACH_SLUG = {a["slug"]: a for a in ARTICLES}
+
+
+def url_fuer(de_slug: str, lang: str) -> str:
+    art = _NACH_SLUG.get(de_slug)
+    fassung = (art or {}).get("i18n", {}).get(lang)
+    return f"{SPRACHEN[lang]['base']}{fassung['slug']}/" if fassung else f"/wissen/{de_slug}/"
+
+
+def links_umbiegen(html_text: str, lang: str) -> str:
+    return re.sub(r'href="/wissen/([a-z0-9-]+)/"', lambda m: f'href="{url_fuer(m.group(1), lang)}"', html_text)
+
+
+def alternates(art: dict) -> str:
+    """hreflang-Verweise zwischen der deutschen Seite und ihren Übersetzungen."""
+    if not art.get("i18n"):
+        return ""
+    zeilen = [f'<link rel="alternate" hreflang="de" href="{SITE}/wissen/{art["slug"]}/">']
+    for lang, f in art["i18n"].items():
+        zeilen.append(f'<link rel="alternate" hreflang="{SPRACHEN[lang]["hreflang"]}" href="{SITE}{SPRACHEN[lang]["base"]}{f["slug"]}/">')
+    zeilen.append(f'<link rel="alternate" hreflang="x-default" href="{SITE}/wissen/{art["slug"]}/">')
+    return "\n".join(zeilen)
+
+
+SPRACHNAME = {"de": "Deutsch", "en": "English", "es": "Español"}
+AUCH_AUF = {"de": "Auch auf:", "en": "Also in:", "es": "También en:"}
+
+
+def sprachzeile(art: dict, aktuell: str) -> str:
+    """Sichtbare Links zu den anderen Sprachfassungen eines Artikels."""
+    if not art.get("i18n"):
+        return ""
+    ziele = [("de", f'/wissen/{art["slug"]}/')] + [
+        (l, f'{SPRACHEN[l]["base"]}{f["slug"]}/') for l, f in art["i18n"].items()
+    ]
+    links = " · ".join(f'<a href="{h}" hreflang="{l}" lang="{l}">{SPRACHNAME[l]}</a>' for l, h in ziele if l != aktuell)
+    return f'<p class="stand">{AUCH_AUF[aktuell]} {links}</p>'
+
+
+def shell_fuer(lang: str) -> str:
+    """Die deutsche Hülle, auf Sprache, Locale, Kopf- und Fußzeile umgestellt."""
+    L = SPRACHEN[lang]
+    s = SHELL.replace('<html lang="de">', f'<html lang="{L["html"]}">')
+    s = s.replace('content="de_DE"', f'content="{L["locale"]}"')
+    s = s.replace('<a class="cta" href="/">App öffnen</a>', f'<a class="cta" href="/">{L["app"]}</a>')
+    a = s.index("<footer>")
+    b = s.index("</footer>") + len("</footer>")
+    nav = "".join(f'\n    <a href="{h}">{t}</a>' for h, t in L["nav"])
+    fuss = f'<footer><div class="wrap">\n  <nav>{nav}\n  </nav>\n  <p class="fine">{L["fine"]}</p>\n</div></footer>'
+    return s[:a] + fuss + s[b:]
+
+
+def render_sources_i18n(ids, lang: str) -> str:
+    L = SPRACHEN[lang]
+    rows = []
+    for sid in ids:
+        authors, title, publisher, url = SOURCES[sid]
+        rows.append(
+            f'<li>{authors}: <em>{title}</em>. {publisher}. '
+            f'<a href="{url}" rel="noopener nofollow" target="_blank">{L["tosource"]}</a></li>'
+        )
+    return (
+        f'<div class="sources"><h2>{L["sources"]}</h2><ol>' + "".join(rows) + "</ol>"
+        f'<p style="margin-top:16px;font-size:13px;color:var(--soft)">{L["fulllist"]}</p></div>'
+    )
+
+
+def build_article_i18n(art: dict, lang: str) -> None:
+    L = SPRACHEN[lang]
+    f = art["i18n"][lang]
+    body = links_umbiegen(render_body([tuple(b) for b in f["body"]]), lang)
+    content = (
+        f'<div class="kicker">{L["kicker"]}</div>'
+        f'<h1>{f["title"]}</h1>'
+        f'<p class="lead">{f["lead"]}</p>'
+        + (f'<p class="stand">{L["updated"]} {f["updated"][1]}</p>' if f.get("updated") else "")
+        + sprachzeile(art, lang)
+        + f'<article>{body}</article>'
+        + render_sources_i18n(art["sources"], lang)
+        + f'<div class="box"><h2>{L["try_h"]}</h2><p>{L["try_p"]}</p>'
+        f'<a class="cta" href="/">{L["open"]}</a></div>'
+        f'<a class="back" href="{L["base"]}">{L["back"]}</a>'
+    )
+    canonical = f"{SITE}{L['base']}{f['slug']}/"
+    jsonld = article_jsonld({**art, "title": f["title"], "description": f["description"], "updated": f.get("updated")})
+    jsonld = jsonld.replace('"inLanguage":"de-DE"', f'"inLanguage":"{L["html"]}"').replace(
+        f'"mainEntityOfPage":"{SITE}/wissen/{art["slug"]}/"', f'"mainEntityOfPage":"{canonical}"')
+    page = shell_fuer(lang).format(
+        meta_title=esc(f["meta_title"]), description=esc(f["description"]), canonical=canonical,
+        og_title=esc(f["title"]), og_type="article", site=SITE, css=CSS, jsonld=jsonld, content=content,
+    )
+    page = page.replace(f'<link rel="canonical" href="{canonical}">', f'<link rel="canonical" href="{canonical}">\n{alternates(art)}')
+    ordner = L["out"] / f["slug"]
+    ordner.mkdir(parents=True, exist_ok=True)
+    (ordner / "index.html").write_text(page, encoding="utf-8")
+
+
+def build_overview_i18n(lang: str) -> None:
+    L = SPRACHEN[lang]
+    liste = [a for a in ARTICLES if lang in a.get("i18n", {})]
+    cards = "".join(
+        f'<a class="card" href="{L["base"]}{a["i18n"][lang]["slug"]}/"><h2>{a["i18n"][lang]["title"]}</h2>'
+        f'<p>{a["i18n"][lang]["description"]}</p><div class="more">{L["more"]}</div></a>'
+        for a in liste
+    )
+    content = (
+        f'<div class="kicker">Rhythmus</div><h1>{L["ov_title"]}</h1>'
+        f'<p class="lead">{L["ov_lead"]}</p>'
+        f'<div class="cards">{cards}</div>'
+        f'<p style="margin-top:36px">{L["german"]} <a href="/wissen/">{L["german_link"]}</a></p>'
+        f'<div class="box"><h2>{L["try_h"]}</h2><p>{L["try_p"]}</p>'
+        f'<a class="cta" href="/">{L["app"]}</a></div>'
+    )
+    canonical = f"{SITE}{L['base']}"
+    page = shell_fuer(lang).format(
+        meta_title=esc(L["ov_meta"]), description=esc(L["ov_desc"]), canonical=canonical,
+        og_title=esc(f'{L["ov_title"]} – Rhythmus'), og_type="website", site=SITE, css=CSS, jsonld="", content=content,
+    )
+    L["out"].mkdir(parents=True, exist_ok=True)
+    (L["out"] / "index.html").write_text(page, encoding="utf-8")
+
+
 def main() -> None:
     build_overview()
     for art in ARTICLES:
@@ -320,6 +494,12 @@ def main() -> None:
     print(f"{OUT}/index.html")
     for art in ARTICLES:
         print(f"{OUT}/{art['slug']}/index.html")
+    for lang in SPRACHEN:
+        build_overview_i18n(lang)
+        for art in ARTICLES:
+            if lang in art.get("i18n", {}):
+                build_article_i18n(art, lang)
+                print(f"{SPRACHEN[lang]['out']}/{art['i18n'][lang]['slug']}/index.html")
 
 
 if __name__ == "__main__":

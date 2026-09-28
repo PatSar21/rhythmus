@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { ARTIKEL, QUELLEN, THEMEN_REIHENFOLGE, appZiel, artikel } from "./wissen";
+import { ARTIKEL, QUELLEN, THEMEN_REIHENFOLGE, ansicht, appZiel, artikel } from "./wissen";
 
 /**
  * Der Wissensbereich speist Website und App aus einer Datei. Diese Tests
@@ -40,5 +40,24 @@ describe("Wissensbereich", () => {
     const pmds = artikel("pmds-mehr-als-pms")!;
     expect(pmds.body[0][0]).toBe("warn");
     expect(pmds.body[0][1]).toContain("0800 111 0 111");
+  });
+
+  it("Übersetzungen haben so viele Absätze wie das Original und dieselben Links", () => {
+    for (const a of ARTIKEL) {
+      for (const [lang, f] of Object.entries(a.i18n ?? {})) {
+        expect(f!.body.length, `${a.slug}/${lang}`).toBe(a.body.length);
+        const links = (b: unknown) => [...JSON.stringify(b).matchAll(/href=\\"(\/wissen\/[^"\\]+)\\"/g)].map((m) => m[1]).sort();
+        expect(links(f!.body), `${a.slug}/${lang}`).toEqual(links(a.body));
+      }
+    }
+  });
+
+  it("zeigt die Fassung in der Sprache der Oberfläche", () => {
+    const pmds = artikel("pmds-mehr-als-pms")!;
+    expect(ansicht(pmds, "en").title).toBe("PMDD: when it's more than PMS");
+    expect(ansicht(pmds, "es").uebersetzt).toBe(true);
+    const alt = artikel("lutealphase-was-passiert")!;
+    expect(ansicht(alt, "en").uebersetzt).toBe(false);
+    expect(ansicht(alt, "de").uebersetzt).toBe(true);
   });
 });

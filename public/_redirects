@@ -9,6 +9,12 @@
 /wissen           /wissen/index.html          200
 /wissen/*         /wissen/:splat/index.html   200
 
+# Uebersetzte Artikel (seit 28.09.2026): ebenfalls echte Dateien.
+/en/knowledge         /en/knowledge/index.html           200
+/en/knowledge/*       /en/knowledge/:splat/index.html    200
+/es/conocimiento      /es/conocimiento/index.html        200
+/es/conocimiento/*    /es/conocimiento/:splat/index.html 200
+
 # Landeseiten: ebenfalls echte Dateien.
 /zyklus-app-ohne-konto   /zyklus-app-ohne-konto/index.html   200
 /eisprung-berechnen      /eisprung-berechnen/index.html      200

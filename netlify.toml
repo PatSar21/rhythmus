@@ -26,6 +26,27 @@
   to = "/wissen/:splat/index.html"
   status = 200
 
+# Uebersetzte Artikel (seit 28.09.2026), gleiche Begruendung wie /wissen.
+[[redirects]]
+  from = "/en/knowledge"
+  to = "/en/knowledge/index.html"
+  status = 200
+
+[[redirects]]
+  from = "/en/knowledge/*"
+  to = "/en/knowledge/:splat/index.html"
+  status = 200
+
+[[redirects]]
+  from = "/es/conocimiento"
+  to = "/es/conocimiento/index.html"
+  status = 200
+
+[[redirects]]
+  from = "/es/conocimiento/*"
+  to = "/es/conocimiento/:splat/index.html"
+  status = 200
+
 [[redirects]]
   from = "/*"
   to = "/index.html"

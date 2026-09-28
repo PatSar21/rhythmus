@@ -2601,3 +2601,16 @@ details.why[open] > summary::after {
   color: var(--coral-text);
   text-decoration: underline;
 }
+
+/* Artikel, die es in der Sprache der Oberfläche noch nicht gibt */
+.sprachmarke {
+  display: inline-block;
+  margin-left: 6px;
+  padding: 1px 5px;
+  border-radius: 4px;
+  font-size: 9px;
+  font-weight: 700;
+  vertical-align: 2px;
+  background: var(--sand);
+  color: var(--muted);
+}
