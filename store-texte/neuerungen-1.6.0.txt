@@ -1,9 +1,10 @@
 ================================================================================
-NEUERUNGEN — Version 1.6.0 (Build 31)   (App Store Connect, je Sprache ein Feld)
+NEUERUNGEN — Version 1.6.0 (Build 32)   (App Store Connect, je Sprache ein Feld)
 ================================================================================
 
-DATEI   ~/Desktop/Rhythmus-1.6.0-build31.ipa  (Apple Distribution, geprüft)
-        Build 30 wurde nie hochgeladen und durch Build 31 ersetzt (mit Wissensbereich).
+DATEI   ~/Desktop/Rhythmus-1.6.0-build32.ipa  (Apple Distribution, geprüft)
+        Build 30 und 31 wurden nie hochgeladen (Build 32: mit Wissensbereich).
+SCREENSHOTS  store-screenshots/6.9-zoll*/ und 6.5-zoll*/ – alle neu, Satz 05 = Wissen
 
 LAGE BEI APPLE (Stand 28.09.2026, per iTunes-API)
   live        1.5.3

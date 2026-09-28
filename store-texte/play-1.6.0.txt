@@ -1,25 +1,25 @@
 ================================================================================
-PLAY STORE — Version 1.6.0 (versionCode 30)            Stand: 28.09.2026
+PLAY STORE — Version 1.6.0 (versionCode 31)            Stand: 28.09.2026
 ================================================================================
 
 BUNDLE
-  Datei:       ~/Desktop/Rhythmus-1.6.0-code29.aab   (7.146.247 Bytes)
-  Version:     versionName 1.6.0, versionCode 29
+  Datei:       ~/Desktop/Rhythmus-1.6.0-code31.aab   (7.216.236 Bytes)
+  Version:     versionName 1.6.0, versionCode 31
   Signatur:    mit android/rhythmus-upload.jks, jarsigner bestätigt
-  Web-Stand:   assets/index-D6ksnY_6.js, identisch in dist, beiden Hüllen
+  Web-Stand:   assets/index-DkL37bjo.js, identisch in dist, beiden Hüllen
                und live auf rhythmus.app
 
 LAGE BEI PLAY
   live        1.5.6 (code 28), laut Store-Seite aktualisiert am 27.09.2026
-  neu         1.6.0 (code 30) – code 29 wurde nie hochgeladen – Text beschreibt nur, was nach 1.5.6 kam
+  neu         1.6.0 (code 31) – code 29 und 30 wurden nie hochgeladen – Text beschreibt nur, was nach 1.5.6 kam
 
-SCREENSHOTS  neu in play-assets/screenshots-annotated{,-en}/ (beschriftet)
+SCREENSHOTS  (Satz 06 zeigt jetzt „Wissen“) neu in play-assets/screenshots-annotated{,-en}/ (beschriftet)
              und play-assets/screenshots{,-en}/ (ohne Beschriftung).
              Die alten zeigten gestrichene Aussagen – bitte austauschen.
 
 RELEASENAME  (max. 50 Zeichen)
 
-  1.6.0 (30) Wissen, Sachtexte, Dein Muster
+  1.6.0 (31) Wissen, Sachtexte, Dein Muster
 
 ================================================================================
 VERSIONSHINWEISE — Feld „Was ist neu", max. 500 Zeichen je Sprache
