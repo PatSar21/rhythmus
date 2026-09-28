@@ -417,11 +417,49 @@ def shell_fuer(lang: str) -> str:
     return s[:a] + fuss + s[b:]
 
 
+MONATE_DE = ["Januar", "Februar", "März", "April", "Mai", "Juni", "Juli", "August",
+             "September", "Oktober", "November", "Dezember"]
+MONATE = {
+    "en": ["January", "February", "March", "April", "May", "June", "July", "August",
+           "September", "October", "November", "December"],
+    "es": ["enero", "febrero", "marzo", "abril", "mayo", "junio", "julio", "agosto",
+           "septiembre", "octubre", "noviembre", "diciembre"],
+}
+# Deutsche Zusätze in den Quellenangaben; Titel bleiben im Original.
+QUELLE_WOERTER = {
+    "en": [("Deutsche Gesellschaft für Ernährung", "German Nutrition Society (DGE)"),
+           ("Deutsche Herzstiftung", "German Heart Foundation (Deutsche Herzstiftung)"),
+           ("(Serie Menopause)", "(Menopause series)"), ("gültig ab", "valid from")],
+    "es": [("Deutsche Gesellschaft für Ernährung", "Sociedad Alemana de Nutrición (DGE)"),
+           ("Deutsche Herzstiftung", "Fundación Alemana del Corazón (Deutsche Herzstiftung)"),
+           ("(Serie Menopause)", "(serie sobre la menopausia)"), ("gültig ab", "vigente desde")],
+}
+
+
+def quelle_lokal(text: str, lang: str) -> str:
+    """Übersetzt die deutschen Zusätze einer Quellenangabe (dieselbe Regel wie `quelleLokal` in der App)."""
+    en = lang == "en"
+    text = re.sub(r"\(überarbeitet (\d{4})\)", r"(revised \1)" if en else r"(revisado en \1)", text)
+    text = re.sub(r"\(Ableitung (\d{4})\)", r"(reference values, \1)" if en else r"(valores de referencia, \1)", text)
+    text = re.sub(r"\(korrigiert ", "(corrected " if en else "(corregido ", text)
+
+    def datum(m):
+        tag, monat, jahr = m.group(1), MONATE_DE.index(m.group(2)), m.group(3)
+        name = MONATE[lang][monat]
+        return f"{tag} {name} {jahr}" if en else f"{tag} de {name} de {jahr}"
+
+    text = re.sub(r"(\d{1,2})\. (" + "|".join(MONATE_DE) + r") (\d{4})", datum, text)
+    for alt, neu in QUELLE_WOERTER[lang]:
+        text = text.replace(alt, neu)
+    return text
+
+
 def render_sources_i18n(ids, lang: str) -> str:
     L = SPRACHEN[lang]
     rows = []
     for sid in ids:
         authors, title, publisher, url = SOURCES[sid]
+        authors, publisher = quelle_lokal(authors, lang), quelle_lokal(publisher, lang)
         rows.append(
             f'<li>{authors}: <em>{title}</em>. {publisher}. '
             f'<a href="{url}" rel="noopener nofollow" target="_blank">{L["tosource"]}</a></li>'
@@ -474,8 +512,10 @@ def build_overview_i18n(lang: str) -> None:
         f'<div class="kicker">Rhythmus</div><h1>{L["ov_title"]}</h1>'
         f'<p class="lead">{L["ov_lead"]}</p>'
         f'<div class="cards">{cards}</div>'
-        f'<p style="margin-top:36px">{L["german"]} <a href="/wissen/">{L["german_link"]}</a></p>'
-        f'<div class="box"><h2>{L["try_h"]}</h2><p>{L["try_p"]}</p>'
+        # Der Verweis aufs Deutsche nur, solange dort noch Artikel ohne Übersetzung stehen.
+        + (f'<p style="margin-top:36px">{L["german"]} <a href="/wissen/">{L["german_link"]}</a></p>'
+           if len(liste) < len(ARTICLES) else "")
+        + f'<div class="box"><h2>{L["try_h"]}</h2><p>{L["try_p"]}</p>'
         f'<a class="cta" href="/">{L["app"]}</a></div>'
     )
     canonical = f"{SITE}{L['base']}"

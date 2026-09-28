@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { ARTIKEL, QUELLEN, THEMEN_REIHENFOLGE, ansicht, appZiel, artikel } from "./wissen";
+import { ARTIKEL, QUELLEN, THEMEN_REIHENFOLGE, ansicht, appZiel, artikel, quelleLokal } from "./wissen";
 
 /**
  * Der Wissensbereich speist Website und App aus einer Datei. Diese Tests
@@ -56,8 +56,30 @@ describe("Wissensbereich", () => {
     const pmds = artikel("pmds-mehr-als-pms")!;
     expect(ansicht(pmds, "en").title).toBe("PMDD: when it's more than PMS");
     expect(ansicht(pmds, "es").uebersetzt).toBe(true);
-    const alt = artikel("lutealphase-was-passiert")!;
-    expect(ansicht(alt, "en").uebersetzt).toBe(false);
-    expect(ansicht(alt, "de").uebersetzt).toBe(true);
+    expect(ansicht(artikel("lutealphase-was-passiert")!, "en").title).toBe("The luteal phase: the two weeks before your period");
+  });
+
+  it("jeder Artikel hat eine englische und eine spanische Fassung", () => {
+    for (const a of ARTIKEL) {
+      expect(a.i18n?.en, a.slug).toBeDefined();
+      expect(a.i18n?.es, a.slug).toBeDefined();
+    }
+    const slugs = ARTIKEL.flatMap((a) => [a.slug, a.i18n!.en!.slug, a.i18n!.es!.slug]);
+    expect(new Set(slugs).size).toBe(slugs.length);
+  });
+
+  it("Quellenangaben tragen auf Englisch und Spanisch keine deutschen Zusätze", () => {
+    expect(quelleLokal("NHS, 19. September 2024", "en")).toBe("NHS, 19 September 2024");
+    expect(quelleLokal("NHS (überarbeitet 2026)", "es")).toBe("NHS (revisado en 2026)");
+    expect(quelleLokal("Deutsche Gesellschaft für Ernährung (Ableitung 2023)", "en")).toBe(
+      "German Nutrition Society (DGE) (reference values, 2023)",
+    );
+    const deutsch = /überarbeitet|Ableitung|korrigiert|\b(Januar|Februar|März|Mai|Juni|Juli|Oktober|Dezember)\b|gültig|Serie |Gesellschaft für/;
+    for (const [id, q] of Object.entries(QUELLEN)) {
+      for (const lang of ["en", "es"] as const) {
+        expect(quelleLokal(q[0], lang), `${id}/${lang}`).not.toMatch(deutsch);
+        expect(quelleLokal(q[2], lang), `${id}/${lang}`).not.toMatch(deutsch);
+      }
+    }
   });
 });

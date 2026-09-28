@@ -44,6 +44,46 @@ export type Quelle = [string, string, string, string];
 export const ARTIKEL = daten.articles as unknown as Artikel[];
 export const QUELLEN = daten.sources as unknown as Record<string, Quelle>;
 
+const MONATE_DE = ["Januar", "Februar", "März", "April", "Mai", "Juni", "Juli", "August", "September", "Oktober", "November", "Dezember"];
+const MONATE: Record<"en" | "es", string[]> = {
+  en: ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"],
+  es: ["enero", "febrero", "marzo", "abril", "mayo", "junio", "julio", "agosto", "septiembre", "octubre", "noviembre", "diciembre"],
+};
+const QUELLE_WOERTER: Record<"en" | "es", [string, string][]> = {
+  en: [
+    ["Deutsche Gesellschaft für Ernährung", "German Nutrition Society (DGE)"],
+    ["Deutsche Herzstiftung", "German Heart Foundation (Deutsche Herzstiftung)"],
+    ["(Serie Menopause)", "(Menopause series)"],
+    ["gültig ab", "valid from"],
+  ],
+  es: [
+    ["Deutsche Gesellschaft für Ernährung", "Sociedad Alemana de Nutrición (DGE)"],
+    ["Deutsche Herzstiftung", "Fundación Alemana del Corazón (Deutsche Herzstiftung)"],
+    ["(Serie Menopause)", "(serie sobre la menopausia)"],
+    ["gültig ab", "vigente desde"],
+  ],
+};
+
+/**
+ * Übersetzt die deutschen Zusätze einer Quellenangabe – Datum, „überarbeitet“,
+ * Institutionsnamen. Titel bleiben im Original. Dieselbe Regel steht als
+ * `quelle_lokal` in seo/build-wissen.py.
+ */
+export function quelleLokal(text: string, lang: Language): string {
+  if (lang === "de") return text;
+  const en = lang === "en";
+  let t = text
+    .replace(/\(überarbeitet (\d{4})\)/, en ? "(revised $1)" : "(revisado en $1)")
+    .replace(/\(Ableitung (\d{4})\)/, en ? "(reference values, $1)" : "(valores de referencia, $1)")
+    .replace(/\(korrigiert /, en ? "(corrected " : "(corregido ")
+    .replace(new RegExp(`(\\d{1,2})\\. (${MONATE_DE.join("|")}) (\\d{4})`, "g"), (_, tag: string, monat: string, jahr: string) => {
+      const name = MONATE[lang][MONATE_DE.indexOf(monat)];
+      return en ? `${tag} ${name} ${jahr}` : `${tag} de ${name} de ${jahr}`;
+    });
+  for (const [alt, neu] of QUELLE_WOERTER[lang]) t = t.replace(alt, neu);
+  return t;
+}
+
 export function artikel(slug: string): Artikel | undefined {
   return ARTIKEL.find((a) => a.slug === slug);
 }

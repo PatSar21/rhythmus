@@ -257,6 +257,54 @@
    "Referenzwerte für die Nährstoffzufuhr: Eisen",
    "DGE",
    "https://www.dge.de/wissenschaft/referenzwerte/eisen/"
+  ],
+  "inversetti2024": [
+   "Inversetti, A., Pivato, C. A., Cristodoro, M. et al. (2024)",
+   "Update on long-term cardiovascular risk after pre-eclampsia: a systematic review and meta-analysis",
+   "European Heart Journal – Quality of Care and Clinical Outcomes 10(1), 4&ndash;13",
+   "https://pubmed.ncbi.nlm.nih.gov/37974053/"
+  ],
+  "nolan2022": [
+   "Nolan, L. N. &amp; Hughes, L. (2022)",
+   "Premenstrual exacerbation of mental health disorders: a systematic review of prospective studies",
+   "Archives of Women&rsquo;s Mental Health 25(5), 831&ndash;852",
+   "https://pubmed.ncbi.nlm.nih.gov/35867164/"
+  ],
+  "nhsVaginismus": [
+   "NHS (überarbeitet 2024)",
+   "Vaginismus",
+   "NHS, 13. Mai 2024",
+   "https://www.nhs.uk/conditions/vaginismus/"
+  ],
+  "nhsSexNachGeburt": [
+   "NHS (überarbeitet 2024)",
+   "Sex and contraception after birth",
+   "NHS, 7. Februar 2024",
+   "https://www.nhs.uk/baby/support-and-services/sex-and-contraception-after-birth/"
+  ],
+  "nhsEarlyMenopause": [
+   "NHS (überarbeitet 2025)",
+   "Early menopause",
+   "NHS, 11. März 2025",
+   "https://www.nhs.uk/conditions/early-menopause/"
+  ],
+  "nhsMissedPeriods": [
+   "NHS (überarbeitet 2026)",
+   "Missed or late periods",
+   "NHS, 12. Juni 2026",
+   "https://www.nhs.uk/conditions/stopped-or-missed-periods/"
+  ],
+  "gkvHebammenhilfe": [
+   "GKV-Spitzenverband (2025)",
+   "Vertrag über die Versorgung mit Hebammenhilfe nach § 134a SGB V, Anlage 1.3: Vergütungsverzeichnis",
+   "GKV-Spitzenverband, gültig ab 1. November 2025",
+   "https://www.gkv-spitzenverband.de/media/dokumente/krankenversicherung_1/ambulante_leistungen/hebammen/25-04-02_Hebammenhilfevertrag.pdf"
+  ],
+  "dgeProtein": [
+   "Deutsche Gesellschaft für Ernährung (Ableitung 2017)",
+   "Referenzwerte für die Nährstoffzufuhr: Protein",
+   "DGE",
+   "https://www.dge.de/wissenschaft/referenzwerte/protein/"
   ]
  },
  "articles": [
@@ -382,7 +430,253 @@
      "„Kostenlos“ allein sagt wenig. Die brauchbarere Frage lautet, womit eine App Geld verdient und was sie dafür von dir braucht. Bei den einen ist die Antwort ein Abo, bei den anderen deine Aufmerksamkeit, bei wieder anderen deine Daten. Bei uns lautet sie: nichts – dafür liegt die Datensicherung bei dir."
     ]
    ],
-   "thema": "rhythmus"
+   "thema": "rhythmus",
+   "i18n": {
+    "en": {
+     "slug": "free-period-app-without-ads",
+     "title": "What a “free” period app really costs",
+     "meta_title": "Free period tracker without ads: how to tell",
+     "description": "Most free period apps make money from ads, subscriptions or data. How these models work, how to check them yourself and how Rhythmus is funded.",
+     "lead": "Almost every period app is free in the store at first. Yet behind them are companies with staff, servers and investors. The money comes from somewhere – and where it comes from helps decide what happens to what you enter.",
+     "body": [
+      [
+       "h2",
+       "Free is a price tag, not a business model"
+      ],
+      [
+       "p",
+       "Downloading costs nothing, signing up costs nothing, the first few weeks cost nothing. But building and running software isn't free. Somewhere in the accounts there is income – you just can't see it when you download."
+      ],
+      [
+       "p",
+       "For you this isn't an academic question. The business model decides which feature sits behind a paywall, how often you are nudged towards a subscription and what happens to what you log."
+      ],
+      [
+       "h2",
+       "The four usual models"
+      ],
+      [
+       "ul",
+       [
+        "<strong>Advertising.</strong> The app is free and shows ads. So that they can be targeted, device identifiers and usage behaviour usually go to ad networks.",
+        "<strong>Freemium with a paywall.</strong> The basics are free, the useful parts – analysis, symptoms, export, reminders – sit behind “Premium”. The free version is then less a product than a sales floor.",
+        "<strong>Subscription with a trial.</strong> Seven days free, then an annual subscription runs that you need to cancel in time. Only the beginning was free.",
+        "<strong>Data as a product.</strong> The most sensitive model: usage or health data is analysed, enriched or passed on. What exactly happens is found, if anywhere, in the privacy policy under “sharing with third parties”."
+       ]
+      ],
+      [
+       "p",
+       "None of these models is wrong in itself. Charging for work is more honest than hiding it. It only gets uncomfortable when the store listing says “free” and the real bill arrives later."
+      ],
+      [
+       "h2",
+       "Why this matters more for cycle data"
+      ],
+      [
+       "p",
+       "A cycle diary isn't a step counter. It records when you bleed, how you feel, whether you had sex, whether you want to get pregnant. The EU's GDPR therefore treats health data as a special category (Art. 9): it may only be processed with your explicit consent."
+      ],
+      [
+       "p",
+       "In practice this means looking more closely at a period app than at a torch app. Not because every provider means harm, but because the damage is greater if something goes wrong."
+      ],
+      [
+       "warn",
+       "Consent you tapped away on first launch is still consent. If an app matters to you, read its privacy policy properly once – especially the sections on sharing with third parties and transfers outside the EU."
+      ],
+      [
+       "h2",
+       "The five-minute test"
+      ],
+      [
+       "p",
+       "You don't have to take anyone's word for it, including ours. You can check these points for any app yourself:"
+      ],
+      [
+       "ul",
+       [
+        "<strong>Read the store listing.</strong> Below the price, Apple notes “In-App Purchases”, Google also “Contains ads”. If neither is there, there is no subscription and no advertising.",
+        "<strong>Open the privacy label.</strong> Apple's “App Privacy” and Google's “Data safety” list which data is collected and whether it is shared with third parties. The information comes from the provider, but it is binding.",
+        "<strong>Look for the paywall.</strong> Open analysis, export and settings. Where a lock or a star appears, the free version ends.",
+        "<strong>Switch on flight mode.</strong> If the app keeps working, your data is on the device. If it stays empty or asks for a connection, it is on someone else's server.",
+        "<strong>Check whether an account is required.</strong> Without registration there is no identifier under which your entries could be linked to your name.",
+        "<strong>Check the exit.</strong> Can you export your data and delete it completely without having to write an email? If not, it is harder to get out than to get in."
+       ]
+      ],
+      [
+       "h2",
+       "How Rhythmus is funded"
+      ],
+      [
+       "p",
+       "The details – no account, no subscription, no ads, no data sharing – are on <a href=\"/zyklus-app-ohne-konto/\">this page</a> (in German), together with what this model costs us."
+      ],
+      [
+       "p",
+       "In short: it isn't. Rhythmus is a passion project, not a company. There are no ads, no in-app purchases, no subscription, no premium tier and no feature we are holding back for a later paid version. The same is stated in our <a href=\"/impressum\">legal notice</a>, where we are liable for it."
+      ],
+      [
+       "p",
+       "This is possible because the app costs almost nothing to run: it has no backend. Your entries are stored in your browser, not in our database – we don't run one. There is no registration, no analytics software and no tracking; we even ship the fonts ourselves instead of loading them from other servers. What's left is delivering a few program files."
+      ],
+      [
+       "p",
+       "That has a side effect that matters more to us than the price: we have nothing to sell. So we don't have to claim effects the evidence doesn't support – see <a href=\"/wissen/zyklusbasiertes-training-evidenz/\">our article on cycle-based training</a>, where we assess the evidence for our own concept."
+      ],
+      [
+       "h2",
+       "What this model costs you"
+      ],
+      [
+       "p",
+       "Honesty works both ways. Without a server you also don't get what servers can do:"
+      ],
+      [
+       "ul",
+       [
+        "<strong>No sync.</strong> Your data lives on the device where you entered it – not on the tablet next to it.",
+        "<strong>Browser data deleted means data gone.</strong> We can't restore anything because we never had anything.",
+        "<strong>You make the backup.</strong> Under Settings → Download backup you get a file with everything in it. Keep it somewhere you'll find it again.",
+        "<strong>No support team.</strong> There is an email address, and behind it are we."
+       ]
+      ],
+      [
+       "warn",
+       "We don't claim to be the first or the only ones. There are other period apps without ads or subscriptions, some of them open source. The test above is meant for exactly that: so you can check for yourself who keeps their promises – us included."
+      ],
+      [
+       "h2",
+       "What it comes down to"
+      ],
+      [
+       "p",
+       "“Free” on its own says little. The more useful question is how an app makes money and what it needs from you in return. For some the answer is a subscription, for others your attention, for others your data. For us it is: nothing – but the backup is up to you."
+      ]
+     ]
+    },
+    "es": {
+     "slug": "app-ciclo-gratis-sin-anuncios",
+     "title": "Lo que de verdad cuesta una app de ciclo «gratis»",
+     "meta_title": "App de ciclo menstrual gratis sin anuncios: cómo reconocerla",
+     "description": "La mayoría de las apps de ciclo gratuitas ganan dinero con anuncios, suscripciones o datos. Cómo funcionan estos modelos, cómo comprobarlos tú misma y cómo se financia Rhythmus.",
+     "lead": "En la tienda, casi todas las apps de ciclo son gratis al principio. Aun así, detrás hay empresas con personal, servidores e inversores. El dinero sale de algún sitio, y de dónde sale influye en lo que pasa con lo que anotas.",
+     "body": [
+      [
+       "h2",
+       "Gratis es una etiqueta de precio, no un modelo de negocio"
+      ],
+      [
+       "p",
+       "Descargar no cuesta nada, registrarse no cuesta nada, las primeras semanas no cuestan nada. Pero crear y mantener software no es gratis. En algún lugar de las cuentas hay un ingreso; simplemente no se ve al descargar."
+      ],
+      [
+       "p",
+       "Para ti no es una cuestión académica. El modelo de negocio decide qué función queda tras un muro de pago, con qué frecuencia te empujan hacia una suscripción y qué pasa con lo que anotas."
+      ],
+      [
+       "h2",
+       "Los cuatro modelos habituales"
+      ],
+      [
+       "ul",
+       [
+        "<strong>Publicidad.</strong> La app es gratis y muestra anuncios. Para poder dirigirlos, los identificadores del dispositivo y el comportamiento de uso suelen ir a redes publicitarias.",
+        "<strong>Freemium con muro de pago.</strong> Lo básico es gratis; lo útil –análisis, síntomas, exportación, recordatorios– está tras «Premium». La versión gratuita es entonces menos un producto que un escaparate.",
+        "<strong>Suscripción con periodo de prueba.</strong> Siete días gratis y después una suscripción anual que hay que cancelar a tiempo. Solo el principio era gratis.",
+        "<strong>Los datos como mercancía.</strong> El modelo más delicado: los datos de uso o de salud se analizan, se enriquecen o se ceden. Qué ocurre exactamente aparece, si acaso, en la política de privacidad, en el apartado sobre cesión a terceros."
+       ]
+      ],
+      [
+       "p",
+       "Ninguno de estos modelos es reprobable en sí mismo. Cobrar por un trabajo es más honesto que ocultarlo. Lo incómodo llega cuando la ficha de la tienda dice «gratis» y la factura real aparece después."
+      ],
+      [
+       "h2",
+       "Por qué pesa más con los datos del ciclo"
+      ],
+      [
+       "p",
+       "Un diario del ciclo no es un podómetro. En él figura cuándo sangras, cómo te encuentras, si has tenido relaciones, si quieres quedarte embarazada. Por eso el RGPD europeo considera los datos de salud una categoría especial (art. 9): solo pueden tratarse con tu consentimiento explícito."
+      ],
+      [
+       "p",
+       "En la práctica, esto significa mirar una app de ciclo con más atención que una app de linterna. No porque todos los proveedores tengan malas intenciones, sino porque el daño sería mayor si algo sale mal."
+      ],
+      [
+       "warn",
+       "Un consentimiento que aceptaste sin leer al abrir la app por primera vez sigue siendo un consentimiento. Si una app te importa, lee su política de privacidad de verdad una vez, sobre todo los apartados sobre cesión a terceros y transferencias fuera de la UE."
+      ],
+      [
+       "h2",
+       "La prueba de cinco minutos"
+      ],
+      [
+       "p",
+       "No tienes que creer a nadie, tampoco a nosotros. Puedes comprobar estos puntos en cualquier app:"
+      ],
+      [
+       "ul",
+       [
+        "<strong>Leer la ficha de la tienda.</strong> Bajo el precio, Apple indica «Compras dentro de la app» y Google además «Contiene anuncios». Si no aparece ninguna de las dos cosas, no hay suscripción ni anuncios.",
+        "<strong>Abrir la etiqueta de privacidad.</strong> «Privacidad de la app» de Apple y «Seguridad de los datos» de Google enumeran qué datos se recogen y si se comparten con terceros. La información la da el proveedor, pero es vinculante.",
+        "<strong>Buscar el muro de pago.</strong> Abre los análisis, la exportación y los ajustes. Donde aparezca un candado o una estrella, termina la versión gratuita.",
+        "<strong>Activar el modo avión.</strong> Si la app sigue funcionando, tus datos están en el dispositivo. Si se queda vacía o pide conexión, están en un servidor ajeno.",
+        "<strong>Comprobar si hace falta una cuenta.</strong> Sin registro no hay ningún identificador con el que vincular tus anotaciones a tu nombre.",
+        "<strong>Comprobar la salida.</strong> ¿Puedes exportar tus datos y borrarlos por completo sin escribir un correo? Si no, salir es más difícil que entrar."
+       ]
+      ],
+      [
+       "h2",
+       "Cómo se financia Rhythmus"
+      ],
+      [
+       "p",
+       "Con detalle –sin cuenta, sin suscripción, sin anuncios, sin cesión de datos– lo explicamos en <a href=\"/zyklus-app-ohne-konto/\">esta página</a> (en alemán), junto con lo que nos cuesta este modelo."
+      ],
+      [
+       "p",
+       "En resumen: no se financia. Rhythmus es un proyecto personal, no una empresa. No hay anuncios, ni compras dentro de la app, ni suscripción, ni nivel premium, ni ninguna función que guardemos para una futura versión de pago. Lo mismo figura en nuestro <a href=\"/impressum\">aviso legal</a>, donde respondemos de ello."
+      ],
+      [
+       "p",
+       "Es posible porque la app casi no cuesta nada: no tiene backend. Tus anotaciones se guardan en la memoria de tu navegador, no en nuestra base de datos; no tenemos ninguna. No hay registro, ni software de análisis, ni seguimiento; incluso las fuentes tipográficas las incluimos nosotros en lugar de cargarlas desde servidores ajenos. Solo queda servir unos cuantos archivos del programa."
+      ],
+      [
+       "p",
+       "Eso tiene un efecto secundario que nos importa más que el precio: no tenemos nada que vender. Por eso tampoco tenemos que prometer efectos que los estudios no respaldan; puedes leerlo en <a href=\"/wissen/zyklusbasiertes-training-evidenz/\">nuestro artículo sobre el entrenamiento según el ciclo</a>, donde valoramos la evidencia de nuestro propio concepto."
+      ],
+      [
+       "h2",
+       "Lo que te cuesta a ti este modelo"
+      ],
+      [
+       "p",
+       "La honestidad va en las dos direcciones. Sin servidor tampoco tienes lo que un servidor puede hacer:"
+      ],
+      [
+       "ul",
+       [
+        "<strong>Sin sincronización.</strong> Tus datos están en el dispositivo donde los introdujiste, no en la tableta de al lado.",
+        "<strong>Datos del navegador borrados, datos perdidos.</strong> No podemos recuperar nada porque nunca tuvimos nada.",
+        "<strong>La copia de seguridad la haces tú.</strong> En Ajustes → Descargar copia de seguridad obtienes un archivo con todo. Guárdalo donde lo vuelvas a encontrar.",
+        "<strong>Sin equipo de soporte.</strong> Hay una dirección de correo y detrás estamos nosotros."
+       ]
+      ],
+      [
+       "warn",
+       "No decimos ser los primeros ni los únicos. Hay otras apps de ciclo sin anuncios y sin suscripción, algunas de código abierto. La prueba de arriba sirve justo para eso: para que compruebes tú misma quién cumple lo que promete, con nosotros igual que con los demás."
+      ],
+      [
+       "h2",
+       "En resumen"
+      ],
+      [
+       "p",
+       "«Gratis», por sí solo, dice poco. La pregunta útil es cómo gana dinero una app y qué necesita de ti a cambio. Para unas la respuesta es una suscripción, para otras tu atención, para otras tus datos. Para nosotros es: nada, aunque la copia de seguridad corre de tu cuenta."
+      ]
+     ]
+    }
+   }
   },
   {
    "slug": "flo-premium-clue-plus-was-kostet-geld",
@@ -513,18 +807,279 @@
      "Alles oben stammt von den Anbietern selbst, nachgesehen am 7. September 2026: Flos Vergleichsseite <a href=\"https://flo.health/de/flo-premium\" rel=\"noopener nofollow\" target=\"_blank\">flo.health/de/flo-premium</a> und der Hilfebereich von Flo, sowie <a href=\"https://helloclue.com/clue-plus\" rel=\"noopener nofollow\" target=\"_blank\">helloclue.com/clue-plus</a> und der Hilfebereich von Clue. Preise und Funktionsumfang ändern sich; im Zweifel gilt, was dort steht, nicht was hier steht."
     ]
    ],
-   "thema": "rhythmus"
+   "thema": "rhythmus",
+   "i18n": {
+    "en": {
+     "slug": "flo-premium-clue-plus-what-costs-money",
+     "title": "What Flo Premium and Clue Plus unlock",
+     "meta_title": "Flo Premium & Clue Plus: which features cost money",
+     "description": "Both apps are listed as “Free” in the store. What's in the free version, what's behind the paywall and what that says about period apps.",
+     "lead": "Flo and Clue are the two best-known period apps, and both are listed as “Free” in the store. Both also sell a subscription. We looked at exactly where the line runs – based on what the providers list themselves.",
+     "body": [
+      [
+       "h2",
+       "Flo: five features free, seven in the subscription"
+      ],
+      [
+       "p",
+       "On its own comparison page, Flo lists twelve features and marks each as free or Premium. Free are:"
+      ],
+      [
+       "ul",
+       [
+        "Period and ovulation predictions",
+        "Logging symptoms",
+        "Calendar",
+        "Cycle history",
+        "Anonymous mode"
+       ]
+      ],
+      [
+       "p",
+       "Behind the paywall are:"
+      ],
+      [
+       "ul",
+       [
+        "<strong>Daily health stories</strong> – the personalised daily tips",
+        "<strong>The library</strong> of articles, videos and audio",
+        "<strong>The health assistant</strong>, Flo's chatbot",
+        "<strong>Flo for Partners</strong>, sharing with a partner",
+        "<strong>Cycle trends</strong> – the analysis of your own history",
+        "<strong>Personalised expert medical content</strong>",
+        "<strong>Detailed pregnancy tracking</strong>"
+       ]
+      ],
+      [
+       "p",
+       "Flo describes its approach unusually openly in its help section: premium features are blocked by paywalls, and offers appear via splash screens, pop-ups and notifications. If you dismiss them, you keep using the free version."
+      ],
+      [
+       "h2",
+       "Clue: interpreting costs extra"
+      ],
+      [
+       "p",
+       "For Clue Plus, Clue lists essentially eight points:"
+      ],
+      [
+       "ul",
+       [
+        "<strong>Extended cycle predictions</strong> – period, PMS and fertile window up to twelve months ahead",
+        "<strong>Full access to the content section</strong>",
+        "<strong>Data visualisation</strong> for spotting patterns",
+        "<strong>Clue Connect</strong> for sharing your cycle",
+        "<strong>Unlimited custom tracking categories</strong>",
+        "<strong>Personalised reminders</strong>",
+        "<strong>The Conceive, Pregnancy and Perimenopause modes</strong>",
+        "Further analysis views"
+       ]
+      ],
+      [
+       "p",
+       "Contrary to what is often claimed, Clue is <em>not</em> funded by advertising – the company itself says it doesn't make money that way. The subscription really is the source of income there, not an extra on top of ads."
+      ],
+      [
+       "h2",
+       "The pattern: logging is free, understanding costs"
+      ],
+      [
+       "p",
+       "Put the two lists side by side and the same cut shows. <strong>Keeping the diary</strong> is free – logging your period, ticking symptoms, looking at the calendar, getting a prediction. What costs money is <strong>interpreting</strong>: what your logged data says about you."
+      ],
+      [
+       "p",
+       "Flo calls this “cycle trends”, Clue “data visualisation” and “extended predictions”. Both mean the analysis of your own history. Clue also puts personalised reminders in the subscription."
+      ],
+      [
+       "p",
+       "From a business point of view this makes sense: the diary keeps users, the analysis gains value every month – and that makes it a good moment to ask for money. The only uncomfortable part is that the piece behind the paywall is the very reason people log in the first place."
+      ],
+      [
+       "h2",
+       "Where Rhythmus differs"
+      ],
+      [
+       "ul",
+       [
+        "<strong>History is in the free part for us.</strong> Cycle lengths, regularity, energy and symptoms by phase – what others charge a subscription for.",
+        "<strong>So are reminders.</strong> Energy check-in, training days, supplements, at a time you choose.",
+        "<strong>Nutrition and training don't exist there at all</strong> – not even in the subscription. That's not a price difference but a different focus.",
+        "<strong>No account.</strong> Your entries are on your device, not on our server. We don't run one."
+       ]
+      ],
+      [
+       "h2",
+       "Where they are better"
+      ],
+      [
+       "p",
+       "This belongs here too, otherwise this text would be advertising rather than a comparison. Flo and Clue have editorial teams with experts, week-by-week pregnancy support, dedicated modes for trying to conceive and perimenopause, partner features and predictions many months ahead."
+      ],
+      [
+       "warn",
+       "If you are pregnant, trying to get pregnant or in perimenopause, Rhythmus doesn't replace these apps – and doesn't claim to. We are an app for training and nutrition along the cycle, not a pregnancy companion."
+      ],
+      [
+       "h2",
+       "What you can check yourself"
+      ],
+      [
+       "p",
+       "You don't have to believe any of this from us. The <a href=\"/wissen/kostenlose-zyklus-app-ohne-werbung/\">five-minute test from our article on business models</a> works for any app: check the store listing for in-app purchases, open the privacy label, look for locks in the app, switch on flight mode. For us just as for the others."
+      ],
+      [
+       "h2",
+       "Where this information comes from"
+      ],
+      [
+       "p",
+       "Everything above comes from the providers themselves, checked on 7 September 2026: Flo's comparison page <a href=\"https://flo.health/de/flo-premium\" rel=\"noopener nofollow\" target=\"_blank\">flo.health/de/flo-premium</a> and Flo's help section, as well as <a href=\"https://helloclue.com/clue-plus\" rel=\"noopener nofollow\" target=\"_blank\">helloclue.com/clue-plus</a> and Clue's help section. Prices and features change; if in doubt, what they say counts, not what we say here."
+      ]
+     ]
+    },
+    "es": {
+     "slug": "flo-premium-clue-plus-que-cuesta-dinero",
+     "title": "Qué desbloquean Flo Premium y Clue Plus",
+     "meta_title": "Flo Premium y Clue Plus: qué funciones cuestan dinero",
+     "description": "Las dos apps aparecen como «Gratis» en la tienda. Qué incluye la versión gratuita, qué queda tras el muro de pago y qué dice eso de las apps de ciclo.",
+     "lead": "Flo y Clue son las dos apps de ciclo más conocidas, y las dos aparecen como «Gratis» en la tienda. Las dos venden además una suscripción. Hemos mirado dónde está exactamente el límite, según lo que enumeran los propios proveedores.",
+     "body": [
+      [
+       "h2",
+       "Flo: cinco funciones gratis, siete en la suscripción"
+      ],
+      [
+       "p",
+       "En su propia página comparativa, Flo enumera doce funciones y marca cada una como gratuita o Premium. Son gratuitas:"
+      ],
+      [
+       "ul",
+       [
+        "Predicción de la regla y de la ovulación",
+        "Registrar síntomas",
+        "Calendario",
+        "Historial del ciclo",
+        "Modo anónimo"
+       ]
+      ],
+      [
+       "p",
+       "Tras el muro de pago están:"
+      ],
+      [
+       "ul",
+       [
+        "<strong>Historias diarias de salud</strong>: los consejos diarios personalizados",
+        "<strong>La biblioteca</strong> de artículos, vídeos y audios",
+        "<strong>El asistente de salud</strong>, el chatbot de Flo",
+        "<strong>Flo para parejas</strong>, compartir con la pareja",
+        "<strong>Tendencias del ciclo</strong>: el análisis de tu propio historial",
+        "<strong>Conocimiento médico personalizado</strong>",
+        "<strong>Seguimiento detallado del embarazo</strong>"
+       ]
+      ],
+      [
+       "p",
+       "Flo describe su forma de proceder con una franqueza poco habitual en su sección de ayuda: las funciones premium están bloqueadas por muros de pago y las ofertas llegan mediante pantallas de inicio, ventanas emergentes y notificaciones. Si las descartas, sigues usando la versión gratuita."
+      ],
+      [
+       "h2",
+       "Clue: interpretar cuesta"
+      ],
+      [
+       "p",
+       "Para Clue Plus, Clue enumera básicamente ocho puntos:"
+      ],
+      [
+       "ul",
+       [
+        "<strong>Predicciones ampliadas del ciclo</strong>: regla, síndrome premenstrual y ventana fértil hasta doce meses por adelantado",
+        "<strong>Acceso completo a la sección de contenidos</strong>",
+        "<strong>Visualización de datos</strong> para detectar patrones",
+        "<strong>Clue Connect</strong> para compartir el ciclo",
+        "<strong>Categorías de seguimiento propias ilimitadas</strong>",
+        "<strong>Recordatorios personalizados</strong>",
+        "<strong>Los modos Concebir, Embarazo y Perimenopausia</strong>",
+        "Otras vistas de análisis"
+       ]
+      ],
+      [
+       "p",
+       "Al contrario de lo que se suele decir, Clue <em>no</em> se financia con publicidad: la propia empresa dice que no gana dinero así. Allí la suscripción es de verdad la fuente de ingresos, no un añadido a los anuncios."
+      ],
+      [
+       "h2",
+       "El patrón: anotar es gratis, entender cuesta"
+      ],
+      [
+       "p",
+       "Si pones las dos listas una junto a otra, aparece el mismo corte. Es gratis <strong>llevar el diario</strong>: anotar la regla, marcar síntomas, ver el calendario, obtener una predicción. Lo que cuesta dinero es <strong>interpretar</strong>: lo que tus datos dicen de ti."
+      ],
+      [
+       "p",
+       "Flo lo llama «tendencias del ciclo», Clue «visualización de datos» y «predicciones ampliadas». En los dos casos se trata del análisis de tu propio historial. Clue también incluye en la suscripción los recordatorios personalizados."
+      ],
+      [
+       "p",
+       "Desde el punto de vista empresarial tiene lógica: el diario fideliza, el análisis gana valor cada mes, y ese es un buen momento para pedir dinero. Lo incómodo es que tras el muro queda justo la parte por la que una empieza a anotar."
+      ],
+      [
+       "h2",
+       "En qué se diferencia Rhythmus"
+      ],
+      [
+       "ul",
+       [
+        "<strong>El historial está en la parte gratuita.</strong> Duración de los ciclos, regularidad, energía y síntomas por fase: lo que otras apps cobran con suscripción.",
+        "<strong>Los recordatorios también.</strong> Registro de energía, días de entrenamiento, suplementos, a la hora que elijas.",
+        "<strong>Allí no existen ni nutrición ni entrenamiento</strong>, tampoco en la suscripción. No es una diferencia de precio, sino otro enfoque.",
+        "<strong>Sin cuenta.</strong> Tus anotaciones están en tu dispositivo, no en nuestro servidor. No tenemos ninguno."
+       ]
+      ],
+      [
+       "h2",
+       "En qué son mejores"
+      ],
+      [
+       "p",
+       "Esto también hay que decirlo; si no, este texto sería publicidad y no una comparación. Flo y Clue tienen redacciones con especialistas, acompañamiento del embarazo semana a semana, modos propios para buscar embarazo y para la perimenopausia, funciones para parejas y predicciones a muchos meses vista."
+      ],
+      [
+       "warn",
+       "Si estás embarazada, quieres estarlo o estás en la perimenopausia, Rhythmus no sustituye a estas apps, ni lo pretende. Somos una app de entrenamiento y nutrición a lo largo del ciclo, no un acompañamiento del embarazo."
+      ],
+      [
+       "h2",
+       "Lo que puedes comprobar tú misma"
+      ],
+      [
+       "p",
+       "No tienes que creernos nada. La <a href=\"/wissen/kostenlose-zyklus-app-ohne-werbung/\">prueba de cinco minutos de nuestro artículo sobre modelos de financiación</a> sirve para cualquier app: mirar en la ficha si hay compras dentro de la app, abrir la etiqueta de privacidad, buscar candados en la app, activar el modo avión. Con nosotros igual que con las demás."
+      ],
+      [
+       "h2",
+       "De dónde salen estos datos"
+      ],
+      [
+       "p",
+       "Todo lo anterior procede de los propios proveedores, consultado el 7 de septiembre de 2026: la página comparativa de Flo <a href=\"https://flo.health/de/flo-premium\" rel=\"noopener nofollow\" target=\"_blank\">flo.health/de/flo-premium</a> y su sección de ayuda, así como <a href=\"https://helloclue.com/clue-plus\" rel=\"noopener nofollow\" target=\"_blank\">helloclue.com/clue-plus</a> y la sección de ayuda de Clue. Los precios y las funciones cambian; en caso de duda, vale lo que dicen ellos, no lo que decimos aquí."
+      ]
+     ]
+    }
+   }
   },
   {
    "slug": "protein-bedarf-frauen-krafttraining",
    "title": "Wie viel Protein brauchst du, wenn du trainierst?",
    "meta_title": "Proteinbedarf für Frauen mit Krafttraining: die Zahlen",
-   "description": "1,2 g? 2 g? Was die Fachgesellschaft für Sporternährung tatsächlich empfiehlt, warum die Forschung überwiegend an Männern gemacht wurde und womit Rhythmus rechnet.",
+   "description": "1,2 g? 2 g? Was die DGE für alle empfiehlt, was die Fachgesellschaft für Sporternährung für Trainierende nennt und womit Rhythmus rechnet.",
    "lead": "Kaum eine Zahl wird so oft und so unterschiedlich genannt wie der Proteinbedarf. Dabei gibt es dazu ein Positionspapier einer Fachgesellschaft – mit einer Spanne statt einer Zahl, und mit einer Einschränkung, die für Frauen besonders zählt.",
    "sources": [
     "jaeger2017",
     "sims2023",
-    "mifflin1990"
+    "mifflin1990",
+    "dgeProtein"
    ],
    "body": [
     [
@@ -557,19 +1112,11 @@
     ],
     [
      "p",
-     "Die App rechnet mit deinem Körpergewicht und deiner Lebensphase:"
-    ],
-    [
-     "ul",
-     [
-      "<strong>Aufbaujahre und Kernjahre:</strong> 1,7 g pro Kilogramm",
-      "<strong>Perimenopause:</strong> 1,9 g pro Kilogramm",
-      "<strong>Menopause und danach:</strong> 2,0 g pro Kilogramm"
-     ]
+     "Die App rechnet seit Version 1.6 mit den Referenzwerten der Deutschen Gesellschaft für Ernährung: <strong>0,8 g pro Kilogramm Körpergewicht, ab 65 Jahren 1,0 g</strong>. Liegt der BMI über 25, nimmt sie das Gewicht, das einem BMI von 25 entspräche, weil sich die Referenzwerte auf Normalgewicht beziehen."
     ],
     [
      "p",
-     "Die Werte steigen mit dem Alter, weil der Körper Protein schlechter in Muskulatur umsetzt – dieselbe Menge bewirkt später weniger. Alle drei liegen innerhalb der Spanne aus dem Positionspapier, die oberen beiden am oberen Rand."
+     "Die Spanne der ISSN zeigt die App daneben als Hinweis für alle, die regelmäßig Kraft trainieren. Als Ziel setzen wir sie nicht: Sie gilt für Sportlerinnen, und ihre Datenbasis bei Frauen ist schmal, siehe oben."
     ],
     [
      "p",
@@ -596,10 +1143,168 @@
     ],
     [
      "p",
-     "Die Menge über den Tag zu verteilen ist leichter, als sie in eine Mahlzeit zu packen. Rhythmus schlägt drei Mahlzeiten passend zur Zyklusphase vor und skaliert die Mengen auf dein Ziel – omnivor, vegetarisch oder vegan. Bei pflanzlicher Ernährung lohnt der Blick auf die Zusammenstellung: Hülsenfrüchte und Getreide ergänzen sich in ihrem Aminosäuremuster besser als jedes für sich."
+     "Die Menge über den Tag zu verteilen ist leichter, als sie in eine Mahlzeit zu packen. Rhythmus schlägt drei Mahlzeiten vor und skaliert die Mengen auf dein Ziel – omnivor, vegetarisch oder vegan. Bei pflanzlicher Ernährung lohnt der Blick auf die Zusammenstellung: Hülsenfrüchte und Getreide ergänzen sich in ihrem Aminosäuremuster besser als jedes für sich."
     ]
    ],
-   "thema": "training"
+   "thema": "training",
+   "updated": [
+    "2026-09-28",
+    "September 2026"
+   ],
+   "i18n": {
+    "en": {
+     "slug": "protein-needs-women-strength-training",
+     "title": "How much protein do you need if you train?",
+     "meta_title": "Protein needs for women who strength train: the numbers",
+     "description": "1.2 g? 2 g? What the German Nutrition Society recommends for everyone, what the sports nutrition society gives for people who train, and what Rhythmus calculates with.",
+     "lead": "Few numbers are quoted as often and as differently as protein needs. Yet there is a position paper from a professional society on it – with a range instead of a single number, and with a caveat that matters especially for women.",
+     "body": [
+      [
+       "h2",
+       "The range the professional society settles on"
+      ],
+      [
+       "p",
+       "In its position stand on protein and exercise, the International Society of Sports Nutrition gives <strong>1.4 to 2.0 grams per kilogram of body weight per day</strong> as sufficient for most people who exercise. Not per meal, not per training day – per day and per kilogram."
+      ],
+      [
+       "p",
+       "At 65 kilograms that is 91 to 130 grams. The range isn't a dodge: people who train a lot and heavy tend towards the top, those who train moderately towards the bottom. Both ends are supported by evidence; neither is the only right one."
+      ],
+      [
+       "h2",
+       "The catch: the research was done mostly on men"
+      ],
+      [
+       "p",
+       "The ISSN's position stand on the nutrition of female athletes points this out directly: much of the sports nutrition research was carried out with male participants, and the results were then transferred. Where recommendations for women differ, this is often based on a narrower evidence base than the number suggests."
+      ],
+      [
+       "p",
+       "That's no reason to discard the recommendation. It is a reason to read it as guidance rather than a law of nature."
+      ],
+      [
+       "h2",
+       "What Rhythmus calculates with"
+      ],
+      [
+       "p",
+       "Since version 1.6, the app uses the reference values of the German Nutrition Society (DGE): <strong>0.8 g per kilogram of body weight, 1.0 g from age 65</strong>. If your BMI is above 25, it uses the weight that would correspond to a BMI of 25, because the reference values refer to normal weight."
+      ],
+      [
+       "p",
+       "The app shows the ISSN range alongside as a note for anyone who strength trains regularly. We don't set it as a target: it applies to athletes, and its evidence base in women is narrow, see above."
+      ],
+      [
+       "p",
+       "The calorie target next to it comes from the Mifflin-St Jeor equation, the most widely used estimate of basal metabolic rate, multiplied by an activity factor based on your training details. That's an estimate too: in its original study the equation explained about 71 percent of the variation – so for roughly three in ten people it is noticeably off."
+      ],
+      [
+       "h2",
+       "Two misunderstandings"
+      ],
+      [
+       "ul",
+       [
+        "<strong>“Per kilogram” means body weight, not muscle mass.</strong> Some recommendations refer to fat-free mass; then the numbers are different. Mixing the two gives you a much too high requirement.",
+        "<strong>More isn't better.</strong> Above the range, no additional benefit for muscle growth has been shown. The excess protein is metabolised like any other energy."
+       ]
+      ],
+      [
+       "warn",
+       "Different recommendations apply if you have reduced kidney function, are pregnant or breastfeeding. These numbers are general guidance for healthy adults and don't replace advice from a doctor or dietitian."
+      ],
+      [
+       "h2",
+       "In practice"
+      ],
+      [
+       "p",
+       "Spreading the amount across the day is easier than packing it into one meal. Rhythmus suggests three meals and scales the amounts to your target – omnivore, vegetarian or vegan. On a plant-based diet it's worth looking at combinations: pulses and grains complement each other's amino acid profiles better than either alone."
+      ]
+     ],
+     "updated": [
+      "2026-09-28",
+      "September 2026"
+     ]
+    },
+    "es": {
+     "slug": "proteina-mujeres-entrenamiento-fuerza",
+     "title": "¿Cuánta proteína necesitas si entrenas?",
+     "meta_title": "Proteína para mujeres que entrenan fuerza: las cifras",
+     "description": "¿1,2 g? ¿2 g? Lo que la Sociedad Alemana de Nutrición recomienda para todas, lo que indica la sociedad de nutrición deportiva para quien entrena y con qué calcula Rhythmus.",
+     "lead": "Pocas cifras se repiten tanto y de formas tan distintas como la necesidad de proteína. Sin embargo, hay un documento de posición de una sociedad científica al respecto, con un rango en lugar de una cifra y con una salvedad que importa especialmente a las mujeres.",
+     "body": [
+      [
+       "h2",
+       "El rango que fija la sociedad científica"
+      ],
+      [
+       "p",
+       "En su documento de posición sobre proteína y ejercicio, la International Society of Sports Nutrition considera suficiente para la mayoría de las personas que entrenan <strong>de 1,4 a 2,0 gramos por kilo de peso corporal y día</strong>. No por comida ni por día de entrenamiento: por día y por kilo."
+      ],
+      [
+       "p",
+       "Con 65 kilos son de 91 a 130 gramos. El rango no es una evasiva: quien entrena mucho y con cargas altas se sitúa más arriba, quien entrena de forma moderada, más abajo. Los dos extremos están respaldados; ninguno es el único correcto."
+      ],
+      [
+       "h2",
+       "El problema: la investigación se hizo sobre todo con hombres"
+      ],
+      [
+       "p",
+       "El documento de posición de la ISSN sobre la nutrición de las deportistas lo señala directamente: gran parte de los estudios de nutrición deportiva se hizo con participantes masculinos y los resultados se trasladaron después. Cuando las recomendaciones para mujeres difieren, suelen basarse en menos datos de lo que la cifra hace pensar."
+      ],
+      [
+       "p",
+       "No es motivo para descartar la recomendación. Es motivo para leerla como orientación y no como una ley de la naturaleza."
+      ],
+      [
+       "h2",
+       "Con qué calcula Rhythmus"
+      ],
+      [
+       "p",
+       "Desde la versión 1.6, la app calcula con los valores de referencia de la Sociedad Alemana de Nutrición (DGE): <strong>0,8 g por kilo de peso corporal, 1,0 g a partir de los 65 años</strong>. Si el IMC supera 25, usa el peso que correspondería a un IMC de 25, porque los valores de referencia se refieren al peso normal."
+      ],
+      [
+       "p",
+       "El rango de la ISSN aparece al lado como nota para quien entrena fuerza con regularidad. No lo fijamos como objetivo: vale para deportistas y su base de datos en mujeres es escasa, como se explica arriba."
+      ],
+      [
+       "p",
+       "El objetivo de calorías que aparece al lado procede de la ecuación de Mifflin-St Jeor, el método más usado para estimar el metabolismo basal, multiplicado por un factor de actividad según tus datos de entrenamiento. También es una estimación: en su estudio original, la ecuación explicaba alrededor del 71 % de la variación, así que en unas tres de cada diez personas se desvía de forma apreciable."
+      ],
+      [
+       "h2",
+       "Dos malentendidos"
+      ],
+      [
+       "ul",
+       [
+        "<strong>«Por kilo» significa peso corporal, no masa muscular.</strong> Algunas recomendaciones se refieren a la masa libre de grasa y entonces las cifras son otras. Quien mezcla las dos cosas calcula una necesidad demasiado alta.",
+        "<strong>Más no es mejor.</strong> Por encima del rango no se ha demostrado ningún beneficio adicional para ganar músculo. La proteína sobrante se metaboliza como cualquier otra energía."
+       ]
+      ],
+      [
+       "warn",
+       "Si la función renal está reducida, durante el embarazo y la lactancia se aplican otras recomendaciones. Estas cifras son una orientación general para personas adultas sanas y no sustituyen el consejo médico o dietético."
+      ],
+      [
+       "h2",
+       "En la práctica"
+      ],
+      [
+       "p",
+       "Repartir la cantidad a lo largo del día es más fácil que meterla en una sola comida. Rhythmus propone tres comidas y ajusta las cantidades a tu objetivo: omnívora, vegetariana o vegana. Con una alimentación vegetal conviene fijarse en las combinaciones: legumbres y cereales se complementan en aminoácidos mejor que por separado."
+      ]
+     ],
+     "updated": [
+      "2026-09-28",
+      "septiembre de 2026"
+     ]
+    }
+   }
   },
   {
    "slug": "lutealphase-was-passiert",
@@ -677,7 +1382,153 @@
      "Wenn deine Lutealphase wiederholt deutlich kürzer als zehn Tage ist, wenn die Beschwerden deinen Alltag ernsthaft einschränken oder wenn sich etwas plötzlich ändert, gehört das ärztlich besprochen – besonders bei Kinderwunsch. Eine App kann das weder feststellen noch ausschließen."
     ]
    ],
-   "thema": "zyklus"
+   "thema": "zyklus",
+   "i18n": {
+    "en": {
+     "slug": "luteal-phase-what-happens",
+     "title": "The luteal phase: the two weeks before your period",
+     "meta_title": "Luteal phase: length, what happens in the body, what's normal",
+     "description": "When the luteal phase starts, how long it usually lasts, what progesterone does – and why this very phase carries cycle predictions.",
+     "lead": "The luteal phase is the time between ovulation and your next period. It's the phase people complain about most – and at the same time the one every cycle prediction is built on, including ours.",
+     "body": [
+      [
+       "h2",
+       "When it starts and how long it lasts"
+      ],
+      [
+       "p",
+       "It starts right after ovulation and ends on the first day of the next bleed. Around fourteen days is considered typical; Cleveland Clinic gives a normal range of about ten to seventeen days."
+      ],
+      [
+       "p",
+       "Unlike the first half of the cycle, it varies little from cycle to cycle. What makes a cycle long or short is usually decided before ovulation, not after."
+      ],
+      [
+       "h2",
+       "What happens in the body"
+      ],
+      [
+       "p",
+       "The follicle that released the egg becomes the yellow body – Latin <em>corpus luteum</em>, hence the name of the phase. It produces progesterone and oestrogen. Progesterone prepares the lining of the womb for a possible pregnancy; it thickens."
+      ],
+      [
+       "p",
+       "If there is no fertilisation, the corpus luteum shrinks, progesterone falls – and that drop starts the bleed. The symptoms reported during this time fall into this window: mood swings, breast tenderness, water retention, skin changes, changes in appetite."
+      ],
+      [
+       "h2",
+       "Why this phase carries the cycle calculation"
+      ],
+      [
+       "p",
+       "Because the luteal phase is fairly constant across cycles, calendar methods anchor ovulation from the end: fourteen days before the expected next period. Rhythmus does it this way, and so do the other period apps."
+      ],
+      [
+       "warn",
+       "An anchor is not a measurement. Even in a textbook 28-day cycle, ovulation actually happens on day 14 for only some women. The more of your own period data is logged, the closer the calculation gets to your own history – but it remains a calendar method, and it is not suitable for contraception."
+      ],
+      [
+       "h2",
+       "Training during this time"
+      ],
+      [
+       "p",
+       "The evidence here is less clear than the tone of many posts suggests. The review by Hackney and colleagues puts the question into historical context and mainly shows how inconsistent the findings are. Anyone who derives fixed rules from it – lift heavy only in the first half, take it easy only in the second – goes beyond what the evidence supports."
+      ],
+      [
+       "p",
+       "We've written about this in detail in <a href=\"/wissen/zyklusbasiertes-training-evidenz/\">our article on the evidence for cycle-based training</a>, including what it means for our own app."
+      ],
+      [
+       "h2",
+       "The most common symptoms in detail"
+      ],
+      [
+       "ul",
+       [
+        "<a href=\"/wissen/heisshunger-vor-der-periode/\">Cravings before your period</a> – where they come from and what helps",
+        "<a href=\"/wissen/wassereinlagerungen-vor-der-periode/\">Water retention</a> – why the scales mislead you that week"
+       ]
+      ],
+      [
+       "warn",
+       "If your luteal phase is repeatedly much shorter than ten days, if symptoms seriously limit your daily life, or if something suddenly changes, talk to a doctor – especially if you want to get pregnant. An app can neither detect nor rule this out."
+      ]
+     ]
+    },
+    "es": {
+     "slug": "fase-lutea-que-pasa",
+     "title": "La fase lútea: las dos semanas antes de la regla",
+     "meta_title": "Fase lútea: duración, qué pasa en el cuerpo, qué es normal",
+     "description": "Cuándo empieza la fase lútea, cuánto suele durar, qué hace la progesterona y por qué precisamente esta fase sostiene el cálculo del ciclo.",
+     "lead": "La fase lútea es el tiempo entre la ovulación y la siguiente regla. Es la fase de la que más se habla con queja y, a la vez, aquella sobre la que se construye cualquier predicción del ciclo, también la nuestra.",
+     "body": [
+      [
+       "h2",
+       "Cuándo empieza y cuánto dura"
+      ],
+      [
+       "p",
+       "Empieza justo después de la ovulación y termina el primer día del siguiente sangrado. Se considera típica una duración de unos catorce días; la Cleveland Clinic indica un rango normal de unos diez a diecisiete días."
+      ],
+      [
+       "p",
+       "A diferencia de la primera mitad del ciclo, varía poco de un ciclo a otro. Lo que hace que un ciclo sea largo o corto se decide normalmente antes de la ovulación, no después."
+      ],
+      [
+       "h2",
+       "Qué pasa en el cuerpo"
+      ],
+      [
+       "p",
+       "El folículo que liberó el óvulo se convierte en el cuerpo lúteo –en latín <em>corpus luteum</em>, de ahí el nombre de la fase–. Produce progesterona y estrógeno. La progesterona prepara el endometrio para un posible embarazo, que se vuelve más grueso."
+      ],
+      [
+       "p",
+       "Si no hay fecundación, el cuerpo lúteo se reduce, la progesterona baja y con esa caída empieza el sangrado. Las molestias que se describen en este tiempo caen en esta ventana: cambios de humor, tensión en el pecho, retención de líquidos, cambios en la piel, cambios en el apetito."
+      ],
+      [
+       "h2",
+       "Por qué esta fase sostiene el cálculo del ciclo"
+      ],
+      [
+       "p",
+       "Como la fase lútea es bastante constante entre ciclos, los métodos de calendario sitúan la ovulación contando hacia atrás: catorce días antes de la siguiente regla prevista. Así lo hace Rhythmus, y así lo hacen también las demás apps de ciclo."
+      ],
+      [
+       "warn",
+       "Situar no es medir. Incluso en un ciclo de libro de 28 días, la ovulación ocurre de verdad el día 14 solo en una parte de las mujeres. Cuantos más datos propios de la regla anotes, más se acercará el cálculo a tu historial, pero sigue siendo un método de calendario y no sirve como anticonceptivo."
+      ],
+      [
+       "h2",
+       "Entrenar en estos días"
+      ],
+      [
+       "p",
+       "Aquí los estudios son menos claros de lo que sugiere el tono de muchas publicaciones. La revisión de Hackney y colaboradoras sitúa la cuestión en su contexto histórico y muestra sobre todo lo dispares que son los resultados. Quien saca de ahí reglas fijas –cargas altas solo en la primera mitad, descanso solo en la segunda– va más allá de lo que permiten los datos."
+      ],
+      [
+       "p",
+       "Lo explicamos con detalle en <a href=\"/wissen/zyklusbasiertes-training-evidenz/\">nuestro artículo sobre la evidencia del entrenamiento según el ciclo</a>, incluido lo que significa para nuestra propia app."
+      ],
+      [
+       "h2",
+       "Las molestias más frecuentes, una a una"
+      ],
+      [
+       "ul",
+       [
+        "<a href=\"/wissen/heisshunger-vor-der-periode/\">Antojos antes de la regla</a>: de dónde vienen y qué ayuda",
+        "<a href=\"/wissen/wassereinlagerungen-vor-der-periode/\">Retención de líquidos</a>: por qué la báscula engaña esa semana"
+       ]
+      ],
+      [
+       "warn",
+       "Si tu fase lútea es una y otra vez mucho más corta de diez días, si las molestias limitan de verdad tu día a día o si algo cambia de repente, coméntalo con tu médica, sobre todo si buscas un embarazo. Una app no puede detectarlo ni descartarlo."
+      ]
+     ]
+    }
+   }
   },
   {
    "slug": "training-waehrend-der-periode",
@@ -769,7 +1620,175 @@
      "Wenn deine Periode unter dem Training ganz ausbleibt, ist das kein Zeichen von Form, sondern ein Warnsignal. Was dahintersteckt, steht in <a href=\"/wissen/periode-bleibt-aus-sport/\">diesem Artikel</a>."
     ]
    ],
-   "thema": "training"
+   "thema": "training",
+   "i18n": {
+    "en": {
+     "slug": "training-during-your-period",
+     "title": "Training during your period: what works and what you can adjust",
+     "meta_title": "Exercise during your period: what works and what to adjust",
+     "description": "Pause or keep going? What the evidence says about performance during your period, how to adjust sensibly and when pain should be checked.",
+     "lead": "“Take it easy during your period” says one half of the internet, “exercise helps with cramps” the other. Both are presented as fact. We looked at what can actually be shown – and what you can make of it.",
+     "body": [
+      [
+       "h2",
+       "The short answer"
+      ],
+      [
+       "p",
+       "There's nothing against training during your period. But there's also nothing against going lighter on a day with cramps and poor sleep. Either way, it's a decision about the day, not about the cycle."
+      ],
+      [
+       "h2",
+       "What the studies say about performance"
+      ],
+      [
+       "p",
+       "A 2025 systematic review included only studies in which hormones were actually measured. For the days of bleeding, some studies found slightly lower endurance or peak performance, others didn't; maximal and explosive strength stayed largely the same. A 2026 meta-analysis of elite athletes found no significant difference in maximal oxygen uptake, only a small, non-significant downward trend. The older 2020 meta-analysis had already concluded “trivial at most”, with low study quality."
+      ],
+      [
+       "p",
+       "A 2026 study followed trained women over two training blocks: cycle phase changed strength performance only minimally, while motivation on the day was clearly linked to it. An average from studies therefore tells you little about what your Tuesday will look like."
+      ],
+      [
+       "warn",
+       "Neither follows from this: not “you can't perform during your period”, nor “your period doesn't matter at all”. What follows is a less convenient statement – the calendar can't predict it for you, but your body on the day can."
+      ],
+      [
+       "h2",
+       "What you can sensibly adjust"
+      ],
+      [
+       "p",
+       "Instead of pausing or pushing through regardless, adjust individual settings on bad days:"
+      ],
+      [
+       "ul",
+       [
+        "<strong>Intensity before volume.</strong> Reduce weight or pace rather than the whole session. You still train, just one notch quieter.",
+        "<strong>Postpone max attempts.</strong> You don't need a new personal best on a day with cramps. It will still be there later.",
+        "<strong>Warm up longer.</strong> If everything feels stiff, a longer warm-up costs ten minutes and saves the session.",
+        "<strong>Skip lying on your front and heavy abdominal pressure</strong> if it's uncomfortable. There's an alternative for practically every exercise.",
+        "<strong>Eat and drink as usual.</strong> Eating less because you feel bloated makes the day worse, not better."
+       ]
+      ],
+      [
+       "p",
+       "We often hear that exercise relieves period pain – with the sources we cite here, we can't show it. If light cardio feels good to you, that's reason enough to do it; we don't turn it into a promise."
+      ],
+      [
+       "h2",
+       "If the bleeding is heavy"
+      ],
+      [
+       "p",
+       "Heavy periods are more than an inconvenience: they are one reason why menstruating athletes are more often affected by iron deficiency. Tiredness that drags on for weeks and performance that drops for no reason therefore don't belong in the “it's just my period” category, but in the lab. How to go about it is in <a href=\"/wissen/eisen-periode-sport/\">our article on iron, periods and exercise</a>."
+      ],
+      [
+       "warn",
+       "Pain that regularly knocks you out of daily life – school, work or training are missed, painkillers aren't enough – is not a normal amount and not a test of character. It should be checked by a doctor; endometriosis, among other things, often goes unrecognised for years because severe period pain is dismissed as normal."
+      ],
+      [
+       "h2",
+       "What Rhythmus does with this"
+      ],
+      [
+       "p",
+       "The app doesn't prescribe a fixed programme for the days of bleeding. What counts is the daily energy check-in: if it's low, Rhythmus suggests a lighter session – regardless of which cycle day it is. Why we built it this way instead of a phase plan is in <a href=\"/wissen/zyklusbasiertes-training-evidenz/\">our article on the evidence for cycle-based training</a>."
+      ],
+      [
+       "warn",
+       "If your period stops altogether because of training, that's not a sign of fitness but a warning sign. What's behind it is in <a href=\"/wissen/periode-bleibt-aus-sport/\">this article</a>."
+      ]
+     ],
+     "updated": [
+      "2026-09-28",
+      "September 2026"
+     ]
+    },
+    "es": {
+     "slug": "entrenar-con-la-regla",
+     "title": "Entrenar con la regla: qué se puede hacer y qué puedes ajustar",
+     "meta_title": "Deporte durante la regla: qué se puede hacer y qué ajustar",
+     "description": "¿Parar o seguir? Lo que dicen los estudios sobre el rendimiento durante la regla, cómo ajustar con sentido y cuándo hay que revisar el dolor.",
+     "lead": "«Durante la regla hay que descansar», dice una mitad de internet; «el deporte ayuda contra los calambres», la otra. Las dos cosas se cuentan como hechos. Hemos mirado qué se puede demostrar y qué puedes sacar de ello.",
+     "body": [
+      [
+       "h2",
+       "La respuesta corta"
+      ],
+      [
+       "p",
+       "No hay nada en contra de entrenar con la regla. Pero tampoco hay nada en contra de hacer algo más suave un día con calambres y mal sueño. En los dos casos es una decisión sobre el día, no sobre el ciclo."
+      ],
+      [
+       "h2",
+       "Lo que dicen los estudios sobre el rendimiento"
+      ],
+      [
+       "p",
+       "Una revisión sistemática de 2025 solo incluyó estudios en los que se midieron de verdad las hormonas. Para los días de sangrado, algunos estudios encontraron una resistencia o un rendimiento máximo algo menores y otros no; la fuerza máxima y la explosiva se mantuvieron en gran medida iguales. Un metaanálisis de 2026 con deportistas de élite no encontró diferencias significativas en el consumo máximo de oxígeno, solo una ligera tendencia a la baja, no significativa. El metaanálisis anterior, de 2020, ya había concluido «como mucho, muy pequeño», con estudios de baja calidad."
+      ],
+      [
+       "p",
+       "Un estudio de 2026 siguió a mujeres entrenadas durante dos bloques de entrenamiento: la fase del ciclo cambió el rendimiento de fuerza solo mínimamente, mientras que la motivación de ese día sí estaba claramente relacionada con él. Una media de estudios te dice poco sobre cómo será tu martes."
+      ],
+      [
+       "warn",
+       "De ahí no se sigue ninguna de las dos cosas: ni «durante la regla no rindes», ni «la regla da igual». Lo que se sigue es algo menos cómodo: el calendario no puede predecírtelo, tu cuerpo ese día sí."
+      ],
+      [
+       "h2",
+       "Qué puedes ajustar con sentido"
+      ],
+      [
+       "p",
+       "En lugar de parar o seguir a toda costa, en los días malos mueves algunas palancas:"
+      ],
+      [
+       "ul",
+       [
+        "<strong>La intensidad antes que el volumen.</strong> Reduce el peso o el ritmo antes que la sesión entera. Entrenas igual, solo un punto más suave.",
+        "<strong>Aplazar los intentos máximos.</strong> No necesitas una nueva marca personal un día con calambres. No se va a escapar.",
+        "<strong>Calentar más.</strong> Si todo se nota rígido, un calentamiento más largo cuesta diez minutos y salva la sesión.",
+        "<strong>Evitar tumbarte boca abajo y la presión abdominal fuerte</strong> si resulta incómodo. Para casi cualquier ejercicio hay una alternativa.",
+        "<strong>Comer y beber como siempre.</strong> Comer menos porque te notas hinchada empeora el día, no lo mejora."
+       ]
+      ],
+      [
+       "p",
+       "A menudo oímos que el ejercicio alivia el dolor de regla; con las fuentes que citamos aquí no podemos demostrarlo. Si un ejercicio suave de resistencia te sienta bien, es motivo suficiente para hacerlo; no lo convertimos en una promesa."
+      ],
+      [
+       "h2",
+       "Si el sangrado es abundante"
+      ],
+      [
+       "p",
+       "Una regla abundante es más que una molestia: es una de las razones por las que las deportistas que menstrúan sufren con más frecuencia falta de hierro. Un cansancio que dura semanas y un rendimiento que baja sin explicación no pertenecen a la categoría «es la regla», sino al laboratorio. Cómo hacerlo lo explicamos en <a href=\"/wissen/eisen-periode-sport/\">nuestro artículo sobre hierro, regla y deporte</a>."
+      ],
+      [
+       "warn",
+       "Un dolor que te saca una y otra vez de tu día a día –faltas a clase, al trabajo o al entrenamiento, los analgésicos no bastan– no es normal ni una prueba de carácter. Debe revisarlo una médica; la endometriosis, entre otras cosas, pasa a menudo años sin detectarse porque el dolor fuerte de regla se da por normal."
+      ],
+      [
+       "h2",
+       "Qué hace Rhythmus con esto"
+      ],
+      [
+       "p",
+       "La app no te impone un programa fijo para los días de sangrado. Lo que cuenta es el registro diario de energía: si es bajo, Rhythmus propone una sesión más suave, sea cual sea el día del ciclo. Por qué lo hemos construido así y no con un plan por fases lo explicamos en <a href=\"/wissen/zyklusbasiertes-training-evidenz/\">nuestro artículo sobre la evidencia del entrenamiento según el ciclo</a>."
+      ],
+      [
+       "warn",
+       "Si la regla desaparece del todo por el entrenamiento, no es señal de buena forma, sino una señal de alarma. Qué hay detrás lo explicamos en <a href=\"/wissen/periode-bleibt-aus-sport/\">este artículo</a>."
+      ]
+     ],
+     "updated": [
+      "2026-09-28",
+      "septiembre de 2026"
+     ]
+    }
+   }
   },
   {
    "slug": "heisshunger-vor-der-periode",
@@ -869,14 +1888,226 @@
     ],
     [
      "p",
-     "Die App rechnet dir keine Strafkalorien vor und kürzt dir nach einem großen Abend nichts. Die Mahlzeitenvorschläge sind auf die jeweilige Phase abgestimmt und in der zweiten Zyklushälfte bewusst sättigend angelegt – mit Protein und Ballaststoffen statt mit Verboten. Was eine berechnete Kalorienzahl überhaupt leisten kann, ordnen wir in <a href=\"/wissen/kalorienbedarf-frauen-berechnen/\">diesem Artikel</a> ein."
+     "Die App rechnet dir keine Strafkalorien vor und kürzt dir nach einem großen Abend nichts. Eine eigene Ernährungsregel für die zweite Zyklushälfte gibt sie nicht vor, weil keine belegt ist; sie nennt dort nur den leicht höheren Ruheumsatz, als kleinen und unsicheren Effekt. Was eine berechnete Kalorienzahl überhaupt leisten kann, ordnen wir in <a href=\"/wissen/kalorienbedarf-frauen-berechnen/\">diesem Artikel</a> ein."
     ],
     [
      "warn",
      "Wenn regelmäßig ein Kontrollverlust dazugehört – größere Mengen in kurzer Zeit, Scham danach, Gegenmaßnahmen wie Erbrechen, Fasten oder exzessives Training –, ist das kein prämenstruelles Thema mehr. Dafür gibt es Hilfe, und sie zu suchen ist keine Überreaktion. In Deutschland berät das Bundesinstitut für Öffentliche Gesundheit (früher BZgA) unter 0221 892031; die Beratung selbst ist kostenfrei."
     ]
    ],
-   "thema": "zyklus"
+   "thema": "zyklus",
+   "updated": [
+    "2026-09-28",
+    "September 2026"
+   ],
+   "i18n": {
+    "en": {
+     "slug": "cravings-before-your-period",
+     "title": "Cravings across the cycle: before your period, around ovulation, during",
+     "meta_title": "Cravings before your period and around ovulation: what really helps",
+     "description": "Cravings before your period, around ovulation and during bleeding: what belongs to the cycle, what comes from eating too little and what actually helps.",
+     "lead": "It's rarely a craving for broccoli. In the week before their period, many people's appetite tips towards sweet or salty – and because that's seen as weak willpower, the next day brings the counter-move. That's exactly where the real problem starts.",
+     "body": [
+      [
+       "h2",
+       "What belongs to the cycle"
+      ],
+      [
+       "p",
+       "After ovulation, the luteal phase begins, the second half of the cycle. Besides tension, bloating and mood swings, the symptoms many people know from it explicitly include changes in appetite and cravings. This is documented and common – you're not imagining it."
+      ],
+      [
+       "p",
+       "And it can be put in numbers. A meta-analysis of 15 data sets with 330 participants found an energy intake that was on average <strong>168 kilocalories per day</strong> higher in the second half of the cycle than in the first. That's roughly a slice of wholegrain bread with butter. The hunger is real and measurable – not imagination and not weak willpower."
+      ],
+      [
+       "warn",
+       "<strong>The average is established; your personal figure can be well off it.</strong> 168 kcal is the average across 330 women, not a target for you. The authors themselves point to methodological differences between the studies. Take the number as an order of magnitude, not as an extra daily budget you now have to plan in."
+      ],
+      [
+       "h2",
+       "The more common reason lies elsewhere"
+      ],
+      [
+       "p",
+       "Before the cycle becomes the explanation, look at the day before. Evening cravings are very often the bill for eating too little in the morning and at lunch – a skipped breakfast, a lunch from the vending machine, then training. In the evening your body takes back what it lacked during the day, and it prefers it in a quickly available form."
+      ],
+      [
+       "p",
+       "In the week before your period, both come together: an appetite that's already changed and eating that was already too sparse. What feels like a cycle problem is to a good extent a supply problem."
+      ],
+      [
+       "h2",
+       "And hunger around ovulation?"
+      ],
+      [
+       "p",
+       "People search for this a lot, and the evidence is thinner here than many posts suggest. Around ovulation, some report more appetite, others less. There is no clear pattern that applies to everyone."
+      ],
+      [
+       "p",
+       "What helps to put it in context: ovulation doesn't reliably happen mid-cycle. An analysis of more than 30,000 cycles from a tracking app showed considerable variation in timing. If you link your appetite to an estimated ovulation day, you may be linking it to the wrong day."
+      ],
+      [
+       "warn",
+       "Before blaming the cycle, take the mundane view: a hungry day more often follows a hard workout, a short night or a missed lunch than a particular cycle day."
+      ],
+      [
+       "h2",
+       "Why it's different during your period"
+      ],
+      [
+       "p",
+       "Once bleeding starts, the cravings of the previous week disappear fairly abruptly for many. What often remains instead is exhaustion – and that is easily mistaken for hunger, because both feel like needing energy."
+      ],
+      [
+       "p",
+       "If you're regularly tired and low on energy during these days, food isn't necessarily the answer. It's worth checking your iron status, because iron is lost with every bleed. How to check it sensibly is in <a href=\"/wissen/eisen-periode-sport/\">Iron, periods and exercise</a>."
+      ],
+      [
+       "h2",
+       "What actually helps"
+      ],
+      [
+       "ul",
+       [
+        "<strong>Eat enough during the day.</strong> The most effective measure against evening cravings happens in the morning. If you barely eat anything until 4 pm, you won't be negotiating with reason in the evening.",
+        "<strong>Protein with every main meal.</strong> For people who strength train, recommendations are well above the general reference values for adults – and meals with protein keep you full noticeably longer.",
+        "<strong>Don't compensate.</strong> The day after a big evening is the worst possible time to cut calories. That's how you build the next craving.",
+        "<strong>Take sleep seriously.</strong> Short nights shift appetite and impulse control in exactly the wrong direction – and many people sleep worse in the second half of the cycle anyway.",
+        "<strong>Plan for the craving instead of fighting it.</strong> Something sweet after dinner, consciously and in a normal amount, costs less than the fight against it and what follows."
+       ]
+      ],
+      [
+       "h2",
+       "Why the scales add nothing now"
+      ],
+      [
+       "p",
+       "In the same week, many people's weight goes up without any change in body fat – it's mostly water. If you read that number as a verdict on your evening, you intensify exactly the cycle of restriction and cravings. Why that happens is in <a href=\"/wissen/wassereinlagerungen-vor-der-periode/\">our article on water retention</a>."
+      ],
+      [
+       "h2",
+       "What Rhythmus does with this"
+      ],
+      [
+       "p",
+       "The app doesn't charge you penalty calories and doesn't cut anything after a big evening. It doesn't set its own nutrition rule for the second half of the cycle, because none is supported by evidence; it only mentions the slightly higher resting metabolic rate there, as a small and uncertain effect. What a calculated calorie number can actually do is explained in <a href=\"/wissen/kalorienbedarf-frauen-berechnen/\">this article</a>."
+      ],
+      [
+       "warn",
+       "If loss of control is a regular part of it – large amounts in a short time, shame afterwards, countermeasures such as vomiting, fasting or excessive exercise – it's no longer a premenstrual issue. There is help for this, and seeking it is not an overreaction. In Germany, the Federal Institute for Public Health (BIÖG, formerly BZgA) offers advice on 0221 892031; the counselling itself is free."
+      ]
+     ],
+     "updated": [
+      "2026-09-28",
+      "September 2026"
+     ]
+    },
+    "es": {
+     "slug": "antojos-antes-de-la-regla",
+     "title": "Antojos a lo largo del ciclo: antes de la regla, en la ovulación, durante",
+     "meta_title": "Antojos antes de la regla y en la ovulación: qué ayuda de verdad",
+     "description": "Antojos antes de la regla, alrededor de la ovulación y durante el sangrado: qué forma parte del ciclo, qué se debe a comer poco y qué ayuda de verdad.",
+     "lead": "Rara vez son ganas de brócoli. En la semana antes de la regla, el apetito de muchas se inclina hacia lo dulce o lo salado, y como eso se ve como falta de voluntad, al día siguiente llega la compensación. Justo ahí empieza el problema de verdad.",
+     "body": [
+      [
+       "h2",
+       "Lo que forma parte del ciclo"
+      ],
+      [
+       "p",
+       "Tras la ovulación empieza la fase lútea, la segunda mitad del ciclo. Entre las molestias que muchas conocen de esta fase, además de tensión, hinchazón y cambios de humor, figuran expresamente los cambios de apetito y los antojos. Está descrito y es frecuente: no te lo inventas."
+      ],
+      [
+       "p",
+       "Y se puede cuantificar. Un metaanálisis de 15 conjuntos de datos con 330 participantes encontró en la segunda mitad del ciclo una ingesta de energía de media <strong>168 kilocalorías diarias</strong> mayor que en la primera. Es más o menos una rebanada de pan integral con mantequilla. El hambre es real y medible, ni imaginación ni falta de voluntad."
+      ],
+      [
+       "warn",
+       "<strong>La media está demostrada; tu valor personal puede estar bastante lejos.</strong> 168 kcal es la media de 330 mujeres, no una pauta para ti. Las propias autoras señalan diferencias metodológicas entre los estudios. Tómalo como un orden de magnitud, no como un presupuesto diario extra que ahora tengas que planificar."
+      ],
+      [
+       "h2",
+       "La causa más frecuente está en otra parte"
+      ],
+      [
+       "p",
+       "Antes de que el ciclo sea la explicación, merece la pena mirar el día anterior. Los antojos de la noche son muy a menudo la factura de haber comido poco por la mañana y al mediodía: un desayuno que te saltas, una comida de máquina expendedora y después entrenamiento. Por la noche el cuerpo recupera lo que le faltó durante el día, y prefiere hacerlo de forma rápida."
+      ],
+      [
+       "p",
+       "En la semana antes de la regla se juntan las dos cosas: un apetito ya cambiado y una alimentación que ya era escasa. Lo que parece un problema del ciclo es en buena parte un problema de aporte."
+      ],
+      [
+       "h2",
+       "¿Y el hambre en la ovulación?"
+      ],
+      [
+       "p",
+       "Se busca mucho, y aquí los datos son más escasos de lo que sugieren muchas publicaciones. En torno a la ovulación, algunas cuentan que tienen más apetito y otras menos. No hay un patrón claro que valga para todas."
+      ],
+      [
+       "p",
+       "Lo que ayuda a situarlo: la ovulación no cae de forma fiable a mitad del ciclo. Un análisis de más de 30.000 ciclos de una app de seguimiento mostró una gran dispersión en el momento. Quien atribuye su apetito a un día de ovulación estimado quizá lo atribuye al día equivocado."
+      ],
+      [
+       "warn",
+       "Antes de culpar al ciclo, conviene la mirada sencilla: un día de hambre sigue más a menudo a un entrenamiento duro, una noche corta o una comida que no hiciste que a un día concreto del ciclo."
+      ],
+      [
+       "h2",
+       "Por qué durante la regla es distinto"
+      ],
+      [
+       "p",
+       "Cuando empieza el sangrado, en muchas los antojos de la semana anterior desaparecen de forma bastante brusca. Lo que suele quedar es el agotamiento, que se confunde fácilmente con hambre porque los dos se sienten como falta de energía."
+      ],
+      [
+       "p",
+       "Si en estos días estás a menudo cansada y con poco rendimiento, comer no es necesariamente la respuesta. Conviene revisar el hierro, porque con cada sangrado se pierde. Cómo comprobarlo con sentido lo explicamos en <a href=\"/wissen/eisen-periode-sport/\">Hierro, regla y deporte</a>."
+      ],
+      [
+       "h2",
+       "Lo que ayuda de verdad"
+      ],
+      [
+       "ul",
+       [
+        "<strong>Comer lo suficiente durante el día.</strong> La medida más eficaz contra los antojos de la noche ocurre por la mañana. Quien apenas come hasta las cuatro de la tarde, por la noche ya no negocia con la razón.",
+        "<strong>Proteína en cada comida principal.</strong> Para quien entrena fuerza, las recomendaciones están bastante por encima de los valores de referencia generales para adultos, y las comidas con proteína sacian claramente durante más tiempo.",
+        "<strong>No compensar.</strong> El día después de una cena abundante es el peor momento para recortar calorías. Así preparas el siguiente antojo.",
+        "<strong>Tomarse en serio el sueño.</strong> Las noches cortas empujan el apetito y el control de los impulsos justo en la dirección equivocada, y en la segunda mitad del ciclo muchas duermen peor de todos modos.",
+        "<strong>Planificar el antojo en vez de combatirlo.</strong> Algo dulce después de cenar, de forma consciente y en una cantidad normal, cuesta menos que la lucha contra ello y lo que viene después."
+       ]
+      ],
+      [
+       "h2",
+       "Por qué la báscula no aporta nada ahora"
+      ],
+      [
+       "p",
+       "En esa misma semana, a muchas les sube el peso sin que haya cambiado la grasa corporal: es sobre todo agua. Quien lee esa cifra como un juicio sobre su cena refuerza justo el círculo de restricción y antojos. Por qué ocurre lo explicamos en <a href=\"/wissen/wassereinlagerungen-vor-der-periode/\">nuestro artículo sobre la retención de líquidos</a>."
+      ],
+      [
+       "h2",
+       "Qué hace Rhythmus con esto"
+      ],
+      [
+       "p",
+       "La app no te cobra calorías de castigo ni te recorta nada después de una cena abundante. No impone una regla de alimentación propia para la segunda mitad del ciclo, porque ninguna está demostrada; allí solo menciona el metabolismo en reposo algo más alto, como un efecto pequeño e incierto. Lo que puede aportar una cifra de calorías calculada lo explicamos en <a href=\"/wissen/kalorienbedarf-frauen-berechnen/\">este artículo</a>."
+      ],
+      [
+       "warn",
+       "Si la pérdida de control forma parte habitual –grandes cantidades en poco tiempo, vergüenza después, medidas como vomitar, ayunar o hacer ejercicio en exceso–, ya no es un tema premenstrual. Hay ayuda para ello, y buscarla no es exagerar. En Alemania, el Instituto Federal de Salud Pública (BIÖG, antes BZgA) ofrece asesoramiento en el 0221 892031; el asesoramiento en sí es gratuito."
+      ]
+     ],
+     "updated": [
+      "2026-09-28",
+      "septiembre de 2026"
+     ]
+    }
+   }
   },
   {
    "slug": "zyklusbasiertes-training-evidenz",
@@ -983,7 +2214,203 @@
      "Das ist die unspektakulärere Variante. Sie hat den Vorteil, dass sie auch dann funktioniert, wenn dein Zyklus unregelmäßig ist, du hormonell verhütest oder du schlicht zu den Frauen gehörst, bei denen die beschriebenen Muster nicht auftreten."
     ]
    ],
-   "thema": "training"
+   "thema": "training",
+   "i18n": {
+    "en": {
+     "slug": "cycle-syncing-training-evidence",
+     "title": "Cycle-based training: what is really supported by evidence",
+     "meta_title": "Cycle syncing your workouts: what the 2026 studies really show",
+     "description": "“You build more muscle in the follicular phase” – a 2026 randomised trial tested exactly that. The evidence on cycle-based training, with sources.",
+     "lead": "Few claims in fitness are repeated as confidently as the idea that your cycle phase dictates how you should train. We looked at what research up to 2026 shows – and rebuilt our own app accordingly.",
+     "body": [
+      [
+       "h2",
+       "What is claimed"
+      ],
+      [
+       "p",
+       "The story goes roughly like this: in the first half of the cycle oestrogen rises, so that's the time for heavy weights and hard intervals. In the second half progesterone dominates, so recovery belongs there. This turns into training plans that tell you each week what your body supposedly needs."
+      ],
+      [
+       "p",
+       "It sounds plausible and pleasantly concrete. Since 2026 there has been a direct test of it."
+      ],
+      [
+       "h2",
+       "The direct test: a 2026 randomised trial"
+      ],
+      [
+       "p",
+       "A research group at McMaster University had 24 women do strength training over three cycles, around twelve weeks. Each leg was randomly assigned its own variant: no training at all, even training across the whole cycle, high volume in the follicular phase and low volume in the luteal phase, or exactly the reverse."
+      ],
+      [
+       "p",
+       "The result: all trained variants gained clearly in muscle mass and strength, and all by the same amount. Whether the volume fell in the first or second half of the cycle made no difference. What was linked to the gains was total training volume. The authors note: if you want to plan by phase, you can, but it isn't necessary for building muscle."
+      ],
+      [
+       "h2",
+       "What the reviews show"
+      ],
+      [
+       "p",
+       "A 2025 systematic review only considered studies in which hormones were actually measured in the blood – 19 studies with 279 women in total. Maximal and explosive strength stayed largely the same across the cycle. Some studies found slightly lower endurance or peak performance in the first days of the period and slightly better coordination around ovulation. However, the studies' risk of bias was moderate to high."
+      ],
+      [
+       "p",
+       "A 2026 meta-analysis of elite athletes found no significant difference in maximal oxygen uptake between phases, only a small, non-significant downward trend during the period. An assessment of reviews spanning 40 years reaches the same picture: most find no effect or only a small one."
+      ],
+      [
+       "p",
+       "The long most-cited 2020 meta-analysis had already hinted at this – very small effects with mostly low study quality. The newer work with measured hormone levels confirms it."
+      ],
+      [
+       "p",
+       "Three reasons why older findings were so inconsistent:"
+      ],
+      [
+       "ul",
+       [
+        "<strong>The samples are small.</strong> Many studies work with a double-digit number of participants. With small effects, that isn't enough to separate chance from signal.",
+        "<strong>The phase is often estimated rather than measured.</strong> If ovulation isn't confirmed by hormone testing but derived from the calendar, some measurements are assigned to the wrong phase. The result stands or falls with that.",
+        "<strong>Definitions differ.</strong> “Follicular phase” means the days right after the period in one paper and the week before ovulation in another. Such studies can only be pooled to a limited extent."
+       ]
+      ],
+      [
+       "warn",
+       "That doesn't mean the cycle doesn't matter. It means nobody can reliably predict how <em>your</em> performance will turn out in a particular phase."
+      ],
+      [
+       "h2",
+       "What counts instead"
+      ],
+      [
+       "p",
+       "A second 2026 study followed 28 trained women over two training blocks and measured bar speed on every repetition. The cycle phase changed performance only minimally. What was clearly linked to performance, by contrast, was how motivated the women were on that day."
+      ],
+      [
+       "p",
+       "The sports nutrition society ISSN accordingly recommends that female athletes observe their own patterns across the cycle instead of following a general rule."
+      ],
+      [
+       "h2",
+       "What we built from this"
+      ],
+      [
+       "p",
+       "That's why, since version 1.6, Rhythmus no longer gives training instructions per cycle phase. Your weekly plan stays as you set it. For each phase, the app shows what research knows, with a rating and a source."
+      ],
+      [
+       "p",
+       "You log daily how you feel; if the check-in is low, the app suggests a gentler session – based on your own entry, not a model. And after a few cycles, “Your pattern” shows whether something recurs at the same point in your own cycle. The analysis accounts for weekdays and only reports what is confirmed twice in a row."
+      ],
+      [
+       "p",
+       "That's the less spectacular option. Its advantage is that it also works if your cycle is irregular, if you use hormonal contraception, or if you simply are one of the women in whom the described patterns don't appear."
+      ]
+     ],
+     "updated": [
+      "2026-09-28",
+      "September 2026"
+     ]
+    },
+    "es": {
+     "slug": "entrenamiento-segun-ciclo-evidencia",
+     "title": "Entrenamiento según el ciclo: qué está demostrado de verdad",
+     "meta_title": "Entrenar según el ciclo: lo que muestran de verdad los estudios de 2026",
+     "description": "«En la fase folicular ganas más músculo»: un ensayo aleatorizado de 2026 puso a prueba justo eso. Lo que dicen los estudios sobre el entrenamiento según el ciclo, con fuentes.",
+     "lead": "Pocas afirmaciones se repiten en el mundo del fitness con tanta seguridad como la de que la fase del ciclo dicta cómo debes entrenar. Hemos mirado qué muestra la investigación hasta 2026, y hemos rehecho nuestra propia app en consecuencia.",
+     "body": [
+      [
+       "h2",
+       "Lo que se afirma"
+      ],
+      [
+       "p",
+       "La historia es más o menos así: en la primera mitad del ciclo sube el estrógeno, así que es el momento de las cargas altas y los intervalos duros. En la segunda mitad domina la progesterona, así que ahí toca recuperar. De ahí salen planes de entrenamiento que te dicen cada semana lo que supuestamente necesita tu cuerpo."
+      ],
+      [
+       "p",
+       "Suena plausible y resulta cómodamente concreto. Desde 2026 existe una prueba directa."
+      ],
+      [
+       "h2",
+       "La prueba directa: un ensayo aleatorizado de 2026"
+      ],
+      [
+       "p",
+       "Un grupo de investigación de la Universidad McMaster hizo entrenar fuerza a 24 mujeres durante tres ciclos, unas doce semanas. A cada pierna se le asignó por sorteo una variante: sin entrenamiento, entrenamiento uniforme durante todo el ciclo, mucho volumen en la fase folicular y poco en la lútea, o justo al revés."
+      ],
+      [
+       "p",
+       "El resultado: todas las variantes entrenadas ganaron claramente masa muscular y fuerza, y todas por igual. Que el volumen cayera en la primera o en la segunda mitad del ciclo no cambió nada. Lo que se relacionó con las mejoras fue el volumen total de entrenamiento. Los autores concluyen: quien quiera planificar por fases puede hacerlo, pero no es necesario para ganar músculo."
+      ],
+      [
+       "h2",
+       "Lo que muestran las revisiones"
+      ],
+      [
+       "p",
+       "Una revisión sistemática de 2025 solo tuvo en cuenta estudios en los que las hormonas se midieron de verdad en sangre: 19 estudios con 279 mujeres en total. La fuerza máxima y la explosiva se mantuvieron en gran medida iguales a lo largo del ciclo. Algunos estudios encontraron en los primeros días de la regla una resistencia o un rendimiento máximo algo menores y en torno a la ovulación una coordinación algo mejor. Sin embargo, el riesgo de sesgo de los estudios era de moderado a alto."
+      ],
+      [
+       "p",
+       "Un metaanálisis de 2026 con deportistas de élite no encontró diferencias significativas entre fases en el consumo máximo de oxígeno, solo una ligera tendencia a la baja durante la regla, no significativa. Una valoración de revisiones de 40 años llega a la misma imagen: la mayoría no encuentra ningún efecto o solo uno pequeño."
+      ],
+      [
+       "p",
+       "El metaanálisis de 2020, durante mucho tiempo el más citado, ya lo apuntaba: efectos muy pequeños con estudios mayoritariamente de baja calidad. Los trabajos más recientes con hormonas medidas lo confirman."
+      ],
+      [
+       "p",
+       "Tres razones por las que los resultados anteriores eran tan dispares:"
+      ],
+      [
+       "ul",
+       [
+        "<strong>Las muestras son pequeñas.</strong> Muchos estudios trabajan con unas pocas decenas de participantes. Con efectos pequeños, eso no basta para separar el azar de la señal.",
+        "<strong>La fase a menudo se estima en lugar de medirse.</strong> Si la ovulación no se confirma con análisis hormonales sino que se deduce del calendario, parte de las mediciones se asigna a la fase equivocada. De eso depende el resultado.",
+        "<strong>Las definiciones varían.</strong> «Fase folicular» significa en un trabajo los días justo después de la regla y en otro la semana antes de la ovulación. Esos estudios solo se pueden combinar de forma limitada."
+       ]
+      ],
+      [
+       "warn",
+       "Eso no quiere decir que el ciclo dé igual. Quiere decir que nadie puede predecir con rigor cómo será <em>tu</em> rendimiento en una fase concreta."
+      ],
+      [
+       "h2",
+       "Lo que cuenta en su lugar"
+      ],
+      [
+       "p",
+       "Un segundo estudio de 2026 siguió a 28 mujeres entrenadas durante dos bloques de entrenamiento y midió la velocidad de la barra en cada repetición. La fase del ciclo cambió el rendimiento solo mínimamente. En cambio, lo que sí se relacionó claramente con el rendimiento fue la motivación de las mujeres ese día."
+      ],
+      [
+       "p",
+       "La sociedad de nutrición deportiva ISSN recomienda en consecuencia a las deportistas observar sus propios patrones a lo largo del ciclo en lugar de seguir una regla general."
+      ],
+      [
+       "h2",
+       "Lo que hemos construido con esto"
+      ],
+      [
+       "p",
+       "Por eso, desde la versión 1.6, Rhythmus ya no da instrucciones de entrenamiento por fase del ciclo. Tu plan semanal se queda como lo configuraste. Para cada fase, la app muestra lo que sabe la investigación, con valoración y fuente."
+      ],
+      [
+       "p",
+       "Cada día indicas cómo te encuentras; si el registro es bajo, la app propone una sesión más suave, según tu propia anotación y no según un modelo. Y tras algunos ciclos, «Tu patrón» muestra si en tu caso algo se repite en el mismo momento del ciclo. El análisis descuenta el efecto del día de la semana y solo informa de lo que se confirma dos veces seguidas."
+      ],
+      [
+       "p",
+       "Es la opción menos espectacular. Tiene la ventaja de que también funciona si tu ciclo es irregular, si usas anticonceptivos hormonales o si simplemente eres de las mujeres en las que los patrones descritos no aparecen."
+      ]
+     ],
+     "updated": [
+      "2026-09-28",
+      "septiembre de 2026"
+     ]
+    }
+   }
   },
   {
    "slug": "wassereinlagerungen-vor-der-periode",
@@ -1018,7 +2445,7 @@
     ],
     [
      "p",
-     "Das eigentliche Problem ist nicht das Wasser, sondern die Deutung. Wer die Zahl für ein Urteil über das eigene Training hält, zieht in genau dieser Woche die falschen Schlüsse: Die Kalorien werden gekürzt, das Training verschärft, oder das Vorhaben wird ganz abgebrochen – ausgerechnet in der Phase, in der der Körper ohnehin mehr Erholung braucht."
+     "Das eigentliche Problem ist nicht das Wasser, sondern die Deutung. Wer die Zahl für ein Urteil über das eigene Training hält, zieht in genau dieser Woche die falschen Schlüsse: Die Kalorien werden gekürzt, das Training verschärft, oder das Vorhaben wird ganz abgebrochen."
     ],
     [
      "h2",
@@ -1046,7 +2473,137 @@
      "Wenn Beschwerden vor der Periode dich regelmäßig stark einschränken, gehört das in ärztliche Abklärung. Ausgeprägte prämenstruelle Beschwerden sind behandelbar und nichts, was man aushalten muss."
     ]
    ],
-   "thema": "zyklus"
+   "thema": "zyklus",
+   "updated": [
+    "2026-09-28",
+    "September 2026"
+   ],
+   "i18n": {
+    "en": {
+     "slug": "water-retention-before-your-period",
+     "title": "Gained weight before your period? It's usually water",
+     "meta_title": "Weight gain before your period: water, not fat – what's behind it",
+     "description": "In the week before your period the scales suddenly show more, even though nothing about your training has changed. Why that's normal and how to measure sensibly.",
+     "lead": "You've been training consistently for weeks, eating as planned – and then in the week before your period there's suddenly an extra kilo on the scales. In our experience, that's the moment most people give up. Yet the number says something different from what it seems to say.",
+     "body": [
+      [
+       "h2",
+       "What happens in the second half of the cycle"
+      ],
+      [
+       "p",
+       "After ovulation, the luteal phase begins. Progesterone rises and shapes the second half of the cycle until, shortly before the period, both hormones fall again. This phase brings the symptoms many know as premenstrual syndrome: tension, bloating, breast tenderness, mood swings – and a change in body weight."
+      ],
+      [
+       "p",
+       "During this time the body holds on to more water. On the scales, that looks like weight gain. Your body fat hasn't changed that week; that would take a considerable energy surplus, which a few days simply can't produce."
+      ],
+      [
+       "warn",
+       "How strong this is varies a lot from woman to woman – and the exact amount can't be given seriously as a fixed number. Some notice nothing, others see clear swings. Both are normal."
+      ],
+      [
+       "h2",
+       "Why it costs more than a kilo"
+      ],
+      [
+       "p",
+       "The real problem isn't the water but the interpretation. If you take the number as a verdict on your training, you draw the wrong conclusions in exactly that week: calories get cut, training gets harder, or the plan is dropped altogether."
+      ],
+      [
+       "h2",
+       "Measuring more sensibly"
+      ],
+      [
+       "ul",
+       [
+        "<strong>Compare cycle with cycle, not week with week.</strong> Always use the same point in the cycle – say, the third day after your period starts. Only then are you comparing like with like.",
+        "<strong>Leave the scales alone in the week before your period.</strong> They give no useful information then, but they cost motivation.",
+        "<strong>Use several measures.</strong> Strength, measurements, sleep and energy together give a more reliable picture than a single number.",
+        "<strong>Look over months, not days.</strong> Body composition changes slowly. A trend over three cycles says something; a swing over three days doesn't."
+       ]
+      ],
+      [
+       "h2",
+       "What Rhythmus does with this"
+      ],
+      [
+       "p",
+       "The app brings your entries together across cycles instead of setting daily values against each other. The daily energy check-in is deliberately not a weight field: how you feel steers training – not what the scales show on a single morning."
+      ],
+      [
+       "warn",
+       "If premenstrual symptoms regularly limit you a lot, get them checked by a doctor. Severe premenstrual symptoms can be treated; they're not something you just have to endure."
+      ]
+     ],
+     "updated": [
+      "2026-09-28",
+      "September 2026"
+     ]
+    },
+    "es": {
+     "slug": "retencion-de-liquidos-antes-de-la-regla",
+     "title": "¿Has ganado peso antes de la regla? Casi siempre es agua",
+     "meta_title": "Subir de peso antes de la regla: agua, no grasa, y qué hay detrás",
+     "description": "En la semana antes de la regla, la báscula marca de repente más aunque tu entrenamiento no haya cambiado. Por qué es normal y cómo medir con sentido.",
+     "lead": "Llevas semanas entrenando con constancia y comiendo según lo previsto, y en la semana antes de la regla la báscula marca de pronto un kilo más. Según nuestra experiencia, es el momento en que la mayoría abandona. Sin embargo, la cifra dice algo distinto de lo que parece.",
+     "body": [
+      [
+       "h2",
+       "Qué pasa en la segunda mitad del ciclo"
+      ],
+      [
+       "p",
+       "Tras la ovulación empieza la fase lútea. La progesterona sube y marca la segunda mitad del ciclo hasta que, poco antes de la regla, las dos hormonas vuelven a bajar. En esta fase aparecen las molestias que muchas conocen como síndrome premenstrual: tensión, hinchazón, pecho sensible, cambios de humor y también un cambio en el peso corporal."
+      ],
+      [
+       "p",
+       "En este tiempo el cuerpo retiene más agua. En la báscula parece un aumento de peso. La grasa corporal no ha cambiado esa semana; para eso haría falta un exceso de energía considerable que unos pocos días simplemente no dan."
+      ],
+      [
+       "warn",
+       "La intensidad varía mucho de una mujer a otra, y la cantidad exacta no puede darse con rigor como una cifra fija. Algunas no notan nada, otras ven oscilaciones claras. Las dos cosas son normales."
+      ],
+      [
+       "h2",
+       "Por qué cuesta más que un kilo"
+      ],
+      [
+       "p",
+       "El problema de verdad no es el agua, sino la interpretación. Quien toma la cifra como un juicio sobre su entrenamiento saca justo esa semana las conclusiones equivocadas: recorta calorías, endurece el entrenamiento o abandona el plan."
+      ],
+      [
+       "h2",
+       "Medir con más sentido"
+      ],
+      [
+       "ul",
+       [
+        "<strong>Comparar ciclo con ciclo, no semana con semana.</strong> Usa siempre el mismo momento del ciclo, por ejemplo el tercer día después de empezar la regla. Solo así comparas lo mismo con lo mismo.",
+        "<strong>En la semana antes de la regla, deja la báscula en paz.</strong> Ahí no da información útil, pero cuesta motivación.",
+        "<strong>Usar varias medidas.</strong> La fuerza, los perímetros, el sueño y la energía juntos dan una imagen más fiable que una sola cifra.",
+        "<strong>Mirar meses, no días.</strong> La composición corporal cambia despacio. Una tendencia de tres ciclos dice algo; una oscilación de tres días, no."
+       ]
+      ],
+      [
+       "h2",
+       "Qué hace Rhythmus con esto"
+      ],
+      [
+       "p",
+       "La app reúne tus anotaciones a lo largo de los ciclos en lugar de enfrentar valores diarios entre sí. El registro diario de energía no es, a propósito, un campo de peso: lo que guía el entrenamiento es cómo te encuentras, no lo que marca la báscula una mañana concreta."
+      ],
+      [
+       "warn",
+       "Si las molestias antes de la regla te limitan mucho con regularidad, consúltalo con una médica. Las molestias premenstruales fuertes tienen tratamiento; no son algo que haya que aguantar."
+      ]
+     ],
+     "updated": [
+      "2026-09-28",
+      "septiembre de 2026"
+     ]
+    }
+   }
   },
   {
    "slug": "periode-bleibt-aus-sport",
@@ -1056,7 +2613,8 @@
    "lead": "„Seit ich richtig trainiere, habe ich meine Periode nicht mehr – läuft doch.“ Diesen Satz hört man erschreckend oft. Er beschreibt kein Zeichen guter Form, sondern eines der ersten Warnsignale dafür, dass der Körper zu wenig Energie bekommt.",
    "sources": [
     "sims2023",
-    "hackney2025"
+    "hackney2025",
+    "nhsMissedPeriods"
    ],
    "body": [
     [
@@ -1091,7 +2649,7 @@
     ],
     [
      "warn",
-     "<strong>Das ist keine Diagnose, und Rhythmus stellt keine.</strong> Bleibt deine Periode drei Monate oder länger aus, gehört das in die gynäkologische Praxis – auch und gerade dann, wenn du dich gut fühlst. Es gibt für eine ausbleibende Periode noch andere Ursachen, die abgeklärt werden sollten."
+     "<strong>Das ist keine Diagnose, und Rhythmus stellt keine.</strong> Bleibt deine Periode drei Monate oder länger aus, gehört das in die gynäkologische Praxis – auch und gerade dann, wenn du dich gut fühlst. Als häufige Ursachen nennt der NHS zuerst eine Schwangerschaft, außerdem Stress, starken Gewichtsverlust, zu viel Training, hormonelle Verhütung, Stillen, PCOS und Erkrankungen der Schilddrüse. Ein Schwangerschaftstest ist deshalb der naheliegende erste Schritt."
     ],
     [
      "h2",
@@ -1114,7 +2672,147 @@
      "Rhythmus fragt täglich nach deinem Energielevel und schlägt bei niedrigen Angaben eine sanftere Einheit vor, statt den Plan durchzudrücken. Der Kalorienbedarf wird aus deinen Angaben berechnet und nicht künstlich kleingerechnet: Es gibt in der App kein Abnehmversprechen und keine Defizit-Voreinstellung. Und wenn deine Periode ausbleibt, verschwindet sie nicht still aus der Statistik – sie fehlt sichtbar im Kalender."
     ]
    ],
-   "thema": "training"
+   "thema": "training",
+   "updated": [
+    "2026-09-28",
+    "September 2026"
+   ],
+   "i18n": {
+    "en": {
+     "slug": "missed-period-exercise",
+     "title": "When your period stops, it's not a success",
+     "meta_title": "Missed period from exercise: why it's a warning sign (RED-S)",
+     "description": "A missing period is often mistaken in sport for a sign of good form. What relative energy deficiency means, how to recognise it and when to see a doctor.",
+     "lead": "“Since I started training properly I haven't had my period – must be working.” You hear this sentence alarmingly often. It doesn't describe a sign of good form, but one of the first warning signs that the body isn't getting enough energy.",
+     "body": [
+      [
+       "h2",
+       "What's behind it"
+      ],
+      [
+       "p",
+       "The technical term is relative energy deficiency in sport, RED-S for short. It describes a state in which, over a longer period, less energy is available than training and basic metabolism need together. It doesn't have to come from a deliberate diet – it often simply happens because training volume goes up and eating doesn't keep pace."
+      ],
+      [
+       "p",
+       "If energy is lacking for a long time, the body shuts down what isn't essential for survival at the moment. The cycle is one of the first functions to stop. The International Society of Sports Nutrition's position stand on female athletes' nutrition deals with exactly this link and puts sufficient energy availability first."
+      ],
+      [
+       "h2",
+       "How you can recognise it"
+      ],
+      [
+       "ul",
+       [
+        "Your period stops or becomes much more irregular",
+        "Ongoing tiredness; performance drops although you train more",
+        "Infections become more frequent, injuries and wounds heal more slowly",
+        "Shin or bone pain without a clear cause",
+        "Sleep gets worse, mood drops, you feel the cold more"
+       ]
+      ],
+      [
+       "p",
+       "None of these signs proves anything on its own. Several together, over weeks, are a reason to look more closely."
+      ],
+      [
+       "warn",
+       "<strong>This isn't a diagnosis, and Rhythmus doesn't make one.</strong> If your period has been missing for three months or longer, see a gynaecologist – even, and especially, if you feel fine. The NHS lists pregnancy first among common causes, plus stress, significant weight loss, too much exercise, hormonal contraception, breastfeeding, PCOS and thyroid conditions. A pregnancy test is therefore the obvious first step."
+      ],
+      [
+       "h2",
+       "Why the misconception is so persistent"
+      ],
+      [
+       "p",
+       "In an environment that rewards discipline, a missing period looks like proof that you mean business. On top of that, symptoms are absent at first: performance often holds up for a while before it collapses. That's exactly why the point at which a correction would have been easy gets missed."
+      ],
+      [
+       "p",
+       "In the long run, more is at stake than the cycle. Bone density, the immune system and the adaptation to training itself are affected – exactly what you are training for."
+      ],
+      [
+       "h2",
+       "What we do differently in the app"
+      ],
+      [
+       "p",
+       "Rhythmus asks about your energy level every day and suggests a gentler session when it's low, instead of pushing the plan through. Your calorie needs are calculated from your details and not artificially scaled down: the app has no weight-loss promise and no preset deficit. And if your period stops, it doesn't quietly disappear from the statistics – it is visibly missing from the calendar."
+      ]
+     ],
+     "updated": [
+      "2026-09-28",
+      "September 2026"
+     ]
+    },
+    "es": {
+     "slug": "se-retira-la-regla-deporte",
+     "title": "Si se te retira la regla, no es un logro",
+     "meta_title": "Se retira la regla por el deporte: por qué es una señal de alarma (RED-S)",
+     "description": "En el deporte, que falte la regla se toma a menudo como señal de buena forma. Qué significa la deficiencia relativa de energía, cómo reconocerla y cuándo ir a la médica.",
+     "lead": "«Desde que entreno en serio no me viene la regla; eso es que funciona.» Esta frase se oye con una frecuencia alarmante. No describe una señal de buena forma, sino una de las primeras señales de alarma de que el cuerpo recibe poca energía.",
+     "body": [
+      [
+       "h2",
+       "Qué hay detrás"
+      ],
+      [
+       "p",
+       "El término técnico es deficiencia relativa de energía en el deporte, abreviada en inglés RED-S. Se refiere a un estado en el que, durante un tiempo prolongado, hay menos energía disponible de la que necesitan juntos el entrenamiento y el metabolismo basal. No tiene por qué venir de una dieta consciente: a menudo surge simplemente porque el volumen de entrenamiento aumenta y la comida no crece con él."
+      ],
+      [
+       "p",
+       "Si la energía falta de forma continuada, el cuerpo apaga lo que en ese momento no es vital. El ciclo es una de las primeras funciones que se detienen. El documento de posición de la International Society of Sports Nutrition sobre la nutrición de las deportistas trata justo esta relación y pone en primer lugar una disponibilidad de energía suficiente."
+      ],
+      [
+       "h2",
+       "Cómo puedes reconocerlo"
+      ],
+      [
+       "ul",
+       [
+        "La regla desaparece o se vuelve mucho más irregular",
+        "Cansancio persistente; el rendimiento baja aunque entrenes más",
+        "Las infecciones se multiplican, las lesiones y heridas curan más despacio",
+        "Dolor en la tibia o en los huesos sin una causa clara",
+        "Duermes peor, el ánimo decae, sientes más frío"
+       ]
+      ],
+      [
+       "p",
+       "Ninguna de estas señales demuestra nada por sí sola. Varias juntas, durante semanas, son motivo para mirar más de cerca."
+      ],
+      [
+       "warn",
+       "<strong>Esto no es un diagnóstico, y Rhythmus no hace diagnósticos.</strong> Si llevas tres meses o más sin regla, ve a la consulta ginecológica, también y sobre todo si te encuentras bien. Entre las causas frecuentes, el NHS menciona en primer lugar el embarazo, además del estrés, una pérdida de peso importante, el exceso de ejercicio, los anticonceptivos hormonales, la lactancia, el SOP y las enfermedades de tiroides. Por eso, una prueba de embarazo es el primer paso lógico."
+      ],
+      [
+       "h2",
+       "Por qué el error es tan persistente"
+      ],
+      [
+       "p",
+       "En un entorno que premia la disciplina, que falte la regla parece la prueba de que te lo tomas en serio. A eso se suma que al principio no hay molestias: el rendimiento a menudo aguanta un tiempo antes de desplomarse. Justo por eso se pasa el momento en el que corregirlo habría sido fácil."
+      ],
+      [
+       "p",
+       "A largo plazo está en juego más que el ciclo. Se ven afectados, entre otras cosas, la densidad ósea, el sistema inmunitario y la propia adaptación al entrenamiento, es decir, justo aquello para lo que se entrena."
+      ],
+      [
+       "h2",
+       "Qué hacemos distinto en la app"
+      ],
+      [
+       "p",
+       "Rhythmus te pregunta cada día por tu nivel de energía y, si es bajo, propone una sesión más suave en lugar de imponer el plan. Tus necesidades de calorías se calculan a partir de tus datos y no se reducen artificialmente: la app no promete adelgazar ni viene con un déficit preajustado. Y si la regla no llega, no desaparece en silencio de las estadísticas: se ve que falta en el calendario."
+      ]
+     ],
+     "updated": [
+      "2026-09-28",
+      "septiembre de 2026"
+     ]
+    }
+   }
   },
   {
    "slug": "wie-lang-ist-ein-normaler-zyklus",
@@ -1194,7 +2892,157 @@
      "Diese Seite ersetzt keine ärztliche Beratung. Bei den Punkten oben gehört die Einordnung in die gynäkologische Praxis."
     ]
    ],
-   "thema": "zyklus"
+   "thema": "zyklus",
+   "i18n": {
+    "en": {
+     "slug": "how-long-is-a-normal-cycle",
+     "title": "How long is a normal cycle – and when is ovulation?",
+     "meta_title": "Normal cycle length and calculating ovulation: what really counts",
+     "description": "28 days and ovulation on day 14 – true for very few. What counts as a normal cycle length, why ovulation varies and how to estimate it sensibly.",
+     "lead": "Almost every explanation of the cycle starts with 28 days and ovulation on day 14. That's a textbook example, not an average to expect for yourself – and it leads many people to think their own cycle is irregular when it isn't.",
+     "body": [
+      [
+       "h2",
+       "What counts as normal"
+      ],
+      [
+       "p",
+       "Cycles between about 21 and 35 days are considered unremarkable. Even in the same person, the length varies from month to month – that's the rule, not the exception. Analyses of large amounts of tracking data show exactly this: considerable variation between people and within one person across cycles."
+      ],
+      [
+       "p",
+       "In other words: if your cycle is sometimes 26 and sometimes 31 days, that's not a finding. It becomes notable with sudden, lasting changes or if your period stops altogether."
+      ],
+      [
+       "h2",
+       "Why day 14 is the wrong calculation"
+      ],
+      [
+       "p",
+       "The common rule of thumb counts 14 days forward from the start of your period. That assumes a fixed 28-day cycle and puts the variation in the wrong place."
+      ],
+      [
+       "p",
+       "The two halves of the cycle are not equally stable. The <strong>follicular phase</strong> – from the period to ovulation – is the variable one. It gets longer or shorter depending on how long the egg takes to mature. The <strong>luteal phase</strong> after it is much more constant across cycles and usually lasts around twelve to fourteen days."
+      ],
+      [
+       "p",
+       "That gives the better estimate: <strong>count backwards from the start of the next period</strong>, not forwards from the last one. In a 32-day cycle, ovulation is then more likely around day 18 than day 14 – counting forwards would be four days out."
+      ],
+      [
+       "warn",
+       "That's exactly how Rhythmus calculates. It's still an <em>estimate</em>: the actual timing can only be determined by measurement, for example with ovulation tests or basal body temperature. <strong>None of these calculations is suitable for contraception</strong> – including the one in this app."
+      ],
+      [
+       "h2",
+       "What this means for training"
+      ],
+      [
+       "p",
+       "Little – and that's the point. If you align your training plan with an estimated ovulation, you're building on a number with several days of uncertainty. That's why in Rhythmus the phase is context, not a command; what steers is your daily energy check-in."
+      ],
+      [
+       "p",
+       "The calculation is still useful: it helps explain why a week feels different, and it predicts when your next period will come."
+      ],
+      [
+       "p",
+       "You don't have to work it out yourself: the <a href=\"/eisprung-berechnen/\">ovulation calculator</a> (in German) takes the start of your last period and your cycle length and does exactly this calculation."
+      ],
+      [
+       "h2",
+       "When to get it checked"
+      ],
+      [
+       "ul",
+       [
+        "Cycles shorter than 21 or longer than 35 days, over several months",
+        "Your period stops for three months or longer",
+        "Bleeding between periods or unusually heavy bleeding",
+        "A cycle that suddenly becomes different from what you know"
+       ]
+      ],
+      [
+       "warn",
+       "This page doesn't replace medical advice. For the points above, the assessment belongs with a gynaecologist."
+      ]
+     ]
+    },
+    "es": {
+     "slug": "cuanto-dura-un-ciclo-normal",
+     "title": "¿Cuánto dura un ciclo normal y cuándo es la ovulación?",
+     "meta_title": "Duración normal del ciclo y cálculo de la ovulación: lo que cuenta",
+     "description": "28 días y ovulación el día 14: eso solo vale para muy pocas. Qué se considera una duración normal del ciclo, por qué varía la ovulación y cómo estimarla con sentido.",
+     "lead": "Casi cualquier explicación del ciclo empieza con 28 días y la ovulación el día 14. Es un ejemplo de libro, no una media que debas esperar en ti, y hace que muchas crean que su ciclo es irregular cuando no lo es.",
+     "body": [
+      [
+       "h2",
+       "Qué se considera normal"
+      ],
+      [
+       "p",
+       "Los ciclos de entre unos 21 y 35 días se consideran normales. Incluso en la misma persona, la duración varía de un mes a otro: es la regla, no la excepción. El análisis de grandes cantidades de datos de seguimiento muestra justo esto: una dispersión considerable entre personas y dentro de una misma persona de un ciclo a otro."
+      ],
+      [
+       "p",
+       "Dicho de otro modo: si tu ciclo dura unas veces 26 días y otras 31, no es ningún hallazgo. Llama la atención cuando hay cambios repentinos y duraderos o cuando la regla desaparece del todo."
+      ],
+      [
+       "h2",
+       "Por qué el día 14 es un cálculo equivocado"
+      ],
+      [
+       "p",
+       "La regla práctica habitual cuenta 14 días hacia delante desde el inicio de la regla. Eso supone un ciclo fijo de 28 días y coloca la variación en el sitio equivocado."
+      ],
+      [
+       "p",
+       "Las dos mitades del ciclo no son igual de estables. La <strong>fase folicular</strong> –de la regla a la ovulación– es la variable. Se alarga o se acorta según lo que tarde en madurar el óvulo. La <strong>fase lútea</strong> posterior es mucho más constante entre ciclos y suele durar unos doce a catorce días."
+      ],
+      [
+       "p",
+       "De ahí sale la mejor estimación: <strong>contar hacia atrás desde el inicio de la siguiente regla</strong>, no hacia delante desde la última. En un ciclo de 32 días, la ovulación estará más bien hacia el día 18 que hacia el 14; contar hacia delante fallaría por cuatro días."
+      ],
+      [
+       "warn",
+       "Así calcula Rhythmus. Aun así, sigue siendo una <em>estimación</em>: el momento real solo puede determinarse midiendo, por ejemplo con test de ovulación o con la temperatura basal. <strong>Ninguno de estos cálculos sirve como anticonceptivo</strong>, tampoco el de esta app."
+      ],
+      [
+       "h2",
+       "Qué significa para el entrenamiento"
+      ],
+      [
+       "p",
+       "Poco, y esa es la idea. Quien ajusta su plan de entrenamiento a una ovulación estimada construye sobre una cifra con varios días de incertidumbre. Por eso en Rhythmus la fase es contexto y no una orden; lo que guía es tu registro diario de energía."
+      ],
+      [
+       "p",
+       "Aun así, el cálculo es útil: ayuda a entender por qué una semana se siente distinta y predice cuándo llegará la siguiente regla."
+      ],
+      [
+       "p",
+       "No tienes que calcularlo tú: la <a href=\"/eisprung-berechnen/\">calculadora de ovulación</a> (en alemán) toma el inicio de tu última regla y la duración de tu ciclo y hace justo este cálculo."
+      ],
+      [
+       "h2",
+       "Cuándo conviene consultarlo"
+      ],
+      [
+       "ul",
+       [
+        "Ciclos de menos de 21 o más de 35 días durante varios meses",
+        "La regla no llega durante tres meses o más",
+        "Sangrados entre reglas o sangrados inusualmente abundantes",
+        "Un ciclo que de repente es distinto de lo que conoces"
+       ]
+      ],
+      [
+       "warn",
+       "Esta página no sustituye el consejo médico. En los puntos anteriores, la valoración corresponde a la consulta ginecológica."
+      ]
+     ]
+    }
+   }
   },
   {
    "slug": "eisen-periode-sport",
@@ -1299,7 +3147,205 @@
      "Die App hebt in der Menstruationsphase eisenreiche Mahlzeiten hervor und weist bei den Supplementen darauf hin, dass Eisen in den Ferritin-Bereich gehört und nicht in die Selbstmedikation. Eine Empfehlung, einfach Eisen zu nehmen, wirst du dort nicht finden – das wäre genau der Fehler, den dieser Text beschreibt."
     ]
    ],
-   "thema": "koerper"
+   "thema": "koerper",
+   "i18n": {
+    "en": {
+     "slug": "iron-periods-exercise",
+     "title": "Iron, periods and exercise: test first, then supplement",
+     "meta_title": "Iron deficiency, periods and exercise: test ferritin first",
+     "description": "Menstruating athletes have a higher risk of iron deficiency. Why you still shouldn't take iron on suspicion and what helps instead.",
+     "lead": "Tiredness, poorer performance, pale skin – with these signs, people quickly reach for an iron supplement from the chemist. The higher need is real, but reaching for the tub on suspicion is still the wrong order.",
+     "body": [
+      [
+       "h2",
+       "Why the need is higher"
+      ],
+      [
+       "p",
+       "Periods regularly mean losing blood and therefore iron. That's why the recommended intake for menstruating women is clearly higher than for men of the same age. Add intensive endurance training and the risk rises further – the US health authority's fact sheet explicitly lists female athletes and women with heavy periods as risk groups."
+      ],
+      [
+       "p",
+       "The International Society of Sports Nutrition's position stand on female athletes' nutrition makes the same point: iron is one of the nutrients where a deficiency measurably impairs performance."
+      ],
+      [
+       "h2",
+       "Does iron deficiency make your period stop?"
+      ],
+      [
+       "p",
+       "This is often assumed, and the order is usually the other way round. Heavy bleeding costs iron – but iron deficiency doesn't make bleeding disappear. If your period stops, something else is much more often behind it: too little available energy over a long period. The body then shuts down what isn't essential for survival, and the cycle is often the first thing to go."
+      ],
+      [
+       "p",
+       "The International Society of Sports Nutrition's position stand treats the two separately: iron as a nutrient question, energy deficiency as a separate and more serious topic. If you reach for iron when your period stops, you are usually treating the wrong thing."
+      ],
+      [
+       "warn",
+       "<strong>If your period has been missing for three months or longer, get it checked by a doctor</strong> – even if you feel fine, and regardless of whether your iron level is OK. What can be behind it is in <a href=\"/wissen/periode-bleibt-aus-sport/\">Missed period from exercise</a>."
+      ],
+      [
+       "h2",
+       "Why still not on suspicion"
+      ],
+      [
+       "p",
+       "Tiredness is an unspecific sign. It can come from too little sleep, too little energy overall, the thyroid – or indeed iron deficiency. If you guess, you may treat the wrong thing and miss the actual cause."
+      ],
+      [
+       "p",
+       "On top of that, too much iron isn't harmless. Common side effects are digestive problems, and the body has no effective way to get rid of an excess."
+      ],
+      [
+       "warn",
+       "<strong>Test first, then supplement.</strong> The most informative value is <em>ferritin</em> – the storage value. Haemoglobin alone only falls once the stores are already empty. Have the value measured and the dose set by a doctor rather than dosing yourself."
+      ],
+      [
+       "h2",
+       "Which value counts"
+      ],
+      [
+       "p",
+       "A blood count usually shows haemoglobin, and that seems reassuring as long as it's within range. But it falls late. The body empties its stores first, and only once they are empty does haemoglobin drop. A normal Hb value therefore doesn't rule out iron deficiency."
+      ],
+      [
+       "p",
+       "What shows the stores is <em>ferritin</em>. It clearly belongs in the picture when tiredness and a drop in performance are the issue. Ask for it specifically at your practice rather than relying on the standard blood count."
+      ],
+      [
+       "p",
+       "A systematic review that looked exclusively at female athletes drew the line at a ferritin <strong>below 40 µg/l</strong>. Below that, endurance performance was about <strong>3 to 4 percent</strong> worse. That sounds small and isn't: it's the difference between a run that feels right and one where nothing works."
+      ],
+      [
+       "warn",
+       "These numbers have limits too. 18 of the 23 studies analysed had groups of 20 people or fewer. The direction is robust, the exact threshold less so – and it applies to trained athletes, not automatically to everyone."
+      ],
+      [
+       "p",
+       "One catch: ferritin rises with inflammation and can then mask a deficiency. That's why it's often assessed together with an inflammation marker. It's one of the reasons why interpreting it belongs in the doctor's practice and not at the chemist."
+      ],
+      [
+       "h2",
+       "What you can do regardless"
+      ],
+      [
+       "ul",
+       [
+        "<strong>Eat iron-rich foods.</strong> Red meat, pulses, oats, pumpkin seeds, dark green vegetables.",
+        "<strong>Add vitamin C.</strong> It noticeably improves absorption from plant sources – peppers, citrus fruit or a squeeze of lemon with your meal.",
+        "<strong>Separate coffee and tea in time.</strong> They inhibit absorption; an hour's gap from the iron-rich meal is usually enough.",
+        "<strong>Look more closely on a vegetarian or vegan diet.</strong> Iron from plants is absorbed less well than from animal sources."
+       ]
+      ],
+      [
+       "h2",
+       "What Rhythmus does about it"
+      ],
+      [
+       "p",
+       "In the menstrual phase, the app highlights iron-rich meals, and in the supplements section it notes that iron is a question for the ferritin value, not for self-medication. You won't find a recommendation there to simply take iron – that would be exactly the mistake this text describes."
+      ]
+     ]
+    },
+    "es": {
+     "slug": "hierro-regla-deporte",
+     "title": "Hierro, regla y deporte: primero medir, después tomar",
+     "meta_title": "Falta de hierro, regla y deporte: medir primero la ferritina",
+     "description": "Las deportistas que menstrúan tienen más riesgo de falta de hierro. Por qué aun así no conviene tomar hierro por sospecha y qué ayuda en su lugar.",
+     "lead": "Cansancio, peor rendimiento, piel pálida: con estas señales se acaba rápido en el suplemento de hierro de la droguería. La mayor necesidad es real, pero ir al bote por sospecha sigue siendo el orden equivocado.",
+     "body": [
+      [
+       "h2",
+       "Por qué la necesidad es mayor"
+      ],
+      [
+       "p",
+       "Con la regla se pierde con regularidad sangre y, con ella, hierro. Por eso la ingesta recomendada para las mujeres que menstrúan es bastante mayor que para los hombres de la misma edad. Si se suma un entrenamiento de resistencia intenso, el riesgo aumenta aún más: la hoja informativa de la autoridad sanitaria de EE. UU. cita expresamente a las deportistas y a las mujeres con reglas abundantes como grupos de riesgo."
+      ],
+      [
+       "p",
+       "El documento de posición de la International Society of Sports Nutrition sobre la nutrición de las deportistas señala lo mismo: el hierro es uno de los nutrientes cuya carencia perjudica el rendimiento de forma medible."
+      ],
+      [
+       "h2",
+       "¿Se retira la regla por falta de hierro?"
+      ],
+      [
+       "p",
+       "Se suele pensar, y el orden suele ser al revés. Un sangrado abundante cuesta hierro, pero la falta de hierro no hace desaparecer el sangrado. Si la regla se retira, detrás hay con mucha más frecuencia otra cosa: poca energía disponible durante mucho tiempo. El cuerpo apaga entonces lo que no es vital, y el ciclo suele ser lo primero."
+      ],
+      [
+       "p",
+       "El documento de posición de la International Society of Sports Nutrition trata las dos cosas por separado: el hierro como cuestión de nutrientes y la falta de energía como un tema propio y más grave. Quien recurre al hierro cuando se le retira la regla suele tratar lo que no es."
+      ],
+      [
+       "warn",
+       "<strong>Si llevas tres meses o más sin regla, consúltalo con una médica</strong>, aunque te encuentres bien e independientemente de que tu hierro esté bien. Qué puede haber detrás lo explicamos en <a href=\"/wissen/periode-bleibt-aus-sport/\">Se retira la regla por el deporte</a>."
+      ],
+      [
+       "h2",
+       "Por qué aun así no por sospecha"
+      ],
+      [
+       "p",
+       "El cansancio es una señal inespecífica. Puede venir de dormir poco, de tener poca energía en general, de la tiroides o, efectivamente, de la falta de hierro. Quien adivina quizá trata lo que no es y pasa por alto la causa real."
+      ],
+      [
+       "p",
+       "Además, demasiado hierro no es inofensivo. Los efectos secundarios frecuentes son molestias digestivas, y el cuerpo no tiene una forma eficaz de eliminar el exceso."
+      ],
+      [
+       "warn",
+       "<strong>Primero medir, después suplementar.</strong> El valor más informativo es la <em>ferritina</em>, el valor de las reservas. La hemoglobina sola solo baja cuando las reservas ya están vacías. Pide que midan el valor y que la dosis la fije una médica, en lugar de dosificar por tu cuenta."
+      ],
+      [
+       "h2",
+       "Qué valor cuenta"
+      ],
+      [
+       "p",
+       "En el análisis de sangre suele aparecer la hemoglobina, y tranquiliza mientras esté dentro del rango. Pero baja tarde. El cuerpo vacía primero sus reservas y solo cuando están vacías baja la hemoglobina. Una Hb normal no descarta, por tanto, la falta de hierro."
+      ],
+      [
+       "p",
+       "Lo que indica las reservas es la <em>ferritina</em>. Debe incluirse expresamente cuando se trata de cansancio y bajada del rendimiento. Pídela de forma concreta en la consulta en lugar de fiarte del análisis estándar."
+      ],
+      [
+       "p",
+       "Una revisión sistemática que analizó solo a deportistas mujeres situó el límite en una ferritina <strong>inferior a 40 µg/l</strong>. Por debajo, el rendimiento de resistencia era un <strong>3 a 4 %</strong> peor. Parece poco y no lo es: es la diferencia entre una carrera que sale bien y una en la que nada funciona."
+      ],
+      [
+       "warn",
+       "Estas cifras también tienen límites. 18 de los 23 estudios analizados tenían grupos de 20 personas como máximo. La dirección es sólida, el umbral exacto lo es menos, y vale para deportistas entrenadas, no automáticamente para todas."
+      ],
+      [
+       "p",
+       "Un inconveniente: con una inflamación, la ferritina sube y puede ocultar una carencia. Por eso a menudo se valora junto con un marcador de inflamación. Es una de las razones por las que la interpretación corresponde a la consulta y no a la droguería."
+      ],
+      [
+       "h2",
+       "Lo que puedes hacer de todos modos"
+      ],
+      [
+       "ul",
+       [
+        "<strong>Comer alimentos ricos en hierro.</strong> Carne roja, legumbres, copos de avena, pipas de calabaza, verduras de hoja verde oscura.",
+        "<strong>Añadir vitamina C.</strong> Mejora claramente la absorción de fuentes vegetales: pimiento, cítricos o un chorrito de limón en la comida.",
+        "<strong>Separar el café y el té.</strong> Frenan la absorción; una hora de distancia con la comida rica en hierro suele bastar.",
+        "<strong>Con alimentación vegetariana o vegana, mirar con más atención.</strong> El hierro vegetal se absorbe peor que el animal."
+       ]
+      ],
+      [
+       "h2",
+       "Qué hace Rhythmus al respecto"
+      ],
+      [
+       "p",
+       "En la fase menstrual, la app destaca comidas ricas en hierro y, en los suplementos, indica que el hierro es cuestión del valor de ferritina y no de automedicación. No encontrarás ahí una recomendación de tomar hierro sin más: sería justo el error que describe este texto."
+      ]
+     ]
+    }
+   }
   },
   {
    "slug": "kalorienbedarf-frauen-berechnen",
@@ -1366,7 +3412,131 @@
      ]
     ]
    ],
-   "thema": "training"
+   "thema": "training",
+   "i18n": {
+    "en": {
+     "slug": "calorie-needs-women",
+     "title": "Calculating calorie needs: what the number can and can't do",
+     "meta_title": "Calculating calorie needs for women: formula, limits, cycle",
+     "description": "How daily calorie needs are calculated, why every formula is only an estimate and what the cycle has to do with it.",
+     "lead": "Every app gives you a calorie number, and it sounds very precise. It isn't – it's an estimate with considerable spread. Knowing that changes how you use it.",
+     "body": [
+      [
+       "h2",
+       "How it's calculated"
+      ],
+      [
+       "p",
+       "The starting point is basal metabolic rate: energy use at complete rest. The most common estimation formula comes from Mifflin and St Jeor in 1990 and combines weight, height, age and sex. An activity factor is applied to this value – and the result is your daily need."
+      ],
+      [
+       "p",
+       "Rhythmus uses exactly this formula. Not because it's particularly exact, but because it performs comparatively well among simple estimation formulas and needs no measuring equipment."
+      ],
+      [
+       "h2",
+       "Why the number is only a starting point"
+      ],
+      [
+       "p",
+       "A formula with four inputs can't capture what differs between two people: muscle mass, thyroid, how much you move without noticing, how efficiently you use food. Two women with identical details can differ in actual energy use by several hundred kilocalories."
+      ],
+      [
+       "p",
+       "A sensible approach is therefore: take the number as a starting point, eat roughly to it for two to three weeks and watch what happens. Your observation beats the formula – the same idea as with training."
+      ],
+      [
+       "warn",
+       "And the scales mislead in the second half of the cycle. How to deal with that is in <a href=\"/wissen/wassereinlagerungen-vor-der-periode/\">Gained weight before your period?</a>"
+      ],
+      [
+       "h2",
+       "What the cycle has to do with it"
+      ],
+      [
+       "p",
+       "There are indications of a slightly higher resting metabolic rate in the second half of the cycle. The size is small and the data are inconsistent – small enough to disappear in the formula's inaccuracy. So we don't turn it into a separate number."
+      ],
+      [
+       "p",
+       "Of more practical relevance is something else: appetite noticeably changes across the cycle. If you're hungrier in the luteal phase, you don't have a discipline problem."
+      ],
+      [
+       "h2",
+       "More important than the calorie number"
+      ],
+      [
+       "ul",
+       [
+        "<strong>Eat enough at all.</strong> Too little energy over a long time has consequences far beyond weight – see <a href=\"/wissen/periode-bleibt-aus-sport/\">When your period stops</a>.",
+        "<strong>Enough protein.</strong> For people who strength train, recommendations are well above what general reference values for adults state.",
+        "<strong>Consistency.</strong> A roughly suitable intake you can keep up beats an exactly calculated one you give up after two weeks."
+       ]
+      ]
+     ]
+    },
+    "es": {
+     "slug": "calcular-calorias-mujeres",
+     "title": "Calcular las calorías que necesitas: lo que la cifra puede y no puede",
+     "meta_title": "Calcular las calorías para mujeres: fórmula, límites, ciclo",
+     "description": "Cómo se calculan las calorías diarias que necesitas, por qué cualquier fórmula es solo una estimación y qué tiene que ver el ciclo.",
+     "lead": "Cualquier app te da una cifra de calorías, y suena muy exacta. No lo es: es una estimación con una dispersión considerable. Saberlo cambia cómo la usas.",
+     "body": [
+      [
+       "h2",
+       "Cómo se calcula"
+      ],
+      [
+       "p",
+       "El punto de partida es el metabolismo basal: la energía que se gasta en reposo absoluto. La fórmula de estimación más habitual es la de Mifflin y St Jeor, de 1990, y combina peso, estatura, edad y sexo. A ese valor se le aplica un factor de actividad, y el resultado es la necesidad diaria."
+      ],
+      [
+       "p",
+       "Rhythmus usa exactamente esta fórmula. No porque sea especialmente exacta, sino porque entre las fórmulas sencillas funciona comparativamente bien y no necesita aparatos de medida."
+      ],
+      [
+       "h2",
+       "Por qué la cifra es solo un punto de partida"
+      ],
+      [
+       "p",
+       "Una fórmula con cuatro datos no puede reflejar lo que diferencia a dos personas: la proporción de músculo, la tiroides, cuánto te mueves sin darte cuenta, cómo aprovechas los alimentos. Entre dos mujeres con los mismos datos, el gasto real puede diferir en varios cientos de kilocalorías."
+      ],
+      [
+       "p",
+       "Por eso tiene sentido proceder así: toma la cifra como punto de partida, come más o menos según ella durante dos o tres semanas y observa lo que pasa. Tu observación gana a la fórmula, igual que con el entrenamiento."
+      ],
+      [
+       "warn",
+       "Y la báscula engaña en la segunda mitad del ciclo. Cómo manejarlo lo explicamos en <a href=\"/wissen/wassereinlagerungen-vor-der-periode/\">¿Has ganado peso antes de la regla?</a>"
+      ],
+      [
+       "h2",
+       "Qué tiene que ver el ciclo"
+      ],
+      [
+       "p",
+       "Hay indicios de un metabolismo en reposo algo más alto en la segunda mitad del ciclo. La magnitud es pequeña y los datos son dispares, tan pequeña que se pierde en la imprecisión de la fórmula. Por eso no la convertimos en una cifra propia."
+      ],
+      [
+       "p",
+       "En la práctica importa más otra cosa: el apetito cambia de forma notable a lo largo del ciclo. Si en la fase lútea tienes más hambre, no tienes un problema de disciplina."
+      ],
+      [
+       "h2",
+       "Más importante que la cifra de calorías"
+      ],
+      [
+       "ul",
+       [
+        "<strong>Comer lo suficiente, para empezar.</strong> Poca energía durante mucho tiempo tiene consecuencias que van mucho más allá del peso: lo explicamos en <a href=\"/wissen/periode-bleibt-aus-sport/\">Si se te retira la regla</a>.",
+        "<strong>Proteína suficiente.</strong> Para quien entrena fuerza, las recomendaciones están bastante por encima de lo que indican los valores de referencia generales para adultos.",
+        "<strong>Regularidad.</strong> Una ingesta más o menos adecuada que mantienes gana a una calculada al detalle que abandonas a las dos semanas."
+       ]
+      ]
+     ]
+    }
+   }
   },
   {
    "slug": "endometriose-symptome-diagnose",
@@ -1431,6 +3601,10 @@
     [
      "p",
      "Die deutschsprachige Leitlinie der Fachgesellschaften aus Deutschland, Österreich und der Schweiz wurde im April 2025 neu gefasst. Sie richtet Diagnose und Behandlung stärker nach den einzelnen Beschwerden aus. Zentral für die Untersuchung ist jetzt der Ultraschall durch die Scheide. Als erste Behandlung empfiehlt sie eine Hormontherapie; Operationen und weitere Ansätze kommen je nach Beschwerden dazu."
+    ],
+    [
+     "p",
+     "Eine Operation ist für die Diagnose nicht mehr zwingend. Laut WHO lässt sich Endometriose auch anhand der Beschwerden und bildgebender Verfahren wie Ultraschall oder MRT feststellen, und eine Behandlung kann beginnen, ohne dass vorher operiert wurde."
     ],
     [
      "p",
@@ -1510,6 +3684,10 @@
       ],
       [
        "p",
+       "Surgery is no longer required for a diagnosis. According to the WHO, endometriosis can also be diagnosed from symptoms and imaging such as ultrasound or MRI, and treatment can start without surgery first."
+      ],
+      [
+       "p",
        "Among the treatments, the WHO lists painkillers, hormonal medicines and, for some, surgery. It mentions physiotherapy and cognitive behavioural therapy as part of care involving several specialties."
       ],
       [
@@ -1586,6 +3764,10 @@
       ],
       [
        "p",
+       "Para el diagnóstico ya no hace falta una operación. Según la OMS, la endometriosis también puede diagnosticarse por los síntomas y por pruebas de imagen como la ecografía o la resonancia magnética, y el tratamiento puede empezar sin operar antes."
+      ],
+      [
+       "p",
        "Entre los tratamientos, la OMS menciona analgésicos, medicamentos hormonales y, en algunos casos, cirugía. Cita la fisioterapia y la terapia cognitivo-conductual como parte de una atención en la que participan varias especialidades."
       ],
       [
@@ -1656,11 +3838,23 @@
     ],
     [
      "p",
-     "Eine Meta-Analyse von 2025 hat ausgewertet, welche Ursachen bei starker Blutung gefunden werden, wenn zunächst keine bekannt ist. In 30 % war es eine Störung der Blutgerinnung, etwa das Von-Willebrand-Syndrom – bei Jugendlichen in 39 %, bei Erwachsenen in 16 %. Auch Schilddrüsenstörungen und das polyzystische Ovarialsyndrom (PCOS) kamen vor."
+     "Eine Meta-Analyse von 2025 mit über 41.000 Patientinnen hat ausgewertet, welche Ursachen hinter einer starken Regelblutung gefunden wurden. Eine Störung der Blutgerinnung, etwa das Von-Willebrand-Syndrom, lag insgesamt bei 30 % vor: bei Jugendlichen bei 39 %, bei Erwachsenen bei 16 %, wobei dieser Wert sehr unsicher ist. Auch Schilddrüsenstörungen (3 %) und das polyzystische Ovarialsyndrom (PCOS, 8 %) kamen vor."
     ],
     [
      "p",
      "Starke Blutungen gehören außerdem zu den häufigen Beschwerden bei <a href=\"/wissen/endometriose-symptome-diagnose/\">Endometriose</a>."
+    ],
+    [
+     "p",
+     "Der NHS nennt außerdem Myome, Adenomyose, Entzündungen im Becken und manche Medikamente, etwa Gerinnungshemmer. Selten steckt Gebärmutterkrebs dahinter."
+    ],
+    [
+     "h2",
+     "Was es an Behandlung gibt"
+    ],
+    [
+     "p",
+     "Eine starke Blutung muss nicht immer behandelt werden. Schränkt sie deinen Alltag ein, gibt es aber Möglichkeiten. Der NHS nennt als erste Schritte eine Hormonspirale oder die kombinierte Pille, Tranexamsäure, die die Blutung verringert, und bestimmte verschreibungspflichtige Schmerzmittel. Reicht das nicht, kommen fachärztliche Eingriffe infrage. Was davon passt, entscheidest du mit deiner Ärztin."
     ],
     [
      "warn",
@@ -1717,11 +3911,23 @@
       ],
       [
        "p",
-       "A 2025 meta-analysis looked at which causes are found in heavy bleeding when none is known at first. In 30% it was a bleeding disorder, such as von Willebrand disease – 39% in adolescents, 16% in adults. Thyroid disorders and polycystic ovary syndrome (PCOS) also occurred."
+       "A 2025 meta-analysis of more than 41,000 patients looked at which causes were found behind heavy periods. A bleeding disorder, such as von Willebrand disease, was present in 30% overall: 39% of adolescents and 16% of adults, though the adult figure is very uncertain. Thyroid disorders (3%) and polycystic ovary syndrome (PCOS, 8%) also occurred."
       ],
       [
        "p",
        "Heavy bleeding is also one of the common symptoms of <a href=\"/wissen/endometriose-symptome-diagnose/\">endometriosis</a>."
+      ],
+      [
+       "p",
+       "The NHS also lists fibroids, adenomyosis, pelvic inflammatory disease and some medicines, such as anticoagulants. Rarely, heavy periods are a sign of womb cancer."
+      ],
+      [
+       "h2",
+       "What treatment is available"
+      ],
+      [
+       "p",
+       "Heavy bleeding doesn't always need treatment. If it limits your daily life, though, there are options. The NHS lists a hormonal coil (IUS) or the combined pill, tranexamic acid, which reduces bleeding, and certain prescription painkillers as first steps. If these don't work, specialist procedures are an option. Which one fits is something you decide with your doctor."
       ],
       [
        "warn",
@@ -1778,11 +3984,23 @@
       ],
       [
        "p",
-       "Un metaanálisis de 2025 estudió qué causas se encuentran en el sangrado abundante cuando al principio no se conoce ninguna. En el 30 % era un trastorno de la coagulación, como la enfermedad de von Willebrand: el 39 % en adolescentes, el 16 % en adultas. También aparecieron trastornos de tiroides y el síndrome de ovario poliquístico (SOP)."
+       "Un metaanálisis de 2025 con más de 41.000 pacientes analizó qué causas se encontraron detrás de una regla abundante. Un trastorno de la coagulación, como la enfermedad de von Willebrand, estaba presente en el 30 % en total: en el 39 % de las adolescentes y en el 16 % de las adultas, aunque esta última cifra es muy incierta. También aparecieron trastornos de tiroides (3 %) y el síndrome de ovario poliquístico (SOP, 8 %)."
       ],
       [
        "p",
        "El sangrado abundante es además uno de los síntomas frecuentes de la <a href=\"/wissen/endometriose-symptome-diagnose/\">endometriosis</a>."
+      ],
+      [
+       "p",
+       "El NHS menciona además los miomas, la adenomiosis, la enfermedad inflamatoria pélvica y algunos medicamentos, como los anticoagulantes. En raras ocasiones hay un cáncer de útero detrás."
+      ],
+      [
+       "h2",
+       "Qué tratamientos hay"
+      ],
+      [
+       "p",
+       "Una regla abundante no siempre necesita tratamiento. Pero si limita tu día a día, hay opciones. El NHS menciona como primeros pasos un DIU hormonal o la píldora combinada, el ácido tranexámico, que reduce el sangrado, y determinados analgésicos con receta. Si no bastan, se pueden valorar intervenciones especializadas. Cuál encaja lo decides con tu médica."
       ],
       [
        "warn",
@@ -1807,7 +4025,8 @@
     "reilly2024",
     "jespersen2024",
     "zhitnik2026",
-    "telefonseelsorge"
+    "telefonseelsorge",
+    "nolan2022"
    ],
    "body": [
     [
@@ -1837,6 +4056,10 @@
     [
      "p",
      "Bestätigt ist die Diagnose erst, wenn die Beschwerden über zwei Zyklen fortlaufend notiert wurden. Vorher gilt sie als vorläufig. Die Symptomauswahl in Rhythmus ist für diese Abklärung zu klein; frag in der Praxis nach einem Tagebuch, das die Diagnosekriterien abdeckt."
+    ],
+    [
+     "p",
+     "Das Tagebuch klärt noch etwas anderes. Bei manchen werden die Beschwerden einer bestehenden Erkrankung wie Depression, Panikstörung oder Essstörung vor der Periode stärker, verschwinden danach aber nicht. Eine systematische Übersicht von 2022 fand dafür bei mehreren psychischen Erkrankungen deutliche Hinweise. Das ist keine PMDS und wird anders eingeordnet."
     ],
     [
      "h2",
@@ -1900,6 +4123,10 @@
        "The diagnosis is only confirmed once symptoms have been recorded continuously over two cycles; before that it counts as provisional. The symptom choice in Rhythmus is too small for this assessment; ask at the practice for a diary that covers the diagnostic criteria."
       ],
       [
+       "p",
+       "The diary clarifies something else too. For some people, the symptoms of an existing condition such as depression, panic disorder or an eating disorder get worse before the period but don't go away afterwards. A 2022 systematic review found clear evidence of this for several mental health conditions. That is not PMDD, and it is assessed differently."
+      ],
+      [
        "h2",
        "What the studies say about treatment"
       ],
@@ -1961,6 +4188,10 @@
        "El diagnóstico solo se confirma cuando los síntomas se han anotado de forma continua durante dos ciclos; antes se considera provisional. Los síntomas que ofrece Rhythmus son demasiado pocos para esta evaluación; pide en la consulta un diario que cubra los criterios diagnósticos."
       ],
       [
+       "p",
+       "El diario aclara algo más. En algunas personas, los síntomas de una enfermedad ya existente, como la depresión, el trastorno de pánico o un trastorno alimentario, empeoran antes de la regla pero no desaparecen después. Una revisión sistemática de 2022 encontró indicios claros de ello en varios trastornos mentales. Eso no es TDPM y se valora de otra manera."
+      ],
+      [
        "h2",
        "Qué dicen los estudios sobre el tratamiento"
       ],
@@ -1999,7 +4230,8 @@
     "nhsMenopause",
     "nhsMenopauseSymptome",
     "lumsden2025",
-    "hickey2024"
+    "hickey2024",
+    "nhsEarlyMenopause"
    ],
    "body": [
     [
@@ -2039,11 +4271,23 @@
     ],
     [
      "p",
-     "Schwanger werden ist in der Perimenopause noch möglich. Der NHS rät, weiter zu verhüten: ab 50 bis ein Jahr nach der letzten Periode, zwischen 40 und 49 bis zwei Jahre danach."
+     "Schwanger werden ist in der Perimenopause noch möglich. Der NHS rät, weiter zu verhüten: ab 50 bis ein Jahr nach der letzten Periode, zwischen 40 und 49 bis zwei Jahre danach. Hormonelle Verhütung kann die Anzeichen verdecken, weil sie die Blutung verändert. Die kombinierte Pille empfiehlt der NHS ab 50 nicht mehr."
     ],
     [
      "p",
      "Für Rhythmus heißt das auch: Werden die Zyklen unregelmäßiger, wird die Phasenrechnung ungenauer. Der errechnete Eisprung ist ohnehin keine Verhütungsmethode."
+    ],
+    [
+     "h2",
+     "Wann du ärztlich nachfragen solltest"
+    ],
+    [
+     "ul",
+     [
+      "Die Blutungen werden stärker statt schwächer.",
+      "Du hattest zwölf Monate oder länger keine Periode und blutest wieder. Das ist meist harmlos, muss aber abgeklärt werden, weil es selten ein Zeichen für Krebs ist.",
+      "Du bist jünger als 45 und hast Wechseljahresbeschwerden, oder deine Periode bleibt aus. Beginnen die Wechseljahre so früh, rät der NHS, die fehlenden Hormone zu ersetzen, weil Knochen und Herz sonst stärker gefährdet sind."
+     ]
     ],
     [
      "h2",
@@ -2103,11 +4347,23 @@
       ],
       [
        "p",
-       "It is still possible to get pregnant during perimenopause. The NHS advises continuing contraception: from 50, until one year after the last period; between 40 and 49, until two years after."
+       "It is still possible to get pregnant during perimenopause. The NHS advises continuing contraception: from 50, until one year after the last period; between 40 and 49, until two years after. Hormonal contraception can mask the signs because it changes your bleeding. The NHS no longer recommends the combined pill from age 50."
       ],
       [
        "p",
        "For Rhythmus this also means: as cycles become more irregular, the phase calculation becomes less accurate. The calculated ovulation is not a method of contraception in any case."
+      ],
+      [
+       "h2",
+       "When to see a doctor"
+      ],
+      [
+       "ul",
+       [
+        "Your bleeding gets heavier rather than lighter.",
+        "You haven't had a period for twelve months or more and you bleed again. It is usually not serious, but it needs to be checked because it can occasionally be a sign of cancer.",
+        "You are under 45 and have menopause symptoms, or your periods stop. If menopause starts this early, the NHS advises replacing the missing hormones because bones and heart are otherwise at greater risk."
+       ]
       ],
       [
        "h2",
@@ -2167,11 +4423,23 @@
       ],
       [
        "p",
-       "En la perimenopausia todavía es posible quedarse embarazada. El NHS aconseja seguir usando anticonceptivos: a partir de los 50, hasta un año después de la última regla; entre los 40 y los 49, hasta dos años después."
+       "En la perimenopausia todavía es posible quedarse embarazada. El NHS aconseja seguir usando anticonceptivos: a partir de los 50, hasta un año después de la última regla; entre los 40 y los 49, hasta dos años después. Los anticonceptivos hormonales pueden ocultar las señales porque cambian el sangrado. A partir de los 50, el NHS ya no recomienda la píldora combinada."
       ],
       [
        "p",
        "Para Rhythmus esto significa también que, cuando los ciclos se vuelven irregulares, el cálculo de fases pierde precisión. En cualquier caso, la ovulación calculada no es un método anticonceptivo."
+      ],
+      [
+       "h2",
+       "Cuándo consultar"
+      ],
+      [
+       "ul",
+       [
+        "El sangrado se vuelve más abundante en lugar de menos.",
+        "Llevas doce meses o más sin regla y vuelves a sangrar. Suele ser inofensivo, pero hay que revisarlo porque en raras ocasiones es señal de cáncer.",
+        "Tienes menos de 45 años y síntomas de la menopausia, o se te retira la regla. Si la menopausia empieza tan pronto, el NHS aconseja reponer las hormonas que faltan, porque de lo contrario los huesos y el corazón corren más riesgo."
+       ]
       ],
       [
        "h2",
@@ -2200,7 +4468,8 @@
     "dominguez2026",
     "dumoulin2018",
     "haysmith2024",
-    "woodley2020"
+    "woodley2020",
+    "gkvHebammenhilfe"
    ],
    "body": [
     [
@@ -2229,7 +4498,11 @@
     ],
     [
      "p",
-     "Gezieltes Beckenbodentraining früh in der Schwangerschaft kann bei Frauen ohne Beschwerden späterer Inkontinenz vorbeugen. Als allgemeines Programm für alle nach der Geburt ist die Wirkung unsicher; bei Beschwerden hilft eine gezielte Anleitung eher als ein Standardprogramm."
+     "Gezieltes Beckenbodentraining früh in der Schwangerschaft senkt bei Frauen ohne Beschwerden wahrscheinlich das Risiko, gegen Ende der Schwangerschaft und in den Monaten nach der Geburt Urin zu verlieren. Als allgemeines Programm für alle nach der Geburt bringt es kaum etwas. Und wer in der Schwangerschaft oder nach der Geburt schon Beschwerden hat: Für diese Gruppe ist die Wirkung in den Studien unsicher, anders als bei Frauen in der Lebensmitte, wo sie gut belegt ist. Das heißt nicht, dass es nicht hilft, sondern dass es noch nicht gut genug untersucht ist."
+    ],
+    [
+     "p",
+     "In Deutschland bezahlt die gesetzliche Krankenkasse nach der Geburt einen Rückbildungskurs bei einer Hebamme: bis zu zehn Stunden in der Gruppe, bis zum Ende des neunten Monats nach der Geburt."
     ],
     [
      "warn",
@@ -2274,7 +4547,11 @@
       ],
       [
        "p",
-       "Targeted pelvic floor training early in pregnancy can help prevent later incontinence in women without symptoms. As a general programme for everyone after birth its effect is uncertain; if you have symptoms, individual guidance tends to help more than a standard programme."
+       "Targeted pelvic floor training early in pregnancy probably lowers the risk of leaking urine towards the end of pregnancy and in the months after birth, in women without symptoms. As a general programme for everyone after birth, it does little. And if you already have symptoms during pregnancy or after birth, the studies are uncertain about the effect for this group, unlike for women in mid-life, where it is well established. That doesn't mean it doesn't help; it means it hasn't been studied well enough yet."
+      ],
+      [
+       "p",
+       "In Germany, statutory health insurance pays for a postnatal recovery course with a midwife after the birth: up to ten hours in a group, until the end of the ninth month after birth."
       ],
       [
        "warn",
@@ -2319,7 +4596,11 @@
       ],
       [
        "p",
-       "El entrenamiento específico del suelo pélvico al principio del embarazo puede prevenir la incontinencia posterior en mujeres sin molestias. Como programa general para todas tras el parto, su efecto es incierto; si hay molestias, ayuda más una orientación individual que un programa estándar."
+       "El entrenamiento específico del suelo pélvico al principio del embarazo probablemente reduce, en mujeres sin molestias, el riesgo de perder orina al final del embarazo y en los meses posteriores al parto. Como programa general para todas tras el parto, aporta poco. Y si ya hay molestias durante el embarazo o después del parto, los estudios no dejan claro su efecto en este grupo, a diferencia de las mujeres de mediana edad, en las que está bien demostrado. Eso no significa que no ayude, sino que aún no se ha estudiado lo suficiente."
+      ],
+      [
+       "p",
+       "En Alemania, el seguro médico público paga tras el parto un curso de recuperación posparto con una matrona: hasta diez horas en grupo, hasta el final del noveno mes después del parto."
       ],
       [
        "warn",
@@ -2344,7 +4625,9 @@
     "banaei2021",
     "morin2021",
     "whoEndometriose",
-    "nhsMenopauseSymptome"
+    "nhsMenopauseSymptome",
+    "nhsVaginismus",
+    "nhsSexNachGeburt"
    ],
    "body": [
     [
@@ -2354,9 +4637,11 @@
     [
      "ul",
      [
-      "<strong>Die Zeit nach der Geburt.</strong> Eine Meta-Analyse von 2021 mit über 11.000 Frauen fand Schmerzen beim Sex bei 42 % zwei Monate nach der Geburt, bei 43 % zwischen zwei und sechs Monaten und bei 22 % zwischen sechs und zwölf Monaten. Es wird mit der Zeit also meist besser, aber nicht bei allen.",
+      "<strong>Die Zeit nach der Geburt.</strong> Eine Meta-Analyse von 2021 mit über 11.000 Frauen fand Schmerzen beim Sex bei 42 % zwei Monate nach der Geburt, bei 43 % zwischen zwei und sechs Monaten und bei 22 % zwischen sechs und zwölf Monaten. Es wird mit der Zeit also meist besser, aber nicht bei allen. Nach der Geburt können hormonelle Veränderungen die Scheide trockener machen. Der NHS rät dann zu Gleitgel und, wenn es bei der Nachuntersuchung noch wehtut, zum Gespräch mit der Ärztin.",
       "<strong>Endometriose.</strong> Laut WHO kann sie Sex schmerzhaft machen, bis dahin, dass Betroffene ihn unterbrechen oder meiden. Mehr in <a href=\"/wissen/endometriose-symptome-diagnose/\">unserem Artikel zur Endometriose</a>.",
       "<strong>Die Wechseljahre.</strong> Scheidentrockenheit, Brennen und Juckreiz gehören zu den Beschwerden, die der NHS für Perimenopause und Menopause nennt. Mehr dazu in <a href=\"/wissen/perimenopause-anzeichen/\">unserem Artikel zur Perimenopause</a>.",
+      "<strong>Infektionen und Reizungen.</strong> Der NHS nennt Scheidenpilz, sexuell übertragbare Infektionen, Entzündungen im Becken und Reaktionen auf Kondome, Seife oder Shampoo.",
+      "<strong>Vaginismus.</strong> Dabei verkrampfen sich die Muskeln der Scheide von selbst, sobald etwas eingeführt werden soll, auch ein Tampon oder das Instrument beim Abstrich. Das ist eine automatische Reaktion, keine Frage des Willens, und sie ist behandelbar.",
       "<strong>Schmerzen am Scheideneingang bei Berührung.</strong> Fachlich heißt das provozierte Vestibulodynie."
      ]
     ],
@@ -2370,7 +4655,7 @@
     ],
     [
      "warn",
-     "Wenn Sex wiederholt wehtut, ist das ein Grund für einen Termin in der frauenärztlichen Praxis. Du musst es nicht aushalten, und es muss nicht peinlich sein."
+     "Wenn Sex wiederholt wehtut, ist das ein Grund für einen Termin in der frauenärztlichen Praxis. Du musst es nicht aushalten, und es muss nicht peinlich sein. Du kannst dir eine Ärztin wünschen und eine Vertrauensperson mitbringen."
     ]
    ],
    "updated": [
@@ -2392,9 +4677,11 @@
       [
        "ul",
        [
-        "<strong>After childbirth.</strong> A 2021 meta-analysis of more than 11,000 women found pain during sex in 42% two months after birth, 43% between two and six months, and 22% between six and twelve months. So it usually gets better over time, but not for everyone.",
+        "<strong>After childbirth.</strong> A 2021 meta-analysis of more than 11,000 women found pain during sex in 42% two months after birth, 43% between two and six months, and 22% between six and twelve months. So it usually gets better over time, but not for everyone. After birth, hormonal changes can make the vagina drier. The NHS suggests using lubricant and, if it still hurts at your postnatal check, talking to your doctor.",
         "<strong>Endometriosis.</strong> According to the WHO it can make sex painful, to the point that those affected interrupt or avoid it. More in <a href=\"/wissen/endometriose-symptome-diagnose/\">our article on endometriosis</a>.",
         "<strong>Menopause.</strong> Vaginal dryness, burning and itching are among the symptoms the NHS lists for perimenopause and menopause. More in <a href=\"/wissen/perimenopause-anzeichen/\">our article on perimenopause</a>.",
+        "<strong>Infections and irritation.</strong> The NHS lists thrush, sexually transmitted infections, pelvic inflammatory disease and reactions to condoms, soap or shampoo.",
+        "<strong>Vaginismus.</strong> The vaginal muscles tighten on their own as soon as something is about to be inserted, including a tampon or the speculum at a smear test. It is an automatic reaction, not a matter of willpower, and it can be treated.",
         "<strong>Pain at the vaginal entrance when touched.</strong> The medical term is provoked vestibulodynia."
        ]
       ],
@@ -2408,7 +4695,7 @@
       ],
       [
        "warn",
-       "If sex keeps hurting, that is a reason for an appointment with your gynaecologist. You don't have to put up with it, and there is nothing embarrassing about it."
+       "If sex keeps hurting, that is a reason for an appointment with your gynaecologist. You don't have to put up with it, and there is nothing embarrassing about it. You can ask for a female doctor and bring someone you trust."
       ]
      ],
      "updated": [
@@ -2430,9 +4717,11 @@
       [
        "ul",
        [
-        "<strong>Después del parto.</strong> Un metaanálisis de 2021 con más de 11.000 mujeres encontró dolor en las relaciones sexuales en el 42 % a los dos meses del parto, en el 43 % entre los dos y los seis meses y en el 22 % entre los seis y los doce meses. Suele mejorar con el tiempo, pero no en todas.",
+        "<strong>Después del parto.</strong> Un metaanálisis de 2021 con más de 11.000 mujeres encontró dolor en las relaciones sexuales en el 42 % a los dos meses del parto, en el 43 % entre los dos y los seis meses y en el 22 % entre los seis y los doce meses. Suele mejorar con el tiempo, pero no en todas. Después del parto, los cambios hormonales pueden resecar la vagina. El NHS aconseja usar lubricante y, si sigue doliendo en la revisión posparto, hablarlo con la médica.",
         "<strong>Endometriosis.</strong> Según la OMS puede hacer dolorosas las relaciones, hasta el punto de interrumpirlas o evitarlas. Más en <a href=\"/wissen/endometriose-symptome-diagnose/\">nuestro artículo sobre la endometriosis</a>.",
         "<strong>La menopausia.</strong> La sequedad vaginal, el escozor y el picor están entre los síntomas que el NHS menciona para la perimenopausia y la menopausia. Más en <a href=\"/wissen/perimenopause-anzeichen/\">nuestro artículo sobre la perimenopausia</a>.",
+        "<strong>Infecciones e irritaciones.</strong> El NHS menciona la candidiasis, las infecciones de transmisión sexual, la enfermedad inflamatoria pélvica y las reacciones a preservativos, jabón o champú.",
+        "<strong>Vaginismo.</strong> Los músculos de la vagina se contraen solos en cuanto algo va a introducirse, también un tampón o el espéculo en una citología. Es una reacción automática, no una cuestión de voluntad, y tiene tratamiento.",
         "<strong>Dolor en la entrada de la vagina al tocarla.</strong> El término médico es vestibulodinia provocada."
        ]
       ],
@@ -2446,7 +4735,7 @@
       ],
       [
        "warn",
-       "Si las relaciones duelen una y otra vez, es motivo para pedir cita en tu consulta ginecológica. No tienes por qué aguantarlo, y no hay nada de qué avergonzarse."
+       "Si las relaciones duelen una y otra vez, es motivo para pedir cita en tu consulta ginecológica. No tienes por qué aguantarlo, y no hay nada de qué avergonzarse. Puedes pedir que te atienda una médica y llevar a una persona de confianza."
       ]
      ],
      "updated": [
@@ -2466,7 +4755,8 @@
    "sources": [
     "vanoosterhout2020",
     "hu2026",
-    "herzstiftung"
+    "herzstiftung",
+    "inversetti2024"
    ],
    "body": [
     [
@@ -2504,6 +4794,18 @@
     [
      "p",
      "Die Deutsche Herzstiftung schreibt, dass bei einem Herzinfarkt jede Sekunde zählt und viele Menschen zu lange zögern, den Notruf zu wählen."
+    ],
+    [
+     "p",
+     "Sie rät außerdem, auch bei unspezifischen Beschwerden wie Übelkeit, Erbrechen, Atemnot oder Schmerzen im Oberbauch den Rettungsdienst zu rufen, wenn sie so stark sind wie nie zuvor."
+    ],
+    [
+     "h2",
+     "Was die Schwangerschaft damit zu tun hat"
+    ],
+    [
+     "p",
+     "Eine Präeklampsie, also Bluthochdruck mit Organbeteiligung in der Schwangerschaft, wirkt über die Geburt hinaus. Nach einer Meta-Analyse von 2024 mit 22 Studien haben betroffene Frauen später etwa ein doppelt so hohes Risiko für Herz-Kreislauf-Erkrankungen. Erkennbar ist das schon in den ersten Jahren danach und noch Jahrzehnte später. Wer eine Präeklampsie hatte, kann das in der hausärztlichen Praxis erwähnen, damit Blutdruck und andere Risikofaktoren im Blick bleiben."
     ]
    ],
    "updated": [
@@ -2553,6 +4855,18 @@
       [
        "p",
        "The German Heart Foundation writes that every second counts in a heart attack and that many people hesitate too long before calling the emergency number."
+      ],
+      [
+       "p",
+       "It also advises calling an ambulance for less specific symptoms such as nausea, vomiting, shortness of breath or upper abdominal pain if they are stronger than anything you have felt before."
+      ],
+      [
+       "h2",
+       "What pregnancy has to do with it"
+      ],
+      [
+       "p",
+       "Pre-eclampsia, high blood pressure with organ involvement during pregnancy, has effects beyond the birth. According to a 2024 meta-analysis of 22 studies, women who had it later face roughly double the risk of cardiovascular disease. This shows within the first few years and is still present decades later. If you had pre-eclampsia, you can mention it to your GP so that blood pressure and other risk factors stay in view."
       ]
      ],
      "updated": [
@@ -2602,6 +4916,18 @@
       [
        "p",
        "La Fundación Alemana del Corazón (Deutsche Herzstiftung) escribe que en un infarto cada segundo cuenta y que mucha gente duda demasiado antes de llamar a emergencias."
+      ],
+      [
+       "p",
+       "También aconseja llamar a emergencias ante síntomas menos específicos, como náuseas, vómitos, falta de aire o dolor en la parte alta del abdomen, si son más intensos que nunca."
+      ],
+      [
+       "h2",
+       "Qué tiene que ver el embarazo"
+      ],
+      [
+       "p",
+       "La preeclampsia, es decir, la tensión alta con afectación de órganos durante el embarazo, tiene efectos más allá del parto. Según un metaanálisis de 2024 con 22 estudios, las mujeres que la tuvieron presentan después aproximadamente el doble de riesgo de enfermedad cardiovascular. Se aprecia ya en los primeros años y sigue presente décadas después. Si tuviste preeclampsia, puedes mencionarlo en tu consulta de medicina general para que la tensión y otros factores de riesgo se vigilen."
       ]
      ],
      "updated": [
@@ -2644,7 +4970,7 @@
     ],
     [
      "p",
-     "Den Füllstand der Speicher zeigt das Ferritin. Wo genau die Grenze liegt, ist umstritten. Eine Studie von 2021 mit über 1.000 jungen Frauen hat gemessen, ab wann der Körper beginnt, mehr Eisen aus der Nahrung aufzunehmen: sobald das Ferritin unter etwa 50 µg/l fällt. Die Autorinnen und Autoren deuten das als beginnenden Eisenmangel. Andere Grenzwerte setzen tiefer an – frag nach, welche Grenze dein Labor verwendet und wo dein Wert liegt."
+     "Den Füllstand der Speicher zeigt das Ferritin. Wo genau die Grenze liegt, ist umstritten. Eine Studie von 2021 mit über 1.000 jungen Frauen hat gemessen, ab wann der Körper beginnt, mehr Eisen aus der Nahrung aufzunehmen: sobald das Ferritin unter etwa 50 µg/l fällt. Die Autorinnen und Autoren deuten das als beginnenden Eisenmangel. Andere Grenzwerte setzen tiefer an – frag nach, welche Grenze dein Labor verwendet und wo dein Wert liegt. Bei Entzündungen steigt das Ferritin an und kann einen Mangel dann verdecken."
     ],
     [
      "p",
@@ -2697,7 +5023,7 @@
       ],
       [
        "p",
-       "Ferritin shows how full the stores are. Exactly where the threshold lies is debated. A 2021 study of more than 1,000 young women measured when the body starts absorbing more iron from food: as soon as ferritin falls below about 50 µg/l. The authors interpret this as the beginning of iron deficiency. Other thresholds are set lower – ask which threshold your lab uses and where your value lies."
+       "Ferritin shows how full the stores are. Exactly where the threshold lies is debated. A 2021 study of more than 1,000 young women measured when the body starts absorbing more iron from food: as soon as ferritin falls below about 50 µg/l. The authors interpret this as the beginning of iron deficiency. Other thresholds are set lower – ask which threshold your lab uses and where your value lies. Ferritin rises with inflammation and can then mask a deficiency."
       ],
       [
        "p",
@@ -2754,7 +5080,7 @@
       ],
       [
        "p",
-       "La ferritina indica cuánto hierro hay en las reservas. Dónde está exactamente el límite es objeto de debate. Un estudio de 2021 con más de 1.000 mujeres jóvenes midió a partir de cuándo el cuerpo empieza a absorber más hierro de los alimentos: en cuanto la ferritina baja de unos 50 µg/l. Los autores lo interpretan como el inicio de la falta de hierro. Otros límites son más bajos: pregunta qué límite usa tu laboratorio y dónde está tu valor."
+       "La ferritina indica cuánto hierro hay en las reservas. Dónde está exactamente el límite es objeto de debate. Un estudio de 2021 con más de 1.000 mujeres jóvenes midió a partir de cuándo el cuerpo empieza a absorber más hierro de los alimentos: en cuanto la ferritina baja de unos 50 µg/l. Los autores lo interpretan como el inicio de la falta de hierro. Otros límites son más bajos: pregunta qué límite usa tu laboratorio y dónde está tu valor. Con una inflamación, la ferritina sube y puede ocultar la falta de hierro."
       ],
       [
        "p",

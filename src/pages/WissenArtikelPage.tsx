@@ -5,7 +5,7 @@ import { SubPage } from "../components/AppScreen";
 import { t } from "../lib/i18n";
 import { leseHerkunft } from "../lib/herkunft";
 import { openExternal } from "../lib/openExternal";
-import { NUR_DEUTSCH, QUELLEN, ansicht, appZiel, artikel } from "../lib/wissen";
+import { NUR_DEUTSCH, QUELLEN, ansicht, appZiel, artikel, quelleLokal } from "../lib/wissen";
 
 /** Innerhalb der App vorhandene Seiten, auf die Artikel verlinken dürfen. */
 const APP_SEITEN = new Set(["/", "/hilfe", "/datenschutz", "/impressum"]);
@@ -86,9 +86,9 @@ export default function WissenArtikelPage() {
               if (!q) return null;
               return (
                 <li key={id}>
-                  <span dangerouslySetInnerHTML={{ __html: q[0] }} />:{" "}
+                  <span dangerouslySetInnerHTML={{ __html: quelleLokal(q[0], lang) }} />:{" "}
                   <a href={q[3]} className="quellen-link" dangerouslySetInnerHTML={{ __html: q[1] }} />.{" "}
-                  <span className="quellen-org" dangerouslySetInnerHTML={{ __html: q[2] }} />
+                  <span className="quellen-org" dangerouslySetInnerHTML={{ __html: quelleLokal(q[2], lang) }} />
                 </li>
               );
             })}
