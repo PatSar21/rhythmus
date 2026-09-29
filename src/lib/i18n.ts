@@ -2292,6 +2292,13 @@ const DE_EN: Record<string, string> = {
   "Getreide & Hülsenfrüchte": "Grains & pulses",
   "Kühlregal": "Chilled & frozen",
   "Vorrat & Gewürze": "Pantry & spices",
+  "Alle Artikel": "All articles",
+  "Artikel durchsuchen": "Search articles",
+  "Kein Artikel passt zu deiner Suche.": "No article matches your search.",
+  "Kurz gesagt": "In short",
+  "Min Lesezeit": "min read",
+  "Themen": "Topics",
+  "heute genommen": "taken today",
 };
 
 /** Deutsch → Spanisch. Aufbau wie DE_EN; fehlt ein Eintrag, bleibt der deutsche Text stehen. */
@@ -4690,6 +4697,13 @@ const DE_ES: Record<string, string> = {
   "Getreide & Hülsenfrüchte": "Cereales y legumbres",
   "Kühlregal": "Refrigerados y congelados",
   "Vorrat & Gewürze": "Despensa y especias",
+  "Alle Artikel": "Todos los artículos",
+  "Artikel durchsuchen": "Buscar artículos",
+  "Kein Artikel passt zu deiner Suche.": "Ningún artículo coincide con tu búsqueda.",
+  "Kurz gesagt": "En resumen",
+  "Min Lesezeit": "min de lectura",
+  "Themen": "Temas",
+  "heute genommen": "tomados hoy",
 };
 
 const UNIT_EN: Record<string, string> = {

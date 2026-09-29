@@ -22,8 +22,9 @@ import type { MealType, Season } from "../lib/types";
 import { SourceNote } from "../components/Sources";
 import { PhaseFakten } from "../components/PhaseFakten";
 import { rezeptHinweis } from "../lib/phaseFakten";
+import { Icon } from "../components/icons";
+import { MEAL_ICON } from "../components/Kalender";
 
-const MEAL_EMOJI: Record<MealType, string> = { fruehstueck: "🥐", mittag: "🍝", abendessen: "🍽" };
 const MEAL_TINT: Record<MealType, string> = { fruehstueck: "ic-orange", mittag: "ic-blue", abendessen: "ic-coral" };
 
 const SEASON_LABELS: Record<Season, string> = {
@@ -107,7 +108,9 @@ export default function PhaseDetailPage() {
                 }}
                 onClick={() => setOpenRecipe(isOpen ? null : recipe.title)}
               >
-                <div className={`dot ${MEAL_TINT[recipe.mealType]}`}>{MEAL_EMOJI[recipe.mealType]}</div>
+                <div className={`dot ${MEAL_TINT[recipe.mealType]}`}>
+                  <Icon name={MEAL_ICON[recipe.mealType]} />
+                </div>
                 <div className="t">
                   <b>{getRecipeTitle(recipe, profile.dietType)}</b>
                   <span>{mealLabel(recipe.mealType, lang)}</span>

@@ -96,6 +96,12 @@ export function ansicht(a: Artikel, lang: Language): ArtikelAnsicht {
   return { ...basis, title: f.title, description: f.description, lead: f.lead, body: f.body, updated: f.updated, uebersetzt: true };
 }
 
+/** Lesezeit in Minuten bei 200 Woertern pro Minute, mindestens 1. */
+export function lesezeit(a: { lead: string; body: Block[] }): number {
+  const text = [a.lead, ...a.body.map((b) => (b[0] === "ul" ? b[1].join(" ") : b[1]))].join(" ").replace(/<[^>]+>/g, " ");
+  return Math.max(1, Math.round(text.split(/\s+/).filter(Boolean).length / 200));
+}
+
 export const THEMEN_REIHENFOLGE: Thema[] = ["koerper", "zyklus", "lebensphasen", "training", "rhythmus"];
 
 export const THEMA_LABEL: Record<Language, Record<Thema, string>> = {

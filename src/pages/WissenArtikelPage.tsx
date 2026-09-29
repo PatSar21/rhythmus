@@ -5,7 +5,8 @@ import { SubPage } from "../components/AppScreen";
 import { t } from "../lib/i18n";
 import { leseHerkunft } from "../lib/herkunft";
 import { openExternal } from "../lib/openExternal";
-import { NUR_DEUTSCH, QUELLEN, ansicht, appZiel, artikel, quelleLokal } from "../lib/wissen";
+import { NUR_DEUTSCH, QUELLEN, THEMA_LABEL, ansicht, appZiel, artikel, lesezeit, quelleLokal } from "../lib/wissen";
+import { Link } from "react-router-dom";
 
 /** Innerhalb der App vorhandene Seiten, auf die Artikel verlinken dürfen. */
 const APP_SEITEN = new Set(["/", "/hilfe", "/datenschutz", "/impressum"]);
@@ -53,18 +54,27 @@ export default function WissenArtikelPage() {
   }
 
   return (
-    <SubPage
-      backTo={herkunft.backTo}
-      backLabel={t(herkunft.backLabel, lang)}
-      title={a.title}
-      subtitle={a.updated ? `${t("Aktualisiert:", lang)} ${a.updated[1]}` : undefined}
-    >
+    <>
+      <div className="backbar">
+        <Link to={herkunft.backTo} className="bk">
+          {t(herkunft.backLabel, lang)}
+        </Link>
+      </div>
+      <div className="app-body">
+      <div className="artikel-eyebrow">
+        {THEMA_LABEL[lang][a.thema]} · {lesezeit(a)} {t("Min", lang)}
+      </div>
+      <h1 className="artikel-titel">{a.title}</h1>
+      {a.updated && <div className="artikel-stand">{`${t("Aktualisiert:", lang)} ${a.updated[1]}`}</div>}
       {!a.uebersetzt && NUR_DEUTSCH[lang] && <div className="infobox" style={{ marginTop: 0, marginBottom: 14 }}>{NUR_DEUTSCH[lang]}</div>}
+      <div className="card kurz-gesagt">
+        <div className="card-h">{t("Kurz gesagt", lang)}</div>
+        <p>{a.lead}</p>
+      </div>
       <div className="card artikel" onClick={klick}>
-        <p className="artikel-lead">{a.lead}</p>
         {a.body.map((b, i) => {
           if (b[0] === "h2") return <h2 key={i} dangerouslySetInnerHTML={{ __html: b[1] }} />;
-          if (b[0] === "warn") return <div key={i} className="infobox" dangerouslySetInnerHTML={{ __html: `⚠️ ${b[1]}` }} />;
+          if (b[0] === "warn") return <div key={i} className="infobox warn" dangerouslySetInnerHTML={{ __html: b[1] }} />;
           if (b[0] === "ul")
             return (
               <ul key={i}>
@@ -98,6 +108,7 @@ export default function WissenArtikelPage() {
       <div className="hint" style={{ textAlign: "left", paddingLeft: 2 }}>
         {t("Rhythmus ist kein Medizinprodukt und ersetzt keine ärztliche Beratung.", lang)}
       </div>
-    </SubPage>
+      </div>
+    </>
   );
 }

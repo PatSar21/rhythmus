@@ -15,6 +15,7 @@ import { AppScreen } from "../components/AppScreen";
 import { t, datePattern } from "../lib/i18n";
 import { SourceNote } from "../components/Sources";
 import { baueListe, meineListe, protokollKatalog, type Listeneintrag } from "../lib/supplementList";
+import { Icon } from "../components/icons";
 
 export default function SupplementsPage() {
   const {
@@ -214,7 +215,9 @@ export default function SupplementsPage() {
             <div key={s.id}>
               <div className="row">
                 <button style={zeilenknopf} onClick={() => setOpenId(isOpen ? null : s.id)} aria-expanded={isOpen}>
-                  <div className={`dot ${s.eigen ? "ic-orange" : "ic-purple"}`}>{s.eigen ? "✨" : "🌿"}</div>
+                  <div className={`dot ${s.eigen ? "ic-orange" : "ic-green"}`}>
+                    <Icon name={s.eigen ? "sparkle" : "leaf"} />
+                  </div>
                   <div className="t">
                     <b>{s.name}</b>
                     <span>
@@ -230,7 +233,7 @@ export default function SupplementsPage() {
                   aria-label={t("Als genommen markieren", lang)}
                   aria-pressed={taken}
                 >
-                  ✓
+                  {taken && <Icon name="check" size={16} strokeWidth={2.6} />}
                 </button>
               </div>
 
@@ -374,7 +377,9 @@ export default function SupplementsPage() {
                   onClick={() => setOpenId(isOpen ? null : s.id)}
                   aria-expanded={isOpen}
                 >
-                  <div className="dot ic-blue">🌿</div>
+                  <div className="dot ic-blue">
+                    <Icon name="leaf" />
+                  </div>
                   <div className="t">
                     <b>{s.name}</b>
                     <span>

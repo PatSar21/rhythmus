@@ -1,65 +1,98 @@
+import { useState } from "react";
 import { Link } from "react-router-dom";
 import { useAppState } from "../context/AppState";
 import { AppScreen } from "../components/AppScreen";
+import { Icon } from "../components/icons";
 import { t } from "../lib/i18n";
 import { mitHerkunft } from "../lib/herkunft";
-import { ARTIKEL, TEILS_DEUTSCH, THEMA_LABEL, THEMEN_REIHENFOLGE, ansicht } from "../lib/wissen";
+import { toLocalDateKey } from "../lib/cycle";
+import { baueListe, meineListe } from "../lib/supplementList";
+import { ARTIKEL, TEILS_DEUTSCH, THEMA_LABEL, THEMEN_REIHENFOLGE, ansicht, lesezeit, type Thema } from "../lib/wissen";
 
 /**
- * Reiter "Wissen" (seit 1.7.0 an der Stelle von "Supps").
- *
- * Oben die eigene Supplement-Liste – sie ist ein Werkzeug, kein Artikel, aber
- * sie gehört thematisch hierher. Darunter die Artikel nach Themen, dieselben
+ * Reiter "Wissen" (Handoff v4): Suche, Themen-Chips, die eigene
+ * Supplement-Liste als Karte und darunter die Artikel mit Lesezeit – dieselben
  * wie auf rhythmus.app/wissen/.
  */
 export default function WissenPage() {
-  const { profile } = useAppState();
+  const { profile, supplementOverrides, customSupplements, supplementIntakeLogs } = useAppState();
   const lang = profile.language;
-  const liste = ARTIKEL.map((a) => ansicht(a, lang));
+  const [suche, setSuche] = useState("");
+  const [thema, setThema] = useState<Thema | "alle">("alle");
+
+  const liste = ARTIKEL.map((a) => ansicht(a, lang)).sort((x, y) => Number(y.uebersetzt) - Number(x.uebersetzt));
   const hinweis = liste.some((a) => !a.uebersetzt) ? TEILS_DEUTSCH[lang] : null;
+  const q = suche.trim().toLowerCase();
+  const treffer = liste.filter(
+    (a) =>
+      (thema === "alle" || a.thema === thema) &&
+      (!q || `${a.title} ${a.description} ${a.lead}`.toLowerCase().includes(q)),
+  );
+
+  const eigene = meineListe(baueListe(supplementOverrides, customSupplements));
+  const heuteGenommen = supplementIntakeLogs.find((l) => l.date === toLocalDateKey(new Date()))?.takenIds ?? [];
+  const genommen = eigene.filter((e) => heuteGenommen.includes(e.id)).length;
 
   return (
     <AppScreen title={t("Wissen", lang)} greeting={`${ARTIKEL.length} ${t("Artikel", lang)}`}>
-      <Link to="/supplemente" className="card" style={{ display: "block", textDecoration: "none" }}>
-        <div className="row" style={{ borderBottom: "none", padding: 0 }}>
-          <div className="dot ic-coral">🌿</div>
-          <div className="t">
-            <b>{t("Deine Supplemente", lang)}</b>
-            <span>{t("Deine eigene Liste, ohne Marken und ohne Vorbelegung.", lang)}</span>
-          </div>
-          <div className="meta">→</div>
+      <label className="suche">
+        <Icon name="search" size={18} />
+        <input
+          type="search"
+          value={suche}
+          onChange={(e) => setSuche(e.target.value)}
+          placeholder={t("Artikel durchsuchen", lang)}
+          aria-label={t("Artikel durchsuchen", lang)}
+        />
+      </label>
+
+      <div className="themen-chips" role="group" aria-label={t("Themen", lang)}>
+        {(["alle", ...THEMEN_REIHENFOLGE] as const).map((th) => (
+          <button key={th} type="button" className={`chip ${thema === th ? "on" : ""}`} aria-pressed={thema === th} onClick={() => setThema(th)}>
+            {th === "alle" ? t("Alle", lang) : THEMA_LABEL[lang][th]}
+          </button>
+        ))}
+      </div>
+
+      <Link to="/supplemente" className="card supp-karte">
+        <div className="dot ic-green">
+          <Icon name="leaf" />
         </div>
+        <div className="t">
+          <b>{t("Deine Supplemente", lang)}</b>
+          <span>
+            {eigene.length
+              ? `${genommen} ${t("von", lang)} ${eigene.length} ${t("heute genommen", lang)}`
+              : t("Deine eigene Liste, ohne Marken und ohne Vorbelegung.", lang)}
+          </span>
+        </div>
+        <Icon name="chevron" size={18} className="chev" />
       </Link>
 
-      {hinweis && <div className="infobox" style={{ marginTop: 0, marginBottom: 14 }}>{hinweis}</div>}
+      {hinweis && <div className="infobox" style={{ marginTop: 0, marginBottom: 12 }}>{hinweis}</div>}
 
-      {THEMEN_REIHENFOLGE.map((thema) => {
-        // Übersetzte zuerst: Wer Englisch eingestellt hat, sieht oben, was sie lesen kann.
-        const gruppe = liste.filter((a) => a.thema === thema).sort((x, y) => Number(y.uebersetzt) - Number(x.uebersetzt));
-        if (gruppe.length === 0) return null;
-        return (
-          <div key={thema} className="card">
-            <div className="card-h">{THEMA_LABEL[lang][thema]}</div>
-            {gruppe.map((a) => (
-              <Link
-                key={a.slug}
-                to={mitHerkunft(`/themen/${a.slug}`, "/themen")}
-                className="row"
-                style={{ textDecoration: "none" }}
-              >
-                <div className="t">
-                  <b>
-                    {a.title}
-                    {!a.uebersetzt && <span className="sprachmarke">DE</span>}
-                  </b>
-                  <span>{a.description}</span>
-                </div>
-                <div className="meta">→</div>
-              </Link>
-            ))}
-          </div>
-        );
-      })}
+      <div className="card">
+        <div className="card-h">
+          {thema === "alle" ? t("Alle Artikel", lang) : THEMA_LABEL[lang][thema]}
+          <span className="zaehler">{treffer.length}</span>
+        </div>
+        {treffer.length === 0 && <p style={{ fontSize: 14, color: "var(--muted-2)", margin: "4px 0 8px" }}>{t("Kein Artikel passt zu deiner Suche.", lang)}</p>}
+        {treffer.map((a) => (
+          <Link key={a.slug} to={mitHerkunft(`/themen/${a.slug}`, "/themen")} className="artikel-zeile">
+            <span className="az-text">
+              <b>
+                {a.title}
+                {!a.uebersetzt && <span className="sprachmarke">DE</span>}
+              </b>
+              <span>{a.description}</span>
+              <em>
+                {lesezeit(a)} {t("Min Lesezeit", lang)}
+              </em>
+            </span>
+            <Icon name="chevron" size={18} className="chev" />
+          </Link>
+        ))}
+      </div>
 
       <div className="hint" style={{ textAlign: "left", paddingLeft: 2 }}>
         {t("Jede Aussage mit Quelle. Rhythmus ist kein Medizinprodukt und ersetzt keine ärztliche Beratung.", lang)}

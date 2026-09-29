@@ -454,5 +454,33 @@
  "Einkauf": [
   "Shopping",
   "Compra"
+ ],
+ "Alle Artikel": [
+  "All articles",
+  "Todos los artículos"
+ ],
+ "Artikel durchsuchen": [
+  "Search articles",
+  "Buscar artículos"
+ ],
+ "Kein Artikel passt zu deiner Suche.": [
+  "No article matches your search.",
+  "Ningún artículo coincide con tu búsqueda."
+ ],
+ "Kurz gesagt": [
+  "In short",
+  "En resumen"
+ ],
+ "Min Lesezeit": [
+  "min read",
+  "min de lectura"
+ ],
+ "Themen": [
+  "Topics",
+  "Temas"
+ ],
+ "heute genommen": [
+  "taken today",
+  "tomados hoy"
  ]
 }
