@@ -63,6 +63,16 @@ export default defineConfig({
         // und der Artikel waere weg.
         navigateFallbackDenylist: [/^\/wissen/, /^\/en\//, /^\/es\//, /^\/zyklus-app-ohne-konto/, /^\/eisprung-berechnen/],
         navigateFallback: '/index.html',
+        // Rezeptfotos (5 MB) und die Schriften des Zyklusberichts gehoeren nicht
+        // in den Vorab-Cache; sie werden beim ersten Ansehen gespeichert und
+        // sind danach auch offline da.
+        runtimeCaching: [
+          {
+            urlPattern: ({ url }) => url.pathname.startsWith('/rezepte/') || url.pathname.endsWith('.ttf'),
+            handler: 'CacheFirst',
+            options: { cacheName: 'rezeptfotos', expiration: { maxEntries: 200 } },
+          },
+        ],
       },
     }),
   ],

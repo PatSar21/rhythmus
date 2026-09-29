@@ -1,12 +1,16 @@
 import type { DietType, Recipe } from "./types";
 import { getRecipeTitle } from "./nutrition";
+import FOTOS from "../content/rezeptfotos.json";
 
 /**
  * Dateiname des Rezeptfotos, wie in der Fotoliste fuers Designteam
  * (design-handoff/gerichte-fotoliste.csv): der deutsche Gerichtsname der
  * jeweiligen Ernaehrungsform, klein, Umlaute ausgeschrieben, Bindestriche.
- * Die Fotos liegen unter /rezepte/. Fehlt eins, zeigt die App eine Flaeche mit
- * dem Mahlzeit-Symbol.
+ * Welches Foto zu welchem Namen gehoert, steht in `content/rezeptfotos.json`
+ * (Zuordnung des Designteams, 30.09.2026, Pexels-Lizenz). Mehrere Gerichte
+ * teilen sich ein Foto; deshalb liegen die Dateien einmal pro Pexels-ID unter
+ * /rezepte/<id>.jpg (720 × 480) und /rezepte/klein/<id>.jpg (192 × 192).
+ * Fehlt eins, zeigt die App eine Flaeche mit dem Mahlzeit-Symbol.
  */
 export function fotoSlug(titel: string): string {
   return titel
@@ -21,6 +25,10 @@ export function fotoSlug(titel: string): string {
     .replace(/^-+|-+$/g, "");
 }
 
-export function fotoPfad(rawRecipe: Recipe, diet: DietType): string {
-  return `/rezepte/${fotoSlug(getRecipeTitle(rawRecipe, diet))}.jpg`;
+const ZUORDNUNG = FOTOS as Record<string, { pexels: number; status: string }>;
+
+export function fotoPfad(rawRecipe: Recipe, diet: DietType, klein = false): string | null {
+  const eintrag = ZUORDNUNG[fotoSlug(getRecipeTitle(rawRecipe, diet))];
+  if (!eintrag) return null;
+  return `/rezepte/${klein ? "klein/" : ""}${eintrag.pexels}.jpg`;
 }

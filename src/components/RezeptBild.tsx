@@ -12,7 +12,8 @@ const TOENUNG = { fruehstueck: "var(--tint-orange)", mittag: "var(--tint-blue)",
  * sonst ein Vorschaubild in Listen.
  */
 export function RezeptBild({ recipe, diet, groesse, gross }: { recipe: Recipe; diet: DietType; groesse?: number; gross?: boolean }) {
-  const [fehlt, setFehlt] = useState(false);
+  const pfad = fotoPfad(recipe, diet, !gross && (groesse ?? 44) <= 96);
+  const [fehlt, setFehlt] = useState(!pfad);
   const stil = gross
     ? { width: "100%", height: 200, borderRadius: 24 }
     : { width: groesse ?? 44, height: groesse ?? 44, borderRadius: (groesse ?? 44) >= 60 ? 14 : 12 };
@@ -23,5 +24,5 @@ export function RezeptBild({ recipe, diet, groesse, gross }: { recipe: Recipe; d
       </div>
     );
   }
-  return <img className="rezeptbild" src={fotoPfad(recipe, diet)} alt="" style={{ ...stil, objectFit: "cover" }} onError={() => setFehlt(true)} loading="lazy" />;
+  return <img className="rezeptbild" src={pfad ?? ""} alt="" style={{ ...stil, objectFit: "cover" }} onError={() => setFehlt(true)} loading="lazy" decoding="async" />;
 }
