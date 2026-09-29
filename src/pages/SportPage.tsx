@@ -17,10 +17,10 @@ import { AppScreen } from "../components/AppScreen";
 import { LebensphaseFakten } from "../components/LebensphaseFakten";
 import { PhaseFakten } from "../components/PhaseFakten";
 import { UebungsListe } from "../components/UebungsListe";
-import { Icon, type IconName } from "../components/icons";
+import { Icon } from "../components/icons";
 import { useToast } from "../components/Toast";
 import { t } from "../lib/i18n";
-import { geschaetzteDauer, phaseStil } from "../lib/phaseStil";
+import { einheitIcon, geschaetzteDauer, phaseStil } from "../lib/phaseStil";
 import { ALTERNATIVE, VORSCHLAEGE, zerlegeWdh } from "../lib/uebungen";
 import type { Exercise } from "../lib/types";
 import { SourceNote } from "../components/Sources";
@@ -30,14 +30,6 @@ const WEEKDAY_LABELS: Record<string, string[]> = {
   en: ["Mo", "Tu", "We", "Th", "Fr", "Sa", "Su"],
   es: ["Lu", "Ma", "Mi", "Ju", "Vi", "Sá", "Do"],
 };
-
-/** Symbol je Einheit – rein dekorativ (Handoff v4: dumbbell · run · rest). */
-function einheitIcon(title: string, ruhetag: boolean): IconName {
-  if (ruhetag) return "rest";
-  const s = title.toLowerCase();
-  if (s.includes("cardio") || s.includes("zone") || s.includes("hiit") || s.includes("lauf")) return "run";
-  return "dumbbell";
-}
 
 /** Kleiner Stepper in einer Pille: "− 4 Sätze +". */
 function PillenStepper({
@@ -266,7 +258,7 @@ export default function SportPage() {
                   <div className="bearb-zeile">
                     <SpeicherFeld
                       className="tinput"
-                      wert={ex.name}
+                      wert={workout.exercises[j]?.name ?? ex.name}
                       aria-label={t("Übungsname", lang)}
                       onSpeichern={(v) => v.trim() && aendere(j, { name: v.trim() })}
                     />
@@ -306,7 +298,7 @@ export default function SportPage() {
                       <SpeicherFeld
                         className="tinput"
                         style={{ maxWidth: 150 }}
-                        wert={ex.reps}
+                        wert={workout.exercises[j]?.reps ?? ex.reps}
                         aria-label={t("Wiederholungen", lang)}
                         onSpeichern={(v) => aendere(j, { reps: v })}
                       />

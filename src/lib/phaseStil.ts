@@ -1,4 +1,5 @@
 import type { CyclePhaseId } from "./types";
+import type { IconName } from "../components/icons";
 
 /**
  * Farben je Phase aus dem Design-Handoff v4: Verlauf fuer Flaechen, Schrift
@@ -66,3 +67,12 @@ export function geschaetzteDauer(uebungen: { sets: number; reps: string }[]): nu
   }
   return Math.max(10, Math.round(minuten / 5) * 5);
 }
+
+/** Symbol je Einheit – rein dekorativ (Handoff v4: dumbbell · run · rest). */
+export function einheitIcon(title: string, ruhetag: boolean): IconName {
+  if (ruhetag) return "rest";
+  const s = title.toLowerCase();
+  if (s.includes("cardio") || s.includes("zone") || s.includes("hiit") || s.includes("lauf")) return "run";
+  return "dumbbell";
+}
+

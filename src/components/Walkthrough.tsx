@@ -1,6 +1,7 @@
 import { useState } from "react";
 import { useAppState } from "../context/AppState";
 import { t } from "../lib/i18n";
+import { Icon, type IconName } from "./icons";
 
 const STORAGE_KEY = "rhythmus:walkthroughSeen";
 
@@ -30,29 +31,29 @@ export function resetWalkthrough() {
 }
 
 /** Die Schritte spiegeln die Tabbar – deshalb dieselbe Reihenfolge wie unten in der Leiste. */
-const STEPS: { emoji: string; title: string; text: string }[] = [
+const STEPS: { icon: IconName; klasse: string; title: string; text: string }[] = [
   {
-    emoji: "👋",
+    icon: "sparkle", klasse: "ic-coral",
     title: "Willkommen bei Rhythmus",
     text: "Ein kurzer Rundgang durch die App – 30 Sekunden, dann kennst du dich aus. Du kannst jederzeit abbrechen.",
   },
   {
-    emoji: "📅",
+    icon: "calendar", klasse: "ic-coral",
     title: "Heute und Zyklus",
     text: "„Heute“ zeigt deine aktuelle Phase, dein Energielevel und das Training des Tages. Unter „Zyklus“ findest du das Zyklusrad, den Kalender und deine Symptome – dort trägst du auch deine Periode ein.",
   },
   {
-    emoji: "🥗",
+    icon: "bowl", klasse: "ic-orange",
     title: "Ernährung und Wissen",
     text: "„Ernährung“ schlägt drei Rezeptideen vor, skaliert auf dein Kalorienziel – mit Einkaufsliste. Unter „Wissen“ findest du Artikel mit Quellen und deine eigene Supplement-Liste.",
   },
   {
-    emoji: "💪",
+    icon: "dumbbell", klasse: "ic-blue",
     title: "Training und Profil",
     text: "„Training“ hält deinen Wochenplan bereit, den du Tag für Tag abhaken kannst. Unter „Profil“ liegen deine Daten, die Einstellungen und die Datensicherung.",
   },
   {
-    emoji: "🔒",
+    icon: "lock", klasse: "ic-green",
     title: "Deine Daten bleiben hier",
     text: "Alles wird nur auf diesem Gerät gespeichert – kein Konto, kein Server. Lade dir in den Einstellungen ab und zu eine Sicherung herunter, sonst sind die Daten weg, wenn du die App entfernst.",
   },
@@ -73,7 +74,9 @@ export function Walkthrough({ onClose }: { onClose: () => void }) {
   return (
     <div className="wt-backdrop" role="dialog" aria-modal="true">
       <div className="wt-card">
-        <div className="wt-emoji">{s.emoji}</div>
+        <div className={`wt-emoji ${s.klasse}`}>
+          <Icon name={s.icon} size={28} />
+        </div>
         <h2 className="wt-title">{t(s.title, lang)}</h2>
         <p className="wt-text">{t(s.text, lang)}</p>
 

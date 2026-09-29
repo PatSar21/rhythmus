@@ -27,7 +27,7 @@ import { ENERGY_LEVELS, ENERGY_LABEL_DE, isLowEnergyStreak } from "../lib/energy
 import { UebungsListe } from "../components/UebungsListe";
 import { Icon, type IconName } from "../components/icons";
 import { useToast } from "../components/Toast";
-import { geschaetzteDauer, phaseStil } from "../lib/phaseStil";
+import { einheitIcon, geschaetzteDauer, phaseStil } from "../lib/phaseStil";
 import { AppScreen } from "../components/AppScreen";
 import type { EnergyCheckIn } from "../lib/types";
 import { SourceNote } from "../components/Sources";
@@ -333,7 +333,7 @@ export default function Today() {
         </div>
         <div className="einheit-kopf">
           <div className="dot ic-blue">
-            <Icon name={restOnly ? "rest" : "dumbbell"} />
+            <Icon name={einheitIcon(rawWorkout.title, restOnly)} />
           </div>
           <div>
             <b>{workout.title}</b>

@@ -2468,15 +2468,19 @@ h2.sec {
   width: 100%;
   max-width: 420px;
   background: var(--card);
-  border-radius: 22px;
-  padding: 22px 20px 18px;
-  box-shadow: 0 18px 44px rgba(74, 59, 92, 0.25);
-  text-align: center;
+  border-radius: 24px;
+  padding: 24px 20px 16px;
+  box-shadow: 0 18px 44px rgba(61, 43, 82, 0.25);
+  text-align: center
 }
 .wt-emoji {
-  font-size: 34px;
-  line-height: 1;
-  margin-bottom: 10px;
+  width: 56px;
+  height: 56px;
+  border-radius: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 14px
 }
 .wt-title {
   font-family: var(--font-serif);
@@ -2511,22 +2515,27 @@ h2.sec {
 }
 .wt-next {
   width: 100%;
-  padding: 13px;
+  min-height: 54px;
   border: 0;
-  border-radius: 14px;
-  font-size: 14px;
-  font-weight: 600;
+  border-radius: 18px;
+  font-family: inherit;
+  font-size: 15px;
+  font-weight: 700;
   color: #fff;
-  background: linear-gradient(120deg, var(--coral), var(--orange));
+  background: var(--grad-cta);
+  cursor: pointer
 }
 .wt-skip {
   width: 100%;
-  margin-top: 8px;
-  padding: 9px;
+  margin-top: 4px;
+  min-height: 44px;
   border: 0;
   background: none;
-  font-size: 12.5px;
+  font-family: inherit;
+  font-size: 13.5px;
+  font-weight: 600;
   color: var(--muted);
+  cursor: pointer
 }
 
 /* ===== Quellenangaben =====
