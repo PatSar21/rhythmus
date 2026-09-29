@@ -362,5 +362,97 @@
  "Einträge": [
   "entries",
   "anotaciones"
+ ],
+ "Alle aufklappen": [
+  "Expand all",
+  "Desplegar todo"
+ ],
+ "Alle zuklappen": [
+  "Collapse all",
+  "Plegar todo"
+ ],
+ "Auf der Einkaufsliste": [
+  "On the shopping list",
+  "En la lista de la compra"
+ ],
+ "Erledigte ausblenden": [
+  "Hide done",
+  "Ocultar hechos"
+ ],
+ "Erledigte zeigen": [
+  "Show done",
+  "Mostrar hechos"
+ ],
+ "Ganze Woche": [
+  "Whole week",
+  "Toda la semana"
+ ],
+ "Gerichte": [
+  "dishes",
+  "platos"
+ ],
+ "Liste teilen": [
+  "Share list",
+  "Compartir lista"
+ ],
+ "Mehr Portionen": [
+  "More servings",
+  "Más raciones"
+ ],
+ "Weniger Portionen": [
+  "Fewer servings",
+  "Menos raciones"
+ ],
+ "Nur heute": [
+  "Today only",
+  "Solo hoy"
+ ],
+ "Schritte": [
+  "steps",
+  "pasos"
+ ],
+ "Zutaten stehen auf der Einkaufsliste": [
+  "Ingredients added to the shopping list",
+  "Ingredientes añadidos a la lista de la compra"
+ ],
+ "für": [
+  "for",
+  "para"
+ ],
+ "vorrätig?": [
+  "in stock?",
+  "¿en casa?"
+ ],
+ "Portion": [
+  "serving",
+  "ración"
+ ],
+ "Portionen": [
+  "servings",
+  "raciones"
+ ],
+ "Obst & Gemüse": [
+  "Fruit & vegetables",
+  "Fruta y verdura"
+ ],
+ "Getreide & Hülsenfrüchte": [
+  "Grains & pulses",
+  "Cereales y legumbres"
+ ],
+ "Kühlregal": [
+  "Chilled & frozen",
+  "Refrigerados y congelados"
+ ],
+ "Vorrat & Gewürze": [
+  "Pantry & spices",
+  "Despensa y especias"
+ ],
+ "Eigene Produkte": [
+  "Your own items",
+  "Tus productos"
+ ],
+ "Einkauf": [
+  "Shopping",
+  "Compra"
  ]
 }

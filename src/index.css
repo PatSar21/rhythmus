@@ -3399,3 +3399,366 @@ details.why[open] > summary::after {
 .switchrow:last-child {
   border-bottom: none;
 }
+
+/* ---------- Ernährung (Handoff v4) ---------- */
+.rezeptbild {
+  display: block;
+  flex-shrink: 0;
+}
+.rezeptbild.leer {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.woche-kopf {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin: 0 2px 10px;
+  font-size: 13px;
+  color: var(--muted);
+}
+.woche-kopf .edit {
+  min-height: 44px;
+}
+.tag-karte {
+  padding: 0 16px;
+  border-radius: 22px;
+}
+.tag-karte.heute {
+  box-shadow: inset 0 0 0 2px #f2b6c4;
+}
+.tag-karte-kopf {
+  width: 100%;
+  min-height: 68px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  background: none;
+  border: none;
+  padding: 10px 0;
+  font-family: inherit;
+  color: var(--ink);
+  cursor: pointer;
+  text-align: left;
+}
+.tk-links {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  min-width: 0;
+}
+.tk-links b {
+  font-size: 15px;
+  font-weight: 700;
+}
+.tk-links b em {
+  font-style: normal;
+  font-weight: 500;
+  font-size: 13px;
+  color: var(--muted-2);
+}
+.tk-phase {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 12.5px;
+  color: var(--muted);
+}
+.tk-phase i {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+}
+.badge.klein {
+  font-size: 10px;
+  padding: 2px 7px;
+  margin-left: 2px;
+}
+.tk-rechts {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-shrink: 0;
+}
+.tk-kcal {
+  font-size: 12.5px;
+  font-weight: 600;
+  color: var(--muted);
+}
+.tk-bilder {
+  display: flex;
+}
+.tk-bilder .rezeptbild {
+  border: 2px solid var(--card);
+  border-radius: 10px !important;
+}
+.tk-bilder .rezeptbild + .rezeptbild {
+  margin-left: -10px;
+}
+.tk-chev {
+  color: var(--chev);
+  transform: rotate(90deg);
+  transition: transform 0.2s;
+}
+.tk-chev.auf {
+  transform: rotate(270deg);
+}
+.mahlzeit {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 0;
+  border-top: 1px solid var(--line);
+  text-decoration: none;
+  color: var(--ink);
+}
+.mahlzeit:last-child {
+  padding-bottom: 14px;
+}
+.mz-text {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+.mz-text em {
+  font-style: normal;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+.mz-text b {
+  font-size: 14.5px;
+  font-weight: 600;
+  line-height: 1.35;
+}
+.mz-text span {
+  font-size: 12.5px;
+  color: var(--muted-2);
+}
+.mahlzeit .chev,
+.row .chev {
+  color: var(--chev);
+  flex-shrink: 0;
+}
+.einkauf-zeitraum {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 10px;
+}
+.einkauf-zeitraum b {
+  font-size: 15px;
+  color: var(--ink);
+}
+.einkauf-zeitraum span {
+  font-size: 13px;
+  color: var(--muted);
+}
+.bar.gruen > i {
+  background: var(--green);
+}
+.einkauf-knoepfe {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+  margin-top: 12px;
+}
+.einkauf-knoepfe .optbtn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  font-size: 13px;
+  color: var(--ink);
+}
+.bereich-kopf {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--muted);
+  margin-bottom: 4px;
+}
+.bereich-kopf b {
+  font-size: 12.5px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  flex: 1;
+}
+.bereich-kopf span {
+  font-size: 12.5px;
+  font-weight: 600;
+}
+.it-name {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+}
+.it-name .durch {
+  text-decoration: line-through;
+  color: var(--faint);
+}
+.it-name em {
+  font-style: normal;
+  font-size: 12px;
+  color: var(--muted-2);
+}
+.it-menge {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--ink);
+  flex-shrink: 0;
+}
+.shop .it:last-of-type {
+  border-bottom: none;
+}
+
+/* ---------- Rezept (Handoff v4) ---------- */
+.rezept-eyebrow {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin-top: 16px;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+.rezept-titel {
+  font-size: 24px;
+  font-weight: 700;
+  line-height: 1.2;
+  color: var(--ink);
+  margin: 6px 0 14px;
+  text-wrap: balance;
+}
+.naehr {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 8px;
+  margin-bottom: 12px;
+}
+.naehr div {
+  background: var(--card);
+  border-radius: 16px;
+  padding: 12px;
+}
+.naehr b {
+  display: block;
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--ink);
+}
+.naehr span {
+  font-size: 12.5px;
+  color: var(--muted-2);
+}
+.zutaten-kopf {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 6px;
+}
+.pillen-stepper {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  background: var(--cream);
+  border-radius: 14px;
+  padding: 2px;
+}
+.pillen-stepper button {
+  width: 40px;
+  height: 40px;
+  border-radius: 10px;
+  border: none;
+  background: var(--card);
+  color: var(--ink);
+  font-size: 18px;
+  font-weight: 700;
+  cursor: pointer;
+  font-family: inherit;
+}
+.pillen-stepper button:disabled {
+  opacity: 0.4;
+  cursor: default;
+}
+.pillen-stepper span {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--ink);
+  min-width: 74px;
+  text-align: center;
+}
+.zutat {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 10px 0;
+  border-bottom: 1px solid var(--line);
+  font-size: 14.5px;
+  color: var(--ink);
+}
+.zutat b {
+  font-weight: 600;
+  flex-shrink: 0;
+}
+.liste-btn {
+  width: 100%;
+  min-height: 48px;
+  margin-top: 12px;
+  border-radius: 14px;
+  border: 1.5px solid var(--line-strong);
+  background: var(--card);
+  color: var(--ink);
+  font-family: inherit;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+}
+.liste-btn.drauf {
+  background: var(--tint-green);
+  color: var(--green);
+  border-color: transparent;
+  cursor: default;
+}
+.schritte-kreis {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+.schritte-kreis li {
+  display: flex;
+  gap: 12px;
+  align-items: flex-start;
+}
+.schritte-kreis li span {
+  flex-shrink: 0;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background: var(--darkpurple);
+  color: var(--cream);
+  font-size: 13px;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.schritte-kreis li p {
+  margin: 3px 0 0;
+  font-size: 14.5px;
+  line-height: 1.55;
+  color: var(--ink);
+}

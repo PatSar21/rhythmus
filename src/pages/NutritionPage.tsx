@@ -18,7 +18,11 @@ import {
   getRecipeTitle,
   mealLabel,
 } from "../lib/nutrition";
-import { EditableShoppingList } from "../components/EditableShoppingList";
+import { Wocheneinkauf } from "../components/Wocheneinkauf";
+import { RezeptBild } from "../components/RezeptBild";
+import { Icon } from "../components/icons";
+import { MEAL_FARBE, MEAL_ICON } from "../components/Kalender";
+import { phaseStil } from "../lib/phaseStil";
 import { AppScreen } from "../components/AppScreen";
 import { rezeptHinweis } from "../lib/phaseFakten";
 import { LebensphaseFakten } from "../components/LebensphaseFakten";
@@ -38,7 +42,6 @@ import { de as deLocale, enUS, es as esLocale } from "date-fns/locale";
 import { datePattern } from "../lib/i18n";
 
 const MEAL_TYPES: MealType[] = ["fruehstueck", "mittag", "abendessen"];
-const MEAL_EMOJI: Record<MealType, string> = { fruehstueck: "🥐", mittag: "🍝", abendessen: "🍽" };
 const MEAL_TINT: Record<MealType, string> = { fruehstueck: "ic-orange", mittag: "ic-blue", abendessen: "ic-coral" };
 
 export default function NutritionPage() {
@@ -50,7 +53,6 @@ export default function NutritionPage() {
     deleteCustomRecipe,
     customShoppingItems,
     addCustomShoppingItem,
-    deleteCustomShoppingItem,
   } = useAppState();
   const lang = profile.language;
   // Der Tab steht in der Adresse, nicht nur im Zustand: Damit fuehrt die alte
@@ -103,7 +105,6 @@ export default function NutritionPage() {
   const woche = useWoche();
   const rawRecipes = woche[0].rawRecipes;
   const recipes = rawRecipes.map((r) => translateRecipe(r, lang));
-  const shoppingList = getShoppingList(rawRecipes, profile.dietType, targets.scaleFactor, lang);
 
   // Die Woche wird immer berechnet, nicht erst beim Umschalten: Der Einkauf-Tab
   // braucht dieselben Gerichte, und zweimal rechnen hiesse zweimal die Chance,
@@ -169,33 +170,26 @@ export default function NutritionPage() {
                 className="row"
                 style={{ textDecoration: "none" }}
               >
-                <div className={`dot ${MEAL_TINT[recipe.mealType]}`}>{MEAL_EMOJI[recipe.mealType]}</div>
+                <RezeptBild recipe={rawRecipes.find((r) => r.mealType === recipe.mealType) ?? recipe} diet={profile.dietType} />
                 <div className="t">
                   <b>{getRecipeTitle(recipe, profile.dietType)}</b>
-                  <span>{mealLabel(recipe.mealType, lang)}</span>
+                  <span style={{ color: MEAL_FARBE[recipe.mealType], display: "inline-flex", alignItems: "center", gap: 4 }}>
+                    <Icon name={MEAL_ICON[recipe.mealType]} size={14} /> {mealLabel(recipe.mealType, lang)}
+                  </span>
                 </div>
                 <div className="meta">~{getMealCalories(targets.calorieTarget, recipe)}</div>
+                <Icon name="chevron" size={16} className="chev" />
               </Link>
             ))}
           </div>
 
-          <div className="card" style={{ background: phase.colorSoft }}>
-            <div className="card-h">
-              <span
-                style={{
-                  background: phase.color,
-                  color: "#fff",
-                  borderRadius: 6,
-                  padding: "4px 9px",
-                  fontSize: 9,
-                }}
-              >
-                {t("Heute ·", lang)} {phase.label}
-              </span>
-            </div>
-            <h2 className="sec">{phase.ernaehrungKurz}</h2>
+          <div className="card" style={{ background: phaseStil(rawPhase.id).toenung }}>
+            <span className="badge" style={{ background: phaseStil(rawPhase.id).farbe, color: phaseStil(rawPhase.id).schrift }}>
+              {t("Heute ·", lang)} {phase.label}
+            </span>
+            <h2 className="sec" style={{ fontSize: 15.5, fontWeight: 700, marginTop: 10 }}>{phase.ernaehrungKurz}</h2>
             {phaseLebensmittel(rawPhase, profile.dietType).map((item) => (
-              <div key={item} style={{ fontSize: 12.5, color: "var(--ink)", lineHeight: 1.8 }}>
+              <div key={item} style={{ fontSize: 14, color: "var(--ink)", lineHeight: 1.8 }}>
                 · {t(item, lang)}
               </div>
             ))}
@@ -205,7 +199,7 @@ export default function NutritionPage() {
             <Link
               to={mitHerkunft(`/zyklus/${phase.id}`, "/ernaehrung")}
               className="edit"
-              style={{ display: "inline-block", marginTop: 12 }}
+              style={{ display: "inline-block", marginTop: 12, color: "var(--coral-deep)" }}
             >
               {t("Was über diese Phase bekannt ist →", lang)}
             </Link>
@@ -214,25 +208,25 @@ export default function NutritionPage() {
           <div className="card">
             <div className="card-h">{t("Deine Tagesziele", lang)}</div>
             <div className="goal">
-              <div className="gi ic-orange">🍽</div>
+              <div className="gi" style={{ background: "#ffa43a" }} />
               <div className="gt">
                 <b>{t("Kalorien / Tag", lang)}</b>
               </div>
               <div className="gv">{targets.calorieTarget} kcal</div>
             </div>
             <div className="goal">
-              <div className="gi ic-coral">🫘</div>
+              <div className="gi" style={{ background: "var(--blue)" }} />
               <div className="gt">
                 <b>{t("Protein / Tag", lang)}</b>
-                <span style={{ fontSize: 11, color: "var(--muted)", lineHeight: 1.4 }}>{PROTEIN_HINWEIS[lang]}</span>
+                <span style={{ fontSize: 12.5, color: "var(--muted-2)", lineHeight: 1.45, display: "block", marginTop: 2 }}>{PROTEIN_HINWEIS[lang]}</span>
               </div>
               <div className="gv">{targets.proteinTargetG} g</div>
             </div>
             <div className="goal">
-              <div className="gi ic-blue">📊</div>
+              <div className="gi" style={{ background: "var(--purple)" }} />
               <div className="gt">
                 <b>{t("BMI", lang)}</b>
-                <span style={{ fontSize: 11, color: "var(--muted)" }}>{targets.bmiCategory}</span>
+                <span style={{ fontSize: 12.5, color: "var(--muted-2)" }}>{targets.bmiCategory}</span>
               </div>
               <div className="gv">{targets.bmi.toFixed(1)}</div>
             </div>
@@ -316,7 +310,9 @@ export default function NutritionPage() {
                       style={{ width: "100%", background: "none", border: "none", borderBottom: "1px solid var(--line)", fontFamily: "inherit", cursor: "pointer", textAlign: "left" }}
                       onClick={() => setOpenCustomRecipe(isOpen ? null : recipe.id)}
                     >
-                      <div className={`dot ${MEAL_TINT[recipe.mealType]}`}>{MEAL_EMOJI[recipe.mealType]}</div>
+                      <div className={`dot ${MEAL_TINT[recipe.mealType]}`}>
+                        <Icon name={MEAL_ICON[recipe.mealType]} />
+                      </div>
                       <div className="t">
                         <b>{recipe.title}</b>
                         <span>{mealLabel(recipe.mealType, lang)}</span>
@@ -381,53 +377,15 @@ export default function NutritionPage() {
 
       {tab === "woche" && (
         <>
-          <div className="shelp" style={{ marginTop: 0, display: "flex", alignItems: "center", justifyContent: "space-between", gap: 12 }}>
+          <WochenPlan tage={woche} />
+          <div className="shelp" style={{ display: "flex", alignItems: "center", justifyContent: "space-between", gap: 12, marginTop: 4 }}>
             <span>{t("Rezeptideen für die nächsten 7 Tage. Tippe ein Gericht an.", lang)}</span>
             <DownloadButton label={t("Herunterladen", lang)} onClick={ladeWocheHerunter} />
           </div>
-          <WochenPlan tage={woche} />
         </>
       )}
 
-      {tab === "einkauf" && (
-        <>
-          {/* Zwei getrennte Listen statt einer. Vorher stand hier nur der Tagesbedarf,
-              und wer fuer die Woche einkaufen wollte, musste ihn sich auf einer anderen
-              Seite zusammensuchen. Beide Listen sind vollstaendig — je nachdem, fuer
-              welchen Einkauf man losgeht, nimmt man die eine oder die andere. */}
-          <EditableShoppingList
-            title={t("Einkauf für heute", lang)}
-            hint={t("Zutaten für die drei Mahlzeiten von heute.", lang)}
-            autoItems={shoppingList}
-            customItems={[]}
-            onAddCustomItem={addCustomShoppingItem}
-            onDeleteCustomItem={deleteCustomShoppingItem}
-            hideInput
-            lang={lang}
-          />
-
-          <EditableShoppingList
-            title={t("Einkauf für die ganze Woche", lang)}
-            hint={t("Alle sieben Tage zusammengefasst, heute eingeschlossen.", lang)}
-            autoItems={wochenEinkauf}
-            customItems={[]}
-            onAddCustomItem={addCustomShoppingItem}
-            onDeleteCustomItem={deleteCustomShoppingItem}
-            hideInput
-            lang={lang}
-          />
-
-          <EditableShoppingList
-            title={t("Eigene Produkte", lang)}
-            hint={t("Was du selbst hinzufügst, bleibt hier stehen – unabhängig von Tag und Woche.", lang)}
-            autoItems={[]}
-            customItems={customShoppingItems}
-            onAddCustomItem={addCustomShoppingItem}
-            onDeleteCustomItem={deleteCustomShoppingItem}
-            lang={lang}
-          />
-        </>
-      )}
+      {tab === "einkauf" && <Wocheneinkauf woche={woche} scaleFactor={targets.scaleFactor} />}
       <SourceNote topic="ernaehrung" />
     </AppScreen>
   );
