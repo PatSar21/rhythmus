@@ -5,6 +5,7 @@ import { t } from "../lib/i18n";
 import { formatiereFassung, ladeFassung, type AppFassung } from "../lib/appVersion";
 import { getActivityFactor, getNutritionTargets } from "../lib/nutrition";
 import { LIFE_STAGES, getLifeStage } from "../lib/content";
+import { LP_UNTERTITEL } from "../lib/lebensphasenFakten";
 import { Icon, type IconName } from "../components/icons";
 import { useToast } from "../components/Toast";
 import { applyPreference, getStoredPreference, type ThemePreference } from "../lib/theme";
@@ -16,7 +17,7 @@ import { resetWalkthrough } from "../components/Walkthrough";
 import { getEffectiveCycleParams, toLocalDateKey } from "../lib/cycle";
 import { applyBackup, backupFilename, buildBackup, merkeManuelleSicherung } from "../lib/backup";
 import { downloadTextFile } from "../lib/download";
-import type { DietType, Language, LifeStageId, ReminderKey, TrainingIntensity, UserProfile } from "../lib/types";
+import type { DietType, Language, ReminderKey, TrainingIntensity, UserProfile } from "../lib/types";
 import { reminderTime } from "../lib/reminderPlan";
 import {
   BODY_LIMITS,
@@ -72,13 +73,6 @@ const CYCLE_MIN = 21;
 const CYCLE_MAX = 40;
 const DAYS_MIN = 1;
 const DAYS_MAX = 7;
-
-const LEBENSPHASE_TEXT: Record<LifeStageId, string> = {
-  aufbau: "Die Jahre, in denen Knochen- und Muskelmasse aufgebaut werden.",
-  familie: "Die Jahre, in denen Schwangerschaft und Stillzeit ein Thema sein können.",
-  perimenopause: "Die Jahre vor der letzten Periode – Zyklen werden oft unregelmäßiger.",
-  menopause: "Die Zeit nach der letzten Periode.",
-};
 
 /** Abschnitte in der Reihenfolge des Handoff v4: erst deine Angaben, dann die App. */
 const ABSCHNITTE: { id: string; label: string }[] = [
@@ -337,7 +331,7 @@ export default function SettingsPage() {
                   <b>
                     {t(st.label, lang)} <em>{t(st.ageRange, lang)}</em>
                   </b>
-                  <span>{t(LEBENSPHASE_TEXT[st.id], lang)}</span>
+                  <span>{LP_UNTERTITEL[lang][st.id]}</span>
                 </span>
                 <span className="radio" aria-hidden="true" />
               </button>

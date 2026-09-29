@@ -18,6 +18,15 @@ const SEITEN: Record<string, { label: string; Icon: ComponentType<{ className?: 
   "/profil": { label: "Profil", Icon: IconProfile },
 };
 
+/**
+ * Kuerzere spanische Beschriftungen nur fuer die Tab-Leiste: "Conocimiento" und
+ * "Entrenamiento" passen bei sechs Tabs auf 360–375 pt breiten Geraeten nicht
+ * nebeneinander. Die Seitentitel behalten die langen Woerter.
+ */
+const KURZ: Partial<Record<string, Record<string, string>>> = {
+  es: { Wissen: "Saber", Training: "Entreno" },
+};
+
 export function BottomNav() {
   const { profile } = useAppState();
   // Die Supplement-Liste gehoert seit 1.7.0 zum Bereich "Wissen".
@@ -30,7 +39,7 @@ export function BottomNav() {
         return (
           <NavLink key={to} to={to} end={to === "/"} className={({ isActive }) => `tab ${isActive || (imWissen && to === "/themen") ? "on" : ""}`}>
             <Icon />
-            <span>{t(label, profile.language)}</span>
+            <span>{KURZ[profile.language]?.[label] ?? t(label, profile.language)}</span>
           </NavLink>
         );
       })}

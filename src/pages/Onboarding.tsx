@@ -4,11 +4,16 @@ import { useNavigate } from "react-router-dom";
 import { useAppState } from "../context/AppState";
 import Landing from "./Landing";
 import NativeWelcome from "./NativeWelcome";
+import { Icon } from "../components/icons";
+import { useToast } from "../components/Toast";
+import { getCyclePhase, getLifeStage, translatePhase, translateLifeStage } from "../lib/content";
+import { getNutritionTargets } from "../lib/nutrition";
+import { phaseStil } from "../lib/phaseStil";
 import { Capacitor } from "@capacitor/core";
 import { LIFE_STAGES } from "../lib/content";
 import { t } from "../lib/i18n";
 import { dietLabel, getActivityFactor } from "../lib/nutrition";
-import { initialPeriodLog, toLocalDateKey } from "../lib/cycle";
+import { getCycleInfo, initialPeriodLog, toLocalDateKey } from "../lib/cycle";
 import { markWalkthroughSeen } from "../components/Walkthrough";
 import {
   outOfRangeFields,
@@ -56,6 +61,7 @@ export default function Onboarding() {
    */
   const [lastPeriodStart, setLastPeriodStart] = useState("");
   const [cycleLength, setCycleLength] = useState(profile.cycleLength);
+  const [periodLength, setPeriodLength] = useState(profile.periodLength ?? 5);
   /**
    * Auch hier bewusst LEER statt vorbelegt – dieselbe Ueberlegung wie beim
    * Periodendatum. Vorbelegt standen 65 kg, 168 cm und 30 Jahre da; wer
@@ -99,6 +105,7 @@ export default function Onboarding() {
       // Datumsschluessel wuerde jede Phasenrechnung sprengen.
       lastPeriodStart: lastPeriodStart || toLocalDateKey(new Date()),
       cycleLength,
+      periodLength,
       // Leeres Zielgewicht heisst "Gewicht halten", nicht "keine Angabe".
       ...resolveBodyData(bodyDraft),
       trainingDaysPerWeek,
@@ -114,404 +121,290 @@ export default function Onboarding() {
     });
     // Aus der Angabe wird gleich ein Eintrag. Ohne das ueberschreibt der erste
     // Druck auf "Periode beginnt heute" die Angabe still mit dem heutigen Datum.
-    const ersterEintrag = initialPeriodLog(lastPeriodStart || toLocalDateKey(new Date()));
+    const ersterEintrag = initialPeriodLog(lastPeriodStart || toLocalDateKey(new Date()), new Date(), periodLength);
     if (ersterEintrag) await addPeriodLog(ersterEintrag.startDate, ersterEintrag.endDate);
 
     navigate("/");
   }
 
+  const toast = useToast();
+
   if (step === "welcome") {
-    // In der installierten App der schlanke Willkommensbildschirm; im Browser
-    // bleibt die Landingpage die Startseite. Store-Knoepfe und Website-Footer
-    // haben in der App nichts verloren.
+    // In der installierten App der Willkommensbildschirm aus dem Handoff v4; im
+    // Browser bleibt die Landingpage die Startseite.
     const Welcome = Capacitor.isNativePlatform() ? NativeWelcome : Landing;
     return <Welcome consentGiven={consentGiven} onConsentChange={setConsentGiven} onStart={handleStart} />;
   }
 
+  // Live-Vorschau: welcher Zyklustag heute waere, mit den Angaben von eben.
+  const vorschau = lastPeriodStart ? getCycleInfo(lastPeriodStart, cycleLength, new Date(), periodLength) : null;
+  const vorschauPhase = vorschau ? translatePhase(getCyclePhase(vorschau.phase), lang) : null;
+  const koerperOk = requiredBodyDataComplete(bodyDraft) && bodyOutOfRange.length === 0;
+  const entwurf = { ...profile, ...(koerperOk ? resolveBodyData(bodyDraft) : {}), trainingDaysPerWeek, trainingIntensity, lifeStage };
+  const kcal = koerperOk ? getNutritionTargets(entwurf, getLifeStage(lifeStage)).calorieTarget : null;
+
+  const schritt: Record<Exclude<Step, "welcome">, { index?: number; titel: string; unter?: string; zurueck: Step; weiter: () => void; gesperrt?: string }> = {
+    name: { index: 1, titel: t("Wie dürfen wir dich nennen?", lang), unter: t("Nur für die Begrüßung. Der Name bleibt auf deinem Gerät.", lang), zurueck: "welcome", weiter: () => goTo("lifestage") },
+    lifestage: {
+      index: 2,
+      titel: t("In welcher Lebensphase bist du gerade?", lang),
+      unter: t("Dazu zeigt Rhythmus, was die Forschung für diese Jahre weiß.", lang),
+      zurueck: "name",
+      weiter: () => goTo("cycle"),
+    },
+    cycle: {
+      index: 3,
+      titel: t("Wann hat deine letzte Periode begonnen?", lang),
+      unter: t("Damit Rhythmus weiß, in welcher Zyklusphase du heute bist.", lang),
+      zurueck: "lifestage",
+      weiter: () => goTo("body"),
+      gesperrt: lastPeriodStart ? undefined : t("Bitte wähle den ersten Tag deiner letzten Periode – ungefähr genügt.", lang),
+    },
+    body: {
+      index: 4,
+      titel: t("Ein paar Körperdaten", lang),
+      unter: t("Damit Portionsgrößen und Nährstoffziele zu dir passen, nicht zu einer Durchschnittsperson.", lang),
+      zurueck: "cycle",
+      weiter: () => goTo("diet"),
+      gesperrt: koerperOk
+        ? undefined
+        : bodyOutOfRange.length > 0
+          ? t("Ein Wert liegt außerhalb des möglichen Bereichs – bitte noch einmal prüfen.", lang)
+          : t("Gewicht, Größe und Alter braucht Rhythmus für dein Kalorienziel.", lang),
+    },
+    diet: {
+      index: 5,
+      titel: t("Wie ernährst du dich?", lang),
+      unter: t("Rezepte und Einkaufslisten passen sich automatisch an. Du kannst das jederzeit in den Einstellungen ändern.", lang),
+      zurueck: "body",
+      weiter: () => goTo("done"),
+    },
+    done: { titel: "", zurueck: "diet", weiter: () => void finish() },
+  };
+  const aktuell = schritt[step];
+
+  const koerperFeld = (feld: keyof BodyDraft, label: string, wert: BodyValue, setzen: (v: BodyValue) => void, optional?: boolean) => (
+    <div className="field">
+      <label htmlFor={`ob-${feld}`}>{t(label, lang)}</label>
+      <input
+        id={`ob-${feld}`}
+        type="number"
+        inputMode="decimal"
+        value={wert}
+        placeholder={optional ? t("optional", lang) : undefined}
+        onChange={(e) => setzen(e.target.value === "" ? "" : Number(e.target.value))}
+      />
+    </div>
+  );
+
   return (
-    <div className="flex min-h-full flex-col bg-bg px-6 pb-10 pt-14">
-      <div className="mx-auto flex w-full max-w-sm flex-1 flex-col">
+    <div className="onboarding">
+      {step !== "done" && (
+        <div className="ob-kopf">
+          <button type="button" className="bk" onClick={() => goTo(aktuell.zurueck)}>
+            {t("← Zurück", lang)}
+          </button>
+          <div className="ob-sprachen">
+            {(["de", "en", "es"] as const).map((l) => (
+              <button key={l} type="button" onClick={() => saveProfile({ ...profile, language: l })} className={profile.language === l ? "an" : ""} aria-pressed={profile.language === l}>
+                {l.toUpperCase()}
+              </button>
+            ))}
+          </div>
+          <span className="ob-schritt">
+            {t("Schritt", lang)} {aktuell.index} {t("von", lang)} {TOTAL_STEPS}
+          </span>
+        </div>
+      )}
+      {aktuell.index !== undefined && (
+        <div className="ob-fortschritt" aria-hidden="true">
+          {Array.from({ length: TOTAL_STEPS }, (_, i) => (
+            <i key={i} className={i < (aktuell.index ?? 0) ? "an" : ""} />
+          ))}
+        </div>
+      )}
+
+      <div className="ob-inhalt">
+        {step !== "done" && (
+          <>
+            <h1 className="ob-titel">{aktuell.titel}</h1>
+            {aktuell.unter && <p className="ob-unter">{aktuell.unter}</p>}
+          </>
+        )}
+
         {step === "name" && (
-          <StepShell
-            title={t("Wie dürfen wir dich nennen?", lang)}
-            onBack={() => goTo("welcome")}
-            onNext={() => goTo("lifestage")}
-            nextDisabled={false}
-            nextLabel={t("Weiter", lang)}
-            backLabel={t("← Zurück", lang)}
-            stepIndex={1}
-          >
-            <input
-              autoFocus
-              value={name}
-              onChange={(e) => setName(e.target.value)}
-              placeholder={t("Vorname", lang)}
-              className="tinput" style={{ padding: "13px 14px", fontSize: 15 }}
-            />
-          </StepShell>
+          <input
+            autoFocus
+            className="ob-name"
+            value={name}
+            onChange={(e) => setName(e.target.value)}
+            placeholder={t("Vorname", lang)}
+            aria-label={t("Vorname", lang)}
+          />
         )}
 
         {step === "lifestage" && (
-          <StepShell
-            title={t("In welcher Lebensphase bist du gerade?", lang)}
-            subtitle={t("Das bestimmt Trainings- und Ernährungsschwerpunkte.", lang)}
-            onBack={() => goTo("name")}
-            onNext={() => goTo("cycle")}
-            nextLabel={t("Weiter", lang)}
-            backLabel={t("← Zurück", lang)}
-            stepIndex={2}
-          >
-            <div className="flex flex-col gap-3">
-              {LIFE_STAGES.map((s) => (
-                <button
-                  key={s.id}
-                  onClick={() => setLifeStage(s.id)}
-                  className={`optrow ${lifeStage === s.id ? "on" : ""}`}
-                >
-                  <b style={{ display: "flex", justifyContent: "space-between", gap: 10 }}>
-                    {t(s.label, lang)}
-                    <span style={{ fontSize: 11, color: "var(--muted)", fontWeight: 500 }}>{t(s.ageRange, lang)}</span>
+          <div className="ob-karten" role="radiogroup">
+            {LIFE_STAGES.map((st) => (
+              <button key={st.id} type="button" role="radio" aria-checked={lifeStage === st.id} onClick={() => setLifeStage(st.id)} className={`ob-karte ${lifeStage === st.id ? "an" : ""}`}>
+                <span className="rz-text">
+                  <b>
+                    {t(st.label, lang)} <em>{t(st.ageRange, lang)}</em>
                   </b>
-                  <span>{LP_UNTERTITEL[lang][s.id]}</span>
-                </button>
-              ))}
-            </div>
-          </StepShell>
+                  <span>{LP_UNTERTITEL[lang][st.id]}</span>
+                </span>
+                <span className="radio" aria-hidden="true" />
+              </button>
+            ))}
+          </div>
         )}
 
         {step === "cycle" && (
-          <StepShell
-            title={t("Ein Detail zu deinem Zyklus", lang)}
-            subtitle={t("Damit wir wissen, in welcher Zyklusphase du heute bist. Du kannst das jederzeit ändern.", lang)}
-            onBack={() => goTo("lifestage")}
-            onNext={() => goTo("body")}
-            nextDisabled={!lastPeriodStart}
-            nextLabel={t("Weiter", lang)}
-            backLabel={t("← Zurück", lang)}
-            stepIndex={3}
-          >
-            <div className="flex flex-col gap-5">
-              <label className="block">
-                <span className="mb-1.5 block text-sm text-ink-soft">{t("Letzter Periodenbeginn", lang)}</span>
-                <input
-                  type="date"
-                  value={lastPeriodStart}
-                  onChange={(e) => setLastPeriodStart(e.target.value)}
-                  max={toLocalDateKey(new Date())}
-                  className="tinput" style={{ padding: "13px 14px", fontSize: 15 }}
-                />
-              </label>
-              <label className="block">
-                <span className="mb-1.5 block text-sm text-ink-soft">
-                  {t("Durchschnittliche Zykluslänge:", lang)} <strong className="text-ink">{cycleLength} {t("Tage", lang)}</strong>
-                </span>
-                <div className="flex items-center gap-3">
-                  <button
-                    type="button"
-                    onClick={() => setCycleLength((v) => Math.max(21, v - 1))}
-                    className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full border border-ink/15 text-lg text-ink transition-opacity active:opacity-70"
-                    aria-label="−1"
-                  >
-                    −
-                  </button>
-                  <input
-                    type="range"
-                    min={21}
-                    max={40}
-                    step={1}
-                    value={cycleLength}
-                    onChange={(e) => setCycleLength(Number(e.target.value))}
-                    className="w-full accent-accent"
-                    style={{ touchAction: "manipulation" }}
-                  />
-                  <button
-                    type="button"
-                    onClick={() => setCycleLength((v) => Math.min(40, v + 1))}
-                    className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full border border-ink/15 text-lg text-ink transition-opacity active:opacity-70"
-                    aria-label="+1"
-                  >
-                    +
-                  </button>
-                </div>
-              </label>
-              {!lastPeriodStart && (
-                <p className="rounded-lg border border-ink/10 px-3.5 py-2.5 text-xs text-ink-soft">
-                  {t(
-                    "Ohne dieses Datum kann Rhythmus deine Zyklusphase nicht berechnen – und genau daran hängt alles Weitere. Ungefähr genügt, du kannst es jederzeit korrigieren.",
-                    lang,
-                  )}
-                </p>
-              )}
-              {lifeStage === "perimenopause" && (
-                <p className="rounded-lg border border-ink/10 px-3.5 py-2.5 text-xs text-ink-soft" style={{ backgroundColor: "var(--color-phase-luteal-soft)" }}>
-                  {t(
-                    "In der Perimenopause wird der Zyklus oft unregelmäßig – nutze einen groben Schätzwert, du kannst das Datum jederzeit korrigieren.",
-                    lang,
-                  )}
-                </p>
-              )}
+          <>
+            <div className="card">
+              <div className="field" style={{ marginBottom: 14 }}>
+                <label htmlFor="ob-periode">{t("Erster Tag der letzten Periode", lang)}</label>
+                <input id="ob-periode" type="date" value={lastPeriodStart} max={toLocalDateKey(new Date())} onChange={(e) => setLastPeriodStart(e.target.value)} />
+              </div>
+              <ObStepper label={t("Durchschnittliche Zykluslänge", lang)} wert={cycleLength} min={21} max={40} einheit={t("Tage", lang)} onChange={setCycleLength} />
+              <ObStepper label={t("Periodendauer", lang)} wert={periodLength} min={2} max={10} einheit={t("Tage", lang)} onChange={setPeriodLength} />
             </div>
-          </StepShell>
+            {vorschau && vorschauPhase && (
+              <div className="ob-vorschau" style={{ background: phaseStil(vorschau.phase).hero, color: phaseStil(vorschau.phase).schrift }}>
+                <div>
+                  <span>{t("Damit bist du heute an", lang)}</span>
+                  <b>
+                    {t("Zyklustag", lang)} {vorschau.dayOfCycle}
+                  </b>
+                </div>
+                <em>{vorschauPhase.label}</em>
+              </div>
+            )}
+            <p className="hint" style={{ textAlign: "left" }}>
+              {lifeStage === "perimenopause"
+                ? t("In der Perimenopause wird der Zyklus oft unregelmäßig – nutze einen groben Schätzwert, du kannst das Datum jederzeit korrigieren.", lang)
+                : t("Unsicher? Schätze einfach. Sobald du Perioden einträgst, rechnet Rhythmus mit deinen echten Werten.", lang)}
+            </p>
+          </>
         )}
 
         {step === "body" && (
-          <StepShell
-            title={t("Ein paar Körperdaten", lang)}
-            subtitle={t("Damit Portionsgrößen und Nährstoffziele zu dir passen, nicht zu einer Durchschnittsperson.", lang)}
-            onBack={() => goTo("cycle")}
-            onNext={() => goTo("diet")}
-            nextDisabled={!requiredBodyDataComplete(bodyDraft) || bodyOutOfRange.length > 0}
-            nextLabel={t("Weiter", lang)}
-            backLabel={t("← Zurück", lang)}
-            stepIndex={4}
-          >
-            <div className="flex flex-col gap-5">
-              <div className="grid grid-cols-2 gap-3">
-                <label className="block">
-                  <span className="mb-1.5 block text-sm text-ink-soft">{t("Gewicht (kg)", lang)}</span>
-                  <input
-                    type="number"
-                    value={weightKg}
-                    onChange={(e) => setWeightKg(e.target.value === "" ? "" : Number(e.target.value))}
-                    min={30}
-                    max={250}
-                    className="tinput" style={{ padding: "13px 14px", fontSize: 15 }}
-                  />
-                </label>
-                <label className="block">
-                  <span className="mb-1.5 block text-sm text-ink-soft">{t("Größe (cm)", lang)}</span>
-                  <input
-                    type="number"
-                    value={heightCm}
-                    onChange={(e) => setHeightCm(e.target.value === "" ? "" : Number(e.target.value))}
-                    min={120}
-                    max={220}
-                    className="tinput" style={{ padding: "13px 14px", fontSize: 15 }}
-                  />
-                </label>
+          <>
+            <div className="card">
+              <div className="fieldgrid">
+                {koerperFeld("weightKg", "Gewicht (kg)", weightKg, setWeightKg)}
+                {koerperFeld("heightCm", "Größe (cm)", heightCm, setHeightCm)}
+                {koerperFeld("age", "Alter", age, setAge)}
+                {koerperFeld("targetWeightKg", "Zielgewicht (kg)", targetWeightKg, setTargetWeightKg, true)}
               </div>
-              <div className="grid grid-cols-2 gap-3">
-                <label className="block">
-                  <span className="mb-1.5 block text-sm text-ink-soft">{t("Alter", lang)}</span>
-                  <input
-                    type="number"
-                    value={age}
-                    onChange={(e) => setAge(e.target.value === "" ? "" : Number(e.target.value))}
-                    min={12}
-                    max={99}
-                    className="tinput" style={{ padding: "13px 14px", fontSize: 15 }}
-                  />
-                </label>
-                <label className="block">
-                  <span className="mb-1.5 block text-sm text-ink-soft">{t("Zielgewicht (kg)", lang)}</span>
-                  <input
-                    type="number"
-                    value={targetWeightKg}
-                    onChange={(e) => setTargetWeightKg(e.target.value === "" ? "" : Number(e.target.value))}
-                    min={30}
-                    max={250}
-                    className="tinput" style={{ padding: "13px 14px", fontSize: 15 }}
-                  />
-                </label>
-              </div>
-              <p className="text-xs text-ink-soft">
+              <p className="hint" style={{ textAlign: "left", marginBottom: 0 }}>
                 {t("Kein Zielgewicht im Kopf? Lass das Feld einfach leer – dann rechnet Rhythmus mit deinem aktuellen Gewicht.", lang)}
               </p>
-              {bodyOutOfRange.length > 0 && (
-                <p
-                  className="rounded-lg px-3.5 py-2.5 text-xs"
-                  style={{ background: "var(--tint-coral)", color: "var(--coral-text)" }}
-                >
-                  {t("Ein Wert liegt außerhalb des möglichen Bereichs – bitte noch einmal prüfen.", lang)}
-                </p>
-              )}
-              {!requiredBodyDataComplete(bodyDraft) && bodyOutOfRange.length === 0 && (
-                <p className="rounded-lg border border-ink/10 px-3.5 py-2.5 text-xs text-ink-soft">
-                  {t(
-                    "Gewicht, Größe und Alter braucht Rhythmus, um dein Kalorien- und Proteinziel zu berechnen. Ohne sie stünden dort Werte, die zu einer fremden Person gehören.",
-                    lang,
-                  )}
-                </p>
-              )}
-              <div className="border-t border-ink/10 pt-5">
-                <span className="mb-1.5 block text-sm font-semibold uppercase tracking-wide text-ink-soft">
-                  {t("Training", lang)}
-                </span>
-                <label className="mt-3 block">
-                  <span className="mb-1.5 block text-sm text-ink-soft">
-                    {t("Trainingstage pro Woche:", lang)} <strong className="text-ink">{trainingDaysPerWeek}</strong>
-                  </span>
-                  <div className="flex items-center gap-3">
-                    <button
-                      type="button"
-                      onClick={() => setTrainingDaysPerWeek((v) => Math.max(0, v - 1))}
-                      className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full border border-ink/15 text-lg text-ink transition-opacity active:opacity-70"
-                      aria-label="−1"
-                    >
-                      −
-                    </button>
-                    <input
-                      type="range"
-                      min={0}
-                      max={7}
-                      step={1}
-                      value={trainingDaysPerWeek}
-                      onChange={(e) => setTrainingDaysPerWeek(Number(e.target.value))}
-                      className="w-full accent-accent"
-                      style={{ touchAction: "manipulation" }}
-                    />
-                    <button
-                      type="button"
-                      onClick={() => setTrainingDaysPerWeek((v) => Math.min(7, v + 1))}
-                      className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full border border-ink/15 text-lg text-ink transition-opacity active:opacity-70"
-                      aria-label="+1"
-                    >
-                      +
-                    </button>
-                  </div>
-                </label>
-                <div className="mt-4">
-                  <span className="mb-1.5 block text-sm text-ink-soft">{t("Trainingsintensität", lang)}</span>
-                  <div className="flex gap-2">
-                    {INTENSITY_OPTIONS.map((i) => (
-                      <button
-                        key={i}
-                        onClick={() => setTrainingIntensity(i)}
-                        className={`optbtn ${trainingIntensity === i ? "on" : ""}`}
-                        style={{ padding: "11px 4px", fontSize: 13 }}
-                      >
-                        {t(INTENSITY_LABEL_DE[i], lang)}
-                      </button>
-                    ))}
-                  </div>
-                </div>
-                <p className="infobox">
-                  {t("Aktivitätsfaktor", lang)}: <strong className="text-ink">{getActivityFactor(trainingDaysPerWeek, trainingIntensity).toFixed(2)}×</strong>
-                  <br />
-                  {t("Wird automatisch aus deinen Trainingsangaben berechnet und fließt in dein Kalorienziel ein.", lang)}
-                </p>
-                <p className="mt-4 rounded-lg bg-surface px-3.5 py-2.5 text-xs text-ink-soft">
-                  {t(
-                    "Übungen pro Tag anpassen kannst du später jederzeit auf der Sport-Seite – direkt bei den Übungen, die du ändern möchtest.",
-                    lang,
-                  )}
-                </p>
+            </div>
+            <div className="slabel">{t("Training", lang)}</div>
+            <div className="card">
+              <ObStepper label={t("Trainingstage pro Woche", lang)} wert={trainingDaysPerWeek} min={0} max={7} einheit="×" onChange={setTrainingDaysPerWeek} />
+              <div className="radio-titel" style={{ marginTop: 14 }}>
+                {t("Trainingsintensität", lang)}
+              </div>
+              <div className="seg" style={{ marginBottom: 0 }}>
+                {INTENSITY_OPTIONS.map((i) => (
+                  <button key={i} type="button" onClick={() => setTrainingIntensity(i)} className={trainingIntensity === i ? "on" : ""}>
+                    {t(INTENSITY_LABEL_DE[i], lang)}
+                  </button>
+                ))}
               </div>
             </div>
-          </StepShell>
+            <div className="ob-kcal">
+              <div>
+                <span>{t("Dein Kalorienziel", lang)}</span>
+                <b>{kcal ? `${kcal} kcal` : "–"}</b>
+              </div>
+              <div>
+                <span>{t("Aktivitätsfaktor", lang)}</span>
+                <b>{getActivityFactor(trainingDaysPerWeek, trainingIntensity).toFixed(2)}×</b>
+              </div>
+            </div>
+          </>
         )}
 
         {step === "diet" && (
-          <StepShell
-            title={t("Wie ernährst du dich?", lang)}
-            subtitle={t("Rezepte und Einkaufslisten passen sich automatisch an. Du kannst das jederzeit in den Einstellungen ändern.", lang)}
-            onBack={() => goTo("body")}
-            onNext={() => goTo("done")}
-            nextLabel={t("Weiter", lang)}
-            backLabel={t("← Zurück", lang)}
-            stepIndex={5}
-          >
-            <div className="flex flex-col gap-3">
-              {DIET_OPTIONS.map((d) => (
-                <button
-                  key={d.id}
-                  onClick={() => setDietType(d.id)}
-                  className={`optrow ${dietType === d.id ? "on" : ""}`}
-                >
+          <div className="ob-karten" role="radiogroup">
+            {DIET_OPTIONS.map((d) => (
+              <button key={d.id} type="button" role="radio" aria-checked={dietType === d.id} onClick={() => setDietType(d.id)} className={`ob-karte ${dietType === d.id ? "an" : ""}`}>
+                <span className="rz-text">
                   <b>{dietLabel(d.id, lang)}</b>
                   <span>{t(d.hint, lang)}</span>
-                </button>
-              ))}
-            </div>
-          </StepShell>
+                </span>
+                <span className="radio" aria-hidden="true" />
+              </button>
+            ))}
+          </div>
         )}
 
         {step === "done" && (
-          <div className="flex flex-1 flex-col items-center justify-center text-center">
-            <div className="mb-6 h-px w-10 bg-accent" />
-            <h1 className="font-serif text-2xl text-ink">{t("Alles bereit", lang)}{name ? `, ${name}` : ""}.</h1>
-            <p className="mt-2 text-ink-soft">{t("Dein Plan für heute ist da.", lang)}</p>
-            <button
-              onClick={finish}
-              className="mt-10 w-full rounded-lg bg-accent py-3.5 font-medium tracking-wide text-accent-ink transition-opacity active:opacity-90"
-            >
-              {t("Los geht's", lang)}
-            </button>
+          <div className="ob-fertig">
+            <div className="ob-haken">
+              <Icon name="check" size={34} strokeWidth={2.6} />
+            </div>
+            <h1 className="ob-titel" style={{ textAlign: "center" }}>
+              {t("Alles bereit", lang)}
+              {name ? `, ${name}` : ""}.
+            </h1>
+            <p className="ob-unter" style={{ textAlign: "center" }}>
+              {t("Dein Plan für heute ist da.", lang)}
+            </p>
+            <div className="card ob-summe">
+              {[
+                [t("Lebensphase", lang), translateLifeStage(getLifeStage(lifeStage), lang).label],
+                [t("Heute", lang), vorschau && vorschauPhase ? `${t("Zyklustag", lang)} ${vorschau.dayOfCycle} · ${vorschauPhase.label}` : "–"],
+                [t("Kalorienziel", lang), kcal ? `${kcal} kcal` : "–"],
+                [t("Training", lang), `${trainingDaysPerWeek}× ${t("pro Woche", lang)} · ${t(INTENSITY_LABEL_DE[trainingIntensity], lang)}`],
+                [t("Ernährung", lang), dietLabel(dietType, lang)],
+              ].map(([k, v]) => (
+                <div key={k} className="ob-summe-zeile">
+                  <span>{k}</span>
+                  <b>{v}</b>
+                </div>
+              ))}
+            </div>
+            <p className="hint">{t("Alles lässt sich später unter Profil → Einstellungen ändern.", lang)}</p>
           </div>
         )}
+      </div>
+
+      <div className="ob-fuss">
+        <button
+          type="button"
+          className={`ob-cta ${aktuell.gesperrt ? "gesperrt" : ""}`}
+          aria-disabled={!!aktuell.gesperrt}
+          onClick={() => (aktuell.gesperrt ? toast(aktuell.gesperrt) : aktuell.weiter())}
+        >
+          {step === "done" ? t("Zu meinem Heute", lang) : t("Weiter", lang)}
+        </button>
       </div>
     </div>
   );
 }
 
-function StepShell({
-  title,
-  subtitle,
-  onBack,
-  onNext,
-  nextDisabled,
-  nextLabel,
-  backLabel,
-  stepIndex,
-  children,
-}: {
-  title: string;
-  subtitle?: string;
-  onBack: () => void;
-  onNext: () => void;
-  nextDisabled?: boolean;
-  nextLabel: string;
-  backLabel: string;
-  /** 1-basiert; zeigt "Schritt N von 5". Ohne Angabe bleibt die Zeile weg. */
-  stepIndex?: number;
-  children: React.ReactNode;
-}) {
-  const { profile, saveProfile } = useAppState();
+function ObStepper({ label, wert, min, max, einheit, onChange }: { label: string; wert: number; min: number; max: number; einheit: string; onChange: (n: number) => void }) {
   return (
-    <div className="flex flex-1 flex-col">
-      <div className="backbar" style={{ padding: "0 0 2px" }}>
-        <button onClick={onBack} className="bk">
-          {backLabel}
-        </button>
-        <div style={{ marginLeft: "auto", display: "flex", gap: 6 }}>
-          {(["de", "en", "es"] as const).map((l) => (
-            <button
-              key={l}
-              type="button"
-              onClick={() => saveProfile({ ...profile, language: l })}
-              className={`chip ${profile.language === l ? "on" : ""}`}
-              style={{ padding: "4px 10px", fontSize: 10 }}
-            >
-              {l.toUpperCase()}
-            </button>
-          ))}
+    <div className="stepslider">
+      <div className="stepslider-kopf">
+        <span>{label}</span>
+        <div className="stepper">
+          <button type="button" aria-label={`${label} −`} onClick={() => onChange(Math.max(min, wert - 1))}>
+            −
+          </button>
+          <b>
+            {wert} {einheit}
+          </b>
+          <button type="button" aria-label={`${label} +`} onClick={() => onChange(Math.min(max, wert + 1))}>
+            +
+          </button>
         </div>
-        <img className="blogo" src="/logo-mark.png" alt="" style={{ marginLeft: 10 }} />
       </div>
-      {stepIndex !== undefined && (
-        // Die Einrichtung hatte keine Fortschrittsanzeige, der Rundgang danach
-        // schon – genau andersherum war es sinnvoll.
-        <div className="stepbar" aria-label={`${t("Schritt", profile.language)} ${stepIndex} ${t("von", profile.language)} ${TOTAL_STEPS}`}>
-          {Array.from({ length: TOTAL_STEPS }, (_, i) => (
-            <i key={i} className={i < stepIndex ? "on" : ""} />
-          ))}
-          <span>
-            {t("Schritt", profile.language)} {stepIndex} {t("von", profile.language)} {TOTAL_STEPS}
-          </span>
-        </div>
-      )}
-      <div className="setttl" style={{ padding: "6px 0 6px" }}>
-        {title}
-      </div>
-      {subtitle && (
-        <div className="shelp" style={{ margin: 0, paddingBottom: 8 }}>
-          {subtitle}
-        </div>
-      )}
-      <div className="mt-4 flex-1">{children}</div>
-      <button onClick={onNext} disabled={nextDisabled} className="savebig" style={{ marginTop: 28 }}>
-        {nextLabel}
-      </button>
+      <input type="range" min={min} max={max} value={wert} aria-label={label} onChange={(e) => onChange(Number(e.target.value))} />
     </div>
   );
 }

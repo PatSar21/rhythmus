@@ -95,6 +95,7 @@ function Shell() {
 
   if (!profile.onboardingComplete) {
     return (
+      <ToastProvider lang={profile.language}>
       <Suspense fallback={<Laden />}>
         <Routes>
           <Route path="/datenschutz" element={<PrivacyPage />} />
@@ -103,6 +104,7 @@ function Shell() {
           <Route path="*" element={<Onboarding />} />
         </Routes>
       </Suspense>
+      </ToastProvider>
     );
   }
 

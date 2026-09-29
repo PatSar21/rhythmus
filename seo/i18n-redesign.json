@@ -686,5 +686,117 @@
  "Die Zeit nach der letzten Periode.": [
   "The time after the last period.",
   "El tiempo después de la última regla."
+ ],
+ "Alles lässt sich später unter Profil → Einstellungen ändern.": [
+  "You can change everything later under Profile → Settings.",
+  "Puedes cambiarlo todo más tarde en Perfil → Ajustes."
+ ],
+ "Bitte bestätige zuerst die Einwilligung.": [
+  "Please confirm your consent first.",
+  "Primero confirma tu consentimiento."
+ ],
+ "Bitte wähle den ersten Tag deiner letzten Periode – ungefähr genügt.": [
+  "Please choose the first day of your last period – roughly is fine.",
+  "Elige el primer día de tu última regla; basta con una fecha aproximada."
+ ],
+ "Damit Rhythmus weiß, in welcher Zyklusphase du heute bist.": [
+  "So Rhythmus knows which cycle phase you are in today.",
+  "Para que Rhythmus sepa en qué fase del ciclo estás hoy."
+ ],
+ "Damit bist du heute an": [
+  "That makes today",
+  "Con esto, hoy estás en el"
+ ],
+ "Dazu zeigt Rhythmus, was die Forschung für diese Jahre weiß.": [
+  "Rhythmus then shows what research knows about these years.",
+  "Rhythmus te muestra lo que sabe la investigación sobre estos años."
+ ],
+ "Dein Kalorienziel": [
+  "Your calorie target",
+  "Tu objetivo de calorías"
+ ],
+ "Durchschnittliche Zykluslänge": [
+  "Average cycle length",
+  "Duración media del ciclo"
+ ],
+ "Erster Tag der letzten Periode": [
+  "First day of your last period",
+  "Primer día de tu última regla"
+ ],
+ "Gewicht, Größe und Alter braucht Rhythmus für dein Kalorienziel.": [
+  "Rhythmus needs weight, height and age for your calorie target.",
+  "Rhythmus necesita peso, altura y edad para tu objetivo de calorías."
+ ],
+ "Ich habe eine Sicherung": [
+  "I have a backup",
+  "Tengo una copia de seguridad"
+ ],
+ "Nur für die Begrüßung. Der Name bleibt auf deinem Gerät.": [
+  "Only for the greeting. Your name stays on your device.",
+  "Solo para el saludo. Tu nombre se queda en tu dispositivo."
+ ],
+ "Ohne Konto. Deine Daten bleiben auf diesem Gerät.": [
+  "No account. Your data stays on this device.",
+  "Sin cuenta. Tus datos se quedan en este dispositivo."
+ ],
+ "Unsicher? Schätze einfach. Sobald du Perioden einträgst, rechnet Rhythmus mit deinen echten Werten.": [
+  "Not sure? Just estimate. Once you log periods, Rhythmus uses your real values.",
+  "¿No estás segura? Calcula a ojo. En cuanto anotes tus reglas, Rhythmus usará tus valores reales."
+ ],
+ "Wann hat deine letzte Periode begonnen?": [
+  "When did your last period start?",
+  "¿Cuándo empezó tu última regla?"
+ ],
+ "Zu meinem Heute": [
+  "Go to my Today",
+  "Ir a mi Hoy"
+ ],
+ "Zyklus, Training und Ernährung an einem Ort. Auf Basis dessen, was die Forschung weiß, und deiner eigenen Einträge.": [
+  "Cycle, training and nutrition in one place. Based on what research knows and on your own entries.",
+  "Ciclo, entrenamiento y alimentación en un solo lugar. Basado en lo que sabe la investigación y en tus propias anotaciones."
+ ],
+ "optional": [
+  "optional",
+  "opcional"
+ ],
+ "pro Woche": [
+  "per week",
+  "por semana"
+ ],
+ "Dein Zyklus.": [
+  "Your cycle.",
+  "Tu ciclo."
+ ],
+ "Dein Rhythmus.": [
+  "Your rhythm.",
+  "Tu ritmo."
+ ],
+ "Zyklus verstehen": [
+  "Understand your cycle",
+  "Entiende tu ciclo"
+ ],
+ "Phasen, Prognosen und Symptome im Blick.": [
+  "Phases, forecasts and symptoms at a glance.",
+  "Fases, previsiones y síntomas de un vistazo."
+ ],
+ "Training, das zu dir passt": [
+  "Training that suits you",
+  "Entrenamiento a tu medida"
+ ],
+ "Dein Wochenplan, jederzeit anpassbar.": [
+  "Your weekly plan, adjustable any time.",
+  "Tu plan semanal, ajustable cuando quieras."
+ ],
+ "Essen mit System": [
+  "Food with a system",
+  "Comer con método"
+ ],
+ "Rezepte und Einkaufsliste für jeden Tag.": [
+  "Recipes and a shopping list for every day.",
+  "Recetas y lista de la compra para cada día."
+ ],
+ "Jetzt starten": [
+  "Start now",
+  "Empezar ahora"
  ]
 }
