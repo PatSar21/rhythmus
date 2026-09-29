@@ -43,7 +43,7 @@ export default function SupplementsPage() {
     phaseInfo: translatePhase(getCyclePhase(n.phase), lang),
   }));
 
-  const cycleParams = getEffectiveCycleParams(profile.lastPeriodStart, profile.cycleLength, periodLogs);
+  const cycleParams = getEffectiveCycleParams(profile.lastPeriodStart, profile.cycleLength, periodLogs, profile.periodLength);
   const { phase: phaseId } = getCycleInfo(
     cycleParams.lastPeriodStart,
     cycleParams.cycleLength,

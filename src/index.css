@@ -4056,3 +4056,289 @@ details.why[open] > summary::after {
   width: 36px;
   height: 40px;
 }
+
+/* ---------- Einstellungen (Handoff v4) ---------- */
+.auto-gespeichert {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 0 16px 8px;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--green);
+}
+.auto-gespeichert i {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--green);
+}
+.sprungleiste {
+  position: sticky;
+  top: env(safe-area-inset-top, 0px);
+  z-index: 20;
+  display: flex;
+  gap: 8px;
+  overflow-x: auto;
+  padding: 8px 16px 10px;
+  background: color-mix(in srgb, var(--cream) 96%, transparent);
+  scrollbar-width: none;
+}
+.sprungleiste::-webkit-scrollbar {
+  display: none;
+}
+.sprungleiste .chip {
+  min-height: 38px;
+  flex-shrink: 0;
+  font-size: 13.5px;
+}
+.einstellungen section {
+  scroll-margin-top: 104px;
+}
+.einstellungen .slabel {
+  margin-top: 24px;
+}
+.einstellungen section:first-child .slabel {
+  margin-top: 8px;
+}
+.radio-titel {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--muted);
+  margin: 0 0 8px;
+}
+.radioliste {
+  padding-top: 12px;
+  padding-bottom: 4px;
+}
+.radiozeile {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px;
+  margin: 0 -12px;
+  width: calc(100% + 24px);
+  border: none;
+  border-bottom: 1px solid var(--line);
+  background: none;
+  font-family: inherit;
+  text-align: left;
+  cursor: pointer;
+  color: var(--ink);
+}
+.radiozeile:last-child {
+  border-bottom: none;
+}
+.radiozeile.an {
+  background: var(--tint-rose);
+  border-radius: 14px;
+}
+.rz-text {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+.rz-text b {
+  font-size: 15px;
+  font-weight: 700;
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+}
+.rz-text b em {
+  font-style: normal;
+  font-size: 12.5px;
+  font-weight: 600;
+  color: var(--muted-2);
+}
+.rz-text > span {
+  font-size: 13px;
+  line-height: 1.45;
+  color: var(--muted-2);
+}
+.radio {
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  border: 2px solid var(--box);
+  flex-shrink: 0;
+  position: relative;
+}
+.radiozeile.an .radio {
+  border-color: var(--coral);
+}
+.radiozeile.an .radio::after {
+  content: "";
+  position: absolute;
+  inset: 3px;
+  border-radius: 50%;
+  background: var(--coral);
+}
+.stepslider + .stepslider {
+  margin-top: 14px;
+}
+.stepslider-kopf {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--ink);
+}
+.stepslider input[type="range"] {
+  width: 100%;
+  margin-top: 8px;
+  accent-color: var(--coral);
+  min-height: 28px;
+}
+.bmi-zeile {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 12px;
+  padding: 12px 14px;
+  border-radius: 14px;
+  background: #f6f0f8;
+  font-size: 14px;
+  color: var(--ink);
+}
+:root[data-theme="dark"] .bmi-zeile {
+  background: var(--pill-bg);
+}
+.live-kacheln {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+}
+.live-kacheln div {
+  border-radius: 16px;
+  padding: 12px 14px;
+}
+.live-kacheln b {
+  display: block;
+  font-size: 20px;
+  font-weight: 700;
+  color: var(--ink);
+}
+.live-kacheln span {
+  font-size: 12.5px;
+  color: var(--muted);
+}
+.share-btn + .share-btn,
+.savebig + .share-btn {
+  margin-top: 8px;
+}
+.loeschen-start {
+  width: 100%;
+  min-height: 48px;
+  border-radius: 14px;
+  border: 1.5px solid rgba(179, 38, 30, 0.25);
+  background: var(--card);
+  color: var(--danger);
+  font-family: inherit;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+}
+.loeschen-bestaetigen {
+  background: var(--tint-coral);
+  border-radius: 18px;
+  padding: 16px;
+}
+.loeschen-bestaetigen b {
+  font-size: 15px;
+  color: var(--ink);
+}
+.loeschen-bestaetigen p {
+  font-size: 13px;
+  line-height: 1.5;
+  color: var(--ink);
+  margin: 6px 0 0;
+}
+.loeschen-knopf {
+  flex: 1;
+  min-height: 48px;
+  border-radius: 14px;
+  border: none;
+  background: var(--danger);
+  color: #fff;
+  font-family: inherit;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+}
+button.setrow2 {
+  border-bottom: 1px solid var(--line);
+}
+
+/* ---------- Profil (Handoff v4) ---------- */
+.card.profhead {
+  text-align: center;
+  padding: 20px 16px;
+}
+.profhead span {
+  display: block;
+  margin-top: 2px;
+}
+.prof-chips {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+  margin-top: 14px;
+}
+.prof-chips a {
+  min-height: 36px;
+  display: inline-flex;
+  align-items: center;
+  padding: 0 14px;
+  border-radius: 99px;
+  background: var(--grad-cta);
+  color: #fff;
+  font-size: 13px;
+  font-weight: 700;
+  text-decoration: none;
+}
+.sicherung-zeile {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  border-radius: 18px;
+  padding: 12px 14px;
+  margin-bottom: 12px;
+}
+.sicherung-zeile.rot {
+  background: var(--tint-coral);
+}
+.sicherung-zeile.gruen {
+  background: var(--tint-green);
+}
+.sicherung-zeile b {
+  display: block;
+  font-size: 14px;
+  color: var(--ink);
+}
+.sicherung-zeile span {
+  font-size: 12.5px;
+  color: var(--muted);
+}
+.sicherung-zeile .knopf {
+  text-decoration: none;
+}
+.text-knopf {
+  display: block;
+  margin: 4px auto 0;
+  min-height: 44px;
+  background: none;
+  border: none;
+  font-family: inherit;
+  font-size: 13px;
+  color: var(--muted-2);
+  text-decoration: underline;
+  cursor: pointer;
+}

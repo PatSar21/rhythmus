@@ -594,5 +594,97 @@
  "pro Seite": [
   "per side",
   "por lado"
+ ],
+ "Abschnitte": [
+  "Sections",
+  "Secciones"
+ ],
+ "Deine Daten liegen nur auf diesem Gerät.": [
+  "Your data is only on this device.",
+  "Tus datos están solo en este dispositivo."
+ ],
+ "Gesichert am": [
+  "Backed up on",
+  "Copia del"
+ ],
+ "Rhythmus ist kein Medizinprodukt und stellt keine Diagnosen.": [
+  "Rhythmus is not a medical device and does not diagnose.",
+  "Rhythmus no es un producto sanitario y no hace diagnósticos."
+ ],
+ "Sichern": [
+  "Back up",
+  "Guardar copia"
+ ],
+ "Sprache & Darstellung": [
+  "Language & appearance",
+  "Idioma y apariencia"
+ ],
+ "Trainingstage pro Woche": [
+  "Training days per week",
+  "Días de entrenamiento por semana"
+ ],
+ "Zielgewicht": [
+  "Target weight",
+  "Peso objetivo"
+ ],
+ "ohne Konto": [
+  "no account",
+  "sin cuenta"
+ ],
+ "Änderungen werden automatisch gespeichert": [
+  "Changes are saved automatically",
+  "Los cambios se guardan automáticamente"
+ ],
+ "Über Rhythmus": [
+  "About Rhythmus",
+  "Sobre Rhythmus"
+ ],
+ "Profil": [
+  "Profile",
+  "Perfil"
+ ],
+ "Sicherung": [
+  "Backup",
+  "Copia"
+ ],
+ "Daten": [
+  "Data",
+  "Datos"
+ ],
+ "Über": [
+  "About",
+  "Acerca de"
+ ],
+ "Sprache": [
+  "Language",
+  "Idioma"
+ ],
+ "← Profil": [
+  "← Profile",
+  "← Perfil"
+ ],
+ "Kalorienziel": [
+  "Calorie target",
+  "Objetivo de calorías"
+ ],
+ "Aktivitätsfaktor": [
+  "Activity factor",
+  "Factor de actividad"
+ ],
+ "Die Jahre, in denen Knochen- und Muskelmasse aufgebaut werden.": [
+  "The years in which bone and muscle mass are built.",
+  "Los años en los que se forma la masa ósea y muscular."
+ ],
+ "Die Jahre, in denen Schwangerschaft und Stillzeit ein Thema sein können.": [
+  "The years in which pregnancy and breastfeeding can be relevant.",
+  "Los años en los que el embarazo y la lactancia pueden ser un tema."
+ ],
+ "Die Jahre vor der letzten Periode – Zyklen werden oft unregelmäßiger.": [
+  "The years before the last period – cycles often become less regular.",
+  "Los años antes de la última regla: los ciclos suelen volverse irregulares."
+ ],
+ "Die Zeit nach der letzten Periode.": [
+  "The time after the last period.",
+  "El tiempo después de la última regla."
  ]
 }

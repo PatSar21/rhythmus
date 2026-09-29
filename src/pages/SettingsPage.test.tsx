@@ -54,7 +54,7 @@ describe("Einstellungen — Berechtigung für Benachrichtigungen", () => {
     berechtigung.wert = "prompt";
     zeigeEinstellungen();
     // Erst abwarten, bis der Zustand aus dem Effekt angekommen ist …
-    await waitFor(() => expect(screen.getByText("Erinnerungen")).toBeTruthy());
+    await waitFor(() => expect(screen.getAllByText("Erinnerungen").length).toBeGreaterThan(0));
     // … dann darf die Warnung trotzdem nicht dastehen.
     expect(screen.queryByText(WARNUNG)).toBeNull();
   });
@@ -68,7 +68,7 @@ describe("Einstellungen — Berechtigung für Benachrichtigungen", () => {
   it("warnt nicht, wenn die Erlaubnis erteilt ist", async () => {
     berechtigung.wert = "granted";
     zeigeEinstellungen();
-    await waitFor(() => expect(screen.getByText("Erinnerungen")).toBeTruthy());
+    await waitFor(() => expect(screen.getAllByText("Erinnerungen").length).toBeGreaterThan(0));
     expect(screen.queryByText(WARNUNG)).toBeNull();
   });
 

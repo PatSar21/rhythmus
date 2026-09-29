@@ -378,12 +378,14 @@ export function getEffectiveCycleParams(
   fallbackLastPeriodStart: string,
   fallbackCycleLength: number,
   logs: PeriodLog[],
+  /** Periodendauer aus den Einstellungen, bis die eigene Historie eine liefert. */
+  fallbackPeriodLength = 5,
 ): EffectiveCycleParams {
   const sorted = [...logs].sort((a, b) => a.startDate.localeCompare(b.startDate));
   const latest = sorted[sorted.length - 1];
   return {
     lastPeriodStart: latest ? latest.startDate : fallbackLastPeriodStart,
     cycleLength: computeAverageCycleLength(sorted, fallbackCycleLength),
-    menstruationLength: computeAverageMenstruationLength(sorted, 5),
+    menstruationLength: computeAverageMenstruationLength(sorted, fallbackPeriodLength),
   };
 }

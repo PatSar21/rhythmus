@@ -82,7 +82,7 @@ export default function CyclePage() {
     window.scrollTo(0, 0);
   }
 
-  const cycleParams = getEffectiveCycleParams(profile.lastPeriodStart, profile.cycleLength, periodLogs);
+  const cycleParams = getEffectiveCycleParams(profile.lastPeriodStart, profile.cycleLength, periodLogs, profile.periodLength);
   const { dayOfCycle, phase: currentPhaseId } = getCycleInfo(
     cycleParams.lastPeriodStart,
     cycleParams.cycleLength,

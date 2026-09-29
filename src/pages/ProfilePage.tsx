@@ -4,61 +4,96 @@ import { de, enUS, es } from "date-fns/locale";
 import { useAppState } from "../context/AppState";
 import { getEffectiveCycleParams, parseLocalDateKey } from "../lib/cycle";
 import { getLifeStage, translateLifeStage } from "../lib/content";
-import { dietLabel, getNutritionTargets } from "../lib/nutrition";
+import { dietLabel, getActivityFactor, getNutritionTargets } from "../lib/nutrition";
 import { AppScreen } from "../components/AppScreen";
+import { Icon, type IconName } from "../components/icons";
 import { t, datePattern } from "../lib/i18n";
 import { letzteManuelleSicherung, sicherungsHinweis } from "../lib/backup";
 
+/**
+ * Profil (Handoff v4): Kopfkarte mit Chips, Sicherungszeile, Zyklus- und
+ * Koerperdaten. "Anpassen" springt direkt zum passenden Abschnitt der
+ * Einstellungen.
+ */
 export default function ProfilePage() {
   const { profile, periodLogs, checkIns, trainingLogs, signOut, session } = useAppState();
-  const hinweis = sicherungsHinweis(
-    letzteManuelleSicherung(),
-    new Date(),
-    periodLogs.length + checkIns.length + trainingLogs.length,
-  );
+  const hinweis = sicherungsHinweis(letzteManuelleSicherung(), new Date(), periodLogs.length + checkIns.length + trainingLogs.length);
+  const letzte = letzteManuelleSicherung();
   const lang = profile.language;
   const locale = lang === "en" ? enUS : lang === "es" ? es : de;
-  const cycleParams = getEffectiveCycleParams(profile.lastPeriodStart, profile.cycleLength, periodLogs);
+  const cycleParams = getEffectiveCycleParams(profile.lastPeriodStart, profile.cycleLength, periodLogs, profile.periodLength);
   const lifeStage = translateLifeStage(getLifeStage(profile.lifeStage), lang);
   const targets = getNutritionTargets(profile, getLifeStage(profile.lifeStage));
+  const faktor = getActivityFactor(profile.trainingDaysPerWeek, profile.trainingIntensity);
   const initial = (profile.name || "?").trim().charAt(0).toUpperCase();
   const memberSince = session?.user.created_at ? new Date(session.user.created_at) : null;
 
+  const links: { to: string; icon: IconName; label: string }[] = [
+    { to: "/einstellungen", icon: "gear", label: "Alle Einstellungen" },
+    { to: "/ernaehrung?tab=woche", icon: "calendar", label: "Wochenübersicht" },
+    { to: "/hilfe", icon: "chat", label: "Hilfe & FAQ" },
+    { to: "/datenschutz", icon: "lock", label: "Datenschutzerklärung" },
+  ];
+
   return (
-    <AppScreen title={t("Profil", lang)} greeting={t("Deine Angaben", lang)}>
-      <div className="profhead">
+    <AppScreen title={t("Profil", lang)} greeting={t("Einstellungen", lang)}>
+      <div className="card profhead">
         <div className="pav">{initial}</div>
         <b>{profile.name || t("Ohne Namen", lang)}</b>
-        {memberSince && (
-          <span>
-            {t("Dabei seit", lang)} {format(memberSince, datePattern("MMMM yyyy", lang), { locale })}
-          </span>
-        )}
+        <span>
+          {memberSince && `${t("Dabei seit", lang)} ${format(memberSince, datePattern("MMMM yyyy", lang), { locale })} · `}
+          {t("ohne Konto", lang)}
+        </span>
+        <div className="prof-chips">
+          <Link to="/einstellungen#profil">{lifeStage.label}</Link>
+          <Link to="/einstellungen#ernaehrung">{dietLabel(profile.dietType, lang)}</Link>
+          <Link to="/einstellungen#training">
+            {profile.trainingDaysPerWeek}× {t("Training", lang)}
+          </Link>
+        </div>
       </div>
 
-      {hinweis.faellig && (
-        <Link to="/einstellungen#sicherung" className="card backupnote" style={{ display: "block", textDecoration: "none" }}>
-          <div className="row" style={{ borderBottom: "none", padding: 0 }}>
-            <div className="dot ic-orange">💾</div>
-            <div className="t">
-              <b>
-                {hinweis.tage === null
-                  ? t("Noch keine Sicherung heruntergeladen", lang)
-                  : lang === "en"
-                    ? `Last backup ${hinweis.tage} days ago`
-                    : lang === "es"
-                      ? `Última copia hace ${hinweis.tage} días`
-                      : `Letzte Sicherung vor ${hinweis.tage} Tagen`}
-              </b>
-              <span>{t("Deine Daten liegen nur auf diesem Gerät. Eine Sicherung schützt sie beim Handywechsel.", lang)}</span>
-            </div>
-            <div className="meta">→</div>
+      {hinweis.faellig ? (
+        <div className="sicherung-zeile rot">
+          <div>
+            <b>
+              {hinweis.tage === null
+                ? t("Noch keine Sicherung heruntergeladen", lang)
+                : lang === "en"
+                  ? `Last backup ${hinweis.tage} days ago`
+                  : lang === "es"
+                    ? `Última copia hace ${hinweis.tage} días`
+                    : `Letzte Sicherung vor ${hinweis.tage} Tagen`}
+            </b>
+            <span>{t("Deine Daten liegen nur auf diesem Gerät.", lang)}</span>
           </div>
-        </Link>
+          <Link to="/einstellungen#sicherung" className="knopf dunkel">
+            {t("Sichern", lang)}
+          </Link>
+        </div>
+      ) : (
+        letzte && (
+          <div className="sicherung-zeile gruen">
+            <div>
+              <b>
+                {t("Gesichert am", lang)} {format(new Date(letzte), datePattern("d. MMMM", lang), { locale })} ✓
+              </b>
+              <span>{t("Deine Daten liegen nur auf diesem Gerät.", lang)}</span>
+            </div>
+            <Link to="/einstellungen#sicherung" className="knopf hell">
+              {t("Sichern", lang)}
+            </Link>
+          </div>
+        )
       )}
 
       <div className="card">
-        <div className="card-h">{t("Zyklus-Daten", lang)}</div>
+        <div className="card-h">
+          {t("Zyklus-Daten", lang)}
+          <Link to="/einstellungen#zyklus" className="edit">
+            {t("Anpassen", lang)}
+          </Link>
+        </div>
         <div className="row">
           <div className="t">
             <b>{t("Zykluslänge", lang)}</b>
@@ -87,13 +122,18 @@ export default function ProfilePage() {
       <div className="card">
         <div className="card-h">
           {t("Körperdaten", lang)}
-          <Link to="/einstellungen" className="edit">
+          <Link to="/einstellungen#koerper" className="edit">
             {t("Anpassen", lang)}
           </Link>
         </div>
         <div className="row">
           <div className="t">
             <b>{t("Gewicht", lang)}</b>
+            {profile.targetWeightKg && profile.targetWeightKg !== profile.weightKg ? (
+              <span>
+                {t("Zielgewicht", lang)} {profile.targetWeightKg} kg
+              </span>
+            ) : null}
           </div>
           <div className="meta">{profile.weightKg} kg</div>
         </div>
@@ -110,44 +150,33 @@ export default function ProfilePage() {
           </div>
           <div className="meta">{targets.bmi.toFixed(1)}</div>
         </div>
-      </div>
-
-      <div className="card">
-        <div className="card-h">{t("Dein Profil", lang)}</div>
-        <div className="chips">
-          <div className="chip on">{lifeStage.label}</div>
-          <div className="chip on">{dietLabel(profile.dietType, lang)}</div>
-          <div className="chip on">
-            {profile.trainingDaysPerWeek}× {t("Training", lang)}
+        <div className="row">
+          <div className="t">
+            <b>{t("Kalorienziel", lang)}</b>
+            <span>
+              {t("Aktivitätsfaktor", lang)} {faktor.toFixed(2)}×
+            </span>
+          </div>
+          <div className="meta">
+            {targets.calorieTarget} {t("kcal", lang)}
           </div>
         </div>
       </div>
 
-      <div className="card">
-        <div className="card-h">{t("Einstellungen", lang)}</div>
-        <Link to="/einstellungen" className="setrow2">
-          <div className="si ic-coral">⚙️</div>
-          {t("Alle Einstellungen", lang)}
-          <span className="chev">›</span>
-        </Link>
-        <Link to="/woche" className="setrow2">
-          <div className="si ic-orange">📅</div>
-          {t("Wochenübersicht", lang)}
-          <span className="chev">›</span>
-        </Link>
-        <Link to="/hilfe" className="setrow2">
-          <div className="si ic-blue">💬</div>
-          {t("Hilfe & FAQ", lang)}
-          <span className="chev">›</span>
-        </Link>
-        <Link to="/datenschutz" className="setrow2">
-          <div className="si ic-purple">🔒</div>
-          {t("Datenschutzerklärung", lang)}
-          <span className="chev">›</span>
-        </Link>
+      <div className="card" style={{ paddingTop: 4, paddingBottom: 4 }}>
+        {links.map((l) => (
+          <Link key={l.to} to={l.to} className="setrow2">
+            <div className="si ic-lila">
+              <Icon name={l.icon} size={18} />
+            </div>
+            {t(l.label, lang)}
+            <Icon name="chevron" size={16} className="chev" />
+          </Link>
+        ))}
       </div>
 
-      <button className="share-btn" onClick={() => signOut()}>
+      <p className="hint">{t("Rhythmus ist kein Medizinprodukt und stellt keine Diagnosen.", lang)}</p>
+      <button type="button" className="text-knopf" onClick={() => signOut()}>
         {t("Zum Startbildschirm", lang)}
       </button>
     </AppScreen>

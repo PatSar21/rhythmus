@@ -61,7 +61,7 @@ export default function Today() {
     symptomLogs,
   } = useAppState();
   const lang = profile.language;
-  const cycleParams = getEffectiveCycleParams(profile.lastPeriodStart, profile.cycleLength, periodLogs);
+  const cycleParams = getEffectiveCycleParams(profile.lastPeriodStart, profile.cycleLength, periodLogs, profile.periodLength);
   const { dayOfCycle, phase: phaseId } = getCycleInfo(
     cycleParams.lastPeriodStart,
     cycleParams.cycleLength,

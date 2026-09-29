@@ -90,6 +90,8 @@ export interface UserProfile {
   lifeStage: LifeStageId;
   lastPeriodStart: string; // ISO date
   cycleLength: number;
+  /** Periodendauer in Tagen (2–10), Startwert bis zur eigenen Historie. Aeltere Profile haben ihn nicht: dann 5. */
+  periodLength?: number;
   dietType: DietType;
   weightKg: number;
   heightCm: number;

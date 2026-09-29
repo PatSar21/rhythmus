@@ -26,7 +26,7 @@ export interface Wochentag {
  */
 export function usePhaseAm(): (datum: Date) => CyclePhase {
   const { profile, periodLogs } = useAppState();
-  const cycleParams = getEffectiveCycleParams(profile.lastPeriodStart, profile.cycleLength, periodLogs);
+  const cycleParams = getEffectiveCycleParams(profile.lastPeriodStart, profile.cycleLength, periodLogs, profile.periodLength);
   return (datum: Date) =>
     getCyclePhase(
       getCycleInfo(cycleParams.lastPeriodStart, cycleParams.cycleLength, datum, cycleParams.menstruationLength, periodLogs)

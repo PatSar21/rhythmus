@@ -91,7 +91,7 @@ export default function NutritionPage() {
   }
 
   const lifeStage = translateLifeStage(getLifeStage(profile.lifeStage), lang);
-  const cycleParams = getEffectiveCycleParams(profile.lastPeriodStart, profile.cycleLength, periodLogs);
+  const cycleParams = getEffectiveCycleParams(profile.lastPeriodStart, profile.cycleLength, periodLogs, profile.periodLength);
   const { phase: phaseId } = getCycleInfo(
     cycleParams.lastPeriodStart,
     cycleParams.cycleLength,

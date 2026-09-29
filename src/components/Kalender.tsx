@@ -70,7 +70,7 @@ export function Kalender() {
   const monthStart = startOfMonth(monthCursor);
   const days = eachDayOfInterval({ start: monthStart, end: endOfMonth(monthCursor) });
   const leadingBlanks = (getDay(monthStart) + 6) % 7;
-  const cycleParams = getEffectiveCycleParams(profile.lastPeriodStart, profile.cycleLength, periodLogs);
+  const cycleParams = getEffectiveCycleParams(profile.lastPeriodStart, profile.cycleLength, periodLogs, profile.periodLength);
   const infoAm = (d: Date) =>
     getCycleInfo(cycleParams.lastPeriodStart, cycleParams.cycleLength, d, cycleParams.menstruationLength, periodLogs);
 

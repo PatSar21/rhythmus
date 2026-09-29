@@ -25,7 +25,7 @@ export default function BerichtPage() {
   const [pdf, setPdf] = useState<Uint8Array | null>(null);
 
   const bericht = useMemo(() => baueZyklusbericht(periodLogs, symptomLogs, zeitraum), [periodLogs, symptomLogs, zeitraum]);
-  const cycleParams = getEffectiveCycleParams(profile.lastPeriodStart, profile.cycleLength, periodLogs);
+  const cycleParams = getEffectiveCycleParams(profile.lastPeriodStart, profile.cycleLength, periodLogs, profile.periodLength);
   const jetzt = new Date();
   const dateiname = `Zyklusbericht_${opt.name && profile.name ? profile.name.replace(/[^\p{L}\p{N}-]+/gu, "_") + "_" : ""}${jetzt.getFullYear()}-${String(jetzt.getMonth() + 1).padStart(2, "0")}.pdf`;
   const zeitraumText =
