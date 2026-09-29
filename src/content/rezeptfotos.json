@@ -1,934 +1,1400 @@
 {
  "porridge-mit-leinsamen-und-beeren": {
-  "pexels": 7780028,
-  "status": "passt"
+  "foto": "7780028",
+  "status": "passt",
+  "quelle": "Pexels",
+  "seite": "https://www.pexels.com/photo/7780028/"
  },
  "linsensalat-mit-paprika-und-zitronendressing": {
-  "pexels": 35763746,
-  "status": "ähnlich"
+  "foto": "35763746",
+  "status": "ähnlich",
+  "quelle": "Pexels",
+  "seite": "https://www.pexels.com/photo/35763746/"
  },
  "lachs-mit-brokkoli-und-kurkuma-reis": {
-  "pexels": 1516415,
-  "status": "ähnlich"
+  "foto": "14537684",
+  "status": "ähnlich",
+  "quelle": "Pexels",
+  "seite": "https://www.pexels.com/photo/14537684/"
  },
  "raeuchertofu-mit-brokkoli-und-kurkuma-reis": {
-  "pexels": 6462179,
-  "status": "ähnlich"
+  "foto": "6462179",
+  "status": "ähnlich",
+  "quelle": "Pexels",
+  "seite": "https://www.pexels.com/photo/6462179/"
  },
  "warmes-buchweizen-porridge-mit-zimt-und-granatapfelkernen": {
-  "pexels": 27850094,
-  "status": "passt"
+  "foto": "27850094",
+  "status": "passt",
+  "quelle": "Pexels",
+  "seite": "https://www.pexels.com/photo/27850094/"
  },
  "rote-bete-kichererbsen-salat-mit-feta-und-walnuessen": {
-  "pexels": 28467237,
-  "status": "ähnlich"
+  "foto": "11161423",
+  "status": "ähnlich",
+  "quelle": "Pexels",
+  "seite": "https://www.pexels.com/photo/11161423/"
  },
  "rote-bete-kichererbsen-salat-mit-geroesteten-walnuessen": {
-  "pexels": 28467237,
-  "status": "ähnlich"
+  "foto": "28467237",
+  "status": "ähnlich",
+  "quelle": "Pexels",
+  "seite": "https://www.pexels.com/photo/28467237/"
  },
  "rinderhack-pfanne-mit-schwarzen-bohnen-und-suesskartoffel": {
-  "pexels": 6462179,
-  "status": "ähnlich"
+  "foto": "6462179",
+  "status": "ähnlich",
+  "quelle": "Pexels",
+  "seite": "https://www.pexels.com/photo/6462179/"
  },
  "linsen-pfanne-mit-schwarzen-bohnen-und-suesskartoffel": {
-  "pexels": 9218779,
-  "status": "ähnlich"
+  "foto": "9218779",
+  "status": "ähnlich",
+  "quelle": "Pexels",
+  "seite": "https://www.pexels.com/photo/9218779/"
  },
  "herzhaftes-porridge-mit-spinat-und-ei": {
-  "pexels": 7780028,
-  "status": "ähnlich"
+  "foto": "7780028",
+  "status": "ähnlich",
+  "quelle": "Pexels",
+  "seite": "https://www.pexels.com/photo/7780028/"
  },
  "herzhaftes-porridge-mit-spinat-und-tofu-ruehrei": {
-  "pexels": 29713372,
-  "status": "ähnlich"
+  "foto": "29713372",
+  "status": "ähnlich",
+  "quelle": "Pexels",
+  "seite": "https://www.pexels.com/photo/29713372/"
  },
  "pikante-haferbowl-mit-spiegelei-und-avocado": {
-  "pexels": 28862019,
-  "status": "ähnlich"
+  "foto": "28862019",
+  "status": "ähnlich",
+  "quelle": "Pexels",
+  "seite": "https://www.pexels.com/photo/28862019/"
  },
  "pikante-haferbowl-mit-tofu-spiegelei-und-avocado": {
-  "pexels": 17780268,
-  "status": "ähnlich"
+  "foto": "7660428",
+  "status": "ähnlich",
+  "quelle": "Pexels",
+  "seite": "https://www.pexels.com/photo/7660428/"
  },
  "rote-linsen-curry-mit-kurkuma-und-ingwer": {
-  "pexels": 8996219,
-  "status": "passt"
+  "foto": "8996219",
+  "status": "passt",
+  "quelle": "Pexels",
+  "seite": "https://www.pexels.com/photo/8996219/"
  },
  "rote-bete-linsen-suppe-mit-kreuzkuemmel": {
-  "pexels": 14822890,
-  "status": "ähnlich"
+  "foto": "12120312",
+  "status": "ähnlich",
+  "quelle": "Pexels",
+  "seite": "https://www.pexels.com/photo/12120312/"
  },
  "gebratener-tofu-mit-gruenkohl-und-suesskartoffelpueree": {
-  "pexels": 17154035,
-  "status": "ähnlich"
+  "foto": "17154035",
+  "status": "ähnlich",
+  "quelle": "Pexels",
+  "seite": "https://www.pexels.com/photo/17154035/"
  },
  "ofengemuese-mit-weissen-bohnen-und-kraeuter-joghurtsauce": {
-  "pexels": 6607318,
-  "status": "ähnlich"
+  "foto": "6607318",
+  "status": "ähnlich",
+  "quelle": "Pexels",
+  "seite": "https://www.pexels.com/photo/6607318/"
  },
  "ofengemuese-mit-weissen-bohnen-und-kraeuter-pflanzenjoghurtsauce": {
-  "pexels": 6462179,
-  "status": "ähnlich"
+  "foto": "9218779",
+  "status": "ähnlich",
+  "quelle": "Pexels",
+  "seite": "https://www.pexels.com/photo/9218779/"
  },
  "beeren-joghurt-bowl-mit-kuerbiskernen": {
-  "pexels": 566564,
-  "status": "passt"
+  "foto": "566564",
+  "status": "passt",
+  "quelle": "Pexels",
+  "seite": "https://www.pexels.com/photo/566564/"
  },
  "beeren-pflanzenjoghurt-bowl-mit-kuerbiskernen": {
-  "pexels": 30529077,
-  "status": "ähnlich"
+  "foto": "4553027",
+  "status": "ähnlich",
+  "quelle": "Pexels",
+  "seite": "https://www.pexels.com/photo/4553027/"
  },
  "kichererbsen-spinat-salat-mit-feta-und-minze": {
-  "pexels": 9218616,
-  "status": "ähnlich"
+  "foto": "20593400",
+  "status": "ähnlich",
+  "quelle": "Pexels",
+  "seite": "https://www.pexels.com/photo/20593400/"
  },
  "kichererbsen-spinat-salat-mit-geroestetem-kichererbsen-crunch-und-minze": {
-  "pexels": 9218616,
-  "status": "ähnlich"
+  "foto": "9218616",
+  "status": "ähnlich",
+  "quelle": "Pexels",
+  "seite": "https://www.pexels.com/photo/9218616/"
  },
  "gegrillter-lachs-mit-sommergemuese": {
-  "pexels": 1516415,
-  "status": "ähnlich"
+  "foto": "19725453",
+  "status": "ähnlich",
+  "quelle": "Pexels",
+  "seite": "https://www.pexels.com/photo/19725453/"
  },
  "gegrillter-raeuchertofu-mit-sommergemuese": {
-  "pexels": 9218779,
-  "status": "ähnlich"
+  "foto": "9218779",
+  "status": "ähnlich",
+  "quelle": "Pexels",
+  "seite": "https://www.pexels.com/photo/9218779/"
  },
  "dunkle-schokolade-chia-pudding-mit-erdbeeren": {
-  "pexels": 11532336,
-  "status": "ähnlich"
+  "foto": "11532336",
+  "status": "ähnlich",
+  "quelle": "Pexels",
+  "seite": "https://www.pexels.com/photo/11532336/"
  },
  "ofen-kichererbsen-paprika-salat-mit-zitrone": {
-  "pexels": 23285946,
-  "status": "ähnlich"
+  "foto": "23285946",
+  "status": "ähnlich",
+  "quelle": "Pexels",
+  "seite": "https://www.pexels.com/photo/23285946/"
  },
  "gegrillte-haehnchenspiesse-mit-spinat-kichererbsen-salat": {
-  "pexels": 17303318,
-  "status": "ähnlich"
+  "foto": "17303318",
+  "status": "ähnlich",
+  "quelle": "Pexels",
+  "seite": "https://www.pexels.com/photo/17303318/"
  },
  "gegrillte-tofuspiesse-mit-spinat-kichererbsen-salat": {
-  "pexels": 5639363,
-  "status": "ähnlich"
+  "foto": "5639363",
+  "status": "ähnlich",
+  "quelle": "Pexels",
+  "seite": "https://www.pexels.com/photo/5639363/"
  },
  "beeren-chia-pudding-mit-kuerbiskernen": {
-  "pexels": 11532336,
-  "status": "ähnlich"
+  "foto": "11532336",
+  "status": "ähnlich",
+  "quelle": "Pexels",
+  "seite": "https://www.pexels.com/photo/11532336/"
  },
  "vollkorntoast-mit-avocado-ei-und-kresse": {
-  "pexels": 8542164,
-  "status": "passt"
+  "foto": "8542164",
+  "status": "passt",
+  "quelle": "Pexels",
+  "seite": "https://www.pexels.com/photo/8542164/"
  },
  "vollkorntoast-mit-avocado-kichererbsen-und-kresse": {
-  "pexels": 1143754,
-  "status": "ähnlich"
+  "foto": "30567747",
+  "status": "ähnlich",
+  "quelle": "Pexels",
+  "seite": "https://www.pexels.com/photo/30567747/"
  },
  "linsen-bulgur-salat-mit-granatapfelkernen": {
-  "pexels": 5817516,
-  "status": "ähnlich"
+  "foto": "5817516",
+  "status": "ähnlich",
+  "quelle": "Pexels",
+  "seite": "https://www.pexels.com/photo/5817516/"
  },
  "kichererbsen-bowl-mit-gruenkohl-und-tahini-dressing": {
-  "pexels": 17154035,
-  "status": "ähnlich"
+  "foto": "17154035",
+  "status": "ähnlich",
+  "quelle": "Pexels",
+  "seite": "https://www.pexels.com/photo/17154035/"
  },
  "gefuellte-paprika-mit-quinoa-schwarzen-bohnen-und-tomatensauce": {
-  "pexels": 34227771,
-  "status": "ähnlich"
+  "foto": "34227771",
+  "status": "ähnlich",
+  "quelle": "Pexels",
+  "seite": "https://www.pexels.com/photo/34227771/"
  },
  "tempeh-spiesse-mit-erdnuss-sauce-und-quinoa-salat": {
-  "pexels": 29283885,
-  "status": "ähnlich"
+  "foto": "29283885",
+  "status": "ähnlich",
+  "quelle": "Pexels",
+  "seite": "https://www.pexels.com/photo/29283885/"
  },
  "ruehrei-mit-vollkorntoast-und-avocado": {
-  "pexels": 36518829,
-  "status": "ähnlich"
+  "foto": "36518829",
+  "status": "ähnlich",
+  "quelle": "Pexels",
+  "seite": "https://www.pexels.com/photo/36518829/"
  },
  "tofu-ruehrei-mit-vollkorntoast-und-avocado": {
-  "pexels": 36518829,
-  "status": "ähnlich"
+  "foto": "4518610",
+  "status": "ähnlich",
+  "quelle": "Pexels",
+  "seite": "https://www.pexels.com/photo/4518610/"
  },
  "haehnchen-mit-quinoa-und-buntem-gemuese": {
-  "pexels": 29283885,
-  "status": "ähnlich"
+  "foto": "29283885",
+  "status": "ähnlich",
+  "quelle": "Pexels",
+  "seite": "https://www.pexels.com/photo/29283885/"
  },
  "tofu-mit-quinoa-und-buntem-gemuese": {
-  "pexels": 34227771,
-  "status": "passt"
+  "foto": "34227771",
+  "status": "passt",
+  "quelle": "Pexels",
+  "seite": "https://www.pexels.com/photo/34227771/"
  },
  "putenschnitzel-mit-ofengemuese-und-kartoffeln": {
-  "pexels": 6607318,
-  "status": "ähnlich"
+  "foto": "6607318",
+  "status": "ähnlich",
+  "quelle": "Pexels",
+  "seite": "https://www.pexels.com/photo/6607318/"
  },
  "tofuschnitzel-mit-ofengemuese-und-kartoffeln": {
-  "pexels": 6462179,
-  "status": "ähnlich"
+  "foto": "6462179",
+  "status": "ähnlich",
+  "quelle": "Pexels",
+  "seite": "https://www.pexels.com/photo/6462179/"
  },
  "skyr-bowl-mit-walnuessen-und-birne": {
-  "pexels": 4488082,
-  "status": "ähnlich"
+  "foto": "4488082",
+  "status": "ähnlich",
+  "quelle": "Pexels",
+  "seite": "https://www.pexels.com/photo/4488082/"
  },
  "pflanzenjoghurt-bowl-mit-walnuessen-und-birne": {
-  "pexels": 566564,
-  "status": "ähnlich"
+  "foto": "566564",
+  "status": "ähnlich",
+  "quelle": "Pexels",
+  "seite": "https://www.pexels.com/photo/566564/"
  },
  "linsen-quinoa-bowl-mit-kimchi": {
-  "pexels": 6740849,
-  "status": "ähnlich"
+  "foto": "6740849",
+  "status": "ähnlich",
+  "quelle": "Pexels",
+  "seite": "https://www.pexels.com/photo/6740849/"
  },
  "lachsfilet-mit-suesskartoffelpueree-und-gruenem-gemuese": {
-  "pexels": 1516415,
-  "status": "ähnlich"
+  "foto": "4663250",
+  "status": "ähnlich",
+  "quelle": "Pexels",
+  "seite": "https://www.pexels.com/photo/4663250/"
  },
  "tempeh-mit-suesskartoffelpueree-und-gruenem-gemuese": {
-  "pexels": 9218779,
-  "status": "ähnlich"
+  "foto": "9218779",
+  "status": "ähnlich",
+  "quelle": "Pexels",
+  "seite": "https://www.pexels.com/photo/9218779/"
  },
  "vollkorn-pancakes-mit-beeren-und-ahornsirup": {
-  "pexels": 15735738,
-  "status": "passt"
+  "foto": "15735738",
+  "status": "passt",
+  "quelle": "Pexels",
+  "seite": "https://www.pexels.com/photo/15735738/"
  },
  "ruehrei-mit-tomaten-und-vollkorntoast": {
-  "pexels": 11229122,
-  "status": "ähnlich"
+  "foto": "11229122",
+  "status": "ähnlich",
+  "quelle": "Pexels",
+  "seite": "https://www.pexels.com/photo/11229122/"
  },
  "tofu-ruehrei-mit-tomaten-und-vollkorntoast": {
-  "pexels": 11229122,
-  "status": "ähnlich"
+  "foto": "4518581",
+  "status": "ähnlich",
+  "quelle": "Pexels",
+  "seite": "https://www.pexels.com/photo/4518581/"
  },
  "chana-masala-mit-vollkornfladenbrot": {
-  "pexels": 6546421,
-  "status": "ähnlich"
+  "foto": "16515999",
+  "status": "ähnlich",
+  "quelle": "Pexels",
+  "seite": "https://www.pexels.com/photo/16515999/"
  },
  "linsensalat-mit-rucola-feta-und-granatapfelkernen": {
-  "pexels": 5639363,
-  "status": "ähnlich"
+  "foto": "5639363",
+  "status": "ähnlich",
+  "quelle": "Pexels",
+  "seite": "https://www.pexels.com/photo/5639363/"
  },
  "linsensalat-mit-rucola-geroesteten-kichererbsen-und-granatapfelkernen": {
-  "pexels": 5639353,
-  "status": "ähnlich"
+  "foto": "5639353",
+  "status": "ähnlich",
+  "quelle": "Pexels",
+  "seite": "https://www.pexels.com/photo/5639353/"
  },
  "tofu-gemuese-pfanne-mit-sojasauce-und-vollkornreis": {
-  "pexels": 23645813,
-  "status": "ähnlich"
+  "foto": "23645813",
+  "status": "ähnlich",
+  "quelle": "Pexels",
+  "seite": "https://www.pexels.com/photo/23645813/"
  },
  "mildes-tempeh-curry-mit-kokosmilch-und-basmatireis": {
-  "pexels": 8996219,
-  "status": "ähnlich"
+  "foto": "2116093",
+  "status": "ähnlich",
+  "quelle": "Pexels",
+  "seite": "https://www.pexels.com/photo/2116093/"
  },
  "griechischer-joghurt-mit-granola-und-frischen-fruechten": {
-  "pexels": 6133456,
-  "status": "passt"
+  "foto": "6133456",
+  "status": "passt",
+  "quelle": "Pexels",
+  "seite": "https://www.pexels.com/photo/6133456/"
  },
  "pflanzenjoghurt-mit-granola-und-frischen-fruechten": {
-  "pexels": 18437238,
-  "status": "ähnlich"
+  "foto": "18437238",
+  "status": "ähnlich",
+  "quelle": "Pexels",
+  "seite": "https://www.pexels.com/photo/18437238/"
  },
  "quinoa-bowl-mit-haehnchen-mais-und-avocado": {
-  "pexels": 5175518,
-  "status": "ähnlich"
+  "foto": "5175518",
+  "status": "ähnlich",
+  "quelle": "Pexels",
+  "seite": "https://www.pexels.com/photo/5175518/"
  },
  "quinoa-bowl-mit-tofu-mais-und-avocado": {
-  "pexels": 8895212,
-  "status": "ähnlich"
+  "foto": "8895212",
+  "status": "ähnlich",
+  "quelle": "Pexels",
+  "seite": "https://www.pexels.com/photo/8895212/"
  },
  "gegrilltes-rinderfilet-mit-ofenkartoffeln-und-gruenem-bohnensalat": {
-  "pexels": 23285946,
-  "status": "ähnlich"
+  "foto": "23285946",
+  "status": "ähnlich",
+  "quelle": "Pexels",
+  "seite": "https://www.pexels.com/photo/23285946/"
  },
  "gegrilltes-tempeh-mit-ofenkartoffeln-und-gruenem-bohnensalat": {
-  "pexels": 37484019,
-  "status": "ähnlich"
+  "foto": "37484019",
+  "status": "ähnlich",
+  "quelle": "Pexels",
+  "seite": "https://www.pexels.com/photo/37484019/"
  },
  "vollkorn-pancakes-mit-joghurt-und-beeren": {
-  "pexels": 15735738,
-  "status": "ähnlich"
+  "foto": "6947292",
+  "status": "ähnlich",
+  "quelle": "Pexels",
+  "seite": "https://www.pexels.com/photo/6947292/"
  },
  "vollkorn-pancakes-mit-pflanzenjoghurt-und-beeren": {
-  "pexels": 15735738,
-  "status": "ähnlich"
+  "foto": "15735738",
+  "status": "ähnlich",
+  "quelle": "Pexels",
+  "seite": "https://www.pexels.com/photo/15735738/"
  },
  "falafel-bowl-mit-couscous-und-joghurt-dip": {
-  "pexels": 9218610,
-  "status": "ähnlich"
+  "foto": "9218610",
+  "status": "ähnlich",
+  "quelle": "Pexels",
+  "seite": "https://www.pexels.com/photo/9218610/"
  },
  "falafel-bowl-mit-couscous-und-tahini-dip": {
-  "pexels": 9218610,
-  "status": "ähnlich"
+  "foto": "9218610",
+  "status": "ähnlich",
+  "quelle": "Pexels",
+  "seite": "https://www.pexels.com/photo/9218610/"
  },
  "haehnchenbrust-mit-couscous-tabouleh-und-granatapfel": {
-  "pexels": 36143709,
-  "status": "ähnlich"
+  "foto": "36143709",
+  "status": "ähnlich",
+  "quelle": "Pexels",
+  "seite": "https://www.pexels.com/photo/36143709/"
  },
  "tofu-mit-couscous-tabouleh-und-granatapfel": {
-  "pexels": 9501556,
-  "status": "ähnlich"
+  "foto": "9501556",
+  "status": "ähnlich",
+  "quelle": "Pexels",
+  "seite": "https://www.pexels.com/photo/9501556/"
  },
  "overnight-oats-mit-mango-und-kokosraspeln": {
-  "pexels": 33103094,
-  "status": "ähnlich"
+  "foto": "33103094",
+  "status": "ähnlich",
+  "quelle": "Pexels",
+  "seite": "https://www.pexels.com/photo/33103094/"
  },
  "chia-pudding-mit-mango-und-kokosmilch": {
-  "pexels": 6544226,
-  "status": "ähnlich"
+  "foto": "6544226",
+  "status": "ähnlich",
+  "quelle": "Pexels",
+  "seite": "https://www.pexels.com/photo/6544226/"
  },
  "buddha-bowl-mit-quinoa-kichererbsen-und-brokkoli": {
-  "pexels": 36904790,
-  "status": "ähnlich"
+  "foto": "36904790",
+  "status": "ähnlich",
+  "quelle": "Pexels",
+  "seite": "https://www.pexels.com/photo/36904790/"
  },
  "quinoa-tabouleh-mit-petersilie-minze-tomaten-und-gurke": {
-  "pexels": 36143709,
-  "status": "passt"
+  "foto": "36143709",
+  "status": "passt",
+  "quelle": "Pexels",
+  "seite": "https://www.pexels.com/photo/36143709/"
  },
  "gefuellte-suesskartoffel-mit-schwarzen-bohnen-mais-und-avocado": {
-  "pexels": 8732580,
-  "status": "ähnlich"
+  "foto": "8732580",
+  "status": "ähnlich",
+  "quelle": "Pexels",
+  "seite": "https://www.pexels.com/photo/8732580/"
  },
  "tempeh-gemuese-stir-fry-mit-reisnudeln-und-sesam": {
-  "pexels": 4162492,
-  "status": "ähnlich"
+  "foto": "23645813",
+  "status": "ähnlich",
+  "quelle": "Pexels",
+  "seite": "https://www.pexels.com/photo/23645813/"
  },
  "beeren-smoothie-mit-spinat": {
-  "pexels": 7656399,
-  "status": "ähnlich"
+  "foto": "7656399",
+  "status": "ähnlich",
+  "quelle": "Pexels",
+  "seite": "https://www.pexels.com/photo/7656399/"
  },
  "grosser-bunter-salat-mit-nuessen-und-magerem-protein": {
-  "pexels": 17303318,
-  "status": "ähnlich"
+  "foto": "17303318",
+  "status": "ähnlich",
+  "quelle": "Pexels",
+  "seite": "https://www.pexels.com/photo/17303318/"
  },
  "garnelen-pfanne-mit-buntem-gemuese-und-reis": {
-  "pexels": 1516415,
-  "status": "ähnlich"
+  "foto": "1516415",
+  "status": "ähnlich",
+  "quelle": "Pexels",
+  "seite": "https://www.pexels.com/photo/1516415/"
  },
  "tempeh-pfanne-mit-buntem-gemuese-und-reis": {
-  "pexels": 23645813,
-  "status": "ähnlich"
+  "foto": "23645813",
+  "status": "ähnlich",
+  "quelle": "Pexels",
+  "seite": "https://www.pexels.com/photo/23645813/"
  },
  "zitrus-joghurt-mit-walnuessen-und-honig": {
-  "pexels": 6133456,
-  "status": "ähnlich"
+  "foto": "6823321",
+  "status": "ähnlich",
+  "quelle": "Pexels",
+  "seite": "https://www.pexels.com/photo/6823321/"
  },
  "zitrus-pflanzenjoghurt-mit-walnuessen-und-ahornsirup": {
-  "pexels": 30529077,
-  "status": "ähnlich"
+  "foto": "30529077",
+  "status": "ähnlich",
+  "quelle": "Pexels",
+  "seite": "https://www.pexels.com/photo/30529077/"
  },
  "gruenkohl-zitrus-salat-mit-geroestetem-kuerbis-und-feta": {
-  "pexels": 17154035,
-  "status": "ähnlich"
+  "foto": "17154035",
+  "status": "ähnlich",
+  "quelle": "Pexels",
+  "seite": "https://www.pexels.com/photo/17154035/"
  },
  "gruenkohl-zitrus-salat-mit-geroestetem-kuerbis-und-kichererbsen": {
-  "pexels": 17154035,
-  "status": "ähnlich"
+  "foto": "17154035",
+  "status": "ähnlich",
+  "quelle": "Pexels",
+  "seite": "https://www.pexels.com/photo/17154035/"
  },
  "zitronen-haehnchen-mit-gruenkohl-und-kuerbiskern-reis": {
-  "pexels": 17154035,
-  "status": "ähnlich"
+  "foto": "17154035",
+  "status": "ähnlich",
+  "quelle": "Pexels",
+  "seite": "https://www.pexels.com/photo/17154035/"
  },
  "zitronen-tofu-mit-gruenkohl-und-kuerbiskern-reis": {
-  "pexels": 17154035,
-  "status": "ähnlich"
+  "foto": "17154035",
+  "status": "ähnlich",
+  "quelle": "Pexels",
+  "seite": "https://www.pexels.com/photo/17154035/"
  },
  "skyr-bowl-mit-granola-und-frischem-obst": {
-  "pexels": 4220141,
-  "status": "ähnlich"
+  "foto": "4220141",
+  "status": "ähnlich",
+  "quelle": "Pexels",
+  "seite": "https://www.pexels.com/photo/4220141/"
  },
  "pflanzenjoghurt-bowl-mit-granola-und-frischem-obst": {
-  "pexels": 8286784,
-  "status": "ähnlich"
+  "foto": "8286784",
+  "status": "ähnlich",
+  "quelle": "Pexels",
+  "seite": "https://www.pexels.com/photo/8286784/"
  },
  "brokkoli-blumenkohl-salat-mit-geroesteten-kichererbsen": {
-  "pexels": 9218616,
-  "status": "ähnlich"
+  "foto": "9218616",
+  "status": "ähnlich",
+  "quelle": "Pexels",
+  "seite": "https://www.pexels.com/photo/9218616/"
  },
  "tofu-gemuese-curry-mit-basmatireis": {
-  "pexels": 6546421,
-  "status": "ähnlich"
+  "foto": "19969210",
+  "status": "ähnlich",
+  "quelle": "Pexels",
+  "seite": "https://www.pexels.com/photo/19969210/"
  },
  "wassermelonen-minze-smoothie-mit-chiasamen": {
-  "pexels": 12119029,
-  "status": "ähnlich"
+  "foto": "12119029",
+  "status": "ähnlich",
+  "quelle": "Pexels",
+  "seite": "https://www.pexels.com/photo/12119029/"
  },
  "sommersalat-mit-garnelen-und-avocado": {
-  "pexels": 17303318,
-  "status": "ähnlich"
+  "foto": "17303318",
+  "status": "ähnlich",
+  "quelle": "Pexels",
+  "seite": "https://www.pexels.com/photo/17303318/"
  },
  "sommersalat-mit-tempeh-und-avocado": {
-  "pexels": 5639363,
-  "status": "ähnlich"
+  "foto": "5639363",
+  "status": "ähnlich",
+  "quelle": "Pexels",
+  "seite": "https://www.pexels.com/photo/5639363/"
  },
  "gemuese-halloumi-spiesse-mit-couscous": {
-  "pexels": 5817516,
-  "status": "ähnlich"
+  "foto": "5817516",
+  "status": "ähnlich",
+  "quelle": "Pexels",
+  "seite": "https://www.pexels.com/photo/5817516/"
  },
  "gemuese-raeuchertofu-spiesse-mit-couscous": {
-  "pexels": 36143709,
-  "status": "ähnlich"
+  "foto": "36143709",
+  "status": "ähnlich",
+  "quelle": "Pexels",
+  "seite": "https://www.pexels.com/photo/36143709/"
  },
  "beeren-zitrus-salat-mit-minze-und-pistazien": {
-  "pexels": 18437238,
-  "status": "ähnlich"
+  "foto": "18437238",
+  "status": "ähnlich",
+  "quelle": "Pexels",
+  "seite": "https://www.pexels.com/photo/18437238/"
  },
  "zitrus-quinoa-salat-mit-spinat-und-mandeln": {
-  "pexels": 9893176,
-  "status": "ähnlich"
+  "foto": "9893176",
+  "status": "ähnlich",
+  "quelle": "Pexels",
+  "seite": "https://www.pexels.com/photo/9893176/"
  },
  "gegrillter-wolfsbarsch-mit-fenchel-orangen-salat": {
-  "pexels": 1516415,
-  "status": "ähnlich"
+  "foto": "39193006",
+  "status": "ähnlich",
+  "quelle": "Pexels",
+  "seite": "https://www.pexels.com/photo/39193006/"
  },
  "gegrillter-halloumi-mit-fenchel-orangen-salat": {
-  "pexels": 23285946,
-  "status": "ähnlich"
+  "foto": "23285946",
+  "status": "ähnlich",
+  "quelle": "Pexels",
+  "seite": "https://www.pexels.com/photo/23285946/"
  },
  "gegrillter-raeuchertofu-mit-fenchel-orangen-salat": {
-  "pexels": 37484019,
-  "status": "ähnlich"
+  "foto": "37484019",
+  "status": "ähnlich",
+  "quelle": "Pexels",
+  "seite": "https://www.pexels.com/photo/37484019/"
  },
  "gruener-smoothie-mit-vollkornbrot-und-nussmus": {
-  "pexels": 5338140,
-  "status": "ähnlich"
+  "foto": "5338140",
+  "status": "ähnlich",
+  "quelle": "Pexels",
+  "seite": "https://www.pexels.com/photo/5338140/"
  },
  "falafel-wrap-mit-rotkohl-salat-und-joghurtsauce": {
-  "pexels": 1143754,
-  "status": "ähnlich"
+  "foto": "1143754",
+  "status": "ähnlich",
+  "quelle": "Pexels",
+  "seite": "https://www.pexels.com/photo/1143754/"
  },
  "falafel-wrap-mit-rotkohl-salat-und-pflanzenjoghurtsauce": {
-  "pexels": 9218610,
-  "status": "ähnlich"
+  "foto": "9218610",
+  "status": "ähnlich",
+  "quelle": "Pexels",
+  "seite": "https://www.pexels.com/photo/9218610/"
  },
  "tempeh-gemuesepfanne-mit-ingwer-sojasauce-und-reis": {
-  "pexels": 23645813,
-  "status": "ähnlich"
+  "foto": "23645813",
+  "status": "ähnlich",
+  "quelle": "Pexels",
+  "seite": "https://www.pexels.com/photo/23645813/"
  },
  "overnight-oats-mit-angereicherter-pflanzenmilch-und-banane": {
-  "pexels": 18378750,
-  "status": "ähnlich"
+  "foto": "18378750",
+  "status": "ähnlich",
+  "quelle": "Pexels",
+  "seite": "https://www.pexels.com/photo/18378750/"
  },
  "huelsenfruechte-bowl-mit-gemuese": {
-  "pexels": 6544375,
-  "status": "ähnlich"
+  "foto": "6544375",
+  "status": "ähnlich",
+  "quelle": "Pexels",
+  "seite": "https://www.pexels.com/photo/6544375/"
  },
  "ofen-suesskartoffel-mit-spinat-kuerbiskernen-und-feta": {
-  "pexels": 6607318,
-  "status": "ähnlich"
+  "foto": "6607318",
+  "status": "ähnlich",
+  "quelle": "Pexels",
+  "seite": "https://www.pexels.com/photo/6607318/"
  },
  "ofen-suesskartoffel-mit-spinat-kuerbiskernen-und-kichererbsen": {
-  "pexels": 6462179,
-  "status": "ähnlich"
+  "foto": "11316282",
+  "status": "ähnlich",
+  "quelle": "Pexels",
+  "seite": "https://www.pexels.com/photo/11316282/"
  },
  "bananen-hafer-pancakes-mit-zimt": {
-  "pexels": 15735738,
-  "status": "ähnlich"
+  "foto": "15735738",
+  "status": "ähnlich",
+  "quelle": "Pexels",
+  "seite": "https://www.pexels.com/photo/15735738/"
  },
  "kichererbsen-kuerbis-curry-mit-vollkornreis": {
-  "pexels": 8996219,
-  "status": "ähnlich"
+  "foto": "29684979",
+  "status": "ähnlich",
+  "quelle": "Pexels",
+  "seite": "https://www.pexels.com/photo/29684979/"
  },
  "linsen-bolognese-mit-vollkornnudeln": {
-  "pexels": 14818835,
-  "status": "ähnlich"
+  "foto": "31846716",
+  "status": "ähnlich",
+  "quelle": "Pexels",
+  "seite": "https://www.pexels.com/photo/31846716/"
  },
  "vollkorn-porridge-mit-mandelmus-und-kakao-nibs": {
-  "pexels": 7004417,
-  "status": "ähnlich"
+  "foto": "7004417",
+  "status": "ähnlich",
+  "quelle": "Pexels",
+  "seite": "https://www.pexels.com/photo/7004417/"
  },
  "porridge-mit-apfel-und-zimt": {
-  "pexels": 28792769,
-  "status": "ähnlich"
+  "foto": "28792769",
+  "status": "ähnlich",
+  "quelle": "Pexels",
+  "seite": "https://www.pexels.com/photo/28792769/"
  },
  "rote-linsen-suppe-mit-kokosmilch-und-koriander": {
-  "pexels": 14822890,
-  "status": "passt"
+  "foto": "14822890",
+  "status": "passt",
+  "quelle": "Pexels",
+  "seite": "https://www.pexels.com/photo/14822890/"
  },
  "linsensuppe-mit-karotten-und-sellerie": {
-  "pexels": 20590322,
-  "status": "passt"
+  "foto": "20590322",
+  "status": "passt",
+  "quelle": "Pexels",
+  "seite": "https://www.pexels.com/photo/20590322/"
  },
  "tempeh-gemuese-curry-mit-braunem-reis": {
-  "pexels": 6546421,
-  "status": "ähnlich"
+  "foto": "17902962",
+  "status": "ähnlich",
+  "quelle": "Pexels",
+  "seite": "https://www.pexels.com/photo/17902962/"
  },
  "kartoffel-lauch-suppe-mit-vollkornbrot": {
-  "pexels": 20590322,
-  "status": "ähnlich"
+  "foto": "35041668",
+  "status": "ähnlich",
+  "quelle": "Pexels",
+  "seite": "https://www.pexels.com/photo/35041668/"
  },
  "pfirsich-joghurt-muesli": {
-  "pexels": 4220141,
-  "status": "ähnlich"
+  "foto": "9788610",
+  "status": "ähnlich",
+  "quelle": "Pexels",
+  "seite": "https://www.pexels.com/photo/9788610/"
  },
  "pfirsich-pflanzenjoghurt-muesli": {
-  "pexels": 3233281,
-  "status": "ähnlich"
+  "foto": "3233281",
+  "status": "ähnlich",
+  "quelle": "Pexels",
+  "seite": "https://www.pexels.com/photo/3233281/"
  },
  "linsen-sommergemuese-salat-mit-feta": {
-  "pexels": 9218616,
-  "status": "ähnlich"
+  "foto": "9218616",
+  "status": "ähnlich",
+  "quelle": "Pexels",
+  "seite": "https://www.pexels.com/photo/9218616/"
  },
  "linsen-sommergemuese-salat-mit-geroesteten-kichererbsen": {
-  "pexels": 17303318,
-  "status": "ähnlich"
+  "foto": "17303318",
+  "status": "ähnlich",
+  "quelle": "Pexels",
+  "seite": "https://www.pexels.com/photo/17303318/"
  },
  "ofengemuese-mit-kichererbsen-und-tahini": {
-  "pexels": 9218779,
-  "status": "ähnlich"
+  "foto": "9218779",
+  "status": "ähnlich",
+  "quelle": "Pexels",
+  "seite": "https://www.pexels.com/photo/9218779/"
  },
  "bananen-erdnussbutter-smoothie": {
-  "pexels": 5338140,
-  "status": "ähnlich"
+  "foto": "6659686",
+  "status": "ähnlich",
+  "quelle": "Pexels",
+  "seite": "https://www.pexels.com/photo/6659686/"
  },
  "bohnensalat-mit-mais-avocado-und-limette": {
-  "pexels": 8732580,
-  "status": "ähnlich"
+  "foto": "8732580",
+  "status": "ähnlich",
+  "quelle": "Pexels",
+  "seite": "https://www.pexels.com/photo/8732580/"
  },
  "gefuellte-zucchini-mit-hirse-und-kuerbiskernen": {
-  "pexels": 6607318,
-  "status": "ähnlich"
+  "foto": "6607318",
+  "status": "ähnlich",
+  "quelle": "Pexels",
+  "seite": "https://www.pexels.com/photo/6607318/"
  },
  "gefuellte-zucchini-mit-hirse-kuerbiskernen-und-geroesteten-kichererbsen": {
-  "pexels": 6462179,
-  "status": "ähnlich"
+  "foto": "6462179",
+  "status": "ähnlich",
+  "quelle": "Pexels",
+  "seite": "https://www.pexels.com/photo/6462179/"
  },
  "griechischer-joghurt-mit-nuessen-dunkler-schokolade-und-beeren": {
-  "pexels": 566564,
-  "status": "ähnlich"
+  "foto": "566564",
+  "status": "ähnlich",
+  "quelle": "Pexels",
+  "seite": "https://www.pexels.com/photo/566564/"
  },
  "pflanzenjoghurt-mit-nuessen-dunkler-schokolade-und-beeren": {
-  "pexels": 6133456,
-  "status": "ähnlich"
+  "foto": "6133456",
+  "status": "ähnlich",
+  "quelle": "Pexels",
+  "seite": "https://www.pexels.com/photo/6133456/"
  },
  "chia-pudding-mit-mango": {
-  "pexels": 6544226,
-  "status": "ähnlich"
+  "foto": "6544226",
+  "status": "ähnlich",
+  "quelle": "Pexels",
+  "seite": "https://www.pexels.com/photo/6544226/"
  },
  "bohnensalat-mit-walnuessen-rucola-und-olivenoel": {
-  "pexels": 5639363,
-  "status": "ähnlich"
+  "foto": "5639363",
+  "status": "ähnlich",
+  "quelle": "Pexels",
+  "seite": "https://www.pexels.com/photo/5639363/"
  },
  "quinoa-salat-mit-avocado-gurke-und-kraeutern": {
-  "pexels": 2927823,
-  "status": "passt"
+  "foto": "2927823",
+  "status": "passt",
+  "quelle": "Pexels",
+  "seite": "https://www.pexels.com/photo/2927823/"
  },
  "gebackener-tofu-mit-gruenem-spargel-und-quinoa": {
-  "pexels": 34227771,
-  "status": "ähnlich"
+  "foto": "34227771",
+  "status": "ähnlich",
+  "quelle": "Pexels",
+  "seite": "https://www.pexels.com/photo/34227771/"
  },
  "gemuesecurry-mit-kokosmilch-und-basmatireis": {
-  "pexels": 8996219,
-  "status": "ähnlich"
+  "foto": "35267290",
+  "status": "ähnlich",
+  "quelle": "Pexels",
+  "seite": "https://www.pexels.com/photo/35267290/"
  },
  "baerlauch-linsensalat-mit-radieschen-und-ei": {
-  "pexels": 23285946,
-  "status": "ähnlich"
+  "foto": "23285946",
+  "status": "ähnlich",
+  "quelle": "Pexels",
+  "seite": "https://www.pexels.com/photo/23285946/"
  },
  "baerlauch-linsensalat-mit-radieschen-und-raeuchertofu": {
-  "pexels": 37484019,
-  "status": "ähnlich"
+  "foto": "37484019",
+  "status": "ähnlich",
+  "quelle": "Pexels",
+  "seite": "https://www.pexels.com/photo/37484019/"
  },
  "gruener-spargel-mit-quinoa-erbsen-und-zitronen-tahini": {
-  "pexels": 29283885,
-  "status": "ähnlich"
+  "foto": "29283885",
+  "status": "ähnlich",
+  "quelle": "Pexels",
+  "seite": "https://www.pexels.com/photo/29283885/"
  },
  "mangold-kichererbsen-pfanne-mit-zitrone-und-feta": {
-  "pexels": 6607318,
-  "status": "ähnlich"
+  "foto": "6607318",
+  "status": "ähnlich",
+  "quelle": "Pexels",
+  "seite": "https://www.pexels.com/photo/6607318/"
  },
  "mangold-kichererbsen-pfanne-mit-zitrone-und-veganem-feta": {
-  "pexels": 9218779,
-  "status": "ähnlich"
+  "foto": "9218779",
+  "status": "ähnlich",
+  "quelle": "Pexels",
+  "seite": "https://www.pexels.com/photo/9218779/"
  },
  "fruehlings-bowl-mit-radieschen-kohlrabi-und-kichererbsen": {
-  "pexels": 37484019,
-  "status": "ähnlich"
+  "foto": "37484019",
+  "status": "ähnlich",
+  "quelle": "Pexels",
+  "seite": "https://www.pexels.com/photo/37484019/"
  },
  "spargel-kartoffel-pfanne-mit-pochiertem-ei": {
-  "pexels": 7434292,
-  "status": "ähnlich"
+  "foto": "7434292",
+  "status": "ähnlich",
+  "quelle": "Pexels",
+  "seite": "https://www.pexels.com/photo/7434292/"
  },
  "spargel-kartoffel-pfanne-mit-seidentofu": {
-  "pexels": 6462179,
-  "status": "ähnlich"
+  "foto": "4033044",
+  "status": "ähnlich",
+  "quelle": "Pexels",
+  "seite": "https://www.pexels.com/photo/4033044/"
  },
  "lachs-mit-gruenem-spargel-und-fruehkartoffeln": {
-  "pexels": 1516415,
-  "status": "ähnlich"
+  "foto": "31890213",
+  "status": "ähnlich",
+  "quelle": "Pexels",
+  "seite": "https://www.pexels.com/photo/31890213/"
  },
  "raeuchertofu-mit-gruenem-spargel-und-fruehkartoffeln": {
-  "pexels": 6607318,
-  "status": "ähnlich"
+  "foto": "4050973",
+  "status": "ähnlich",
+  "quelle": "Pexels",
+  "seite": "https://www.pexels.com/photo/4050973/"
  },
  "spinat-linsen-dal-mit-joghurt": {
-  "pexels": 6546421,
-  "status": "ähnlich"
+  "foto": "13823417",
+  "status": "ähnlich",
+  "quelle": "Pexels",
+  "seite": "https://www.pexels.com/photo/13823417/"
  },
  "spinat-linsen-dal-mit-pflanzenjoghurt": {
-  "pexels": 8996219,
-  "status": "ähnlich"
+  "foto": "33430561",
+  "status": "ähnlich",
+  "quelle": "Pexels",
+  "seite": "https://www.pexels.com/photo/33430561/"
  },
  "rhabarber-kompott-mit-skyr-und-haferknusper": {
-  "pexels": 30529077,
-  "status": "ähnlich"
+  "foto": "30529077",
+  "status": "ähnlich",
+  "quelle": "Pexels",
+  "seite": "https://www.pexels.com/photo/30529077/"
  },
  "rhabarber-kompott-mit-sojajoghurt-und-haferknusper": {
-  "pexels": 4220141,
-  "status": "ähnlich"
+  "foto": "4220141",
+  "status": "ähnlich",
+  "quelle": "Pexels",
+  "seite": "https://www.pexels.com/photo/4220141/"
  },
  "erdbeer-spinat-salat-mit-ziegenkaese-und-walnuessen": {
-  "pexels": 9218616,
-  "status": "ähnlich"
+  "foto": "9218616",
+  "status": "ähnlich",
+  "quelle": "Pexels",
+  "seite": "https://www.pexels.com/photo/9218616/"
  },
  "erdbeer-spinat-salat-mit-veganem-frischkaese-und-walnuessen": {
-  "pexels": 17303318,
-  "status": "ähnlich"
+  "foto": "17303318",
+  "status": "ähnlich",
+  "quelle": "Pexels",
+  "seite": "https://www.pexels.com/photo/17303318/"
  },
  "kohlrabi-schnitzel-mit-kraeuterquark-und-kartoffeln": {
-  "pexels": 9218779,
-  "status": "ähnlich"
+  "foto": "9218779",
+  "status": "ähnlich",
+  "quelle": "Pexels",
+  "seite": "https://www.pexels.com/photo/9218779/"
  },
  "kohlrabi-schnitzel-mit-kraeuter-sojajoghurt-und-kartoffeln": {
-  "pexels": 6462179,
-  "status": "ähnlich"
+  "foto": "6462179",
+  "status": "ähnlich",
+  "quelle": "Pexels",
+  "seite": "https://www.pexels.com/photo/6462179/"
  },
  "kuerbis-linsen-suppe-mit-ingwer": {
-  "pexels": 6072107,
-  "status": "ähnlich"
+  "foto": "6072107",
+  "status": "ähnlich",
+  "quelle": "Pexels",
+  "seite": "https://www.pexels.com/photo/6072107/"
  },
  "feldsalat-mit-kuerbis-granatapfel-und-walnuessen": {
-  "pexels": 5639363,
-  "status": "ähnlich"
+  "foto": "5639363",
+  "status": "ähnlich",
+  "quelle": "Pexels",
+  "seite": "https://www.pexels.com/photo/5639363/"
  },
  "pilzpfanne-mit-vollkornpolenta-und-petersilie": {
-  "pexels": 6607318,
-  "status": "ähnlich"
+  "foto": "20200341",
+  "status": "ähnlich",
+  "quelle": "Pexels",
+  "seite": "https://www.pexels.com/photo/20200341/"
  },
  "ofenkuerbis-mit-kichererbsen-feta-und-kuerbiskernen": {
-  "pexels": 9218779,
-  "status": "ähnlich"
+  "foto": "9218779",
+  "status": "ähnlich",
+  "quelle": "Pexels",
+  "seite": "https://www.pexels.com/photo/9218779/"
  },
  "ofenkuerbis-mit-kichererbsen-veganem-feta-und-kuerbiskernen": {
-  "pexels": 6607318,
-  "status": "ähnlich"
+  "foto": "6607318",
+  "status": "ähnlich",
+  "quelle": "Pexels",
+  "seite": "https://www.pexels.com/photo/6607318/"
  },
  "rosenkohl-maronen-pfanne-mit-raeuchertofu": {
-  "pexels": 9218779,
-  "status": "ähnlich"
+  "foto": "5662188",
+  "status": "ähnlich",
+  "quelle": "Pexels",
+  "seite": "https://www.pexels.com/photo/5662188/"
  },
  "zwetschgen-quark-mit-haferflocken-und-walnuessen": {
-  "pexels": 3233281,
-  "status": "ähnlich"
+  "foto": "3233281",
+  "status": "ähnlich",
+  "quelle": "Pexels",
+  "seite": "https://www.pexels.com/photo/3233281/"
  },
  "zwetschgen-sojajoghurt-mit-haferflocken-und-walnuessen": {
-  "pexels": 566564,
-  "status": "ähnlich"
+  "foto": "566564",
+  "status": "ähnlich",
+  "quelle": "Pexels",
+  "seite": "https://www.pexels.com/photo/566564/"
  },
  "apfel-birnen-porridge-mit-walnuessen": {
-  "pexels": 17780268,
-  "status": "ähnlich"
+  "foto": "17780268",
+  "status": "ähnlich",
+  "quelle": "Pexels",
+  "seite": "https://www.pexels.com/photo/17780268/"
  },
  "wirsing-hackpfanne-mit-kartoffeln": {
-  "pexels": 7434292,
-  "status": "ähnlich"
+  "foto": "7434292",
+  "status": "ähnlich",
+  "quelle": "Pexels",
+  "seite": "https://www.pexels.com/photo/7434292/"
  },
  "wirsingpfanne-mit-sojaschnetzeln-und-kartoffeln": {
-  "pexels": 6462179,
-  "status": "ähnlich"
+  "foto": "6462179",
+  "status": "ähnlich",
+  "quelle": "Pexels",
+  "seite": "https://www.pexels.com/photo/6462179/"
  },
  "rote-bete-carpaccio-mit-feldsalat-und-kuerbiskernen": {
-  "pexels": 28467237,
-  "status": "ähnlich"
+  "foto": "28467237",
+  "status": "ähnlich",
+  "quelle": "Pexels",
+  "seite": "https://www.pexels.com/photo/28467237/"
  },
  "gazpacho-mit-weissen-bohnen-und-vollkornbrot": {
-  "pexels": 15913595,
-  "status": "ähnlich"
+  "foto": "15913595",
+  "status": "ähnlich",
+  "quelle": "Pexels",
+  "seite": "https://www.pexels.com/photo/15913595/"
  },
  "zucchini-nudeln-mit-kichererbsen-tomaten-sugo": {
-  "pexels": 14818835,
-  "status": "ähnlich"
+  "foto": "14818835",
+  "status": "ähnlich",
+  "quelle": "Pexels",
+  "seite": "https://www.pexels.com/photo/14818835/"
  },
  "gegrilltes-gemuese-mit-bulgur-minze-und-feta": {
-  "pexels": 9501556,
-  "status": "ähnlich"
+  "foto": "9501556",
+  "status": "ähnlich",
+  "quelle": "Pexels",
+  "seite": "https://www.pexels.com/photo/9501556/"
  },
  "gegrilltes-gemuese-mit-bulgur-minze-und-veganem-feta": {
-  "pexels": 5817516,
-  "status": "ähnlich"
+  "foto": "5817516",
+  "status": "ähnlich",
+  "quelle": "Pexels",
+  "seite": "https://www.pexels.com/photo/5817516/"
  },
  "raeucherfisch-mit-gurken-dill-salat-und-kartoffeln": {
-  "pexels": 1516415,
-  "status": "ähnlich"
+  "foto": "16557599",
+  "status": "ähnlich",
+  "quelle": "Pexels",
+  "seite": "https://www.pexels.com/photo/16557599/"
  },
  "raeuchertofu-mit-gurken-dill-salat-und-kartoffeln": {
-  "pexels": 23285946,
-  "status": "ähnlich"
+  "foto": "23285946",
+  "status": "ähnlich",
+  "quelle": "Pexels",
+  "seite": "https://www.pexels.com/photo/23285946/"
  },
  "gruenkohl-kartoffel-eintopf-mit-weissen-bohnen": {
-  "pexels": 29513743,
-  "status": "ähnlich"
+  "foto": "29513743",
+  "status": "ähnlich",
+  "quelle": "Pexels",
+  "seite": "https://www.pexels.com/photo/29513743/"
  },
  "chicoree-orangen-salat-mit-walnuessen-und-linsen": {
-  "pexels": 37484019,
-  "status": "ähnlich"
+  "foto": "37484019",
+  "status": "ähnlich",
+  "quelle": "Pexels",
+  "seite": "https://www.pexels.com/photo/37484019/"
  },
  "pastinaken-moehren-ofengemuese-mit-hirse-und-tahini": {
-  "pexels": 6462179,
-  "status": "ähnlich"
+  "foto": "6462179",
+  "status": "ähnlich",
+  "quelle": "Pexels",
+  "seite": "https://www.pexels.com/photo/6462179/"
  },
  "rotkohl-apfel-pfanne-mit-raeuchertofu-und-kartoffeln": {
-  "pexels": 6607318,
-  "status": "ähnlich"
+  "foto": "6607318",
+  "status": "ähnlich",
+  "quelle": "Pexels",
+  "seite": "https://www.pexels.com/photo/6607318/"
  },
  "vollkorn-wrap-mit-huettenkaese-moehre-und-kichererbsen": {
-  "pexels": 1143754,
-  "status": "ähnlich"
+  "foto": "1143754",
+  "status": "ähnlich",
+  "quelle": "Pexels",
+  "seite": "https://www.pexels.com/photo/1143754/"
  },
  "vollkorn-wrap-mit-veganem-frischkaese-moehre-und-kichererbsen": {
-  "pexels": 9218610,
-  "status": "ähnlich"
+  "foto": "9218610",
+  "status": "ähnlich",
+  "quelle": "Pexels",
+  "seite": "https://www.pexels.com/photo/9218610/"
  },
  "ofen-lachs-mit-brokkoli-kartoffeln-und-dill-joghurt": {
-  "pexels": 1516415,
-  "status": "ähnlich"
+  "foto": "8964280",
+  "status": "ähnlich",
+  "quelle": "Pexels",
+  "seite": "https://www.pexels.com/photo/8964280/"
  },
  "ofen-raeuchertofu-mit-brokkoli-kartoffeln-und-dill-joghurt": {
-  "pexels": 9218779,
-  "status": "ähnlich"
+  "foto": "9218779",
+  "status": "ähnlich",
+  "quelle": "Pexels",
+  "seite": "https://www.pexels.com/photo/9218779/"
  },
  "ofen-raeuchertofu-mit-brokkoli-kartoffeln-und-dill-pflanzenjoghurt": {
-  "pexels": 6607318,
-  "status": "ähnlich"
+  "foto": "6607318",
+  "status": "ähnlich",
+  "quelle": "Pexels",
+  "seite": "https://www.pexels.com/photo/6607318/"
  },
  "bunte-bohnenpfanne-mit-ei-und-vollkornbrot": {
-  "pexels": 9218779,
-  "status": "ähnlich"
+  "foto": "9218779",
+  "status": "ähnlich",
+  "quelle": "Pexels",
+  "seite": "https://www.pexels.com/photo/9218779/"
  },
  "bunte-bohnenpfanne-mit-raeuchertofu-und-vollkornbrot": {
-  "pexels": 7434292,
-  "status": "ähnlich"
+  "foto": "7434292",
+  "status": "ähnlich",
+  "quelle": "Pexels",
+  "seite": "https://www.pexels.com/photo/7434292/"
  },
  "hirse-gemuese-pfanne-mit-cashews": {
-  "pexels": 7434292,
-  "status": "ähnlich"
+  "foto": "7434292",
+  "status": "ähnlich",
+  "quelle": "Pexels",
+  "seite": "https://www.pexels.com/photo/7434292/"
  },
  "haehnchen-gemuese-suppe-mit-vollkornnudeln": {
-  "pexels": 4162492,
-  "status": "ähnlich"
+  "foto": "4162492",
+  "status": "ähnlich",
+  "quelle": "Pexels",
+  "seite": "https://www.pexels.com/photo/4162492/"
  },
  "raeuchertofu-gemuese-suppe-mit-vollkornnudeln": {
-  "pexels": 14818835,
-  "status": "ähnlich"
+  "foto": "14818835",
+  "status": "ähnlich",
+  "quelle": "Pexels",
+  "seite": "https://www.pexels.com/photo/14818835/"
  },
  "hirse-porridge-mit-aprikosen-und-orangensaft": {
-  "pexels": 1321884,
-  "status": "ähnlich"
+  "foto": "1321884",
+  "status": "ähnlich",
+  "quelle": "Pexels",
+  "seite": "https://www.pexels.com/photo/1321884/"
  },
  "herzhafter-buchweizen-mit-linsen-ei-und-petersilie": {
-  "pexels": 27850094,
-  "status": "ähnlich"
+  "foto": "27850094",
+  "status": "ähnlich",
+  "quelle": "Pexels",
+  "seite": "https://www.pexels.com/photo/27850094/"
  },
  "herzhafter-buchweizen-mit-linsen-raeuchertofu-und-petersilie": {
-  "pexels": 7780028,
-  "status": "ähnlich"
+  "foto": "7780028",
+  "status": "ähnlich",
+  "quelle": "Pexels",
+  "seite": "https://www.pexels.com/photo/7780028/"
  },
  "kichererbsen-ruehrei-mit-paprika-und-kresse": {
-  "pexels": 8542164,
-  "status": "ähnlich"
+  "foto": "8542164",
+  "status": "ähnlich",
+  "quelle": "Pexels",
+  "seite": "https://www.pexels.com/photo/8542164/"
  },
  "kichererbsen-tofu-ruehrei-mit-paprika-und-kresse": {
-  "pexels": 36518829,
-  "status": "ähnlich"
+  "foto": "4518577",
+  "status": "ähnlich",
+  "quelle": "Pexels",
+  "seite": "https://www.pexels.com/photo/4518577/"
  },
  "amaranth-porridge-mit-kakao-und-himbeeren": {
-  "pexels": 3233283,
-  "status": "ähnlich"
+  "foto": "3233283",
+  "status": "ähnlich",
+  "quelle": "Pexels",
+  "seite": "https://www.pexels.com/photo/3233283/"
  },
  "haferbrei-mit-kuerbiskernen-zwetschgen-und-zimt": {
-  "pexels": 29713372,
-  "status": "ähnlich"
+  "foto": "29713372",
+  "status": "ähnlich",
+  "quelle": "Pexels",
+  "seite": "https://www.pexels.com/photo/29713372/"
  },
  "vollkornbrot-mit-linsenaufstrich-tomate-und-rucola": {
-  "pexels": 11229122,
-  "status": "ähnlich"
+  "foto": "1143754",
+  "status": "ähnlich",
+  "quelle": "Pexels",
+  "seite": "https://www.pexels.com/photo/1143754/"
  },
  "gruener-smoothie-mit-spinat-orange-und-leinsamen": {
-  "pexels": 15483628,
-  "status": "ähnlich"
+  "foto": "15483628",
+  "status": "ähnlich",
+  "quelle": "Pexels",
+  "seite": "https://www.pexels.com/photo/15483628/"
  },
  "quinoa-fruehstuecksbowl-mit-beeren-und-kuerbiskernen": {
-  "pexels": 9018852,
-  "status": "ähnlich"
+  "foto": "9018852",
+  "status": "ähnlich",
+  "quelle": "Pexels",
+  "seite": "https://www.pexels.com/photo/9018852/"
  },
  "haferpfannkuchen-mit-ricotta-und-aprikosenkompott": {
-  "pexels": 15735738,
-  "status": "ähnlich"
+  "foto": "15735738",
+  "status": "ähnlich",
+  "quelle": "Pexels",
+  "seite": "https://www.pexels.com/photo/15735738/"
  },
  "haferpfannkuchen-mit-veganem-frischkaese-und-aprikosenkompott": {
-  "pexels": 15735738,
-  "status": "ähnlich"
+  "foto": "15735738",
+  "status": "ähnlich",
+  "quelle": "Pexels",
+  "seite": "https://www.pexels.com/photo/15735738/"
  },
  "vollkorngriess-mit-birne-und-mandelmus": {
-  "pexels": 29713372,
-  "status": "ähnlich"
+  "foto": "29713372",
+  "status": "ähnlich",
+  "quelle": "Pexels",
+  "seite": "https://www.pexels.com/photo/29713372/"
  },
  "skyr-mit-himbeeren-haferflocken-und-kuerbiskernen": {
-  "pexels": 3233281,
-  "status": "ähnlich"
+  "foto": "3233281",
+  "status": "ähnlich",
+  "quelle": "Pexels",
+  "seite": "https://www.pexels.com/photo/3233281/"
  },
  "sojajoghurt-mit-himbeeren-haferflocken-und-kuerbiskernen": {
-  "pexels": 6133456,
-  "status": "ähnlich"
+  "foto": "6133456",
+  "status": "ähnlich",
+  "quelle": "Pexels",
+  "seite": "https://www.pexels.com/photo/6133456/"
  },
  "dinkel-porridge-mit-feige-walnuss-und-joghurt": {
-  "pexels": 17780268,
-  "status": "ähnlich"
+  "foto": "17780268",
+  "status": "ähnlich",
+  "quelle": "Pexels",
+  "seite": "https://www.pexels.com/photo/17780268/"
  },
  "dinkel-porridge-mit-feige-walnuss-und-pflanzenjoghurt": {
-  "pexels": 27850094,
-  "status": "ähnlich"
+  "foto": "27850094",
+  "status": "ähnlich",
+  "quelle": "Pexels",
+  "seite": "https://www.pexels.com/photo/27850094/"
  },
  "vollkornnudeln-mit-spinat-mandel-pesto-und-kichererbsen": {
-  "pexels": 4162492,
-  "status": "ähnlich"
+  "foto": "4162492",
+  "status": "ähnlich",
+  "quelle": "Pexels",
+  "seite": "https://www.pexels.com/photo/4162492/"
  },
  "buchweizen-bowl-mit-ofengemuese-kuerbiskernen-und-joghurt": {
-  "pexels": 6607318,
-  "status": "ähnlich"
+  "foto": "6607318",
+  "status": "ähnlich",
+  "quelle": "Pexels",
+  "seite": "https://www.pexels.com/photo/6607318/"
  },
  "buchweizen-bowl-mit-ofengemuese-kuerbiskernen-und-pflanzenjoghurt": {
-  "pexels": 9218779,
-  "status": "ähnlich"
+  "foto": "9218779",
+  "status": "ähnlich",
+  "quelle": "Pexels",
+  "seite": "https://www.pexels.com/photo/9218779/"
  },
  "kichererbsen-spinat-curry-mit-vollkornreis-und-cashews": {
-  "pexels": 6546421,
-  "status": "ähnlich"
+  "foto": "6546421",
+  "status": "ähnlich",
+  "quelle": "Pexels",
+  "seite": "https://www.pexels.com/photo/6546421/"
  },
  "suesskartoffel-linsen-suppe-mit-mandelmus": {
-  "pexels": 35993710,
-  "status": "ähnlich"
+  "foto": "35993710",
+  "status": "ähnlich",
+  "quelle": "Pexels",
+  "seite": "https://www.pexels.com/photo/35993710/"
  },
  "ofenkartoffeln-mit-kraeuterquark-leinoel-und-bohnensalat": {
-  "pexels": 9218616,
-  "status": "ähnlich"
+  "foto": "9218616",
+  "status": "ähnlich",
+  "quelle": "Pexels",
+  "seite": "https://www.pexels.com/photo/9218616/"
  },
  "ofenkartoffeln-mit-kraeuter-sojajoghurt-leinoel-und-bohnensalat": {
-  "pexels": 17303318,
-  "status": "ähnlich"
+  "foto": "17303318",
+  "status": "ähnlich",
+  "quelle": "Pexels",
+  "seite": "https://www.pexels.com/photo/17303318/"
  },
  "vollkornrisotto-mit-erbsen-mandeln-und-parmesan": {
-  "pexels": 6462179,
-  "status": "ähnlich"
+  "foto": "unsplash-qIPRTMulc-g",
+  "status": "ähnlich",
+  "quelle": "Unsplash",
+  "seite": "https://unsplash.com/photos/qIPRTMulc-g"
  },
  "vollkornrisotto-mit-erbsen-mandeln-und-hefeflocken": {
-  "pexels": 6607318,
-  "status": "ähnlich"
+  "foto": "6129128",
+  "status": "passt",
+  "quelle": "Pexels",
+  "seite": "https://www.pexels.com/photo/6129128/"
  },
  "wirsingrouladen-mit-hirse-und-kuerbiskernen": {
-  "pexels": 6462179,
-  "status": "ähnlich"
+  "foto": "6462179",
+  "status": "ähnlich",
+  "quelle": "Pexels",
+  "seite": "https://www.pexels.com/photo/6462179/"
  },
  "bohnen-gemuese-eintopf-mit-vollkornbrot-und-sesam": {
-  "pexels": 29513743,
-  "status": "ähnlich"
+  "foto": "29513743",
+  "status": "ähnlich",
+  "quelle": "Pexels",
+  "seite": "https://www.pexels.com/photo/29513743/"
  },
  "hafer-gemuese-risotto-mit-kuerbiskernen-und-parmesan": {
-  "pexels": 9218779,
-  "status": "ähnlich"
+  "foto": "6544216",
+  "status": "ähnlich",
+  "quelle": "Pexels",
+  "seite": "https://www.pexels.com/photo/6544216/"
  },
  "hafer-gemuese-risotto-mit-kuerbiskernen-und-hefeflocken": {
-  "pexels": 6607318,
-  "status": "ähnlich"
+  "foto": "6129294",
+  "status": "ähnlich",
+  "quelle": "Pexels",
+  "seite": "https://www.pexels.com/photo/6129294/"
  },
  "linsen-mangold-salat-mit-walnuessen-und-orange": {
-  "pexels": 5639363,
-  "status": "ähnlich"
+  "foto": "5639363",
+  "status": "ähnlich",
+  "quelle": "Pexels",
+  "seite": "https://www.pexels.com/photo/5639363/"
  },
  "quinoa-bowl-mit-brokkoli-sesam-und-edamame": {
-  "pexels": 6740849,
-  "status": "ähnlich"
+  "foto": "6740849",
+  "status": "ähnlich",
+  "quelle": "Pexels",
+  "seite": "https://www.pexels.com/photo/6740849/"
  },
  "suesskartoffel-kichererbsen-salat-mit-sonnenblumenkernen": {
-  "pexels": 23285946,
-  "status": "ähnlich"
+  "foto": "23285946",
+  "status": "ähnlich",
+  "quelle": "Pexels",
+  "seite": "https://www.pexels.com/photo/23285946/"
  },
  "vollkorn-couscous-mit-aubergine-kichererbsen-und-minze": {
-  "pexels": 9501556,
-  "status": "ähnlich"
+  "foto": "9501556",
+  "status": "ähnlich",
+  "quelle": "Pexels",
+  "seite": "https://www.pexels.com/photo/9501556/"
  },
  "erdnuss-gemuese-nudeln-mit-tofu-und-limette": {
-  "pexels": 14818835,
-  "status": "ähnlich"
+  "foto": "14818835",
+  "status": "ähnlich",
+  "quelle": "Pexels",
+  "seite": "https://www.pexels.com/photo/14818835/"
  },
  "gruenkohl-kartoffel-salat-mit-sesamdressing": {
-  "pexels": 17154035,
-  "status": "ähnlich"
+  "foto": "17154035",
+  "status": "ähnlich",
+  "quelle": "Pexels",
+  "seite": "https://www.pexels.com/photo/17154035/"
  },
  "dinkelrisotto-mit-spinat-und-mandeln": {
-  "pexels": 9218779,
-  "status": "ähnlich"
+  "foto": "29038167",
+  "status": "ähnlich",
+  "quelle": "Pexels",
+  "seite": "https://www.pexels.com/photo/29038167/"
  },
  "kichererbsen-tomaten-suppe-mit-vollkornbrot-und-kuerbiskernen": {
-  "pexels": 35695373,
-  "status": "passt"
+  "foto": "35695373",
+  "status": "passt",
+  "quelle": "Pexels",
+  "seite": "https://www.pexels.com/photo/35695373/"
  },
  "hirse-gemuese-salat-mit-sonnenblumenkernen-und-feta": {
-  "pexels": 9893127,
-  "status": "ähnlich"
+  "foto": "9893127",
+  "status": "ähnlich",
+  "quelle": "Pexels",
+  "seite": "https://www.pexels.com/photo/9893127/"
  },
  "hirse-gemuese-salat-mit-sonnenblumenkernen-und-veganem-feta": {
-  "pexels": 36143711,
-  "status": "ähnlich"
+  "foto": "36143711",
+  "status": "ähnlich",
+  "quelle": "Pexels",
+  "seite": "https://www.pexels.com/photo/36143711/"
  },
  "spargel-risotto-mit-vollkornreis-erbsen-und-kuerbiskernen": {
-  "pexels": 6462179,
-  "status": "ähnlich"
+  "foto": "11757556",
+  "status": "ähnlich",
+  "quelle": "Pexels",
+  "seite": "https://www.pexels.com/photo/11757556/"
  },
  "mangold-kartoffel-gratin-mit-mandeln": {
-  "pexels": 7434292,
-  "status": "ähnlich"
+  "foto": "7434292",
+  "status": "ähnlich",
+  "quelle": "Pexels",
+  "seite": "https://www.pexels.com/photo/7434292/"
  },
  "baerlauch-bohnen-pfanne-mit-vollkornbrot-und-ei": {
-  "pexels": 6462179,
-  "status": "ähnlich"
+  "foto": "6462179",
+  "status": "ähnlich",
+  "quelle": "Pexels",
+  "seite": "https://www.pexels.com/photo/6462179/"
  },
  "baerlauch-bohnen-pfanne-mit-vollkornbrot-und-raeuchertofu": {
-  "pexels": 6607318,
-  "status": "ähnlich"
+  "foto": "6607318",
+  "status": "ähnlich",
+  "quelle": "Pexels",
+  "seite": "https://www.pexels.com/photo/6607318/"
  },
  "gefuellte-aubergine-mit-bulgur-kichererbsen-und-joghurt": {
-  "pexels": 36143709,
-  "status": "ähnlich"
+  "foto": "36143709",
+  "status": "ähnlich",
+  "quelle": "Pexels",
+  "seite": "https://www.pexels.com/photo/36143709/"
  },
  "gefuellte-aubergine-mit-bulgur-kichererbsen-und-pflanzenjoghurt": {
-  "pexels": 9501556,
-  "status": "ähnlich"
+  "foto": "9501556",
+  "status": "ähnlich",
+  "quelle": "Pexels",
+  "seite": "https://www.pexels.com/photo/9501556/"
  },
  "bohnen-mais-pfanne-mit-vollkorntortilla-und-avocado": {
-  "pexels": 8732580,
-  "status": "ähnlich"
+  "foto": "8732580",
+  "status": "ähnlich",
+  "quelle": "Pexels",
+  "seite": "https://www.pexels.com/photo/8732580/"
  },
  "gegrillter-halloumi-mit-quinoa-tabouleh-und-kuerbiskernen": {
-  "pexels": 5817516,
-  "status": "ähnlich"
+  "foto": "5817516",
+  "status": "ähnlich",
+  "quelle": "Pexels",
+  "seite": "https://www.pexels.com/photo/5817516/"
  },
  "gegrillter-raeuchertofu-mit-quinoa-tabouleh-und-kuerbiskernen": {
-  "pexels": 36143709,
-  "status": "ähnlich"
+  "foto": "36143709",
+  "status": "ähnlich",
+  "quelle": "Pexels",
+  "seite": "https://www.pexels.com/photo/36143709/"
  },
  "kichererbsen-spinat-frittata-mit-kartoffeln": {
-  "pexels": 9218779,
-  "status": "ähnlich"
+  "foto": "9218779",
+  "status": "ähnlich",
+  "quelle": "Pexels",
+  "seite": "https://www.pexels.com/photo/9218779/"
  },
  "vollkorn-gemueselasagne-mit-linsen-bechamel": {
-  "pexels": 4162492,
-  "status": "ähnlich"
+  "foto": "4162492",
+  "status": "ähnlich",
+  "quelle": "Pexels",
+  "seite": "https://www.pexels.com/photo/4162492/"
  },
  "rosenkohl-hirse-pfanne-mit-walnuessen-und-ziegenkaese": {
-  "pexels": 7434292,
-  "status": "ähnlich"
+  "foto": "7434292",
+  "status": "ähnlich",
+  "quelle": "Pexels",
+  "seite": "https://www.pexels.com/photo/7434292/"
  },
  "rosenkohl-hirse-pfanne-mit-walnuessen-und-veganem-frischkaese": {
-  "pexels": 6462179,
-  "status": "ähnlich"
+  "foto": "6462179",
+  "status": "ähnlich",
+  "quelle": "Pexels",
+  "seite": "https://www.pexels.com/photo/6462179/"
  },
  "linsen-kartoffel-curry-mit-spinat-und-kokosmilch": {
-  "pexels": 8996219,
-  "status": "ähnlich"
+  "foto": "33643313",
+  "status": "ähnlich",
+  "quelle": "Pexels",
+  "seite": "https://www.pexels.com/photo/33643313/"
  }
 }
