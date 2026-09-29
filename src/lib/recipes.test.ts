@@ -1,6 +1,7 @@
 import { describe, expect, it } from "vitest";
 import { RECIPES } from "./recipes";
 import { CYCLE_PHASES, MEAL_ORDER, getPhaseRecipes, getRecipePool } from "./content";
+import { getRecipeTitle } from "./nutrition";
 import type { MealType, Season } from "./types";
 
 const SEASONS: Season[] = ["fruehling", "sommer", "herbst", "winter"];
@@ -59,6 +60,20 @@ describe("Rezeptbibliothek", () => {
         .map((i) => `${r.title}: ${i.name}`),
     );
     expect(ohneErsatz).toEqual([]);
+  });
+
+  it("nennt bei vegetarisch und vegan kein Tier im Titel", () => {
+    // 29.09.2026: 31 Gerichte hiessen fuer Veganerinnen noch "mit Ei", "Lachs" oder "Feta".
+    const fleischFisch = /Lachs|Hähnchen|Pute|Rind|Hack|Garnelen|Makrele|Räucherfisch|Wolfsbarsch|Thunfisch|Forelle|Schinken|Speck/;
+    const tierprodukt = /\bEi\b|Eier|(?<!Tofu-)Spiegelei|pochiert|Skyr|Quark|Ricotta|Feta|Ziegenkäse|Hüttenkäse|Halloumi|Parmesan|(?<!Pflanzen|Soja|Kokos)[Jj]oghurt|Honig/;
+    const falsch: string[] = [];
+    for (const r of RECIPES) {
+      const veg = getRecipeTitle(r, "vegetarisch");
+      const vegan = getRecipeTitle(r, "vegan");
+      if (fleischFisch.test(veg)) falsch.push(`vegetarisch: ${veg}`);
+      if (fleischFisch.test(vegan) || (tierprodukt.test(vegan) && !/vegan/.test(vegan))) falsch.push(`vegan: ${vegan}`);
+    }
+    expect(falsch).toEqual([]);
   });
 });
 

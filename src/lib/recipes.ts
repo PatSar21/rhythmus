@@ -1426,6 +1426,7 @@ export const RECIPES: Recipe[] = [
   },
   {
     title: "Bärlauch-Linsensalat mit Radieschen und Ei",
+    veganTitle: "Bärlauch-Linsensalat mit Radieschen und Räuchertofu",
     mealType: "mittag",
     phases: ["menstruation", "follikel"],
     seasons: ["fruehling"],
@@ -1468,6 +1469,7 @@ export const RECIPES: Recipe[] = [
   },
   {
     title: "Mangold-Kichererbsen-Pfanne mit Zitrone und Feta",
+    veganTitle: "Mangold-Kichererbsen-Pfanne mit Zitrone und veganem Feta",
     mealType: "mittag",
     phases: ["menstruation", "luteal"],
     seasons: ["fruehling"],
@@ -1509,6 +1511,7 @@ export const RECIPES: Recipe[] = [
   },
   {
     title: "Spargel-Kartoffel-Pfanne mit pochiertem Ei",
+    veganTitle: "Spargel-Kartoffel-Pfanne mit Seidentofu",
     mealType: "abendessen",
     phases: ["follikel", "ovulation"],
     seasons: ["fruehling"],
@@ -1529,6 +1532,7 @@ export const RECIPES: Recipe[] = [
   },
   {
     title: "Lachs mit grünem Spargel und Frühkartoffeln",
+    vegetarianTitle: "Räuchertofu mit grünem Spargel und Frühkartoffeln",
     mealType: "abendessen",
     phases: ["menstruation", "ovulation"],
     seasons: ["fruehling"],
@@ -1549,6 +1553,7 @@ export const RECIPES: Recipe[] = [
   },
   {
     title: "Spinat-Linsen-Dal mit Joghurt",
+    veganTitle: "Spinat-Linsen-Dal mit Pflanzenjoghurt",
     mealType: "abendessen",
     phases: ["menstruation", "luteal"],
     seasons: ["fruehling", "herbst"],
@@ -1570,6 +1575,7 @@ export const RECIPES: Recipe[] = [
   },
   {
     title: "Rhabarber-Kompott mit Skyr und Haferknusper",
+    veganTitle: "Rhabarber-Kompott mit Sojajoghurt und Haferknusper",
     mealType: "fruehstueck",
     phases: ["ovulation", "luteal"],
     seasons: ["fruehling"],
@@ -1589,6 +1595,7 @@ export const RECIPES: Recipe[] = [
   },
   {
     title: "Erdbeer-Spinat-Salat mit Ziegenkäse und Walnüssen",
+    veganTitle: "Erdbeer-Spinat-Salat mit veganem Frischkäse und Walnüssen",
     mealType: "mittag",
     phases: ["menstruation", "ovulation"],
     seasons: ["fruehling", "sommer"],
@@ -1610,6 +1617,7 @@ export const RECIPES: Recipe[] = [
   },
   {
     title: "Kohlrabi-Schnitzel mit Kräuterquark und Kartoffeln",
+    veganTitle: "Kohlrabi-Schnitzel mit Kräuter-Sojajoghurt und Kartoffeln",
     mealType: "abendessen",
     phases: ["follikel", "luteal"],
     seasons: ["fruehling"],
@@ -1694,6 +1702,7 @@ export const RECIPES: Recipe[] = [
   },
   {
     title: "Ofenkürbis mit Kichererbsen, Feta und Kürbiskernen",
+    veganTitle: "Ofenkürbis mit Kichererbsen, veganem Feta und Kürbiskernen",
     mealType: "abendessen",
     phases: ["menstruation", "luteal"],
     seasons: ["herbst"],
@@ -1734,6 +1743,7 @@ export const RECIPES: Recipe[] = [
   },
   {
     title: "Zwetschgen-Quark mit Haferflocken und Walnüssen",
+    veganTitle: "Zwetschgen-Sojajoghurt mit Haferflocken und Walnüssen",
     mealType: "fruehstueck",
     phases: ["ovulation", "luteal"],
     seasons: ["herbst"],
@@ -1773,6 +1783,7 @@ export const RECIPES: Recipe[] = [
   },
   {
     title: "Wirsing-Hackpfanne mit Kartoffeln",
+    vegetarianTitle: "Wirsingpfanne mit Sojaschnetzeln und Kartoffeln",
     mealType: "abendessen",
     phases: ["menstruation", "follikel"],
     seasons: ["herbst", "winter"],
@@ -1856,6 +1867,7 @@ export const RECIPES: Recipe[] = [
   },
   {
     title: "Gegrilltes Gemüse mit Bulgur, Minze und Feta",
+    veganTitle: "Gegrilltes Gemüse mit Bulgur, Minze und veganem Feta",
     mealType: "abendessen",
     phases: ["follikel", "ovulation"],
     seasons: ["sommer"],
@@ -1877,6 +1889,7 @@ export const RECIPES: Recipe[] = [
   },
   {
     title: "Räucherfisch mit Gurken-Dill-Salat und Kartoffeln",
+    vegetarianTitle: "Räuchertofu mit Gurken-Dill-Salat und Kartoffeln",
     mealType: "abendessen",
     phases: ["menstruation", "ovulation"],
     seasons: ["sommer"],
@@ -1979,6 +1992,7 @@ export const RECIPES: Recipe[] = [
   },
   {
     title: "Vollkorn-Wrap mit Hüttenkäse, Möhre und Kichererbsen",
+    veganTitle: "Vollkorn-Wrap mit veganem Frischkäse, Möhre und Kichererbsen",
     mealType: "mittag",
     phases: ["follikel", "ovulation"],
     seasons: ["fruehling", "sommer", "herbst", "winter"],
@@ -1999,6 +2013,8 @@ export const RECIPES: Recipe[] = [
   },
   {
     title: "Ofen-Lachs mit Brokkoli, Kartoffeln und Dill-Joghurt",
+    vegetarianTitle: "Ofen-Räuchertofu mit Brokkoli, Kartoffeln und Dill-Joghurt",
+    veganTitle: "Ofen-Räuchertofu mit Brokkoli, Kartoffeln und Dill-Pflanzenjoghurt",
     mealType: "abendessen",
     phases: ["follikel", "ovulation"],
     seasons: ["fruehling", "sommer", "herbst", "winter"],
@@ -2019,6 +2035,7 @@ export const RECIPES: Recipe[] = [
   },
   {
     title: "Bunte Bohnenpfanne mit Ei und Vollkornbrot",
+    veganTitle: "Bunte Bohnenpfanne mit Räuchertofu und Vollkornbrot",
     mealType: "abendessen",
     phases: ["menstruation", "follikel"],
     seasons: ["fruehling", "sommer", "herbst", "winter"],
@@ -2061,6 +2078,7 @@ export const RECIPES: Recipe[] = [
   },
   {
     title: "Hähnchen-Gemüse-Suppe mit Vollkornnudeln",
+    vegetarianTitle: "Räuchertofu-Gemüse-Suppe mit Vollkornnudeln",
     mealType: "mittag",
     phases: ["menstruation", "luteal"],
     seasons: ["fruehling", "sommer", "herbst", "winter"],
@@ -2100,6 +2118,7 @@ export const RECIPES: Recipe[] = [
   },
   {
     title: "Herzhafter Buchweizen mit Linsen, Ei und Petersilie",
+    veganTitle: "Herzhafter Buchweizen mit Linsen, Räuchertofu und Petersilie",
     mealType: "fruehstueck",
     phases: ["menstruation", "follikel"],
     seasons: ["herbst", "winter"],
@@ -2120,6 +2139,7 @@ export const RECIPES: Recipe[] = [
   },
   {
     title: "Kichererbsen-Rührei mit Paprika und Kresse",
+    veganTitle: "Kichererbsen-Tofu-Rührei mit Paprika und Kresse",
     mealType: "fruehstueck",
     phases: ["menstruation", "follikel"],
     seasons: ["fruehling", "sommer", "herbst", "winter"],
@@ -2236,6 +2256,7 @@ export const RECIPES: Recipe[] = [
   },
   {
     title: "Haferpfannkuchen mit Ricotta und Aprikosenkompott",
+    veganTitle: "Haferpfannkuchen mit veganem Frischkäse und Aprikosenkompott",
     mealType: "fruehstueck",
     phases: ["follikel", "luteal"],
     seasons: ["fruehling", "sommer", "herbst", "winter"],
@@ -2274,6 +2295,7 @@ export const RECIPES: Recipe[] = [
   },
   {
     title: "Skyr mit Himbeeren, Haferflocken und Kürbiskernen",
+    veganTitle: "Sojajoghurt mit Himbeeren, Haferflocken und Kürbiskernen",
     mealType: "fruehstueck",
     phases: ["ovulation", "luteal"],
     seasons: ["sommer", "herbst"],
@@ -2293,6 +2315,7 @@ export const RECIPES: Recipe[] = [
   },
   {
     title: "Dinkel-Porridge mit Feige, Walnuss und Joghurt",
+    veganTitle: "Dinkel-Porridge mit Feige, Walnuss und Pflanzenjoghurt",
     mealType: "fruehstueck",
     phases: ["ovulation", "luteal"],
     seasons: ["herbst", "winter"],
@@ -2333,6 +2356,7 @@ export const RECIPES: Recipe[] = [
   },
   {
     title: "Buchweizen-Bowl mit Ofengemüse, Kürbiskernen und Joghurt",
+    veganTitle: "Buchweizen-Bowl mit Ofengemüse, Kürbiskernen und Pflanzenjoghurt",
     mealType: "mittag",
     phases: ["menstruation", "luteal"],
     seasons: ["herbst", "winter"],
@@ -2395,6 +2419,7 @@ export const RECIPES: Recipe[] = [
   },
   {
     title: "Ofenkartoffeln mit Kräuterquark, Leinöl und Bohnensalat",
+    veganTitle: "Ofenkartoffeln mit Kräuter-Sojajoghurt, Leinöl und Bohnensalat",
     mealType: "abendessen",
     phases: ["follikel", "luteal"],
     seasons: ["fruehling", "sommer"],
@@ -2415,6 +2440,7 @@ export const RECIPES: Recipe[] = [
   },
   {
     title: "Vollkornrisotto mit Erbsen, Mandeln und Parmesan",
+    veganTitle: "Vollkornrisotto mit Erbsen, Mandeln und Hefeflocken",
     mealType: "abendessen",
     phases: ["ovulation", "luteal"],
     seasons: ["fruehling", "sommer"],
@@ -2477,6 +2503,7 @@ export const RECIPES: Recipe[] = [
   },
   {
     title: "Hafer-Gemüse-Risotto mit Kürbiskernen und Parmesan",
+    veganTitle: "Hafer-Gemüse-Risotto mit Kürbiskernen und Hefeflocken",
     mealType: "mittag",
     phases: ["follikel", "luteal"],
     seasons: ["fruehling", "winter"],
@@ -2665,6 +2692,7 @@ export const RECIPES: Recipe[] = [
   },
   {
     title: "Hirse-Gemüse-Salat mit Sonnenblumenkernen und Feta",
+    veganTitle: "Hirse-Gemüse-Salat mit Sonnenblumenkernen und veganem Feta",
     mealType: "mittag",
     phases: ["ovulation", "luteal"],
     seasons: ["fruehling", "sommer"],
@@ -2728,6 +2756,7 @@ export const RECIPES: Recipe[] = [
   },
   {
     title: "Bärlauch-Bohnen-Pfanne mit Vollkornbrot und Ei",
+    veganTitle: "Bärlauch-Bohnen-Pfanne mit Vollkornbrot und Räuchertofu",
     mealType: "abendessen",
     phases: ["menstruation", "luteal"],
     seasons: ["fruehling"],
@@ -2748,6 +2777,7 @@ export const RECIPES: Recipe[] = [
   },
   {
     title: "Gefüllte Aubergine mit Bulgur, Kichererbsen und Joghurt",
+    veganTitle: "Gefüllte Aubergine mit Bulgur, Kichererbsen und Pflanzenjoghurt",
     mealType: "abendessen",
     phases: ["ovulation", "luteal"],
     seasons: ["sommer", "herbst"],
@@ -2790,6 +2820,7 @@ export const RECIPES: Recipe[] = [
   },
   {
     title: "Gegrillter Halloumi mit Quinoa-Tabouleh und Kürbiskernen",
+    veganTitle: "Gegrillter Räuchertofu mit Quinoa-Tabouleh und Kürbiskernen",
     mealType: "abendessen",
     phases: ["ovulation", "luteal"],
     seasons: ["sommer"],
@@ -2852,6 +2883,7 @@ export const RECIPES: Recipe[] = [
   },
   {
     title: "Rosenkohl-Hirse-Pfanne mit Walnüssen und Ziegenkäse",
+    veganTitle: "Rosenkohl-Hirse-Pfanne mit Walnüssen und veganem Frischkäse",
     mealType: "abendessen",
     phases: ["ovulation", "luteal"],
     seasons: ["herbst", "winter"],
