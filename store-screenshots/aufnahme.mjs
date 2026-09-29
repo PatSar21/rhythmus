@@ -33,10 +33,12 @@ const PORT = 9333;
 const SCREENS = [
   { pfad: "/", name: { de: "01-heute", en: "01-today", es: "01-hoy" } },
   { pfad: "/zyklus", name: { de: "02-zyklus", en: "02-cycle", es: "02-ciclo" } },
-  { pfad: "/ernaehrung", name: { de: "03-ernaehrung", en: "03-nutrition", es: "03-alimentacion" } },
+  { pfad: "/ernaehrung?tab=woche", name: { de: "03-ernaehrung", en: "03-nutrition", es: "03-alimentacion" } },
   { pfad: "/sport", name: { de: "04-training", en: "04-training", es: "04-entrenamiento" } },
   { pfad: "/themen", name: { de: "05-wissen", en: "05-knowledge", es: "05-conocimiento" } },
-  { pfad: "/kalender", name: { de: "06-kalender", en: "06-calendar", es: "06-calendario" } },
+  // Seit 1.7.0 ist der Kalender ein Reiter von Zyklus; /kalender leitet nur um.
+  { pfad: "/zyklus?tab=kalender", name: { de: "06-kalender", en: "06-calendar", es: "06-calendario" } },
+  { pfad: "/zyklus/bericht", name: { de: "07-bericht", en: "07-report", es: "07-informe" } },
 ];
 
 // ---------- Demo-Daten: "Lena", Periode seit gestern ----------
@@ -128,10 +130,10 @@ const STATUSLEISTE = `
 </div>`;
 
 const HUELLE_CSS = `
-.appbar{padding-top:calc(14px + 59px)!important}
+.appbar{padding-top:calc(8px + 59px)!important}
 .backbar{padding-top:calc(16px + 59px)!important}
-.tabbar{padding-bottom:calc(12px + 34px)!important}
-.app-body{padding-bottom:calc(96px + 34px)!important}
+.tabbar{padding-bottom:calc(8px + 34px)!important}
+.app-body{padding-bottom:calc(104px + 34px)!important}
 `;
 
 // ---------- Chrome fernsteuern ----------

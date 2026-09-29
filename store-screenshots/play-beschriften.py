@@ -20,28 +20,31 @@ B, H = 1320, 2640
 # (Position im Store, Quelldatei ohne .png, Überschrift, Unterzeile)
 TEXTE = {
     "de": [
-        (1, "01-heute", "Dein Tag auf einen Blick", "Zyklusphase, Energie und Training"),
+        (1, "01-heute", "Dein Tag auf einen Blick", "Periode, Energie und Training zum Abhaken"),
         (2, "02-zyklus", "Zyklusrad & Eisprung", "Berechnet – und als Rechnung gekennzeichnet"),
         (3, "06-kalender", "Zykluskalender", "Phasen in Farbe und Buchstabe"),
-        (4, "03-ernaehrung", "Rezeptideen & Einkauf", "Auf dein Kalorienziel skaliert"),
-        (5, "04-training", "Was die Forschung weiß", "Zu jeder Phase, mit Quelle und Einstufung"),
+        (4, "03-ernaehrung", "21 Gerichte pro Woche", "Mit Foto, Rezept und Einkaufsliste"),
+        (5, "04-training", "Training zum Abhaken", "Dein Wochenplan, frei anpassbar"),
         (6, "05-wissen", "Wissen rund um die Frau", "20 Artikel, jede Aussage mit Quelle"),
+        (7, "07-bericht", "Zyklusbericht als PDF", "Für deinen Termin, auf dem Gerät erstellt"),
     ],
     "en": [
-        (1, "01-today", "Your day at a glance", "Cycle phase, energy and training"),
+        (1, "01-today", "Your day at a glance", "Period, energy and training to tick off"),
         (2, "02-cycle", "Cycle wheel & ovulation", "Calculated – and labelled as a calculation"),
         (3, "06-calendar", "Cycle calendar", "Phases by colour and letter"),
-        (4, "03-nutrition", "Recipe ideas & shopping", "Scaled to your calorie target"),
-        (5, "04-training", "What research knows", "For every phase, with source and rating"),
+        (4, "03-nutrition", "21 dishes a week", "With photo, recipe and shopping list"),
+        (5, "04-training", "Training to tick off", "Your weekly plan, fully adjustable"),
         (6, "05-knowledge", "Knowledge for women", "20 articles, every statement sourced"),
+        (7, "07-report", "Cycle report as PDF", "For your appointment, created on your device"),
     ],
     "es": [
-        (1, "01-hoy", "Tu día de un vistazo", "Fase del ciclo, energía y entrenamiento"),
+        (1, "01-hoy", "Tu día de un vistazo", "Regla, energía y entrenamiento para marcar"),
         (2, "02-ciclo", "Rueda del ciclo y ovulación", "Calculada, y marcada como cálculo"),
         (3, "06-calendario", "Calendario del ciclo", "Fases por color y letra"),
-        (4, "03-alimentacion", "Recetas y lista de la compra", "Ajustadas a tu objetivo de calorías"),
-        (5, "04-entrenamiento", "Lo que sabe la investigación", "Para cada fase, con fuente y valoración"),
+        (4, "03-alimentacion", "21 platos por semana", "Con foto, receta y lista de la compra"),
+        (5, "04-entrenamiento", "Entrenamiento para marcar", "Tu plan semanal, totalmente ajustable"),
         (6, "05-conocimiento", "Salud de la mujer", "20 artículos, cada dato con su fuente"),
+        (7, "07-informe", "Informe del ciclo en PDF", "Para tu cita, creado en tu dispositivo"),
     ],
 }
 
@@ -56,11 +59,11 @@ def seite(bild: pathlib.Path, titel: str, unter: str) -> str:
     return f"""<!doctype html><meta charset='utf-8'><style>
 {font(600)}{font(700)}
 html,body{{margin:0;width:{B}px;height:{H}px;overflow:hidden}}
-body{{background:linear-gradient(180deg,#faf3ec 0%,#f7ebe6 60%,#f3e2e2 100%);font-family:P,sans-serif;color:#4a3b5c}}
+body{{background:linear-gradient(180deg,#faf3ec 0%,#f7ebe6 60%,#f3e2e2 100%);font-family:P,sans-serif;color:#3d2b52}}
 h1{{margin:0;padding-top:78px;text-align:center;font-weight:700;font-size:84px;letter-spacing:-1.5px}}
-p{{margin:18px 0 0;text-align:center;font-weight:600;font-size:44px;color:#8a7d97}}
+p{{margin:18px 0 0;text-align:center;font-weight:600;font-size:44px;color:#6a5a7c}}
 .rahmen{{position:absolute;left:131px;top:400px;width:1058px;height:2096px;border-radius:52px;background:#fff;
-  box-shadow:0 30px 80px rgba(74,59,92,.16);overflow:hidden}}
+  box-shadow:0 30px 80px rgba(61,43,82,.16);overflow:hidden}}
 .rahmen img{{position:absolute;left:12px;top:12px;width:1034px;border-radius:42px}}
 </style><h1>{titel}</h1><p>{unter}</p><div class='rahmen'><img src='file://{bild}'></div>"""
 

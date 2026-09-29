@@ -2370,6 +2370,7 @@ const DE_EN: Record<string, string> = {
   "Dein Wochenplan, jederzeit anpassbar.": "Your weekly plan, adjustable any time.",
   "Essen mit System": "Food with a system",
   "Rezepte und Einkaufsliste für jeden Tag.": "Recipes and a shopping list for every day.",
+  "Blutungsstärke": "Bleeding intensity",
 };
 
 /** Deutsch → Spanisch. Aufbau wie DE_EN; fehlt ein Eintrag, bleibt der deutsche Text stehen. */
@@ -4846,6 +4847,7 @@ const DE_ES: Record<string, string> = {
   "Dein Wochenplan, jederzeit anpassbar.": "Tu plan semanal, ajustable cuando quieras.",
   "Essen mit System": "Comer con método",
   "Rezepte und Einkaufsliste für jeden Tag.": "Recetas y lista de la compra para cada día.",
+  "Blutungsstärke": "Intensidad del sangrado",
 };
 
 const UNIT_EN: Record<string, string> = {
