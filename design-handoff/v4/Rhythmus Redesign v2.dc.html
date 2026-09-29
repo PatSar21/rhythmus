@@ -1,0 +1,621 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet><meta name="design_doc_mode" content="canvas"><link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet"><style>body{margin:0;background:#EFE6DD;font-family:'Poppins',system-ui,sans-serif;color:#3A2946;-webkit-font-smoothing:antialiased}a{color:#B83E62}a:hover{color:#3A2946}button{font-family:inherit}</style></helmet>
+<section id="t3" style="padding:48px 52px 64px;display:flex;flex-direction:column;gap:28px;border-bottom:1px solid rgba(58,41,70,.1)">
+<div style="display:flex;flex-direction:column;gap:8px;max-width:820px"><div style="display:flex;align-items:baseline;gap:12px"><a href="#t3" style="font:600 10px ui-monospace,Menlo,monospace;padding:3px 7px;background:#3A2946;color:#fff;border-radius:4px;text-decoration:none">3</a><span style="font-size:13px;font-weight:600">Restliche Seiten im Stil von <a href="#2b">2b</a></span></div><span style="font-size:13px;line-height:1.55;color:#6B5A78">Diese Seiten sind aus dem Funktionsumfang abgeleitet (Onboarding, Symptomtagebuch, Verlauf, Wochenplan, Supplemente, Wissen, Sicherung). Von den Originalen hatte ich keine Screenshots. Texte und Werte sind deshalb Vorschläge. Chips, Karten und Schalter lassen sich antippen.</span></div>
+<div style="display:flex;flex-wrap:wrap;gap:36px;align-items:flex-start">
+
+<div id="3a" style="display:flex;flex-direction:column;gap:10px"><div style="display:flex;align-items:baseline;gap:8px;font-size:11px;color:#6B5A78"><a href="#3a" style="font:600 10.5px ui-monospace,Menlo,monospace;padding:3px 7px;background:rgba(58,41,70,.08);color:#3A2946;border-radius:5px;text-decoration:none">3a</a>Onboarding 1 · Willkommen</div>
+<div style="width:390px;height:844px;border-radius:56px;background:#1C1520;padding:11px;box-shadow:0 24px 48px -20px rgba(58,41,70,.45)"><div style="position:relative;width:100%;height:100%;border-radius:46px;overflow:hidden;background:#FAF3EC">
+<div style="position:absolute;top:0;left:0;right:0;height:50px;display:flex;align-items:center;justify-content:space-between;padding:0 30px 0 36px;z-index:5"><span style="font-weight:600;font-size:15px">9:41</span><div style="width:112px;height:32px;border-radius:20px;background:#000;position:absolute;left:50%;top:10px;transform:translateX(-50%)"></div><div style="width:24px;height:11px;border-radius:3px;border:1.5px solid #3A2946"></div></div>
+<div style="position:absolute;inset:0;padding:64px 24px 44px;display:flex;flex-direction:column">
+<div style="display:flex;justify-content:flex-end"><span style="height:34px;padding:0 12px;border-radius:99px;background:#F0E6DE;font-size:12.5px;font-weight:600;display:flex;align-items:center">Deutsch ▾</span></div>
+<div style="flex:1;display:flex;align-items:center;justify-content:center">
+<svg width="230" height="230" viewBox="0 0 100 100"><g transform="rotate(-90 50 50)" fill="none" stroke-width="7" stroke-linecap="round"><circle cx="50" cy="50" r="40" stroke="#C2456A" stroke-dasharray="38 251.3"></circle><circle cx="50" cy="50" r="40" stroke="#B7730F" stroke-dasharray="56 251.3" stroke-dashoffset="-47"></circle><circle cx="50" cy="50" r="40" stroke="#8150BE" stroke-dasharray="20 251.3" stroke-dashoffset="-112"></circle><circle cx="50" cy="50" r="40" stroke="#2D74B5" stroke-dasharray="108 251.3" stroke-dashoffset="-141"></circle></g><circle cx="50" cy="50" r="24" fill="#F8E3EA"></circle></svg>
+</div>
+<div style="display:flex;flex-direction:column;gap:18px">
+<span style="font-size:32px;font-weight:600;letter-spacing:-.02em;line-height:1.1">Dein Zyklus.<br>Dein Rhythmus.</span>
+<div style="display:flex;flex-direction:column;gap:10px">
+<sc-for list="{{ oPromises }}" as="p" hint-placeholder-count="3"><div style="display:flex;align-items:center;gap:12px"><span style="width:28px;height:28px;flex:none;border-radius:9px;background:#E2F0E6;color:#2F6B45;display:flex;align-items:center;justify-content:center;font-size:13px;font-weight:700">✓</span><span style="font-size:14px;line-height:1.4">{{ p }}</span></div></sc-for>
+</div>
+<button style="height:56px;border-radius:18px;border:none;background:#3A2946;color:#FAF3EC;font-size:16px;font-weight:600;cursor:pointer;margin-top:6px">Los geht’s</button>
+<span style="font-size:13px;font-weight:500;color:#B83E62;text-align:center">Daten aus der alten Version übernehmen</span>
+</div>
+</div>
+<div style="position:absolute;bottom:8px;left:50%;transform:translateX(-50%);width:134px;height:5px;border-radius:3px;background:#3A2946;z-index:10"></div></div></div></div>
+
+<div id="3b" style="display:flex;flex-direction:column;gap:10px"><div style="display:flex;align-items:baseline;gap:8px;font-size:11px;color:#6B5A78"><a href="#3b" style="font:600 10.5px ui-monospace,Menlo,monospace;padding:3px 7px;background:rgba(58,41,70,.08);color:#3A2946;border-radius:5px;text-decoration:none">3b</a>Onboarding 2 · Letzte Periode</div>
+<div style="width:390px;height:844px;border-radius:56px;background:#1C1520;padding:11px;box-shadow:0 24px 48px -20px rgba(58,41,70,.45)"><div style="position:relative;width:100%;height:100%;border-radius:46px;overflow:hidden;background:#FAF3EC">
+<div style="position:absolute;top:0;left:0;right:0;height:50px;display:flex;align-items:center;justify-content:space-between;padding:0 30px 0 36px;z-index:5"><span style="font-weight:600;font-size:15px">9:41</span><div style="width:112px;height:32px;border-radius:20px;background:#000;position:absolute;left:50%;top:10px;transform:translateX(-50%)"></div><div style="width:24px;height:11px;border-radius:3px;border:1.5px solid #3A2946"></div></div>
+<div style="position:absolute;inset:0;padding:64px 24px 44px;display:flex;flex-direction:column;gap:18px">
+<div style="display:flex;align-items:center;gap:12px"><span style="font-size:15px;color:#B83E62;font-weight:500">‹</span><div style="flex:1;display:grid;grid-template-columns:repeat(3,1fr);gap:6px"><span style="height:4px;border-radius:9px;background:#3A2946"></span><span style="height:4px;border-radius:9px;background:#E4DAE6"></span><span style="height:4px;border-radius:9px;background:#E4DAE6"></span></div><span style="font-size:12px;color:#6B5A78;font-weight:600">1 / 3</span></div>
+<span style="font-size:26px;font-weight:600;letter-spacing:-.02em;line-height:1.2">Wann hat deine letzte Periode begonnen?</span>
+<div style="background:#fff;border-radius:22px;padding:14px;display:flex;flex-direction:column;gap:10px">
+<div style="display:flex;justify-content:space-between;padding:0 4px"><span style="font-size:15px;font-weight:600">September 2026</span><span style="font-size:15px;color:#6B5A78">‹ ›</span></div>
+<div style="display:grid;grid-template-columns:repeat(7,1fr);gap:4px;text-align:center;font-size:11px;font-weight:600;color:#6B5A78"><span>Mo</span><span>Di</span><span>Mi</span><span>Do</span><span>Fr</span><span>Sa</span><span>So</span></div>
+<div style="display:grid;grid-template-columns:repeat(7,1fr);gap:4px">
+<sc-for list="{{ oCal }}" as="c" hint-placeholder-count="31"><button onClick="{{ c.onClick }}" style="height:40px;border-radius:11px;border:none;background:{{ c.bg }};color:{{ c.fg }};font-size:13.5px;font-weight:{{ c.w }};cursor:pointer;visibility:{{ c.vis }};padding:0">{{ c.d }}</button></sc-for>
+</div>
+</div>
+<div style="background:#fff;border-radius:18px;min-height:60px;padding:0 16px;display:flex;justify-content:space-between;align-items:center"><span style="display:flex;flex-direction:column"><span style="font-size:14.5px;font-weight:600">Zykluslänge meist</span><span style="font-size:12px;color:#6B5A78">Rhythmus lernt mit jedem Zyklus</span></span><span style="font-size:15px;font-weight:600">28 Tage</span></div>
+<span style="font-size:13.5px;font-weight:500;color:#B83E62;text-align:center">Weiß ich nicht genau</span>
+<div style="flex:1"></div>
+<button style="height:56px;border-radius:18px;border:none;background:#3A2946;color:#FAF3EC;font-size:16px;font-weight:600;cursor:pointer">{{ oCalBtn }}</button>
+</div>
+<div style="position:absolute;bottom:8px;left:50%;transform:translateX(-50%);width:134px;height:5px;border-radius:3px;background:#3A2946;z-index:10"></div></div></div></div>
+
+<div id="3c" style="display:flex;flex-direction:column;gap:10px"><div style="display:flex;align-items:baseline;gap:8px;font-size:11px;color:#6B5A78"><a href="#3c" style="font:600 10.5px ui-monospace,Menlo,monospace;padding:3px 7px;background:rgba(58,41,70,.08);color:#3A2946;border-radius:5px;text-decoration:none">3c</a>Onboarding 3 · Was du nutzen willst</div>
+<div style="width:390px;height:844px;border-radius:56px;background:#1C1520;padding:11px;box-shadow:0 24px 48px -20px rgba(58,41,70,.45)"><div style="position:relative;width:100%;height:100%;border-radius:46px;overflow:hidden;background:#FAF3EC">
+<div style="position:absolute;top:0;left:0;right:0;height:50px;display:flex;align-items:center;justify-content:space-between;padding:0 30px 0 36px;z-index:5"><span style="font-weight:600;font-size:15px">9:41</span><div style="width:112px;height:32px;border-radius:20px;background:#000;position:absolute;left:50%;top:10px;transform:translateX(-50%)"></div><div style="width:24px;height:11px;border-radius:3px;border:1.5px solid #3A2946"></div></div>
+<div style="position:absolute;inset:0;padding:64px 24px 44px;display:flex;flex-direction:column;gap:16px">
+<div style="display:flex;align-items:center;gap:12px"><span style="font-size:15px;color:#B83E62;font-weight:500">‹</span><div style="flex:1;display:grid;grid-template-columns:repeat(3,1fr);gap:6px"><span style="height:4px;border-radius:9px;background:#3A2946"></span><span style="height:4px;border-radius:9px;background:#3A2946"></span><span style="height:4px;border-radius:9px;background:#3A2946"></span></div><span style="font-size:12px;color:#6B5A78;font-weight:600">3 / 3</span></div>
+<div style="display:flex;flex-direction:column;gap:6px"><span style="font-size:26px;font-weight:600;letter-spacing:-.02em;line-height:1.2">Was möchtest du nutzen?</span><span style="font-size:13.5px;color:#6B5A78">Alles ist kostenlos. Du kannst es später jederzeit ändern.</span></div>
+<div style="display:grid;grid-template-columns:1fr 1fr;gap:10px">
+<sc-for list="{{ oInterests }}" as="i" hint-placeholder-count="4"><button onClick="{{ i.onClick }}" style="text-align:left;border-radius:18px;border:2px solid {{ i.border }};background:#fff;padding:14px;display:flex;flex-direction:column;gap:8px;cursor:pointer;color:#3A2946;min-height:110px"><span style="width:36px;height:36px;border-radius:11px;background:{{ i.tint }};color:{{ i.c }};display:flex;align-items:center;justify-content:center"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="{{ i.d }}"></path></svg></span><span style="font-size:14px;font-weight:600;line-height:1.3">{{ i.t }}</span><span style="font-size:11.5px;color:{{ i.stateC }};font-weight:600">{{ i.state }}</span></button></sc-for>
+</div>
+<button onClick="{{ oPillToggle }}" style="text-align:left;border:none;background:#fff;border-radius:18px;padding:14px 16px;display:flex;flex-direction:column;gap:8px;cursor:pointer;color:#3A2946">
+<div style="display:flex;justify-content:space-between;align-items:center;width:100%;gap:12px"><span style="font-size:14.5px;font-weight:600">Ich verhüte hormonell</span><span style="width:50px;height:30px;flex:none;border-radius:99px;background:{{ oPill.track }};position:relative;transition:background .2s"><span style="position:absolute;top:3px;left:{{ oPill.knob }};width:24px;height:24px;border-radius:50%;background:#fff;box-shadow:0 1px 3px rgba(0,0,0,.2);transition:left .2s"></span></span></div>
+<span style="font-size:12.5px;line-height:1.5;color:#6B5A78">{{ oPill.note }}</span>
+</button>
+<div style="flex:1"></div>
+<button style="height:56px;border-radius:18px;border:none;background:#3A2946;color:#FAF3EC;font-size:16px;font-weight:600;cursor:pointer">Fertig</button>
+</div>
+<div style="position:absolute;bottom:8px;left:50%;transform:translateX(-50%);width:134px;height:5px;border-radius:3px;background:#3A2946;z-index:10"></div></div></div></div>
+
+<div id="3d" style="display:flex;flex-direction:column;gap:10px"><div style="display:flex;align-items:baseline;gap:8px;font-size:11px;color:#6B5A78"><a href="#3d" style="font:600 10.5px ui-monospace,Menlo,monospace;padding:3px 7px;background:rgba(58,41,70,.08);color:#3A2946;border-radius:5px;text-decoration:none">3d</a>Symptomtagebuch · Sheet über „+ Mehr“ auf Heute</div>
+<div style="width:390px;height:844px;border-radius:56px;background:#1C1520;padding:11px;box-shadow:0 24px 48px -20px rgba(58,41,70,.45)"><div style="position:relative;width:100%;height:100%;border-radius:46px;overflow:hidden;background:#FAF3EC">
+<div style="position:absolute;top:0;left:0;right:0;height:50px;display:flex;align-items:center;justify-content:space-between;padding:0 30px 0 36px;z-index:5"><span style="font-weight:600;font-size:15px;color:#fff">9:41</span><div style="width:112px;height:32px;border-radius:20px;background:#000;position:absolute;left:50%;top:10px;transform:translateX(-50%)"></div><div style="width:24px;height:11px;border-radius:3px;border:1.5px solid #fff"></div></div>
+<div style="position:absolute;inset:0;background:#6E6572"></div>
+<div style="position:absolute;left:0;right:0;bottom:0;top:58px;background:#FAF3EC;border-radius:30px 30px 0 0;padding:10px 20px 40px;display:flex;flex-direction:column;gap:16px;overflow-y:auto">
+<div style="width:40px;height:5px;border-radius:3px;background:#D8CCD9;align-self:center;flex:none"></div>
+<div style="display:flex;justify-content:space-between;align-items:center"><span style="display:flex;flex-direction:column"><span style="font-size:22px;font-weight:600">Eintrag für heute</span><span style="font-size:12.5px;color:#6B5A78">Mo, 28. Sep. · Zyklustag 2</span></span><span style="height:36px;padding:0 14px;border-radius:99px;background:#F0E6DE;font-size:13px;font-weight:600;display:flex;align-items:center">Abbrechen</span></div>
+<div style="display:flex;flex-direction:column;gap:8px"><span style="font-size:13px;font-weight:600;color:#6B5A78">Blutung</span>
+<div style="display:grid;grid-template-columns:repeat(4,1fr);gap:4px;padding:4px;border-radius:14px;background:#F0E6DE"><sc-for list="{{ oFlow }}" as="f" hint-placeholder-count="4"><button onClick="{{ f.onClick }}" style="height:40px;border-radius:11px;border:none;background:{{ f.bg }};color:{{ f.fg }};font-size:12.5px;font-weight:600;cursor:pointer">{{ f.l }}</button></sc-for></div></div>
+<sc-for list="{{ oSymGroups }}" as="g" hint-placeholder-count="3">
+<div style="display:flex;flex-direction:column;gap:8px"><span style="font-size:13px;font-weight:600;color:#6B5A78">{{ g.t }}</span>
+<div style="display:flex;flex-wrap:wrap;gap:8px"><sc-for list="{{ g.items }}" as="q" hint-placeholder-count="5"><button onClick="{{ q.onClick }}" style="height:42px;padding:0 14px;border-radius:99px;border:1.5px solid {{ q.border }};background:{{ q.bg }};color:{{ q.fg }};font-size:13.5px;font-weight:500;cursor:pointer">{{ q.l }}</button></sc-for></div></div>
+</sc-for>
+<div style="display:flex;flex-direction:column;gap:8px"><span style="font-size:13px;font-weight:600;color:#6B5A78">Notiz</span><div style="min-height:64px;border-radius:14px;background:#fff;padding:12px 14px;font-size:13.5px;color:#8E7F99">Was dir heute auffällt …</div></div>
+<button style="height:54px;flex:none;border-radius:18px;border:none;background:#3A2946;color:#FAF3EC;font-size:15.5px;font-weight:600;cursor:pointer">{{ oSymBtn }}</button>
+</div>
+<div style="position:absolute;bottom:8px;left:50%;transform:translateX(-50%);width:134px;height:5px;border-radius:3px;background:#3A2946;z-index:10"></div></div></div></div>
+
+<div id="3e" style="display:flex;flex-direction:column;gap:10px"><div style="display:flex;align-items:baseline;gap:8px;font-size:11px;color:#6B5A78"><a href="#3e" style="font:600 10.5px ui-monospace,Menlo,monospace;padding:3px 7px;background:rgba(58,41,70,.08);color:#3A2946;border-radius:5px;text-decoration:none">3e</a>Zyklus › Verlauf</div>
+<div style="width:390px;height:844px;border-radius:56px;background:#1C1520;padding:11px;box-shadow:0 24px 48px -20px rgba(58,41,70,.45)"><div style="position:relative;width:100%;height:100%;border-radius:46px;overflow:hidden;background:#FAF3EC">
+<div style="position:absolute;top:0;left:0;right:0;height:50px;display:flex;align-items:center;justify-content:space-between;padding:0 30px 0 36px;z-index:5;background:rgba(250,243,236,.92)"><span style="font-weight:600;font-size:15px">9:41</span><div style="width:112px;height:32px;border-radius:20px;background:#000;position:absolute;left:50%;top:10px;transform:translateX(-50%)"></div><div style="width:24px;height:11px;border-radius:3px;border:1.5px solid #3A2946"></div></div>
+<div style="position:absolute;inset:0;overflow-y:auto;padding:58px 20px 116px;display:flex;flex-direction:column;gap:14px">
+<span style="font-size:15px;font-weight:500;color:#B83E62;height:32px;display:flex;align-items:center">‹ Zyklus</span>
+<div style="display:flex;flex-direction:column;gap:2px"><span style="font-size:28px;font-weight:600;letter-spacing:-.02em;line-height:1.15">Verlauf</span><span style="font-size:13px;color:#6B5A78">Deine letzten 6 Zyklen</span></div>
+<div style="background:#fff;border-radius:22px;padding:16px;display:flex;flex-direction:column;gap:12px">
+<div style="display:flex;justify-content:space-between;align-items:baseline"><span style="font-size:14.5px;font-weight:600">Zykluslänge</span><span style="font-size:13px;color:#6B5A78">Ø <strong style="color:#3A2946;font-size:17px">28</strong> Tage · 26–30</span></div>
+<div style="display:grid;grid-template-columns:repeat(6,1fr);gap:10px;align-items:end;height:120px;border-bottom:1px solid rgba(58,41,70,.1)"><sc-for list="{{ oCycles }}" as="c" hint-placeholder-count="6"><div style="display:flex;flex-direction:column;align-items:center;justify-content:flex-end;gap:4px;height:100%"><span style="font-size:11px;font-weight:600;color:#6B5A78">{{ c.len }}</span><div style="width:100%;height:{{ c.h }};border-radius:8px 8px 3px 3px;background:{{ c.bg }}"></div></div></sc-for></div>
+<div style="display:grid;grid-template-columns:repeat(6,1fr);gap:10px;text-align:center;font-size:10.5px;color:#6B5A78;margin-top:-6px"><sc-for list="{{ oCycles }}" as="c" hint-placeholder-count="6"><span>{{ c.m }}</span></sc-for></div>
+</div>
+<div style="display:grid;grid-template-columns:1fr 1fr;gap:10px">
+<div style="background:#fff;border-radius:18px;padding:14px;display:flex;flex-direction:column;gap:2px"><span style="font-size:12px;color:#6B5A78;font-weight:500">Periodendauer</span><span style="font-size:20px;font-weight:600">Ø 5 Tage</span><span style="font-size:11.5px;color:#6B5A78">4–6 Tage</span></div>
+<div style="background:#fff;border-radius:18px;padding:14px;display:flex;flex-direction:column;gap:2px"><span style="font-size:12px;color:#6B5A78;font-weight:500">Prognose-Treffer</span><span style="font-size:20px;font-weight:600">± 1 Tag</span><span style="font-size:11.5px;color:#6B5A78">in 5 von 6 Zyklen</span></div>
+</div>
+<div style="background:#fff;border-radius:22px;padding:16px;display:flex;flex-direction:column;gap:12px">
+<span style="font-size:14.5px;font-weight:600">Deine Energie nach Phase</span>
+<sc-for list="{{ oEnergy }}" as="e" hint-placeholder-count="4"><div style="display:grid;grid-template-columns:92px minmax(0,1fr) 44px;gap:10px;align-items:center"><span style="font-size:12.5px;color:#3A2946">{{ e.t }}</span><div style="height:10px;border-radius:99px;background:#F0E7EF;overflow:hidden"><div style="height:100%;width:{{ e.w }};background:{{ e.c }};border-radius:99px"></div></div><span style="font-size:12px;font-weight:600;color:#6B5A78;text-align:right">{{ e.v }}</span></div></sc-for>
+</div>
+<div style="background:#fff;border-radius:22px;overflow:hidden">
+<span style="display:block;font-size:14.5px;font-weight:600;padding:16px 16px 6px">Häufigste Einträge</span>
+<sc-for list="{{ oTopSym }}" as="t" hint-placeholder-count="3"><div style="display:flex;justify-content:space-between;align-items:center;min-height:50px;padding:0 16px;border-top:1px solid rgba(58,41,70,.07)"><span style="font-size:14px">{{ t.n }}</span><span style="font-size:12px;color:#6B5A78">{{ t.w }}</span></div></sc-for>
+</div>
+<span style="font-size:11.5px;line-height:1.5;color:#6B5A78;text-align:center">Das sind deine Einträge, keine Diagnose.</span>
+</div>
+<div style="position:absolute;left:12px;right:12px;bottom:26px;height:70px;border-radius:35px;background:rgba(255,255,255,.9);box-shadow:0 6px 24px -8px rgba(58,41,70,.3),0 0 0 1px rgba(58,41,70,.06);display:grid;grid-template-columns:repeat(5,1fr);align-items:center;z-index:5"><sc-for list="{{ tbZyklus }}" as="t" hint-placeholder-count="5"><div style="display:flex;flex-direction:column;align-items:center;gap:3px;color:{{ t.c }}"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="{{ t.d }}"></path></svg><span style="font-size:11px;font-weight:600">{{ t.l }}</span></div></sc-for></div>
+<div style="position:absolute;bottom:8px;left:50%;transform:translateX(-50%);width:134px;height:5px;border-radius:3px;background:#3A2946;z-index:10"></div></div></div></div>
+
+<div id="3f" style="display:flex;flex-direction:column;gap:10px"><div style="display:flex;align-items:baseline;gap:8px;font-size:11px;color:#6B5A78"><a href="#3f" style="font:600 10.5px ui-monospace,Menlo,monospace;padding:3px 7px;background:rgba(58,41,70,.08);color:#3A2946;border-radius:5px;text-decoration:none">3f</a>Training › Wochenplan</div>
+<div style="width:390px;height:844px;border-radius:56px;background:#1C1520;padding:11px;box-shadow:0 24px 48px -20px rgba(58,41,70,.45)"><div style="position:relative;width:100%;height:100%;border-radius:46px;overflow:hidden;background:#FAF3EC">
+<div style="position:absolute;top:0;left:0;right:0;height:50px;display:flex;align-items:center;justify-content:space-between;padding:0 30px 0 36px;z-index:5;background:rgba(250,243,236,.92)"><span style="font-weight:600;font-size:15px">9:41</span><div style="width:112px;height:32px;border-radius:20px;background:#000;position:absolute;left:50%;top:10px;transform:translateX(-50%)"></div><div style="width:24px;height:11px;border-radius:3px;border:1.5px solid #3A2946"></div></div>
+<div style="position:absolute;inset:0;overflow-y:auto;padding:58px 20px 116px;display:flex;flex-direction:column;gap:14px">
+<div style="display:flex;justify-content:space-between;align-items:center;height:32px"><span style="font-size:15px;font-weight:500;color:#B83E62">‹ Training</span><span style="font-size:15px;font-weight:600;color:#B83E62">Bearbeiten</span></div>
+<div style="display:flex;flex-direction:column;gap:2px"><span style="font-size:28px;font-weight:600;letter-spacing:-.02em;line-height:1.15">Wochenplan</span><span style="font-size:13px;color:#6B5A78">28. Sep. – 4. Okt. · 4 Einheiten</span></div>
+<div style="background:#fff;border-radius:22px;overflow:hidden">
+<sc-for list="{{ oWeek }}" as="d" hint-placeholder-count="7"><div style="display:flex;align-items:center;gap:12px;min-height:62px;padding:0 16px;border-bottom:1px solid rgba(58,41,70,.07);background:{{ d.rowBg }}"><span style="width:34px;display:flex;flex-direction:column;align-items:center"><span style="font-size:11px;font-weight:600;color:#6B5A78">{{ d.wd }}</span><span style="font-size:16px;font-weight:600">{{ d.n }}</span></span><span style="width:4px;height:32px;border-radius:9px;background:{{ d.c }}"></span><span style="flex:1;display:flex;flex-direction:column;gap:1px"><span style="font-size:14.5px;font-weight:{{ d.fw }};color:{{ d.fg }}">{{ d.t }}</span><span style="font-size:12px;color:#6B5A78">{{ d.s }}</span></span><span style="font-size:11px;font-weight:600;color:#B83E62">{{ d.tag }}</span></div></sc-for>
+</div>
+<button onClick="{{ oAdaptToggle }}" style="text-align:left;border:none;background:#fff;border-radius:18px;padding:14px 16px;display:flex;flex-direction:column;gap:8px;cursor:pointer;color:#3A2946">
+<div style="display:flex;justify-content:space-between;align-items:center;width:100%;gap:12px"><span style="font-size:14.5px;font-weight:600">Vorschläge passend zur Phase</span><span style="width:50px;height:30px;flex:none;border-radius:99px;background:{{ oAdapt.track }};position:relative;transition:background .2s"><span style="position:absolute;top:3px;left:{{ oAdapt.knob }};width:24px;height:24px;border-radius:50%;background:#fff;box-shadow:0 1px 3px rgba(0,0,0,.2);transition:left .2s"></span></span></div>
+<span style="font-size:12.5px;line-height:1.5;color:#6B5A78">{{ oAdapt.note }}</span>
+</button>
+<button style="height:50px;border-radius:16px;border:1.5px dashed rgba(58,41,70,.25);background:transparent;color:#3A2946;font-size:14px;font-weight:600;cursor:pointer">+ Einheit hinzufügen</button>
+</div>
+<div style="position:absolute;left:12px;right:12px;bottom:26px;height:70px;border-radius:35px;background:rgba(255,255,255,.9);box-shadow:0 6px 24px -8px rgba(58,41,70,.3),0 0 0 1px rgba(58,41,70,.06);display:grid;grid-template-columns:repeat(5,1fr);align-items:center;z-index:5"><sc-for list="{{ tbTraining }}" as="t" hint-placeholder-count="5"><div style="display:flex;flex-direction:column;align-items:center;gap:3px;color:{{ t.c }}"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="{{ t.d }}"></path></svg><span style="font-size:11px;font-weight:600">{{ t.l }}</span></div></sc-for></div>
+<div style="position:absolute;bottom:8px;left:50%;transform:translateX(-50%);width:134px;height:5px;border-radius:3px;background:#3A2946;z-index:10"></div></div></div></div>
+
+<div id="3g" style="display:flex;flex-direction:column;gap:10px"><div style="display:flex;align-items:baseline;gap:8px;font-size:11px;color:#6B5A78"><a href="#3g" style="font:600 10.5px ui-monospace,Menlo,monospace;padding:3px 7px;background:rgba(58,41,70,.08);color:#3A2946;border-radius:5px;text-decoration:none">3g</a>Supplemente (vorher unter Wissen)</div>
+<div style="width:390px;height:844px;border-radius:56px;background:#1C1520;padding:11px;box-shadow:0 24px 48px -20px rgba(58,41,70,.45)"><div style="position:relative;width:100%;height:100%;border-radius:46px;overflow:hidden;background:#FAF3EC">
+<div style="position:absolute;top:0;left:0;right:0;height:50px;display:flex;align-items:center;justify-content:space-between;padding:0 30px 0 36px;z-index:5;background:rgba(250,243,236,.92)"><span style="font-weight:600;font-size:15px">9:41</span><div style="width:112px;height:32px;border-radius:20px;background:#000;position:absolute;left:50%;top:10px;transform:translateX(-50%)"></div><div style="width:24px;height:11px;border-radius:3px;border:1.5px solid #3A2946"></div></div>
+<div style="position:absolute;inset:0;overflow-y:auto;padding:58px 20px 116px;display:flex;flex-direction:column;gap:14px">
+<span style="font-size:15px;font-weight:500;color:#B83E62;height:32px;display:flex;align-items:center">‹ Heute</span>
+<div style="display:flex;flex-direction:column;gap:2px"><span style="font-size:28px;font-weight:600;letter-spacing:-.02em;line-height:1.15">Supplemente</span><span style="font-size:13px;color:#6B5A78">Deine eigene Liste, ohne Marken und ohne Vorbelegung</span></div>
+<div style="display:flex;justify-content:space-between;align-items:center;padding:4px 2px 0"><span style="font-size:13px;font-weight:600;color:#6B5A78">Heute</span><span style="font-size:12.5px;font-weight:600;color:#2F6B45">{{ oSuppCount }}</span></div>
+<div style="background:#fff;border-radius:22px;overflow:hidden">
+<sc-for list="{{ oSupps }}" as="x" hint-placeholder-count="3"><button onClick="{{ x.onClick }}" style="width:100%;display:flex;align-items:center;gap:14px;min-height:66px;padding:0 16px;border:none;border-bottom:1px solid rgba(58,41,70,.07);background:transparent;cursor:pointer;text-align:left"><span style="width:28px;height:28px;flex:none;border-radius:50%;border:2px solid {{ x.ring }};background:{{ x.fill }};color:#fff;font-size:13px;font-weight:700;display:flex;align-items:center;justify-content:center">{{ x.mark }}</span><span style="flex:1;display:flex;flex-direction:column;gap:2px"><span style="font-size:15px;font-weight:600;color:{{ x.color }}">{{ x.n }}</span><span style="font-size:12px;color:#6B5A78">{{ x.s }}</span></span></button></sc-for>
+</div>
+<div style="background:#F8E3EA;border-radius:22px;padding:16px;display:flex;flex-direction:column;gap:8px">
+<div style="display:flex;justify-content:space-between;align-items:center"><span style="font-size:14px;font-weight:600">Eisen erst nach Blutwert</span><span style="font-size:11px;font-weight:600;padding:3px 9px;border-radius:99px;background:#fff;color:#2F6B45">gut belegt</span></div>
+<span style="font-size:13px;line-height:1.5;color:#3A2946">Zu viel Eisen kann schaden. Lass Ferritin messen, bevor du dauerhaft etwas nimmst.</span>
+<span style="font-size:13px;font-weight:600;color:#B83E62">Zum Artikel ›</span>
+</div>
+<button style="height:50px;border-radius:16px;border:1.5px dashed rgba(58,41,70,.25);background:transparent;color:#3A2946;font-size:14px;font-weight:600;cursor:pointer">+ Supplement hinzufügen</button>
+</div>
+<div style="position:absolute;left:12px;right:12px;bottom:26px;height:70px;border-radius:35px;background:rgba(255,255,255,.9);box-shadow:0 6px 24px -8px rgba(58,41,70,.3),0 0 0 1px rgba(58,41,70,.06);display:grid;grid-template-columns:repeat(5,1fr);align-items:center;z-index:5"><sc-for list="{{ tbHeute }}" as="t" hint-placeholder-count="5"><div style="display:flex;flex-direction:column;align-items:center;gap:3px;color:{{ t.c }}"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="{{ t.d }}"></path></svg><span style="font-size:11px;font-weight:600">{{ t.l }}</span></div></sc-for></div>
+<div style="position:absolute;bottom:8px;left:50%;transform:translateX(-50%);width:134px;height:5px;border-radius:3px;background:#3A2946;z-index:10"></div></div></div></div>
+
+<div id="3h" style="display:flex;flex-direction:column;gap:10px"><div style="display:flex;align-items:baseline;gap:8px;font-size:11px;color:#6B5A78"><a href="#3h" style="font:600 10.5px ui-monospace,Menlo,monospace;padding:3px 7px;background:rgba(58,41,70,.08);color:#3A2946;border-radius:5px;text-decoration:none">3h</a>Wissen › Artikel</div>
+<div style="width:390px;height:844px;border-radius:56px;background:#1C1520;padding:11px;box-shadow:0 24px 48px -20px rgba(58,41,70,.45)"><div style="position:relative;width:100%;height:100%;border-radius:46px;overflow:hidden;background:#FAF3EC">
+<div style="position:absolute;top:0;left:0;right:0;height:50px;display:flex;align-items:center;justify-content:space-between;padding:0 30px 0 36px;z-index:5;background:rgba(250,243,236,.92)"><span style="font-weight:600;font-size:15px">9:41</span><div style="width:112px;height:32px;border-radius:20px;background:#000;position:absolute;left:50%;top:10px;transform:translateX(-50%)"></div><div style="width:24px;height:11px;border-radius:3px;border:1.5px solid #3A2946"></div></div>
+<div style="position:absolute;inset:0;overflow-y:auto;padding:58px 20px 116px;display:flex;flex-direction:column;gap:14px">
+<div style="display:flex;justify-content:space-between;align-items:center;height:32px"><span style="font-size:15px;font-weight:500;color:#B83E62">‹ Wissen</span><span style="font-size:13px;font-weight:600;color:#6B5A78">Aa</span></div>
+<div style="display:flex;gap:8px;align-items:center"><span style="font-size:11.5px;font-weight:600;color:#9E2F52">Körper &amp; Gesundheit</span><span style="font-size:11.5px;color:#8E7F99">· 6 Min · aktualisiert Sep. 2026</span></div>
+<span style="font-size:25px;font-weight:600;letter-spacing:-.02em;line-height:1.2">Eisen, Periode und Sport: erst messen, dann schlucken</span>
+<div style="height:170px;border-radius:20px;background:repeating-linear-gradient(135deg,#F3E9E1 0 8px,#FAF3EC 8px 16px);display:flex;align-items:center;justify-content:center;font:600 10px ui-monospace,monospace;color:#8E7F99">ARTIKELBILD</div>
+<div style="background:#fff;border-radius:18px;padding:14px 16px;display:flex;flex-direction:column;gap:8px">
+<div style="display:flex;justify-content:space-between;align-items:center"><span style="font-size:13px;font-weight:600">Kurz gesagt</span><span style="font-size:11px;font-weight:600;padding:3px 9px;border-radius:99px;background:#E2F0E6;color:#2F6B45">gut belegt</span></div>
+<sc-for list="{{ oTldr }}" as="t" hint-placeholder-count="3"><div style="display:flex;gap:10px;font-size:13.5px;line-height:1.5"><span style="color:#B83E62;font-weight:700">·</span><span>{{ t }}</span></div></sc-for>
+</div>
+<p style="margin:0;font-size:15px;line-height:1.7;color:#3A2946;text-wrap:pretty">Wer menstruiert und viel trainiert, verliert mehr Eisen als andere. Müdigkeit allein ist aber kein Beweis für einen Mangel. Der Ferritinwert zeigt, wie voll die Speicher sind.</p>
+<p style="margin:0;font-size:15px;line-height:1.7;color:#3A2946;text-wrap:pretty">Eisen auf Verdacht zu nehmen, kann den Magen belasten und echte Ursachen verdecken. Sinnvoller: messen lassen, eisenreich essen und dazu Vitamin C.</p>
+<div style="display:flex;flex-direction:column;gap:6px;padding-top:4px"><span style="font-size:12px;font-weight:600;color:#6B5A78;letter-spacing:.06em;text-transform:uppercase">Quellen</span><sc-for list="{{ oSources }}" as="q" hint-placeholder-count="3"><a href="#3h" style="font-size:13px;line-height:1.45">{{ q }}</a></sc-for></div>
+</div>
+<div style="position:absolute;left:12px;right:12px;bottom:26px;height:70px;border-radius:35px;background:rgba(255,255,255,.9);box-shadow:0 6px 24px -8px rgba(58,41,70,.3),0 0 0 1px rgba(58,41,70,.06);display:grid;grid-template-columns:repeat(5,1fr);align-items:center;z-index:5"><sc-for list="{{ tbWissen }}" as="t" hint-placeholder-count="5"><div style="display:flex;flex-direction:column;align-items:center;gap:3px;color:{{ t.c }}"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="{{ t.d }}"></path></svg><span style="font-size:11px;font-weight:600">{{ t.l }}</span></div></sc-for></div>
+<div style="position:absolute;bottom:8px;left:50%;transform:translateX(-50%);width:134px;height:5px;border-radius:3px;background:#3A2946;z-index:10"></div></div></div></div>
+
+<div id="3i" style="display:flex;flex-direction:column;gap:10px"><div style="display:flex;align-items:baseline;gap:8px;font-size:11px;color:#6B5A78"><a href="#3i" style="font:600 10.5px ui-monospace,Menlo,monospace;padding:3px 7px;background:rgba(58,41,70,.08);color:#3A2946;border-radius:5px;text-decoration:none">3i</a>Profil › Deine Daten</div>
+<div style="width:390px;height:844px;border-radius:56px;background:#1C1520;padding:11px;box-shadow:0 24px 48px -20px rgba(58,41,70,.45)"><div style="position:relative;width:100%;height:100%;border-radius:46px;overflow:hidden;background:#FAF3EC">
+<div style="position:absolute;top:0;left:0;right:0;height:50px;display:flex;align-items:center;justify-content:space-between;padding:0 30px 0 36px;z-index:5;background:rgba(250,243,236,.92)"><span style="font-weight:600;font-size:15px">9:41</span><div style="width:112px;height:32px;border-radius:20px;background:#000;position:absolute;left:50%;top:10px;transform:translateX(-50%)"></div><div style="width:24px;height:11px;border-radius:3px;border:1.5px solid #3A2946"></div></div>
+<div style="position:absolute;inset:0;overflow-y:auto;padding:58px 20px 44px;display:flex;flex-direction:column;gap:14px">
+<span style="font-size:15px;font-weight:500;color:#B83E62;height:32px;display:flex;align-items:center">‹ Profil</span>
+<span style="font-size:28px;font-weight:600;letter-spacing:-.02em;line-height:1.15">Deine Daten</span>
+<div style="background:{{ oBackup.bg }};border-radius:22px;padding:16px;display:flex;flex-direction:column;gap:10px">
+<div style="display:flex;align-items:center;gap:8px"><span style="width:8px;height:8px;border-radius:50%;background:{{ oBackup.dot }}"></span><span style="font-size:14px;font-weight:600">{{ oBackup.t }}</span></div>
+<span style="font-size:13px;line-height:1.5;color:#6B5A78">Die Datei enthält alle Einträge. Leg sie dort ab, wo du sie wiederfindest, zum Beispiel in iCloud Drive.</span>
+<button onClick="{{ oDoBackup }}" style="height:48px;border-radius:14px;border:none;background:#3A2946;color:#FAF3EC;font-size:14.5px;font-weight:600;cursor:pointer">{{ oBackup.btn }}</button>
+</div>
+<div style="background:#fff;border-radius:22px;overflow:hidden">
+<button onClick="{{ oRemindToggle }}" style="width:100%;display:flex;justify-content:space-between;align-items:center;gap:12px;min-height:60px;padding:0 16px;border:none;border-bottom:1px solid rgba(58,41,70,.07);background:transparent;cursor:pointer;text-align:left;color:#3A2946"><span style="display:flex;flex-direction:column"><span style="font-size:14.5px">An Sicherung erinnern</span><span style="font-size:12px;color:#6B5A78">alle 14 Tage</span></span><span style="width:50px;height:30px;flex:none;border-radius:99px;background:{{ oRemind.track }};position:relative;transition:background .2s"><span style="position:absolute;top:3px;left:{{ oRemind.knob }};width:24px;height:24px;border-radius:50%;background:#fff;box-shadow:0 1px 3px rgba(0,0,0,.2);transition:left .2s"></span></span></button>
+<sc-for list="{{ oDataRows }}" as="r" hint-placeholder-count="2"><div style="display:flex;justify-content:space-between;align-items:center;gap:12px;min-height:60px;padding:0 16px;border-bottom:1px solid rgba(58,41,70,.07)"><span style="display:flex;flex-direction:column"><span style="font-size:14.5px">{{ r.t }}</span><span style="font-size:12px;color:#6B5A78">{{ r.s }}</span></span><span style="font-size:18px;color:#B9ACC2">›</span></div></sc-for>
+</div>
+<div style="background:#fff;border-radius:22px;padding:16px;display:flex;flex-direction:column;gap:6px"><span style="font-size:14px;font-weight:600">Wo liegen meine Daten?</span><span style="font-size:13px;line-height:1.5;color:#6B5A78">Nur auf diesem Gerät. Es gibt keinen Server und kein Konto, deshalb kann auch niemand deine Daten weitergeben. Und niemand kann sie wiederherstellen.</span></div>
+<button style="height:50px;border-radius:16px;border:none;background:#fff;color:#B3261E;font-size:14.5px;font-weight:600;cursor:pointer">Alle Daten löschen</button>
+</div>
+<div style="position:absolute;bottom:8px;left:50%;transform:translateX(-50%);width:134px;height:5px;border-radius:3px;background:#3A2946;z-index:10"></div></div></div></div>
+
+<div id="3j" style="display:flex;flex-direction:column;gap:10px"><div style="display:flex;align-items:baseline;gap:8px;font-size:11px;color:#6B5A78"><a href="#3j" style="font:600 10.5px ui-monospace,Menlo,monospace;padding:3px 7px;background:rgba(58,41,70,.08);color:#3A2946;border-radius:5px;text-decoration:none">3j</a>Leerer Zustand · Verlauf in den ersten Wochen</div>
+<div style="width:390px;height:844px;border-radius:56px;background:#1C1520;padding:11px;box-shadow:0 24px 48px -20px rgba(58,41,70,.45)"><div style="position:relative;width:100%;height:100%;border-radius:46px;overflow:hidden;background:#FAF3EC">
+<div style="position:absolute;top:0;left:0;right:0;height:50px;display:flex;align-items:center;justify-content:space-between;padding:0 30px 0 36px;z-index:5"><span style="font-weight:600;font-size:15px">9:41</span><div style="width:112px;height:32px;border-radius:20px;background:#000;position:absolute;left:50%;top:10px;transform:translateX(-50%)"></div><div style="width:24px;height:11px;border-radius:3px;border:1.5px solid #3A2946"></div></div>
+<div style="position:absolute;inset:0;padding:58px 20px 116px;display:flex;flex-direction:column;gap:14px">
+<span style="font-size:15px;font-weight:500;color:#B83E62;height:32px;display:flex;align-items:center">‹ Zyklus</span>
+<span style="font-size:28px;font-weight:600;letter-spacing:-.02em;line-height:1.15">Verlauf</span>
+<div style="flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;text-align:center;padding:0 12px">
+<div style="display:flex;gap:10px"><span style="width:56px;height:56px;border-radius:50%;background:#C2456A;color:#fff;font-size:18px;font-weight:600;display:flex;align-items:center;justify-content:center">1</span><span style="width:56px;height:56px;border-radius:50%;border:2px dashed #CFC3D6;color:#8E7F99;font-size:18px;font-weight:600;display:flex;align-items:center;justify-content:center;box-sizing:border-box">2</span><span style="width:56px;height:56px;border-radius:50%;border:2px dashed #CFC3D6;color:#8E7F99;font-size:18px;font-weight:600;display:flex;align-items:center;justify-content:center;box-sizing:border-box">3</span></div>
+<span style="font-size:20px;font-weight:600;line-height:1.3">Noch 2 Zyklen bis zu deinen Mustern</span>
+<span style="font-size:14px;line-height:1.55;color:#6B5A78">Ab drei erfassten Zyklen zeigt Rhythmus hier Zykluslänge, Energie nach Phase und deine häufigsten Einträge. Weniger wäre Zufall.</span>
+<button style="height:50px;padding:0 22px;border-radius:16px;border:none;background:#3A2946;color:#FAF3EC;font-size:14.5px;font-weight:600;cursor:pointer">Frühere Periode nachtragen</button>
+</div>
+</div>
+<div style="position:absolute;left:12px;right:12px;bottom:26px;height:70px;border-radius:35px;background:rgba(255,255,255,.9);box-shadow:0 6px 24px -8px rgba(58,41,70,.3),0 0 0 1px rgba(58,41,70,.06);display:grid;grid-template-columns:repeat(5,1fr);align-items:center;z-index:5"><sc-for list="{{ tbZyklus }}" as="t" hint-placeholder-count="5"><div style="display:flex;flex-direction:column;align-items:center;gap:3px;color:{{ t.c }}"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="{{ t.d }}"></path></svg><span style="font-size:11px;font-weight:600">{{ t.l }}</span></div></sc-for></div>
+<div style="position:absolute;bottom:8px;left:50%;transform:translateX(-50%);width:134px;height:5px;border-radius:3px;background:#3A2946;z-index:10"></div></div></div></div>
+
+</div>
+<p style="margin:0;font-size:12px;line-height:1.5;color:#6B5A78">Mögliche nächste Schritte: „Onboarding <a href="#3a">3a</a>–<a href="#3c">3c</a> klickbar verbinden“ · „alles im Dark Mode“ · „<a href="#3e">3e</a> mit echten Diagrammen aus meinen Daten“</p>
+</section>
+<section id="t2" style="padding:48px 52px 64px;display:flex;flex-direction:column;gap:36px">
+<div style="display:flex;align-items:baseline;gap:12px"><a href="#t2" style="font:600 10px ui-monospace,Menlo,monospace;padding:3px 7px;background:#3A2946;color:#fff;border-radius:4px;text-decoration:none">2</a><span style="font-size:13px;font-weight:600">Rhythmus – Analyse der aktuellen Version &amp; Vorschlag</span></div>
+
+<div id="2a" style="display:flex;flex-direction:column;gap:14px">
+<div style="display:flex;align-items:baseline;gap:8px;font-size:11px;color:#6B5A78"><a href="#2a" style="font:600 10.5px ui-monospace,Menlo,monospace;padding:3px 7px;background:rgba(58,41,70,.08);color:#3A2946;border-radius:5px;text-decoration:none">2a</a>Analyse – Nummern auf den Screens entsprechen den Punkten unten</div>
+<div style="background:#FAF3EC;border-radius:24px;padding:40px;display:flex;flex-direction:column;gap:36px;max-width:1400px;box-shadow:0 1px 3px rgba(58,41,70,.08)">
+<div style="display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:40px;align-items:end">
+<div style="display:flex;flex-direction:column;gap:12px"><h1 style="margin:0;font-size:38px;line-height:1.1;font-weight:600;letter-spacing:-.02em;text-wrap:pretty">Der Inhalt ist stark. Das Interface versteckt ihn.</h1><p style="margin:0;font-size:15px;line-height:1.6;color:#6B5A78;text-wrap:pretty">Rhythmus hat, was anderen Zyklus-Apps fehlt: einen ehrlichen Ton, Quellen und Einschätzungen zur Studienlage. Das Interface wiederholt aber Informationen, verteilt Funktionen auf zu viele Orte und nutzt Farben, die zu laut und teils schlecht lesbar sind.</p></div>
+<div style="background:#fff;border-radius:16px;padding:18px 20px;display:flex;flex-direction:column;gap:8px"><span style="font-size:11px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:#2F6B45">Behalten</span><span style="font-size:13.5px;line-height:1.55;color:#3A2946">Ehrlicher, unaufgeregter Ton („Vorschläge, kein Plan“) · Quellen und Evidenz-Badges · Creme-Grundfläche und Aubergine-Schrift · Zuordnung der Phasenfarben · kein Konto, alles lokal</span></div>
+</div>
+<div style="display:flex;flex-wrap:wrap;gap:20px">
+<sc-for list="{{ shots }}" as="s" hint-placeholder-count="6">
+<div style="display:flex;flex-direction:column;gap:8px;width:200px">
+<div style="position:relative;width:200px;border-radius:18px;overflow:hidden;box-shadow:0 0 0 1px rgba(58,41,70,.1)">
+<img src="{{ s.src }}" alt="{{ s.label }}" style="display:block;width:100%;height:auto">
+<sc-for list="{{ s.marks }}" as="m" hint-placeholder-count="0">
+<a href="#f{{ m.n }}" title="{{ m.title }}" style="position:absolute;left:{{ m.x }};top:{{ m.y }};transform:translate(-50%,-50%);width:24px;height:24px;border-radius:50%;background:{{ m.bg }};color:#fff;font-size:11.5px;font-weight:700;display:flex;align-items:center;justify-content:center;text-decoration:none;box-shadow:0 0 0 3px rgba(255,255,255,.9),0 2px 6px rgba(0,0,0,.25)">{{ m.n }}</a>
+</sc-for>
+</div>
+<span style="font-size:12px;font-weight:600;color:#6B5A78">{{ s.label }}</span>
+</div>
+</sc-for>
+</div>
+<div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:12px">
+<sc-for list="{{ findings }}" as="f" hint-placeholder-count="14">
+<div id="f{{ f.n }}" style="background:#fff;border-radius:16px;padding:16px 18px;display:flex;flex-direction:column;gap:7px;scroll-margin-top:20px">
+<div style="display:flex;align-items:center;gap:10px"><span style="width:24px;height:24px;flex:none;border-radius:50%;background:{{ f.bg }};color:#fff;font-size:11.5px;font-weight:700;display:flex;align-items:center;justify-content:center">{{ f.n }}</span><span style="font-size:14.5px;font-weight:600;line-height:1.3">{{ f.title }}</span></div>
+<span style="font-size:10.5px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:{{ f.bg }}">{{ f.prio }} · {{ f.screen }}</span>
+<span style="font-size:13px;line-height:1.55;color:#6B5A78;text-wrap:pretty">{{ f.problem }}</span>
+<span style="font-size:13px;line-height:1.55;color:#3A2946;text-wrap:pretty"><span style="color:#2F6B45;font-weight:600">→ </span>{{ f.fix }}</span>
+</div>
+</sc-for>
+</div>
+</div>
+</div>
+
+<div id="2b" style="display:flex;flex-direction:column;gap:14px">
+<div style="display:flex;align-items:baseline;gap:8px;font-size:11px;color:#6B5A78"><a href="#2b" style="font:600 10.5px ui-monospace,Menlo,monospace;padding:3px 7px;background:rgba(58,41,70,.08);color:#3A2946;border-radius:5px;text-decoration:none">2b</a>Vorschlag als klickbarer Prototyp. Tippe auf „L“ oben rechts für das Profil.</div>
+<div style="display:flex;flex-wrap:wrap;gap:40px;align-items:flex-start">
+
+<div style="width:390px;height:844px;flex:none;border-radius:56px;background:#1C1520;padding:11px;box-shadow:0 30px 60px -20px rgba(58,41,70,.5)">
+<div style="position:relative;width:100%;height:100%;border-radius:46px;overflow:hidden;background:#FAF3EC">
+<div style="position:absolute;top:0;left:0;right:0;height:50px;display:flex;align-items:center;justify-content:space-between;padding:0 30px 0 36px;z-index:5;background:rgba(250,243,236,.9);backdrop-filter:blur(12px)"><span style="font-weight:600;font-size:15px">9:41</span><div style="width:112px;height:32px;border-radius:20px;background:#000;position:absolute;left:50%;top:10px;transform:translateX(-50%)"></div><div style="display:flex;gap:5px;align-items:center"><div style="width:17px;height:11px;border-radius:2px;background:#3A2946"></div><div style="width:24px;height:11px;border-radius:3px;border:1.5px solid #3A2946;box-sizing:border-box;padding:1px"><div style="width:75%;height:100%;background:#3A2946;border-radius:1px"></div></div></div></div>
+<div ref="{{ scrollRef }}" style="position:absolute;inset:0;overflow-y:auto;padding:60px 0 116px">
+<div style="padding:6px 20px 14px;display:flex;justify-content:space-between;align-items:flex-end">
+<div style="display:flex;flex-direction:column;gap:1px"><span style="font-size:13px;color:#6B5A78;font-weight:500">{{ head.sub }}</span><span style="font-size:28px;font-weight:600;letter-spacing:-.02em;line-height:1.15">{{ head.title }}</span></div>
+<button onClick="{{ openProfil }}" aria-label="Profil" style="width:44px;height:44px;border-radius:50%;border:none;background:#3A2946;color:#FAF3EC;font-size:16px;font-weight:600;cursor:pointer">L</button>
+</div>
+
+<sc-if value="{{ isHeute }}" hint-placeholder-val="{{ true }}">
+<div style="padding:0 20px;display:flex;flex-direction:column;gap:14px">
+<div style="background:#F8E3EA;border-radius:22px;padding:16px;display:flex;align-items:center;gap:14px">
+<svg width="72" height="72" viewBox="0 0 100 100" style="flex:none"><g transform="rotate(-90 50 50)" fill="none" stroke-width="10"><circle cx="50" cy="50" r="40" stroke="#C2456A" stroke-dasharray="42.9 251.3"></circle><circle cx="50" cy="50" r="40" stroke="#B7730F" stroke-dasharray="60.8 251.3" stroke-dashoffset="-44.9" opacity=".35"></circle><circle cx="50" cy="50" r="40" stroke="#8150BE" stroke-dasharray="24.9 251.3" stroke-dashoffset="-107.7" opacity=".35"></circle><circle cx="50" cy="50" r="40" stroke="#2D74B5" stroke-dasharray="114.7 251.3" stroke-dashoffset="-134.6" opacity=".35"></circle></g><circle cx="63.2" cy="12.2" r="7" fill="#fff" stroke="#3A2946" stroke-width="3"></circle><text x="50" y="58" text-anchor="middle" font-family="Poppins" font-weight="600" font-size="26" fill="#3A2946">2</text></svg>
+<div style="flex:1;min-width:0;display:flex;flex-direction:column;gap:2px"><span style="font-size:12px;font-weight:600;color:#9E2F52">Zyklustag 2</span><span style="font-size:19px;font-weight:600;line-height:1.2">Menstruation</span><span style="font-size:12.5px;color:#6B5A78">{{ periodLine }}</span><button onClick="{{ endPeriod }}" style="align-self:flex-start;margin-top:8px;height:44px;padding:0 16px;border-radius:14px;border:1.5px solid rgba(58,41,70,.18);background:#fff;color:#3A2946;font-size:13px;font-weight:600;cursor:pointer">{{ endLabel }}</button></div>
+</div>
+<div style="background:#fff;border-radius:22px;padding:16px;display:flex;flex-direction:column;gap:12px">
+<span style="font-size:15px;font-weight:600">Wie ist deine Energie heute?</span>
+<div style="display:grid;grid-template-columns:repeat(3,1fr);gap:8px">
+<sc-for list="{{ energyOpts }}" as="e" hint-placeholder-count="3">
+<button onClick="{{ e.onClick }}" style="height:48px;border-radius:14px;border:{{ e.border }};background:{{ e.bg }};color:{{ e.fg }};font-size:14px;font-weight:600;cursor:pointer;transition:all .15s">{{ e.label }}</button>
+</sc-for>
+</div>
+<sc-if value="{{ hasEnergy }}" hint-placeholder-val="{{ false }}"><span style="font-size:12.5px;line-height:1.5;color:#6B5A78">Gespeichert. An deinen letzten Periodentagen lag deine Energie meist bei „Geht so“.</span></sc-if>
+</div>
+<span style="font-size:13px;font-weight:600;color:#6B5A78;padding:6px 2px 0">Heute für dich</span>
+<button onClick="{{ goTraining }}" style="text-align:left;border:none;cursor:pointer;background:#fff;border-radius:22px;padding:16px;display:flex;align-items:center;gap:14px;color:#3A2946">
+<span style="width:44px;height:44px;flex:none;border-radius:14px;background:#E0ECF8;display:flex;align-items:center;justify-content:center;color:#2D74B5"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 7v10M18 7v10M3 10v4M21 10v4M6 12h12"></path></svg></span>
+<span style="flex:1;display:flex;flex-direction:column;gap:3px"><span style="font-size:15px;font-weight:600">Krafttraining Unterkörper</span><span style="font-size:12.5px;color:#6B5A78">{{ trainShort }}</span></span>
+<span style="font-size:20px;color:#A898B3">›</span>
+</button>
+<button onClick="{{ goEssen }}" style="text-align:left;border:none;cursor:pointer;background:#fff;border-radius:22px;padding:16px;display:flex;flex-direction:column;gap:8px;color:#3A2946">
+<div style="display:flex;align-items:center;gap:14px;width:100%"><span style="width:44px;height:44px;flex:none;border-radius:14px;background:#F8E3EA;display:flex;align-items:center;justify-content:center;color:#C2456A"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 12h16a8 8 0 0 1-16 0zM9 8c0-2 2-2 2-4M14 8c0-2 2-2 2-4"></path></svg></span><span style="flex:1;display:flex;flex-direction:column;gap:3px"><span style="font-size:15px;font-weight:600;line-height:1.3">Eisen auffüllen: 16 mg am Tag</span><span style="font-size:12.5px;color:#6B5A78">3 Rezeptideen · dazu Vitamin C</span></span><span style="font-size:20px;color:#A898B3">›</span></div>
+<span style="align-self:flex-start;margin-left:58px;font-size:11px;font-weight:600;padding:3px 9px;border-radius:99px;background:#E2F0E6;color:#2F6B45">gut belegt</span>
+</button>
+<div style="display:flex;flex-direction:column;gap:10px;padding-top:6px">
+<span style="font-size:13px;font-weight:600;color:#6B5A78;padding:0 2px">Schnell eintragen</span>
+<div style="display:flex;flex-wrap:wrap;gap:8px">
+<sc-for list="{{ quick }}" as="q" hint-placeholder-count="6">
+<button onClick="{{ q.onClick }}" style="height:44px;padding:0 16px;border-radius:99px;border:1.5px solid {{ q.border }};background:{{ q.bg }};color:{{ q.fg }};font-size:13.5px;font-weight:500;cursor:pointer">{{ q.label }}</button>
+</sc-for>
+</div>
+</div>
+<button onClick="{{ goWissen }}" style="text-align:left;border:none;cursor:pointer;background:#3A2946;color:#FAF3EC;border-radius:22px;padding:18px;display:flex;flex-direction:column;gap:6px;margin-top:4px">
+<span style="font-size:11px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:#E9B8C8">Passend zu deiner Phase · 6 Min</span>
+<span style="font-size:16px;font-weight:600;line-height:1.35">Eisen, Periode und Sport: erst messen, dann schlucken</span>
+</button>
+</div>
+</sc-if>
+
+<sc-if value="{{ isZyklus }}" hint-placeholder-val="{{ false }}">
+<div style="padding:0 20px;display:flex;flex-direction:column;gap:14px">
+<div style="display:grid;grid-template-columns:1fr 1fr;gap:10px">
+<div style="background:#fff;border-radius:18px;padding:14px;display:flex;flex-direction:column;gap:2px"><span style="font-size:12px;color:#6B5A78;font-weight:500">Eisprung, errechnet</span><span style="font-size:17px;font-weight:600">~10. Okt.</span><span style="font-size:12px;color:#8150BE;font-weight:600">in 12 Tagen</span></div>
+<div style="background:#fff;border-radius:18px;padding:14px;display:flex;flex-direction:column;gap:2px"><span style="font-size:12px;color:#6B5A78;font-weight:500">Nächste Periode</span><span style="font-size:17px;font-weight:600">~25. Okt.</span><span style="font-size:12px;color:#C2456A;font-weight:600">in 27 Tagen</span></div>
+</div>
+<div style="background:#fff;border-radius:22px;padding:16px 14px;display:flex;flex-direction:column;gap:12px">
+<div style="display:flex;justify-content:space-between;align-items:center;padding:0 4px"><span style="font-size:16px;font-weight:600">September 2026</span><span style="font-size:12px;color:#6B5A78">Ø 28 Tage</span></div>
+<div style="display:grid;grid-template-columns:repeat(7,1fr);gap:4px;text-align:center;font-size:11px;font-weight:600;color:#6B5A78"><span>Mo</span><span>Di</span><span>Mi</span><span>Do</span><span>Fr</span><span>Sa</span><span>So</span></div>
+<div style="display:grid;grid-template-columns:repeat(7,1fr);gap:4px">
+<sc-for list="{{ cells }}" as="c" hint-placeholder-count="31">
+<button onClick="{{ c.onClick }}" style="position:relative;height:46px;border-radius:12px;border:{{ c.border }};background:{{ c.bg }};color:{{ c.fg }};font-size:14px;font-weight:{{ c.weight }};cursor:pointer;padding:0;visibility:{{ c.vis }}"><span style="position:absolute;top:3px;left:5px;font-size:8.5px;font-weight:700;color:{{ c.letterColor }}">{{ c.letter }}</span>{{ c.label }}<span style="position:absolute;bottom:4px;left:50%;transform:translateX(-50%);width:4px;height:4px;border-radius:50%;background:{{ c.dot }}"></span></button>
+</sc-for>
+</div>
+<div style="display:flex;flex-wrap:wrap;gap:6px 12px;font-size:11px;color:#6B5A78;padding:0 4px">
+<sc-for list="{{ legend }}" as="l" hint-placeholder-count="4"><span style="display:flex;align-items:center;gap:5px"><span style="width:14px;height:14px;border-radius:4px;background:{{ l.tint }};color:{{ l.c }};font-size:8px;font-weight:700;display:flex;align-items:center;justify-content:center">{{ l.k }}</span>{{ l.t }}</span></sc-for>
+<span style="display:flex;align-items:center;gap:5px"><span style="width:12px;height:12px;border-radius:4px;border:1.5px dashed #6B5A78"></span>Prognose</span>
+<span style="display:flex;align-items:center;gap:5px"><span style="width:5px;height:5px;border-radius:50%;background:#3A2946"></span>fruchtbar</span>
+</div>
+</div>
+<div style="background:{{ sel.tint }};border-radius:22px;padding:16px 18px;display:flex;flex-direction:column;gap:6px">
+<div style="display:flex;justify-content:space-between;align-items:center"><span style="font-size:15px;font-weight:600">{{ sel.date }}</span><span style="font-size:11px;font-weight:600;padding:3px 9px;border-radius:99px;background:#fff;color:{{ sel.color }}">{{ sel.phase }}</span></div>
+<span style="font-size:13px;line-height:1.5;color:#3A2946">{{ sel.note }}</span>
+</div>
+<span style="font-size:11.5px;line-height:1.5;color:#6B5A78;padding:0 4px">Eisprung und Periode sind errechnet, nicht gemessen. Nicht zur Verhütung geeignet.</span>
+</div>
+</sc-if>
+
+<sc-if value="{{ isTraining }}" hint-placeholder-val="{{ false }}">
+<div style="padding:0 20px;display:flex;flex-direction:column;gap:14px">
+<div style="background:#fff;border-radius:22px;padding:16px;display:flex;flex-direction:column;gap:12px">
+<div style="display:flex;justify-content:space-between;align-items:center"><span style="font-size:17px;font-weight:600">{{ workoutTitle }}</span><span style="font-size:12px;color:#6B5A78">{{ workoutTime }}</span></div>
+<div style="height:6px;border-radius:99px;background:#F0E7EF;overflow:hidden"><div style="height:100%;width:{{ trainPct }};background:#2D74B5;border-radius:99px;transition:width .3s"></div></div>
+<div style="display:flex;flex-direction:column">
+<sc-for list="{{ exercises }}" as="x" hint-placeholder-count="5">
+<button onClick="{{ x.onClick }}" style="display:flex;align-items:center;gap:12px;min-height:56px;border:none;border-top:1px solid rgba(58,41,70,.08);background:transparent;cursor:pointer;text-align:left;padding:0">
+<span style="width:26px;height:26px;flex:none;border-radius:50%;border:2px solid {{ x.ring }};background:{{ x.fill }};display:flex;align-items:center;justify-content:center;color:#fff;font-size:13px;font-weight:700">{{ x.mark }}</span>
+<span style="flex:1;font-size:14.5px;font-weight:500;color:{{ x.color }}">{{ x.name }}</span>
+<span style="font-size:13px;font-weight:600;color:#6B5A78">{{ x.sets }}</span>
+</button>
+</sc-for>
+</div>
+<button onClick="{{ toggleLight }}" style="height:44px;border-radius:14px;border:1.5px solid rgba(58,41,70,.15);background:#FAF3EC;color:#3A2946;font-size:13.5px;font-weight:600;cursor:pointer">{{ lightLabel }}</button>
+</div>
+<div style="background:#fff;border-radius:22px;overflow:hidden">
+<button onClick="{{ toggleEvidence }}" style="width:100%;display:flex;justify-content:space-between;align-items:center;gap:10px;padding:16px;border:none;background:transparent;cursor:pointer;text-align:left;color:#3A2946"><span style="display:flex;flex-direction:column;gap:4px"><span style="font-size:14.5px;font-weight:600">Was über Training in dieser Phase bekannt ist</span><span style="align-self:flex-start;font-size:11px;font-weight:600;padding:3px 9px;border-radius:99px;background:#FBEBD3;color:#8A560B">gemischt · kleiner Effekt</span></span><span style="font-size:18px;color:#A898B3">{{ evChevron }}</span></button>
+<sc-if value="{{ evOpen }}" hint-placeholder-val="{{ false }}">
+<div style="padding:0 16px 16px;display:flex;flex-direction:column;gap:8px"><span style="font-size:13px;line-height:1.6;color:#3A2946">Einzelne Studien finden in den ersten Periodentagen etwas geringere Ausdauerleistung, andere nicht. Maximal- und Explosivkraft bleiben weitgehend gleich. Wichtiger ist, wie du dich heute fühlst.</span><span style="font-size:12.5px"><a href="#2b">Britton et al. 2026</a> · <a href="#2b">Schlie et al. 2025</a></span></div>
+</sc-if>
+</div>
+<div style="display:flex;justify-content:space-between;align-items:center;padding:0 4px"><span style="font-size:13px;font-weight:600;color:#6B5A78">Diese Woche</span><div style="display:flex;gap:6px"><sc-for list="{{ weekDots }}" as="w" hint-placeholder-count="4"><span style="width:28px;height:8px;border-radius:99px;background:{{ w.c }}"></span></sc-for></div></div>
+</div>
+</sc-if>
+
+<sc-if value="{{ isEssen }}" hint-placeholder-val="{{ false }}">
+<div style="padding:0 20px;display:flex;flex-direction:column;gap:14px">
+<div style="display:grid;grid-template-columns:repeat(3,1fr);gap:4px;padding:4px;border-radius:14px;background:#F0E6DE">
+<sc-for list="{{ essenSegs }}" as="g" hint-placeholder-count="3"><button onClick="{{ g.onClick }}" style="height:38px;border-radius:11px;border:none;background:{{ g.bg }};color:#3A2946;font-size:13.5px;font-weight:600;cursor:pointer;box-shadow:{{ g.shadow }}">{{ g.label }}</button></sc-for>
+</div>
+<sc-if value="{{ segHeute }}" hint-placeholder-val="{{ true }}">
+<div style="display:flex;flex-direction:column;gap:14px">
+<div style="background:#F8E3EA;border-radius:22px;padding:16px 18px;display:flex;flex-direction:column;gap:8px"><div style="display:flex;justify-content:space-between;align-items:center"><span style="font-size:11px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:#9E2F52">Menstruation</span><span style="font-size:11px;font-weight:600;padding:3px 9px;border-radius:99px;background:#fff;color:#2F6B45">gut belegt</span></div><span style="font-size:15.5px;font-weight:600;line-height:1.35">Mit der Periode geht Eisen verloren. Empfohlen sind 16 mg am Tag.</span><span style="font-size:13px;line-height:1.5;color:#6B5A78">Hülsenfrüchte, Vollkorn, Fleisch – dazu Vitamin C. 69 von 71 Gerichten hier enthalten eine eisenreiche Zutat.</span></div>
+<div style="background:#fff;border-radius:22px;overflow:hidden">
+<sc-for list="{{ meals }}" as="m" hint-placeholder-count="3">
+<div style="display:flex;align-items:center;gap:14px;padding:14px 16px;border-bottom:1px solid rgba(58,41,70,.07)"><div style="width:52px;height:52px;flex:none;border-radius:14px;background:repeating-linear-gradient(135deg,#F3E9E1 0 6px,#FAF3EC 6px 12px);display:flex;align-items:center;justify-content:center;font:600 8px ui-monospace,monospace;color:#8E7F99">FOTO</div><div style="flex:1;display:flex;flex-direction:column;gap:2px"><span style="font-size:11.5px;font-weight:600;color:#6B5A78">{{ m.when }}</span><span style="font-size:14.5px;font-weight:600;line-height:1.3">{{ m.name }}</span></div><sc-if value="{{ showKcal }}" hint-placeholder-val="{{ false }}"><span style="font-size:12.5px;color:#6B5A78;font-weight:500">{{ m.kcal }}</span></sc-if></div>
+</sc-for>
+</div>
+<span style="font-size:12px;color:#6B5A78;text-align:center">Vorschläge, kein Plan. Würze nach deinem Geschmack.</span>
+</div>
+</sc-if>
+<sc-if value="{{ segWoche }}" hint-placeholder-val="{{ false }}">
+<div style="background:#fff;border-radius:22px;overflow:hidden">
+<sc-for list="{{ week }}" as="d" hint-placeholder-count="7"><div style="display:flex;align-items:center;gap:12px;min-height:54px;padding:0 16px;border-bottom:1px solid rgba(58,41,70,.07)"><span style="width:28px;font-size:12px;font-weight:600;color:#6B5A78">{{ d.day }}</span><span style="width:8px;height:8px;border-radius:50%;background:{{ d.c }}"></span><span style="flex:1;font-size:14px">{{ d.dish }}</span></div></sc-for>
+</div>
+</sc-if>
+<sc-if value="{{ segEinkauf }}" hint-placeholder-val="{{ false }}">
+<div style="background:#fff;border-radius:22px;overflow:hidden">
+<sc-for list="{{ shopping }}" as="i" hint-placeholder-count="8"><button onClick="{{ i.onClick }}" style="width:100%;display:flex;align-items:center;gap:12px;min-height:50px;padding:0 16px;border:none;border-bottom:1px solid rgba(58,41,70,.07);background:transparent;cursor:pointer;text-align:left"><span style="width:22px;height:22px;border-radius:7px;border:2px solid {{ i.ring }};background:{{ i.fill }};color:#fff;font-size:12px;font-weight:700;display:flex;align-items:center;justify-content:center">{{ i.mark }}</span><span style="font-size:14px;color:{{ i.color }};text-decoration:{{ i.deco }}">{{ i.name }}</span></button></sc-for>
+</div>
+</sc-if>
+</div>
+</sc-if>
+
+<sc-if value="{{ isWissen }}" hint-placeholder-val="{{ false }}">
+<div style="padding:0 20px;display:flex;flex-direction:column;gap:14px">
+<div style="height:46px;border-radius:14px;background:#fff;display:flex;align-items:center;gap:10px;padding:0 14px;color:#6B5A78;font-size:14px"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"></circle><path d="M20 20l-4-4"></path></svg>20 Artikel durchsuchen</div>
+<div style="display:flex;gap:8px;overflow-x:auto;margin:0 -20px;padding:0 20px">
+<sc-for list="{{ topics }}" as="t" hint-placeholder-count="5"><button onClick="{{ t.onClick }}" style="flex:none;height:38px;padding:0 14px;border-radius:99px;border:1.5px solid {{ t.border }};background:{{ t.bg }};color:{{ t.fg }};font-size:13px;font-weight:600;cursor:pointer">{{ t.label }}</button></sc-for>
+</div>
+<div style="background:#fff;border-radius:22px;overflow:hidden">
+<sc-for list="{{ articles }}" as="a" hint-placeholder-count="5">
+<div style="display:flex;flex-direction:column;gap:5px;padding:16px;border-bottom:1px solid rgba(58,41,70,.07)"><div style="display:flex;gap:8px;align-items:center"><span style="font-size:11px;font-weight:600;color:{{ a.c }}">{{ a.topic }}</span><span style="font-size:11px;color:#8E7F99">· {{ a.min }} Min</span></div><span style="font-size:15px;font-weight:600;line-height:1.35">{{ a.title }}</span><span style="font-size:12.5px;line-height:1.5;color:#6B5A78">{{ a.teaser }}</span></div>
+</sc-for>
+</div>
+</div>
+</sc-if>
+</div>
+
+<sc-if value="{{ hasToast }}" hint-placeholder-val="{{ false }}"><div style="position:absolute;left:50%;bottom:112px;transform:translateX(-50%);background:#3A2946;color:#FAF3EC;font-size:13px;font-weight:500;padding:10px 16px;border-radius:99px;white-space:nowrap;z-index:8;display:flex;gap:12px;align-items:center">{{ toast }}<sc-if value="{{ toastUndo }}" hint-placeholder-val="{{ false }}"><button onClick="{{ undo }}" style="border:none;background:transparent;color:#E9B8C8;font-weight:600;font-size:13px;cursor:pointer;padding:0">Rückgängig</button></sc-if></div></sc-if>
+
+<div style="position:absolute;left:12px;right:12px;bottom:26px;height:70px;border-radius:35px;background:rgba(255,255,255,.86);backdrop-filter:blur(18px);box-shadow:0 6px 24px -8px rgba(58,41,70,.3),0 0 0 1px rgba(58,41,70,.06);display:grid;grid-template-columns:repeat(5,1fr);align-items:center;z-index:5">
+<button onClick="{{ tabs.heute.go }}" style="border:none;background:transparent;cursor:pointer;display:flex;flex-direction:column;align-items:center;gap:3px;color:{{ tabs.heute.c }};height:100%;justify-content:center"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><circle cx="12" cy="12" r="4"></circle><path d="M12 3v2M12 19v2M3 12h2M19 12h2M5.6 5.6l1.4 1.4M17 17l1.4 1.4M5.6 18.4L7 17M17 7l1.4-1.4"></path></svg><span style="font-size:11px;font-weight:600">Heute</span></button>
+<button onClick="{{ tabs.zyklus.go }}" style="border:none;background:transparent;cursor:pointer;display:flex;flex-direction:column;align-items:center;gap:3px;color:{{ tabs.zyklus.c }};height:100%;justify-content:center"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><circle cx="12" cy="12" r="8"></circle><circle cx="12" cy="4" r="2" fill="currentColor"></circle></svg><span style="font-size:11px;font-weight:600">Zyklus</span></button>
+<button onClick="{{ tabs.training.go }}" style="border:none;background:transparent;cursor:pointer;display:flex;flex-direction:column;align-items:center;gap:3px;color:{{ tabs.training.c }};height:100%;justify-content:center"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><path d="M6 7v10M18 7v10M3 10v4M21 10v4M6 12h12"></path></svg><span style="font-size:11px;font-weight:600">Training</span></button>
+<button onClick="{{ tabs.essen.go }}" style="border:none;background:transparent;cursor:pointer;display:flex;flex-direction:column;align-items:center;gap:3px;color:{{ tabs.essen.c }};height:100%;justify-content:center"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><path d="M4 12h16a8 8 0 0 1-16 0zM9 8c0-2 2-2 2-4M14 8c0-2 2-2 2-4"></path></svg><span style="font-size:11px;font-weight:600">Essen</span></button>
+<button onClick="{{ tabs.wissen.go }}" style="border:none;background:transparent;cursor:pointer;display:flex;flex-direction:column;align-items:center;gap:3px;color:{{ tabs.wissen.c }};height:100%;justify-content:center"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"><path d="M12 6c-2-1.5-5-2-8-1.5v14c3-.5 6 0 8 1.5 2-1.5 5-2 8-1.5v-14c-3-.5-6 0-8 1.5zM12 6v14"></path></svg><span style="font-size:11px;font-weight:600">Wissen</span></button>
+</div>
+
+<sc-if value="{{ profilOpen }}" hint-placeholder-val="{{ false }}">
+<div style="position:absolute;inset:0;z-index:9;display:flex;flex-direction:column;justify-content:flex-end">
+<button onClick="{{ closeProfil }}" aria-label="Schließen" style="position:absolute;inset:0;border:none;background:rgba(28,21,32,.4);cursor:pointer"></button>
+<div style="position:relative;background:#FAF3EC;border-radius:30px 30px 0 0;padding:10px 20px 40px;display:flex;flex-direction:column;gap:14px;max-height:88%;overflow-y:auto">
+<div style="width:40px;height:5px;border-radius:3px;background:#D8CCD9;align-self:center"></div>
+<div style="display:flex;justify-content:space-between;align-items:center"><span style="font-size:24px;font-weight:600">Profil</span><button onClick="{{ closeProfil }}" style="height:36px;padding:0 14px;border-radius:99px;border:none;background:#F0E6DE;color:#3A2946;font-size:13px;font-weight:600;cursor:pointer">Fertig</button></div>
+<div style="background:{{ backup.bg }};border-radius:20px;padding:16px;display:flex;flex-direction:column;gap:10px">
+<div style="display:flex;align-items:center;gap:8px"><span style="width:8px;height:8px;border-radius:50%;background:{{ backup.dot }}"></span><span style="font-size:14px;font-weight:600">{{ backup.title }}</span></div>
+<span style="font-size:13px;line-height:1.5;color:#6B5A78">Deine Einträge liegen nur auf diesem Gerät. Ohne Sicherung sind sie weg, wenn du die App löschst oder das Handy wechselst.</span>
+<button onClick="{{ doBackup }}" style="height:46px;border-radius:14px;border:none;background:#3A2946;color:#FAF3EC;font-size:14px;font-weight:600;cursor:pointer">{{ backup.btn }}</button>
+</div>
+<div style="background:#fff;border-radius:20px;overflow:hidden">
+<div style="display:flex;justify-content:space-between;align-items:center;min-height:56px;padding:0 16px;border-bottom:1px solid rgba(58,41,70,.07)"><span style="font-size:14.5px">Zykluslänge</span><div style="display:flex;align-items:center;gap:10px"><button onClick="{{ lenDown }}" style="width:36px;height:36px;border-radius:10px;border:1.5px solid rgba(58,41,70,.15);background:#fff;font-size:18px;color:#3A2946;cursor:pointer">−</button><span style="font-size:15px;font-weight:600;min-width:56px;text-align:center">{{ cycleLen }} Tage</span><button onClick="{{ lenUp }}" style="width:36px;height:36px;border-radius:10px;border:1.5px solid rgba(58,41,70,.15);background:#fff;font-size:18px;color:#3A2946;cursor:pointer">+</button></div></div>
+<sc-for list="{{ settings }}" as="s" hint-placeholder-count="5"><div style="display:flex;justify-content:space-between;align-items:center;min-height:52px;padding:0 16px;border-bottom:1px solid rgba(58,41,70,.07);font-size:14.5px"><span>{{ s.k }}</span><span style="color:#6B5A78;display:flex;gap:6px;align-items:center">{{ s.v }}<span style="font-size:18px;color:#B9ACC2">›</span></span></div></sc-for>
+</div>
+<span style="font-size:11.5px;color:#6B5A78;text-align:center">Kein Konto · keine Werbung · kein Tracking</span>
+</div>
+</div>
+</sc-if>
+<div style="position:absolute;bottom:8px;left:50%;transform:translateX(-50%);width:134px;height:5px;border-radius:3px;background:#3A2946;z-index:10"></div>
+</div>
+</div>
+
+<div style="flex:1 1 320px;max-width:420px;display:flex;flex-direction:column;gap:14px;padding-top:12px">
+<span style="font-size:11px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:#6B5A78">Was sich auf diesem Screen ändert</span>
+<span style="font-size:26px;font-weight:600;letter-spacing:-.02em">{{ panelTitle }}</span>
+<div style="display:flex;flex-direction:column;gap:10px">
+<sc-for list="{{ changes }}" as="c" hint-placeholder-count="4">
+<div style="background:#FAF3EC;border-radius:16px;padding:14px 16px;display:flex;gap:12px;align-items:flex-start"><a href="#f{{ c.n }}" style="width:24px;height:24px;flex:none;border-radius:50%;background:{{ c.bg }};color:#fff;font-size:11.5px;font-weight:700;display:flex;align-items:center;justify-content:center;text-decoration:none">{{ c.label }}</a><span style="font-size:13.5px;line-height:1.55;color:#3A2946;text-wrap:pretty">{{ c.text }}</span></div>
+</sc-for>
+</div>
+<div style="background:#fff;border-radius:16px;padding:16px;display:flex;flex-direction:column;gap:10px;margin-top:8px">
+<span style="font-size:12px;font-weight:600;color:#6B5A78">Phasenfarben: gleiche Zuordnung, lesbar gemacht</span>
+<div style="display:grid;grid-template-columns:repeat(4,1fr);gap:8px">
+<sc-for list="{{ legend }}" as="l" hint-placeholder-count="4"><div style="display:flex;flex-direction:column;gap:6px"><div style="height:40px;border-radius:10px;background:{{ l.c }};color:#fff;font-size:15px;font-weight:600;display:flex;align-items:center;justify-content:center">{{ l.k }}</div><div style="height:22px;border-radius:7px;background:{{ l.tint }};color:{{ l.c }};font-size:11px;font-weight:700;display:flex;align-items:center;justify-content:center">14</div><span style="font-size:10.5px;color:#6B5A78;line-height:1.2">{{ l.t }}</span></div></sc-for>
+</div>
+<span style="font-size:11.5px;line-height:1.5;color:#6B5A78">Einfarbige Flächen ohne Verlauf. Weiße Schrift erreicht darauf mindestens 4,5 : 1. Im Kalender stehen getönte Flächen mit dunkler Zahl.</span>
+</div>
+</div>
+</div>
+</div>
+<p style="margin:0;font-size:12px;line-height:1.5;color:#6B5A78">Mögliche nächste Schritte: „<a href="#2b">2b</a> im Dark Mode“ · „Onboarding in 3 Schritten“ · „zeig eine Alternative für den Heute-Kopf“ · „Home-Widget entwerfen“</p>
+</section>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props="{&quot;startTab&quot;:{&quot;editor&quot;:&quot;enum&quot;,&quot;options&quot;:[&quot;heute&quot;,&quot;zyklus&quot;,&quot;training&quot;,&quot;essen&quot;,&quot;wissen&quot;],&quot;default&quot;:&quot;heute&quot;,&quot;tsType&quot;:&quot;string&quot;},&quot;showKcal&quot;:{&quot;editor&quot;:&quot;boolean&quot;,&quot;default&quot;:false,&quot;tsType&quot;:&quot;boolean&quot;}}">
+const PH = {
+  M: { t: 'Menstruation', c: '#C2456A', tint: '#F8E3EA', note: 'Eisen auffüllen, Training nach Gefühl. Kraftwerte bleiben laut Studien weitgehend stabil.' },
+  F: { t: 'Follikelphase', c: '#B7730F', tint: '#FBEBD3', note: 'Die Energie steigt oft wieder. Viele empfinden intensive Einheiten jetzt als leichter.' },
+  O: { t: 'Ovulation', c: '#8150BE', tint: '#EEE3F8', note: 'Eisprung wahrscheinlich, errechnet. Die Schätzung wird mit jedem erfassten Zyklus genauer.' },
+  L: { t: 'Lutealphase', c: '#2D74B5', tint: '#E0ECF8', note: 'Manche merken mehr Hunger und weniger Energie. Moderate Einheiten und genug Schlaf helfen.' },
+};
+const PRIO = { Fehler: '#9E2F52', hoch: '#B83E62', mittel: '#7C6A8A' };
+const F = [
+  [1, 0, 50, 93, 'hoch', 'Sechs Tabs in der Leiste', 'iOS und Android empfehlen 3–5 Tabs. Die inaktiven Labels sind zu hell (Kontrast ≈ 2,5 : 1), und „Profil“ gibt es doppelt, als Tab und als Avatar.', 'Fünf Tabs: Heute, Zyklus, Training, Essen, Wissen. Das Profil öffnet über den Avatar, der schon da ist. Labels mit Kontrast ≥ 4,5 : 1.'],
+  [2, 0, 73, 35, 'hoch', '„Tag 2“ steht dreimal auf Heute', 'Die Hero-Karte, eine Kachel und die Periodenkarte zeigen dieselbe Information. Das heutige Training rutscht dadurch unter den Falz.', 'Eine kompakte Statuskarte mit „Periode beendet“ direkt daneben. Darunter sofort „Heute für dich“.'],
+  [3, 0, 76, 19, 'mittel', 'Hero erklärt Biologie statt den Tag', '„Die Schleimhaut wird abgestoßen“ ist Wissen, keine Handlung. Die knallige Verlaufsfläche konkurriert mit allem anderen.', 'Die Statuskarte zeigt Phase und Datum in ruhiger Tönung. Erklärungen stehen in Wissen.'],
+  [4, 0, 73, 47, 'hoch', 'Kalorienziel auf der Startseite', '„2090 kcal-Ziel“ als großer Wert widerspricht dem eigenen „Vorschläge, kein Plan“ und ist heikel für Menschen mit Essstörungs-Vorgeschichte.', 'Raus aus Heute. In Essen standardmäßig ausgeblendet und optional einschaltbar.'],
+  [5, 0, 9, 10, 'mittel', 'Logo mit weißem Kasten', 'Das Logo-PNG hat einen weißen Hintergrund auf Creme. Das fällt auf jedem Screen auf und wirkt unfertig.', 'Logo als transparentes SVG nur im Onboarding. Im Kopf reicht der Titel.'],
+  [6, 1, 50, 16, 'hoch', 'Zwei Kalender, verschachtelte Tabs', 'Zyklus hat vier Unter-Tabs, dazu kommt ein eigener Kalender-Screen mit „Zurück“. Man muss raten, wo man etwas findet.', 'Ein Tab „Zyklus“: Prognosen, Monatskalender, Tagesdetail. Symptome trägst du auf Heute ein.'],
+  [7, 1, 40, 59, 'Fehler', 'Text klebt: „10. OktoberEine Rechnung…“', 'Ein fehlender Umbruch lässt Datum und Hinweis ineinanderlaufen. Gerade dieser Sicherheitshinweis muss lesbar sein.', 'Datum als Wert, der Hinweis als eigene Fußnote unter dem Kalender.'],
+  [8, 1, 83, 51, 'mittel', 'Einstellung im Hauptscreen', 'Der Zykluslänge-Stepper auf der Übersicht lädt zu versehentlichen Änderungen ein, die alle Prognosen verschieben.', 'Die Einstellung liegt im Profil.'],
+  [9, 2, 42, 92, 'mittel', 'Emoji und falsche Icon-Metaphern', 'Emoji (⚡ 🩸 💪 🍽 🌿) sehen auf jedem System anders aus und wirken verspielt neben dem wissenschaftlichen Ton. Für Ernährung steht ein Schild-Symbol.', 'Eine einheitliche Linien-Icon-Familie. Für Essen steht eine Schale.'],
+  [10, 3, 50, 21, 'hoch', 'Training ohne Training', 'Der Tab zeigt Studientexte. Das eigentliche Workout steht nur im Tagesdetail des Kalenders. Der Satz „unabhängig von der Zyklusphase“ widerspricht dem Versprechen „phasenangepasst“.', 'Training öffnet mit der heutigen Einheit zum Abhaken, inklusive leichterer Variante. Die Studienlage ist einklappbar.'],
+  [11, 3, 83, 32, 'mittel', 'Evidenz-Badges ohne einheitliche Skala', '„kleiner Effekt“ und „belegt“ stammen aus verschiedenen Skalen und haben verschiedene Farben. Stark als Idee, aber nicht lernbar.', 'Eine Skala überall: gut belegt · gemischt · wenig belegt, jeweils mit fester Farbe.'],
+  [12, 4, 50, 19, 'mittel', 'Supplemente stehen unter Wissen', 'Eine persönliche Liste steht zwischen Artikeln. Die Artikel bilden eine reine Textliste ohne Suche und Themen, mit sehr großem Zeilenabstand.', 'Supplemente trägst du auf Heute ein. Wissen bekommt Suche, Themen-Chips und Lesezeit, dazu ein passender Artikel auf Heute.'],
+  [13, 5, 62, 26, 'hoch', 'Kontrast der Kalenderkacheln', 'Weiße Zahlen auf Orange- und Hellblau-Verlauf erreichen etwa 2 : 1, WCAG verlangt 4,5 : 1. Dreißig voll gesättigte Kacheln sind außerdem sehr laut.', 'Getönte Flächen mit dunkler Zahl und farbigem Buchstaben. Voll gefüllt ist nur der gewählte Tag.'],
+  [14, 5, 25, 48, 'hoch', 'Prognose sieht aus wie Tatsache', 'Der 29. und 30. sind genauso gefüllt wie erfasste Tage. Der Punkt für das fruchtbare Fenster ist kaum zu sehen.', 'Prognosen bekommen einen gestrichelten Rand ohne Füllung. Das fruchtbare Fenster hat einen dunklen Punkt.'],
+];
+const SHOTS = [['uploads/01-heute.png', 'Heute'], ['uploads/02-zyklus.png', 'Zyklus'], ['uploads/03-ernaehrung.png', 'Ernährung'], ['uploads/04-training.png', 'Training'], ['uploads/05-wissen.png', 'Wissen'], ['uploads/06-kalender.png', 'Kalender']];
+const CHANGES = {
+  heute: ['Heute', [[2, '„Tag 2“ nur noch einmal. Die Statuskarte enthält „Periode beendet“ mit Rückgängig-Toast.'], [3, 'Handlungen statt Biologie: Training und Essen stehen über dem Falz.'], [4, 'Kein Kalorienziel mehr auf der Startseite.'], [12, 'Symptome und Supplemente per Chip, dazu ein Artikel passend zur Phase.'], [1, 'Fünf Tabs in einer schwebenden Leiste, Profil über den Avatar.']]],
+  zyklus: ['Zyklus', [[6, 'Ein Ort statt zwei: Prognosen, Kalender und Tagesdetail untereinander. Tippe einen Tag an.'], [13, 'Getönte Kacheln mit dunkler Zahl, lesbar nach WCAG AA.'], [14, 'Prognosen gestrichelt, fruchtbare Tage mit Punkt.'], [7, 'Der Verhütungshinweis steht als eigene Fußnote.'], [8, 'Die Zykluslänge liegt jetzt im Profil.']]],
+  training: ['Training', [[10, 'Die Einheit steht oben und lässt sich abhaken. „Leichtere Variante“ nimmt Druck raus.'], [11, 'Die Studienlage ist einklappbar und nutzt dieselbe Badge-Skala wie überall.'], [1, 'Wochenfortschritt als ruhige Leiste statt „0 / 4“ im Kopf.']]],
+  essen: ['Essen', [[4, 'kcal standardmäßig aus (per Tweak einschaltbar).'], [9, 'Rezeptfotos statt Emoji, Linien-Icon im Tab.'], [11, 'Der Eisen-Hinweis bekommt das Badge „gut belegt“.']]],
+  wissen: ['Wissen', [[12, 'Suche, Themen-Chips und Lesezeit. Die Teaser haben normalen Zeilenabstand.'], [9, 'Das Themen-Label trägt Farbe statt Emoji.']]],
+};
+const ARTICLES = [
+  ['Körper', 6, 'Eisen, Periode und Sport: erst messen, dann schlucken', 'Warum man Eisen nicht auf Verdacht nehmen sollte und was stattdessen hilft.'],
+  ['Körper', 8, 'Endometriose: Warum die Diagnose so lange dauert', 'Etwa jede zehnte Frau ist betroffen. Was die Leitlinie von 2025 ändert.'],
+  ['Training', 5, 'Beckenboden: Inkontinenz ist häufig – und gut behandelbar', 'Wie häufig das ist und welches Training nachweislich hilft.'],
+  ['Zyklus', 7, 'Trainieren nach Zyklus: Was die Studien wirklich zeigen', 'Kleine Effekte, große Versprechen – eine ehrliche Einordnung.'],
+  ['Körper', 6, 'Herzinfarkt bei Frauen: Die Anzeichen sind nicht „atypisch“', 'Welche Symptome häufiger sind und warum sie übersehen werden.'],
+  ['Ernährung', 4, 'Eisen und Vitamin C: wie gut das Kombinieren wirkt', 'Was die Aufnahme verbessert und was sie hemmt.'],
+];
+const TOPIC_C = { Körper: '#9E2F52', Training: '#2D74B5', Zyklus: '#8150BE', Ernährung: '#8A560B' };
+class Component extends DCLogic {
+  state = { tab: this.props.startTab ?? 'heute', energy: null, periodEnded: false, done: {}, light: false, evOpen: false, sel: 28, quick: {}, seg: 'heute', shop: {}, topic: 'Alle', profil: false, backedUp: false, cycleLen: 28, toast: null, toastUndo: false };
+  scrollRef = React.createRef();
+  flash(t, undo) { clearTimeout(this._t); this.setState({ toast: t, toastUndo: !!undo }); this._t = setTimeout(() => this.setState({ toast: null }), 3000); }
+  go(tab) { this.setState({ tab, profil: false }); if (this.scrollRef.current) this.scrollRef.current.scrollTop = 0; }
+  gv() {
+    const s = this.state, g = s.g || {};
+    const set = (k, v) => this.setState(p => ({ g: { ...(p.g || {}), [k]: v } }));
+    const flip = (k, i) => { const cur = (g[k] || {}); set(k, { ...cur, [i]: !cur[i] }); };
+    const ICON = { heute: 'M12 8a4 4 0 1 0 0 8a4 4 0 1 0 0-8M12 3v2M12 19v2M3 12h2M19 12h2M5.6 5.6l1.4 1.4M17 17l1.4 1.4M5.6 18.4L7 17M17 7l1.4-1.4', zyklus: 'M20 12a8 8 0 1 1-8-8M12 2.5a1.5 1.5 0 1 0 0.01 0', training: 'M6 7v10M18 7v10M3 10v4M21 10v4M6 12h12', essen: 'M4 12h16a8 8 0 0 1-16 0zM9 8c0-2 2-2 2-4M14 8c0-2 2-2 2-4', wissen: 'M12 6c-2-1.5-5-2-8-1.5v14c3-.5 6 0 8 1.5 2-1.5 5-2 8-1.5v-14c-3-.5-6 0-8 1.5zM12 6v14' };
+    const LBL = { heute: 'Heute', zyklus: 'Zyklus', training: 'Training', essen: 'Essen', wissen: 'Wissen' };
+    const tb = a => Object.keys(ICON).map(k => ({ d: ICON[k], l: LBL[k], c: k === a ? '#B83E62' : '#6B5A78' }));
+    const chip = (on) => ({ bg: on ? '#3A2946' : 'transparent', fg: on ? '#FAF3EC' : '#3A2946', border: on ? '#3A2946' : 'rgba(58,41,70,.18)' });
+    const tog = on => ({ track: on ? '#2F6B45' : '#D8CCD9', knob: on ? '23px' : '3px' });
+    const calSel = g.calSel ?? 27;
+    const oCal = [{ d: '', vis: 'hidden', bg: 'transparent', fg: 'transparent', w: 400, onClick: null }];
+    for (let d = 1; d <= 30; d++) { const on = d === calSel, fut = d > 28; oCal.push({ d, vis: 'visible', bg: on ? '#C2456A' : 'transparent', fg: on ? '#fff' : fut ? '#C5BACC' : '#3A2946', w: on || d === 28 ? 700 : 500, onClick: fut ? null : () => set('calSel', d) }); }
+    const interests = [['Training nach Zyklus', '#2D74B5', '#E0ECF8', ICON.training], ['Ernährung & Einkauf', '#C2456A', '#F8E3EA', ICON.essen], ['Symptomtagebuch', '#8150BE', '#EEE3F8', 'M5 4h14v16H5zM9 9h6M9 13h6M9 17h3'], ['Supplemente', '#B7730F', '#FBEBD3', 'M8 4h8v5l-2 11h-4L8 9zM8 9h8']];
+    const ints = g.ints || { 0: true, 1: true, 2: true };
+    const pill = !!g.pill, adapt = g.adapt ?? true, remind = g.remind ?? true;
+    const flow = g.flow ?? 2;
+    const sym = g.sym || { k00: true };
+    const groups = [['Körper', ['Krämpfe', 'Kopfweh', 'Rücken', 'Brustspannen', 'Blähbauch', 'Unreine Haut']], ['Stimmung', ['Ausgeglichen', 'Gereizt', 'Traurig', 'Ängstlich', 'Voller Energie']], ['Schlaf', ['Schlecht', 'Okay', 'Gut']]];
+    const nSym = Object.values(sym).filter(Boolean).length;
+    const supp = g.supp || { 0: true };
+    const supps = [['Magnesium', '300 mg · abends'], ['Vitamin D', '1000 IE · morgens'], ['Eisen', '14 mg · nur laut Blutwert']];
+    const nSupp = supps.filter((_, i) => supp[i]).length;
+    const backed = !!g.backed;
+    const weekPlan = [['Mo', 28, 'M', 'Unterkörper Kraft', '~40 Min', 'Heute'], ['Di', 29, 'M', 'Ruhetag', 'Spaziergang optional', ''], ['Mi', 30, 'M', 'Oberkörper Kraft', '~35 Min', ''], ['Do', 1, 'F', 'Ruhetag', '', ''], ['Fr', 2, 'F', 'Ganzkörper', '~45 Min', ''], ['Sa', 3, 'F', 'Laufen locker', '30 Min', ''], ['So', 4, 'F', 'Ruhetag', '', '']];
+    const PC = { M: '#C2456A', F: '#B7730F' };
+    return {
+      tbZyklus: tb('zyklus'), tbTraining: tb('training'), tbHeute: tb('heute'), tbWissen: tb('wissen'),
+      oPromises: ['Kein Konto, du bist sofort drin', 'Deine Einträge bleiben auf diesem Gerät', 'Jede Empfehlung mit Quellen'],
+      oCal, oCalBtn: `Weiter · ${calSel}. September`,
+      oInterests: interests.map(([t, c, tint, d], i) => ({ t, c, tint, d, border: ints[i] ? '#3A2946' : 'transparent', state: ints[i] ? '✓ Aktiv' : 'Tippen zum Aktivieren', stateC: ints[i] ? '#2F6B45' : '#8E7F99', onClick: () => set('ints', { ...ints, [i]: !ints[i] }) })),
+      oPill: { ...tog(pill), note: pill ? 'Unter hormoneller Verhütung gibt es diese Phasen nicht in derselben Form. Rhythmus zeigt dann keine Phasen-Empfehlungen, nur Kalender und Tagebuch.' : 'Zum Beispiel Pille, Hormonspirale oder Ring. Wichtig, damit Empfehlungen ehrlich bleiben.' },
+      oPillToggle: () => set('pill', !pill),
+      oFlow: ['Schmier', 'Leicht', 'Mittel', 'Stark'].map((l, i) => ({ l, bg: flow === i ? '#C2456A' : 'transparent', fg: flow === i ? '#fff' : '#3A2946', onClick: () => set('flow', i) })),
+      oSymGroups: groups.map(([t, items], gi) => ({ t, items: items.map((l, i) => { const key = 'k' + gi + i; return { l, ...chip(!!sym[key]), onClick: () => set('sym', { ...sym, [key]: !sym[key] }) }; }) })),
+      oSymBtn: nSym ? `Speichern · ${nSym} Einträge` : 'Speichern',
+      oCycles: [[27, 'Apr'], [29, 'Mai'], [28, 'Jun'], [26, 'Jul'], [30, 'Aug'], [28, 'Sep']].map(([len, m], i) => ({ len, m, h: ((len - 22) * 11) + 'px', bg: i === 5 ? '#C2456A' : '#EBC7D3' })),
+      oEnergy: [['Menstruation', '#C2456A', 45, 'Geht so'], ['Follikel', '#B7730F', 78, 'Gut'], ['Ovulation', '#8150BE', 84, 'Gut'], ['Luteal', '#2D74B5', 56, 'Geht so']].map(([t, c, w, v]) => ({ t, c, w: w + '%', v })),
+      oTopSym: [{ n: 'Krämpfe', w: '5 von 6 Zyklen · Tag 1–2' }, { n: 'Müde', w: '4 von 6 · späte Lutealphase' }, { n: 'Kopfweh', w: '3 von 6 · um Tag 27' }],
+      oWeek: weekPlan.map(([wd, n, k, t, sub, tag]) => { const rest = t === 'Ruhetag'; return { wd, n, t, s: sub, tag, c: PC[k], fg: rest ? '#8E7F99' : '#3A2946', fw: rest ? 500 : 600, rowBg: tag ? '#FDF8F3' : 'transparent' }; }),
+      oAdapt: { ...tog(adapt), note: adapt ? 'Rhythmus schlägt an schweren Periodentagen eine leichtere Variante vor. Dein Plan selbst ändert sich nur, wenn du zustimmst.' : 'Dein Wochenplan bleibt genau so, wie du ihn eingestellt hast.' },
+      oAdaptToggle: () => set('adapt', !adapt),
+      oSupps: supps.map(([n, s2], i) => { const d = !!supp[i]; return { n, s: s2, ring: d ? '#2F6B45' : '#CFC3D6', fill: d ? '#2F6B45' : 'transparent', mark: d ? '✓' : '', color: d ? '#8E7F99' : '#3A2946', onClick: () => set('supp', { ...supp, [i]: !d }) }; }),
+      oSuppCount: `${nSupp} von ${supps.length} genommen`,
+      oTldr: ['Menstruierende Sportlerinnen haben ein höheres Risiko für Eisenmangel.', 'Erst Ferritin messen lassen, dann gezielt ergänzen.', 'Vitamin C zur Mahlzeit verbessert die Aufnahme.'],
+      oSources: ['Sim et al. 2019 · Iron considerations for the athlete', 'Pedlar et al. 2018 · Iron balance and iron supplementation', 'DGE 2024 · Referenzwerte Eisen'],
+      oBackup: { bg: backed ? '#E2F0E6' : '#F8E3EA', dot: backed ? '#2F6B45' : '#C2456A', t: backed ? 'Heute gesichert · 212 Einträge' : 'Letzte Sicherung vor 23 Tagen', btn: backed ? 'Sicherungsdatei teilen' : 'Sicherung herunterladen' },
+      oDoBackup: () => set('backed', true),
+      oRemind: tog(remind), oRemindToggle: () => set('remind', !remind),
+      oDataRows: [{ t: 'Sicherung wiederherstellen', s: 'Aus einer Datei einlesen' }, { t: 'Aus alter Version übernehmen', s: 'Einmalige Anmeldung, danach sofort abgemeldet' }],
+    };
+  }
+  renderVals() {
+    const s = this.state;
+    const findings = F.map(([n, sc, x, y, p, title, problem, fix]) => ({ n, title, problem, fix, prio: p === 'Fehler' ? 'Fehler' : 'Priorität ' + p, bg: PRIO[p], screen: SHOTS[sc][1] }));
+    const shots = SHOTS.map(([src, label], i) => ({ src, label, marks: F.filter(f => f[1] === i).map(f => ({ n: f[0], x: f[2] + '%', y: f[3] + '%', title: f[5], bg: PRIO[f[4]] })) }));
+    const heads = { heute: ['Montag, 28. September', 'Heute'], zyklus: ['Zyklustag 2 von ' + s.cycleLen, 'Zyklus'], training: ['Menstruation · Tag 2', 'Training'], essen: ['Menstruation', 'Essen'], wissen: ['20 Artikel', 'Wissen'] };
+    const energyOpts = ['Niedrig', 'Geht so', 'Gut'].map((label, i) => { const on = s.energy === i; return { label, bg: on ? '#3A2946' : '#FAF3EC', fg: on ? '#FAF3EC' : '#3A2946', border: on ? '1.5px solid #3A2946' : '1.5px solid rgba(58,41,70,.12)', onClick: () => this.setState({ energy: i }) }; });
+    const quickL = ['Krämpfe', 'Kopfweh', 'Müde', 'Eisen genommen', 'Magnesium', '+ Mehr'];
+    const quick = quickL.map((label, i) => { const on = !!s.quick[i]; return { label, bg: on ? '#3A2946' : 'transparent', fg: on ? '#FAF3EC' : '#3A2946', border: on ? '#3A2946' : 'rgba(58,41,70,.18)', onClick: () => i === 5 ? this.flash('Alle Symptome & Supplemente') : this.setState(p => ({ quick: { ...p.quick, [i]: !p.quick[i] } })) }; });
+    const exFull = [['Kniebeuge', '4 × 8'], ['Rumänisches Kreuzheben', '3 × 10'], ['Ausfallschritte', '3 × 10 / Seite'], ['Hüftheben', '3 × 12'], ['Wadenheben', '3 × 15']];
+    const exLight = [['Mobility Hüfte', '8 Min'], ['Glute Bridge', '2 × 12'], ['Spaziergang', '20 Min'], ['Dehnen', '10 Min']];
+    const ex = s.light ? exLight : exFull;
+    const key = s.light ? 'l' : 'f';
+    const nDone = ex.filter((_, i) => s.done[key + i]).length;
+    const exercises = ex.map(([name, sets], i) => { const d = !!s.done[key + i]; return { name, sets, ring: d ? '#2D74B5' : '#CFC3D6', fill: d ? '#2D74B5' : 'transparent', mark: d ? '✓' : '', color: d ? '#8E7F99' : '#3A2946', onClick: () => { this.setState(p => ({ done: { ...p.done, [key + i]: !d } })); if (!d && nDone + 1 === ex.length) this.flash('Einheit geschafft'); } }; });
+    const cells = [{ label: '', letter: '', vis: 'hidden', bg: 'transparent', fg: 'transparent', border: 'none', weight: 400, letterColor: 'transparent', dot: 'transparent', onClick: null }];
+    for (let d = 1; d <= 30; d++) {
+      const k = d <= 3 ? 'M' : d <= 10 ? 'F' : d <= 13 ? 'O' : d <= 26 ? 'L' : 'M';
+      const p = PH[k], sel = s.sel === d, today = d === 28, future = d > 28;
+      cells.push({ label: d, letter: k, vis: 'visible', bg: sel ? p.c : future ? 'transparent' : p.tint, fg: sel ? '#fff' : '#3A2946', letterColor: sel ? 'rgba(255,255,255,.85)' : p.c, border: future ? '1.5px dashed ' + p.c : today && !sel ? '2px solid #3A2946' : '2px solid transparent', weight: today || sel ? 700 : 500, dot: d >= 7 && d <= 12 ? (sel ? '#fff' : '#3A2946') : 'transparent', onClick: () => this.setState({ sel: d }) });
+    }
+    const sk = s.sel <= 3 ? 'M' : s.sel <= 10 ? 'F' : s.sel <= 13 ? 'O' : s.sel <= 26 ? 'L' : 'M';
+    const wd = ['Mo', 'Di', 'Mi', 'Do', 'Fr', 'Sa', 'So'][(s.sel) % 7 === 0 ? 0 : ((s.sel + 0) % 7)];
+    const dayNames = ['Montag', 'Dienstag', 'Mittwoch', 'Donnerstag', 'Freitag', 'Samstag', 'Sonntag'];
+    const dn = dayNames[(s.sel + 0) % 7 === 0 ? 0 : ((s.sel) % 7)];
+    const selDate = `${dayNames[((s.sel - 1) + 1) % 7]}, ${s.sel}. September${s.sel === 28 ? ' · Heute' : s.sel > 28 ? ' · Prognose' : ''}`;
+    const tab = k => ({ go: () => this.go(k), c: s.tab === k && !s.profil ? '#B83E62' : '#6B5A78' });
+    const meals = [['Frühstück', 'Buchweizen-Porridge mit Zimt und Granatapfel', '~520 kcal'], ['Mittag', 'Hülsenfrüchte-Bowl mit Gemüse', '~730 kcal'], ['Abend', 'Lachs mit Brokkoli und Kurkuma-Reis', '~840 kcal']].map(([when, name, kcal]) => ({ when, name, kcal }));
+    const shopL = ['Buchweizen', 'Granatapfel', 'Rote Linsen', 'Kichererbsen', 'Paprika', 'Brokkoli', 'Lachs', 'Zitronen'];
+    const shopping = shopL.map((name, i) => { const d = !!s.shop[i]; return { name, ring: d ? '#2F6B45' : '#CFC3D6', fill: d ? '#2F6B45' : 'transparent', mark: d ? '✓' : '', color: d ? '#8E7F99' : '#3A2946', deco: d ? 'line-through' : 'none', onClick: () => this.setState(p => ({ shop: { ...p.shop, [i]: !d } })) }; });
+    const week = [['Mo', 'M', 'Lachs mit Brokkoli'], ['Di', 'M', 'Linsen-Dal mit Spinat'], ['Mi', 'M', 'Rindfleisch-Pfanne mit Paprika'], ['Do', 'M', 'Kichererbsen-Curry'], ['Fr', 'F', 'Vollkornpasta mit Tomaten & Bohnen'], ['Sa', 'F', 'Quinoa-Bowl mit Ei'], ['So', 'F', 'Ofengemüse mit Feta']].map(([day, k, dish]) => ({ day, dish, c: PH[k].c }));
+    const topics = ['Alle', 'Zyklus', 'Training', 'Ernährung', 'Körper'].map(label => { const on = s.topic === label; return { label, bg: on ? '#3A2946' : 'transparent', fg: on ? '#FAF3EC' : '#3A2946', border: on ? '#3A2946' : 'rgba(58,41,70,.18)', onClick: () => this.setState({ topic: label }) }; });
+    const articles = ARTICLES.filter(a => s.topic === 'Alle' || a[0] === s.topic).map(([topic, min, title, teaser]) => ({ topic, min, title, teaser, c: TOPIC_C[topic] }));
+    const stale = !s.backedUp;
+    const ch = CHANGES[s.profil ? 'profil' : s.tab] || ['Profil', [[8, 'Die Zykluslänge liegt jetzt hier statt auf der Zyklus-Übersicht.'], ['!', 'Neu: Sicherungsstatus ganz oben. Ohne Server heißt „App gelöscht“ auch „Daten weg“.'], [1, 'Das Profil öffnet als Sheet über den Avatar und braucht keinen eigenen Tab.']]];
+    const changes = ch[1].map(([n, text]) => ({ n: typeof n === 'number' ? n : 1, label: n, text, bg: typeof n === 'number' ? PRIO[F[n - 1][4]] : '#2F6B45' }));
+    return { ...this.gv(),
+      shots, findings, scrollRef: this.scrollRef,
+      head: { sub: heads[s.tab][0], title: heads[s.tab][1] },
+      isHeute: s.tab === 'heute', isZyklus: s.tab === 'zyklus', isTraining: s.tab === 'training', isEssen: s.tab === 'essen', isWissen: s.tab === 'wissen',
+      tabs: { heute: tab('heute'), zyklus: tab('zyklus'), training: tab('training'), essen: tab('essen'), wissen: tab('wissen') },
+      goTraining: () => this.go('training'), goEssen: () => this.go('essen'), goWissen: () => this.go('wissen'),
+      periodLine: s.periodEnded ? 'Periode endet heute · 27.–28. Sep.' : 'Periode seit 27. September',
+      endLabel: s.periodEnded ? 'Beendet ✓' : 'Periode beendet',
+      endPeriod: () => { if (s.periodEnded) return; this.setState({ periodEnded: true }); this.flash('Periodenende gespeichert', true); },
+      undo: () => { this.setState({ periodEnded: false, toast: null }); },
+      energyOpts, hasEnergy: s.energy != null, quick,
+      trainShort: `${exFull.length} Übungen · ~40 Min · ${ex === exFull ? nDone : 0} erledigt`,
+      workoutTitle: s.light ? 'Leichte Einheit' : 'Unterkörper Kraft', workoutTime: s.light ? '~30 Min' : '~40 Min',
+      exercises, trainPct: `${(nDone / ex.length) * 100}%`,
+      toggleLight: () => this.setState({ light: !s.light }), lightLabel: s.light ? 'Zurück zur geplanten Einheit' : 'Heute lieber leichter',
+      toggleEvidence: () => this.setState({ evOpen: !s.evOpen }), evOpen: s.evOpen, evChevron: s.evOpen ? '−' : '+',
+      weekDots: [0, 1, 2, 3].map(i => ({ c: i === 0 && nDone === ex.length ? '#2D74B5' : '#E4DAE6' })),
+      cells, legend: Object.entries(PH).map(([k, p]) => ({ k, c: p.c, tint: p.tint, t: p.t })),
+      sel: { date: selDate, phase: PH[sk].t, color: PH[sk].c, tint: PH[sk].tint, note: PH[sk].note },
+      essenSegs: [['heute', 'Heute'], ['woche', 'Woche'], ['einkauf', 'Einkauf']].map(([k, label]) => ({ label, bg: s.seg === k ? '#fff' : 'transparent', shadow: s.seg === k ? '0 1px 3px rgba(58,41,70,.12)' : 'none', onClick: () => this.setState({ seg: k }) })),
+      segHeute: s.seg === 'heute', segWoche: s.seg === 'woche', segEinkauf: s.seg === 'einkauf',
+      meals, showKcal: !!this.props.showKcal, week, shopping, topics, articles,
+      profilOpen: s.profil, openProfil: () => this.setState({ profil: true }), closeProfil: () => this.setState({ profil: false }),
+      backup: { bg: stale ? '#F8E3EA' : '#E2F0E6', dot: stale ? '#C2456A' : '#2F6B45', title: stale ? 'Letzte Sicherung vor 23 Tagen' : 'Heute gesichert', btn: stale ? 'Sicherung jetzt erstellen' : 'Sicherungsdatei teilen' },
+      doBackup: () => { this.setState({ backedUp: true }); this.flash(stale ? 'Sicherung gespeichert' : 'Teilen-Menü geöffnet'); },
+      cycleLen: s.cycleLen, lenDown: () => this.setState({ cycleLen: Math.max(21, s.cycleLen - 1) }), lenUp: () => this.setState({ cycleLen: Math.min(40, s.cycleLen + 1) }),
+      settings: [{ k: 'Periodendauer', v: '5 Tage' }, { k: 'Supplemente', v: '2' }, { k: 'Erinnerungen', v: '8:00' }, { k: 'Erscheinungsbild', v: 'Automatisch' }, { k: 'Sprache', v: 'Deutsch' }],
+      hasToast: !!s.toast, toast: s.toast || '', toastUndo: s.toastUndo,
+      panelTitle: ch[0], changes,
+    };
+  }
+}
+</script>
+</body>
+</html>
