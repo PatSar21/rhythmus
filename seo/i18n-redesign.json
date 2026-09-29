@@ -1,14 +1,366 @@
 {
-  "Satz speichern": ["Save set", "Guardar serie"],
-  "Rückgängig": ["Undo", "Deshacer"],
-  "Einheit geschafft 💪": ["Session done 💪", "Sesión completada 💪"],
-  "Periode beendet ✓": ["Period ended ✓", "Regla terminada ✓"],
-  "Periode eingetragen ✓": ["Period logged ✓", "Regla anotada ✓"],
-  "Eisprung (errechnet)": ["Ovulation (calculated)", "Ovulación (calculada)"],
-  "Heute im Zyklus": ["Today in your cycle", "Hoy en tu ciclo"],
-  "Periode läuft seit": ["Period since", "Regla desde el"],
-  "Periode beendet": ["Period ended", "Regla terminada"],
-  "Übungen": ["exercises", "ejercicios"],
-  "Min": ["min", "min"],
-  "3 Rezeptideen für heute →": ["3 recipe ideas for today →", "3 ideas de recetas para hoy →"]
+ "Satz speichern": [
+  "Save set",
+  "Guardar serie"
+ ],
+ "Rückgängig": [
+  "Undo",
+  "Deshacer"
+ ],
+ "Einheit geschafft 💪": [
+  "Session done 💪",
+  "Sesión completada 💪"
+ ],
+ "Periode beendet ✓": [
+  "Period ended ✓",
+  "Regla terminada ✓"
+ ],
+ "Periode eingetragen ✓": [
+  "Period logged ✓",
+  "Regla anotada ✓"
+ ],
+ "Eisprung (errechnet)": [
+  "Ovulation (calculated)",
+  "Ovulación (calculada)"
+ ],
+ "Heute im Zyklus": [
+  "Today in your cycle",
+  "Hoy en tu ciclo"
+ ],
+ "Periode läuft seit": [
+  "Period since",
+  "Regla desde el"
+ ],
+ "Periode beendet": [
+  "Period ended",
+  "Regla terminada"
+ ],
+ "Übungen": [
+  "exercises",
+  "ejercicios"
+ ],
+ "Min": [
+  "min",
+  "min"
+ ],
+ "3 Rezeptideen für heute →": [
+  "3 recipe ideas for today →",
+  "3 ideas de recetas para hoy →"
+ ],
+ "1 Seite · A4": [
+  "1 page · A4",
+  "1 página · A4"
+ ],
+ "Aktueller Zyklus": [
+  "Current cycle",
+  "Ciclo actual"
+ ],
+ "Alle": [
+  "All",
+  "Todos"
+ ],
+ "Als PDF exportieren": [
+  "Export as PDF",
+  "Exportar como PDF"
+ ],
+ "Beginn": [
+  "Start",
+  "Inicio"
+ ],
+ "Blutungsstärke Tag 1–7": [
+  "Bleeding, day 1–7",
+  "Sangrado, día 1–7"
+ ],
+ "Dafür braucht es mindestens zwei eingetragene Perioden.": [
+  "This needs at least two logged periods.",
+  "Para ello hacen falta al menos dos reglas anotadas."
+ ],
+ "Deine Einträge auf einer Seite – zum Mitnehmen in die gynäkologische Praxis oder zum Weiterleiten.": [
+  "Your entries on one page – to take to your gynaecologist or to send on.",
+  "Tus anotaciones en una página, para llevar a la consulta de ginecología o para reenviar."
+ ],
+ "Der Bericht ließ sich nicht erstellen.": [
+  "The report could not be created.",
+  "No se pudo crear el informe."
+ ],
+ "Eine Rechnung, keine Messung. Nicht zur Verhütung geeignet.": [
+  "A calculation, not a measurement. Not suitable for contraception.",
+  "Un cálculo, no una medición. No sirve como método anticonceptivo."
+ ],
+ "Energie": [
+  "Energy",
+  "Energía"
+ ],
+ "Erfasste Zyklen": [
+  "Cycles logged",
+  "Ciclos anotados"
+ ],
+ "Erstellt am": [
+  "Created on",
+  "Creado el"
+ ],
+ "Farbe = Anteil der Zyklen, in denen das Symptom an diesem Zyklustag eingetragen wurde (n =": [
+  "Colour = share of cycles in which the symptom was logged on that cycle day (n =",
+  "Color = proporción de ciclos en los que se anotó el síntoma en ese día del ciclo (n ="
+ ],
+ "Häufigste Symptome": [
+  "Most frequent symptoms",
+  "Síntomas más frecuentes"
+ ],
+ "Häufigstes Symptom": [
+  "Most frequent symptom",
+  "Síntoma más frecuente"
+ ],
+ "Im gewählten Zeitraum sind keine Symptome eingetragen.": [
+  "No symptoms logged in the selected period.",
+  "No hay síntomas anotados en el periodo elegido."
+ ],
+ "Inhalt": [
+  "Content",
+  "Contenido"
+ ],
+ "Letzte": [
+  "Last",
+  "Últimos"
+ ],
+ "letzte": [
+  "last",
+  "últimos"
+ ],
+ "Mittelwert über": [
+  "Average over",
+  "Media de"
+ ],
+ "Name": [
+  "Name",
+  "Nombre"
+ ],
+ "Nr.": [
+  "No.",
+  "N.º"
+ ],
+ "PDF erstellen": [
+  "Create PDF",
+  "Crear PDF"
+ ],
+ "PDF gespeichert": [
+  "PDF saved",
+  "PDF guardado"
+ ],
+ "Periode": [
+  "Period",
+  "Regla"
+ ],
+ "Phase (errechnet)": [
+  "Phase (calculated)",
+  "Fase (calculada)"
+ ],
+ "Prognose": [
+  "Forecast",
+  "Previsión"
+ ],
+ "Seite": [
+  "Page",
+  "Página"
+ ],
+ "Selbst erfasste Angaben aus der App Rhythmus. Der Bericht ersetzt keine ärztliche Untersuchung und stellt keine Diagnose.": [
+  "Self-reported data from the Rhythmus app. This report does not replace a medical examination and is not a diagnosis.",
+  "Datos anotados por la usuaria en la app Rhythmus. El informe no sustituye una exploración médica ni es un diagnóstico."
+ ],
+ "Selbst erfasste Angaben, keine Diagnose.": [
+  "Self-reported data, not a diagnosis.",
+  "Datos anotados por ti, no es un diagnóstico."
+ ],
+ "Selbst erfasste Zyklusdaten": [
+  "Self-reported cycle data",
+  "Datos del ciclo anotados por la usuaria"
+ ],
+ "Selten: unter einem Drittel, manchmal: bis zwei Drittel, häufig: mehr.": [
+  "Rarely: under a third, sometimes: up to two thirds, often: more.",
+  "Rara vez: menos de un tercio, a veces: hasta dos tercios, a menudo: más."
+ ],
+ "Spanne": [
+  "Range",
+  "Rango"
+ ],
+ "Stärkste Blutung": [
+  "Heaviest bleeding",
+  "Sangrado más fuerte"
+ ],
+ "Symptome nach Zyklustag": [
+  "Symptoms by cycle day",
+  "Síntomas por día del ciclo"
+ ],
+ "T.": [
+  "d",
+  "d"
+ ],
+ "Teilen oder speichern": [
+  "Share or save",
+  "Compartir o guardar"
+ ],
+ "Wird auf deinem Gerät erstellt. Nichts wird hochgeladen.": [
+  "Created on your device. Nothing is uploaded.",
+  "Se crea en tu dispositivo. No se sube nada."
+ ],
+ "Wird erstellt …": [
+  "Creating …",
+  "Creando…"
+ ],
+ "Wird sofort gespeichert. Was du hier ankreuzt, wertet der Reiter „Verlauf“ nach Zyklusphase aus.": [
+  "Saved instantly. The History tab analyses what you tick here by cycle phase.",
+  "Se guarda al instante. La pestaña «Historial» analiza lo que marques aquí por fase del ciclo."
+ ],
+ "Wähle mindestens einen Inhalt aus.": [
+  "Choose at least one item.",
+  "Elige al menos un contenido."
+ ],
+ "Zeitraum": [
+  "Period",
+  "Periodo"
+ ],
+ "Zyklen im Überblick": [
+  "Cycles at a glance",
+  "Resumen de ciclos"
+ ],
+ "Zyklen mit Eintrag. Skala: Schmier 0,5 · Leicht 1 · Mittel 2 · Stark 3.": [
+  "cycles with entries. Scale: spotting 0.5 · light 1 · medium 2 · heavy 3.",
+  "ciclos con anotación. Escala: manchado 0,5 · leve 1 · moderado 2 · abundante 3."
+ ],
+ "Zyklen": [
+  "cycles",
+  "ciclos"
+ ],
+ "Zyklus": [
+  "cycle",
+  "ciclo"
+ ],
+ "Zyklusbericht als PDF": [
+  "Cycle report as PDF",
+  "Informe del ciclo en PDF"
+ ],
+ "Zyklusbericht für deinen Termin": [
+  "Cycle report for your appointment",
+  "Informe del ciclo para tu cita"
+ ],
+ "Zyklusbericht": [
+  "Cycle report",
+  "Informe del ciclo"
+ ],
+ "Zykluslänge erhöhen": [
+  "Increase cycle length",
+  "Aumentar la duración del ciclo"
+ ],
+ "Zykluslänge verringern": [
+  "Decrease cycle length",
+  "Reducir la duración del ciclo"
+ ],
+ "Zykluslängen, Symptome und Blutung auf einer Seite. Wird auf deinem Gerät erstellt.": [
+  "Cycle lengths, symptoms and bleeding on one page. Created on your device.",
+  "Duración de los ciclos, síntomas y sangrado en una página. Se crea en tu dispositivo."
+ ],
+ "Zykluslängen und Periode": [
+  "Cycle lengths and period",
+  "Duración de ciclos y regla"
+ ],
+ "Name auf dem Bericht": [
+  "Name on the report",
+  "Nombre en el informe"
+ ],
+ "häufig": [
+  "often",
+  "a menudo"
+ ],
+ "manchmal": [
+  "sometimes",
+  "a veces"
+ ],
+ "nicht angegeben": [
+  "not given",
+  "no indicado"
+ ],
+ "nie": [
+  "never",
+  "nunca"
+ ],
+ "selten": [
+  "rarely",
+  "rara vez"
+ ],
+ "noch kein abgeschlossener Zyklus": [
+  "no completed cycle yet",
+  "aún ningún ciclo completo"
+ ],
+ "← Zyklus": [
+  "← Cycle",
+  "← Ciclo"
+ ],
+ "Rückenschmerzen": [
+  "Back pain",
+  "Dolor de espalda"
+ ],
+ "Brustspannen": [
+  "Breast tenderness",
+  "Tensión mamaria"
+ ],
+ "Blähbauch": [
+  "Bloating",
+  "Hinchazón"
+ ],
+ "Unreine Haut": [
+  "Breakouts",
+  "Granitos"
+ ],
+ "Gereizt": [
+  "Irritable",
+  "Irritable"
+ ],
+ "Niedergeschlagen": [
+  "Low mood",
+  "Decaída"
+ ],
+ "Ängstlich": [
+  "Anxious",
+  "Ansiosa"
+ ],
+ "Schmierblutung": [
+  "Spotting",
+  "Manchado"
+ ],
+ "Leicht": [
+  "Light",
+  "Leve"
+ ],
+ "Mittel": [
+  "Medium",
+  "Moderado"
+ ],
+ "Stark": [
+  "Heavy",
+  "Abundante"
+ ],
+ "Schmier": [
+  "Spotting",
+  "Manchado"
+ ],
+ "Körper": [
+  "Body",
+  "Cuerpo"
+ ],
+ "Stimmung": [
+  "Mood",
+  "Estado de ánimo"
+ ],
+ "Blutung": [
+  "Bleeding",
+  "Sangrado"
+ ],
+ "Eintrag": [
+  "entry",
+  "anotación"
+ ],
+ "Einträge": [
+  "entries",
+  "anotaciones"
+ ]
 }

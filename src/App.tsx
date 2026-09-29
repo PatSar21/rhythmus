@@ -19,10 +19,10 @@ import SupplementsPage from "./pages/SupplementsPage";
 // Alles, was man selten oder nur einmal sieht, kommt bei Bedarf nach –
 // Landingpage und Onboarding lesen wiederkehrende Nutzerinnen nie wieder.
 const Onboarding = lazy(() => import("./pages/Onboarding"));
-const CalendarPage = lazy(() => import("./pages/CalendarPage"));
 const PhaseDetailPage = lazy(() => import("./pages/PhaseDetailPage"));
 const SettingsPage = lazy(() => import("./pages/SettingsPage"));
 const RecipePage = lazy(() => import("./pages/RecipePage"));
+const BerichtPage = lazy(() => import("./pages/BerichtPage"));
 const PrivacyPage = lazy(() => import("./pages/PrivacyPage"));
 const HelpPage = lazy(() => import("./pages/HelpPage"));
 const ImpressumPage = lazy(() => import("./pages/ImpressumPage"));
@@ -41,7 +41,7 @@ function Laden() {
 import { sichereStillWennFaellig } from "./lib/autoBackup";
 
 /** Unterseiten ohne Tabbar — sie tragen eine eigene Zurück-Leiste. */
-const FULLSCREEN_PATHS = ["/einstellungen", "/hilfe", "/datenschutz", "/impressum", "/kalender"];
+const FULLSCREEN_PATHS = ["/einstellungen", "/hilfe", "/datenschutz", "/impressum"];
 
 function Shell() {
   const { profile, loading, periodLogs, completedWorkouts } = useAppState();
@@ -120,6 +120,7 @@ function Shell() {
       <Routes>
         <Route path="/" element={<Today />} />
         <Route path="/zyklus" element={<CyclePage />} />
+        <Route path="/zyklus/bericht" element={<BerichtPage />} />
         <Route path="/zyklus/:phaseId" element={<PhaseDetailPage />} />
         <Route path="/ernaehrung" element={<NutritionPage />} />
         <Route path="/supplemente" element={<SupplementsPage />} />
@@ -128,7 +129,8 @@ function Shell() {
         <Route path="/sport" element={<SportPage />} />
         <Route path="/profil" element={<ProfilePage />} />
         <Route path="/einstellungen" element={<SettingsPage />} />
-        <Route path="/kalender" element={<CalendarPage />} />
+        {/* Der Kalender ist seit dem Handoff v4 ein Reiter von "Zyklus". */}
+        <Route path="/kalender" element={<Navigate to="/zyklus?tab=kalender" replace />} />
         <Route path="/rezept/:phaseId/:mealType" element={<RecipePage />} />
         {/* Die Woche ist jetzt ein Tab der Ernaehrung. Die alte Adresse bleibt
             gueltig, weil Kalender und Profil dorthin verweisen — und weil sie

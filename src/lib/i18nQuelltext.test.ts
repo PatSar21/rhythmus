@@ -15,7 +15,7 @@ import { t } from "./i18n";
  */
 
 /** Woerter, die in der Zielsprache gleich lauten. */
-const GLEICH = new Set(["Auto", "kg", "kcal", "Start", "Features", "Training", "Training:", "Version", "Vegan", "BMI", "Omega-3", "Menstruation", "Ovulation", "Supps", "Rhythmus", "Impressum", "Kreatin"]);
+const GLEICH = new Set(["Auto", "kg", "kcal", "Start", "Features", "Training", "Training:", "Version", "Vegan", "BMI", "Omega-3", "Menstruation", "Ovulation", "Supps", "Rhythmus", "Impressum", "Kreatin", "Name"]);
 
 function dateien(dir: string): string[] {
   return readdirSync(dir).flatMap((name) => {

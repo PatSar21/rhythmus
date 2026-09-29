@@ -1,5 +1,6 @@
 import { differenceInCalendarDays } from "date-fns";
 import { getCycleInfo, parseLocalDateKey } from "./cycle";
+import { istBlutung } from "./symptoms";
 import type { CyclePhaseId, EnergyCheckIn, PeriodLog, SymptomId, SymptomLog } from "./types";
 
 /**
@@ -162,12 +163,15 @@ export function symptomsByPhase(
 ): Record<CyclePhaseId, SymptomTally> {
   const result = emptyByPhase<SymptomTally>(() => ({ daysWithEntry: 0, counts: {} }));
   for (const log of symptomLogs) {
-    if (log.symptoms.length === 0) continue;
+    // Die Blutungsstaerke ist kein Symptom im Sinne dieser Auswertung; sie
+    // steht im Zyklusbericht. Ein Tag nur mit Blutung zaehlt hier nicht.
+    const symptome = log.symptoms.filter((id) => !istBlutung(id));
+    if (symptome.length === 0) continue;
     const phase = phaseForDate(log.date, cycles);
     if (!phase) continue;
     const tally = result[phase];
     tally.daysWithEntry++;
-    for (const id of log.symptoms) {
+    for (const id of symptome) {
       tally.counts[id] = (tally.counts[id] ?? 0) + 1;
     }
   }

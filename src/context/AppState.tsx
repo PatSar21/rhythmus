@@ -1,3 +1,4 @@
+import { istBlutung } from "../lib/symptoms";
 import { createContext, useContext, useState, type ReactNode } from "react";
 import { addDays } from "date-fns";
 import { toLocalDateKey } from "../lib/cycle";
@@ -330,9 +331,10 @@ export function AppStateProvider({ children }: { children: ReactNode }) {
     setSymptomLogs((prev) => {
       const existing = prev.find((l) => l.date === date);
       const has = existing?.symptoms.includes(symptomId) ?? false;
+      // Blutungsstaerke gibt es pro Tag nur einmal: eine neue ersetzt die alte.
       const newSymptoms = has
         ? existing!.symptoms.filter((s) => s !== symptomId)
-        : [...(existing?.symptoms ?? []), symptomId];
+        : [...(existing?.symptoms ?? []).filter((s) => !(istBlutung(symptomId) && istBlutung(s))), symptomId];
       const withoutEntry = prev.filter((l) => l.date !== date);
       const next = [...withoutEntry, { date, symptoms: newSymptoms }];
       writeStored(KEYS.symptomLogs, next);

@@ -1,6 +1,11 @@
 // @vitest-environment happy-dom
 import { afterEach, describe, expect, it, vi } from "vitest";
-import { cleanup, fireEvent, render, screen } from "@testing-library/react";
+import { cleanup, fireEvent, render as renderPlain, screen } from "@testing-library/react";
+import { MemoryRouter } from "react-router-dom";
+import type { ReactElement } from "react";
+
+// CycleHistory verlinkt seit dem Handoff v4 auf den Zyklusbericht und braucht einen Router.
+const render = (ui: ReactElement) => renderPlain(<MemoryRouter>{ui}</MemoryRouter>);
 
 // Die Quellenangabe haengt am App-Zustand und hat mit dem Verlauf nichts zu
 // tun. Sie wird ersetzt, statt fuer jeden Test den halben Kontext aufzubauen —

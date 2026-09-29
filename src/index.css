@@ -2602,10 +2602,11 @@ details.why > summary::-webkit-details-marker {
   display: none;
 }
 details.why > summary::after {
-  content: " +";
+  content: "+";
+  margin-left: 6px
 }
 details.why[open] > summary::after {
-  content: " −";
+  content: "−"
 }
 
 /* Reduzierte Bewegung: Wer das in den Systemeinstellungen eingeschaltet hat,
@@ -2979,4 +2980,422 @@ details.why[open] > summary::after {
   font-size: 13px;
   font-weight: 700;
   color: var(--coral-deep);
+}
+
+/* ---------- Kalender (Handoff v4) ---------- */
+.kal-kopf {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 12px;
+}
+.kal-monat {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+.kal-monat b {
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--ink);
+}
+.kal-monat button {
+  min-width: 36px;
+  min-height: 44px;
+  background: none;
+  border: none;
+  font: inherit;
+  font-size: 20px;
+  font-weight: 700;
+  color: var(--ink);
+  cursor: pointer;
+}
+.kal-schnitt {
+  font-size: 11.5px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+.cal .d.prognose {
+  background: var(--card);
+  border: 2px dashed currentColor;
+}
+.cal .d.prognose.mens {
+  background: var(--tint-coral);
+  color: #a8324f;
+}
+.cal .d.prognose.foll {
+  background: #fff1dc;
+  color: #a0600f;
+}
+.cal .d.prognose.ovul {
+  background: #f0e6fa;
+  color: #6b35ad;
+}
+.cal .d.prognose.lute {
+  background: #e1eef7;
+  color: #155a9c;
+}
+:root[data-theme="dark"] .cal .d.prognose {
+  background: transparent;
+}
+:root[data-theme="dark"] .cal .d.prognose.mens { color: #ee7f98; }
+:root[data-theme="dark"] .cal .d.prognose.foll { color: #ffbe5c; }
+:root[data-theme="dark"] .cal .d.prognose.ovul { color: #b890ee; }
+:root[data-theme="dark"] .cal .d.prognose.lute { color: #6fb0ee; }
+.cal .d.heute:not(.today) {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.callegend .sw.prognose-sw {
+  background: var(--card);
+  border: 2px dashed var(--coral);
+}
+.fert-punkt {
+  width: 6px !important;
+  height: 6px !important;
+  border-radius: 50%;
+  background: var(--ink);
+  display: inline-block;
+}
+.tag-kopf {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 10px;
+}
+.tag-kopf b {
+  font-size: 15px;
+  color: var(--ink);
+}
+.tag-satz {
+  font-size: 14px;
+  line-height: 1.5;
+  color: var(--ink);
+  margin: 8px 0 0;
+}
+.tag-energie {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 13px;
+  color: var(--muted);
+  margin-top: 8px;
+}
+.tag-block {
+  background: var(--card);
+  border-radius: 16px;
+  padding: 4px 14px;
+  margin-top: 12px;
+}
+.tag-titel {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--ink);
+  padding: 10px 0 6px;
+}
+.tag-zeile {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-height: 44px;
+  padding: 6px 0;
+  border-top: 1px solid var(--line);
+  font-size: 14px;
+  color: var(--ink);
+  text-decoration: none;
+}
+.tag-block > .tag-zeile:first-child {
+  border-top: none;
+}
+.tag-zeile > span:nth-child(1) {
+  flex: 1;
+}
+.tag-zeile b {
+  font-weight: 600;
+  font-size: 13px;
+  flex-shrink: 0;
+}
+.tag-rezept > span:nth-child(1) {
+  flex: 0 0 auto;
+}
+.tag-rezept > span:nth-child(2) {
+  flex: 1;
+  min-width: 0;
+  font-weight: 600;
+}
+.tag-rezept em {
+  display: block;
+  font-style: normal;
+  font-weight: 400;
+  font-size: 12.5px;
+  color: var(--muted-2);
+}
+.tag-rezept .chev {
+  color: var(--chev);
+  flex-shrink: 0;
+}
+.periode-form {
+  background: var(--cream);
+  border-radius: 16px;
+  padding: 14px;
+  margin-bottom: 10px;
+}
+.knopfreihe {
+  display: flex;
+  gap: 8px;
+  margin-top: 12px;
+  align-items: center;
+}
+.knopfreihe .savebig {
+  margin: 0;
+  min-height: 48px;
+  font-size: 14px;
+  flex: 1;
+}
+.knopfreihe .optbtn {
+  flex: 0 0 auto;
+  padding: 0 16px;
+}
+
+/* ---------- Zyklus (Handoff v4) ---------- */
+.ringwrap {
+  width: 180px;
+}
+.phasenkarte {
+  display: block;
+  text-decoration: none;
+  color: var(--ink);
+}
+.phasenkarte-kopf {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.phasenkarte-name {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 15px;
+  font-weight: 700;
+  flex: 1;
+}
+.phasenkarte-name i {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+}
+.phasenkarte .chev {
+  color: var(--chev);
+}
+.phasenkarte p {
+  margin: 8px 0 0;
+  font-size: 14px;
+  line-height: 1.5;
+}
+.phasenkarte .phasenkarte-essen {
+  color: var(--muted-2);
+  font-size: 13px;
+}
+.zaehler {
+  text-transform: none;
+  letter-spacing: 0;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--muted-2);
+}
+.symptomgruppe + .symptomgruppe {
+  margin-top: 16px;
+}
+.gruppen-titel {
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--ink);
+  margin-bottom: 8px;
+}
+.knopf-link {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  text-decoration: none;
+  margin: 0 0 12px;
+}
+
+/* ---------- Verlauf (Handoff v4) ---------- */
+.saeulen {
+  display: flex;
+  align-items: flex-end;
+  gap: 10px;
+  height: 150px;
+  padding-top: 4px;
+}
+.saeule {
+  flex: 1;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 6px;
+  min-width: 0;
+}
+.saeule b {
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--ink);
+}
+.saeule i {
+  display: block;
+  width: 100%;
+  max-width: 34px;
+  border-radius: 8px 8px 3px 3px;
+  background: #f2c4d0;
+}
+.saeule i.aktuell {
+  background: linear-gradient(180deg, #dc6784, #c8405f);
+}
+:root[data-theme="dark"] .saeule i {
+  background: rgba(238, 127, 152, 0.35);
+}
+.saeule span {
+  font-size: 11.5px;
+  color: var(--muted-2);
+}
+.bericht-karte {
+  background: #3d2b52;
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+:root[data-theme="dark"] .bericht-karte {
+  background: #3a2c4c;
+}
+.bericht-karte b {
+  display: block;
+  font-size: 16px;
+  font-weight: 700;
+  margin-bottom: 4px;
+}
+.bericht-karte span {
+  font-size: 13px;
+  line-height: 1.5;
+  opacity: 0.85;
+}
+.bericht-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 48px;
+  border-radius: 14px;
+  background: #fff;
+  color: #3d2b52;
+  font-size: 14px;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+/* ---------- Zyklusbericht (Handoff v4) ---------- */
+.bericht-zweck {
+  font-size: 14.5px;
+  line-height: 1.5;
+  color: var(--muted-2);
+  margin: -4px 0 16px;
+}
+.bericht-vorschau {
+  display: flex;
+  gap: 16px;
+  align-items: center;
+  background: var(--sand);
+  border-radius: 24px;
+  padding: 16px;
+}
+.mini-seite {
+  flex-shrink: 0;
+  width: 92px;
+  height: 130px;
+  background: #fff;
+  border-radius: 6px;
+  box-shadow: 0 4px 12px rgba(61, 43, 82, 0.16);
+  padding: 9px 8px;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+.mini-seite i {
+  display: block;
+  border-radius: 2px;
+}
+.mini-seite .mk { height: 7px; width: 60%; background: #3d2b52; }
+.mini-seite .mm { height: 4px; background: #e6dce6; }
+.mini-seite .mz { height: 14px; background: #f3edf4; }
+.mini-seite .mt { height: 22px; background: repeating-linear-gradient(180deg, #9c84b8 0 3px, #fff 3px 6px); opacity: 0.6; }
+.mini-seite .mh { height: 20px; background: linear-gradient(90deg, #f4cbd5, #c8405f 30%, #f5eff3 50%, #e28ca3 80%); }
+.mini-seite .mb { height: 12px; background: linear-gradient(90deg, #c8405f 0 30%, #e28ca3 30% 55%, #f4cbd5 55%); }
+.bericht-info {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  min-width: 0;
+}
+.bericht-info b {
+  font-size: 15px;
+  color: var(--ink);
+}
+.bericht-info span {
+  font-size: 13px;
+  color: var(--muted);
+  line-height: 1.45;
+}
+.bericht-info .lokal {
+  display: flex;
+  gap: 6px;
+  align-items: flex-start;
+  color: var(--green);
+  font-size: 12.5px;
+}
+.bericht-info .lokal svg {
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+.datei-zeile {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background: var(--tint-green);
+  color: var(--green);
+  border-radius: 14px;
+  padding: 12px 14px;
+  font-size: 13.5px;
+  font-weight: 600;
+  margin: 4px 0 8px;
+}
+.datei-zeile span {
+  flex: 1;
+  min-width: 0;
+  overflow-wrap: anywhere;
+  color: var(--ink);
+}
+.savebig {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
+.savebig.dunkel {
+  background: var(--darkpurple);
+  color: var(--cream);
+}
+.savebig.laeuft:disabled {
+  background: var(--faint);
+  color: #fff;
+}
+
+.switchrow:last-child {
+  border-bottom: none;
 }

@@ -3,7 +3,11 @@ import { de, enUS, es } from "date-fns/locale";
 import { parseLocalDateKey } from "../lib/cycle";
 import { getCyclePhase, translatePhase } from "../lib/content";
 import { SYMPTOM_OPTIONS } from "../lib/symptoms";
-import { ENERGY_EMOJI, ENERGY_LABEL_DE } from "../lib/energy";
+import { ENERGY_LABEL_DE } from "../lib/energy";
+import { Link } from "react-router-dom";
+import { Icon } from "./icons";
+import { istBlutung } from "../lib/symptoms";
+import { phaseStil } from "../lib/phaseStil";
 import { t, datePattern } from "../lib/i18n";
 import {
   MIN_DAYS_FOR_INSIGHT,
@@ -20,8 +24,8 @@ import { useMemo } from "react";
 import { deinMuster } from "../lib/muster";
 import { DEIN_MUSTER, KEINE_DIAGNOSE, WAS_GEPRUEFT, WIE_GEPRUEFT, befundSatz, befundTitel, standSatz } from "../lib/musterText";
 
-/** Die letzten Zyklen im Balken – mehr passt auf einem Telefon nicht lesbar untereinander. */
-const MAX_BARS = 12;
+/** Die letzten Zyklen als Säulen (Handoff v4) – sechs passen nebeneinander. */
+const MAX_BARS = 6;
 
 const REGULARITY_LABEL: Record<Regularity, string> = {
   sehr_gleichmaessig: "sehr gleichmäßig",
@@ -37,7 +41,7 @@ const SYMPTOM_LABEL: Record<SymptomId, string> = Object.fromEntries(
 /** Energie-Mittelwert (1–3) als Beschriftung, die zur Skala der Startseite passt. */
 function energyLabel(average: number, lang: Language): string {
   const level: EnergyCheckIn["level"] = average < 1.67 ? "niedrig" : average < 2.34 ? "ok" : "gut";
-  return `${ENERGY_EMOJI[level]} ${t(ENERGY_LABEL_DE[level], lang)}`;
+  return t(ENERGY_LABEL_DE[level], lang);
 }
 
 /**
@@ -113,8 +117,13 @@ export function CycleHistory({
     );
   }
 
-  const bars = cycles.slice(-MAX_BARS);
-  const maxLength = Math.max(...bars.map((c) => c.length));
+  // Handoff v4: die letzten sechs Zyklen als Saeulen, der juengste hervorgehoben.
+  const saeulen = cycles.slice(-MAX_BARS);
+  const maxLength = Math.max(...saeulen.map((c) => c.length));
+  const untergrenze = Math.min(...saeulen.map((c) => c.length)) - 3;
+  const zaehlung = new Map<SymptomId, number>();
+  for (const log of symptomLogs) for (const id of log.symptoms) if (!istBlutung(id)) zaehlung.set(id, (zaehlung.get(id) ?? 0) + 1);
+  const haeufigste = [...zaehlung.entries()].sort((a, b) => b[1] - a[1]).slice(0, 5);
 
   return (
     <>
@@ -124,7 +133,9 @@ export function CycleHistory({
         {muster.stand === "befund" &&
           muster.befunde.map((b) => (
             <div key={`${b.reihe.art}-${b.reihe.art === "symptom" ? b.reihe.symptom : ""}`} className="row">
-              <div className="dot ic-purple">{b.reihe.art === "energie" ? "⚡" : "📋"}</div>
+              <div className="dot ic-purple">
+                <Icon name={b.reihe.art === "energie" ? "bolt" : "doc"} />
+              </div>
               <div className="t">
                 <b>{befundTitel(b, lang)}</b>
                 <span>{befundSatz(b, lang)}</span>
@@ -150,25 +161,25 @@ export function CycleHistory({
         </div>
         <div className="mgrid" style={{ marginBottom: 4 }}>
           <div className="metric">
-            <div className="ic ic-purple">📏</div>
+            <div className="ic ic-purple"><Icon name="chart" /></div>
             <div className="val">{stats.average}</div>
             <div className="lbl">{t("Ø Zykluslänge", lang)}</div>
           </div>
           <div className="metric">
-            <div className="ic ic-coral">🩸</div>
+            <div className="ic ic-coral"><Icon name="drop" /></div>
             <div className="val">{stats.averagePeriodLength ?? "–"}</div>
             <div className="lbl">{t("Ø Periodendauer", lang)}</div>
           </div>
           <div className="metric">
-            <div className="ic ic-blue">↔</div>
+            <div className="ic ic-blue"><Icon name="swap" /></div>
             <div className="val">
               {stats.shortest}–{stats.longest}
             </div>
             <div className="lbl">{t("kürzester–längster", lang)}</div>
           </div>
           <div className="metric">
-            <div className="ic ic-orange">〰</div>
-            <div className="val" style={{ fontSize: 13 }}>
+            <div className="ic ic-orange"><Icon name="sparkle" /></div>
+            <div className="val" style={{ fontSize: 15 }}>
               {t(REGULARITY_LABEL[stats.regularity], lang)}
             </div>
             <div className="lbl">{t("Schwankung", lang)}</div>
@@ -188,21 +199,49 @@ export function CycleHistory({
       </div>
 
       <div className="card">
-        <div className="card-h">{t("Zykluslängen", lang)}</div>
-        {bars.map((cycle) => (
-          <div key={cycle.startDate} className="histrow">
-            <span className="hlbl">
-              {format(parseLocalDateKey(cycle.startDate), datePattern("d. MMM", lang), { locale })}
-            </span>
-            <span className="hbar">
-              <i style={{ width: `${Math.round((cycle.length / maxLength) * 100)}%` }} />
-            </span>
-            <span className="hval">
-              {cycle.length} {t("Tage", lang)}
-            </span>
-          </div>
-        ))}
+        <div className="card-h">
+          {t("Zykluslängen", lang)}
+          <span className="zaehler">
+            {t("letzte", lang)} {saeulen.length}
+          </span>
+        </div>
+        <div className="saeulen" role="img" aria-label={saeulen.map((c) => `${c.length} ${t("Tage", lang)}`).join(", ")}>
+          {saeulen.map((cycle, i) => (
+            <div key={cycle.startDate} className="saeule">
+              <b>{cycle.length}</b>
+              <i
+                className={i === saeulen.length - 1 ? "aktuell" : ""}
+                style={{ height: `${Math.round(((cycle.length - untergrenze) / (maxLength - untergrenze || 1)) * 70 + 30)}%` }}
+              />
+              <span>{format(parseLocalDateKey(cycle.startDate), datePattern("MMM", lang), { locale })}</span>
+            </div>
+          ))}
+        </div>
       </div>
+
+      <div className="card bericht-karte">
+        <div>
+          <b>{t("Zyklusbericht für deinen Termin", lang)}</b>
+          <span>{t("Zykluslängen, Symptome und Blutung auf einer Seite. Wird auf deinem Gerät erstellt.", lang)}</span>
+        </div>
+        <Link to="/zyklus/bericht" className="bericht-btn">
+          {t("Als PDF exportieren", lang)}
+        </Link>
+      </div>
+
+      {haeufigste.length > 0 && (
+        <div className="card">
+          <div className="card-h">{t("Häufigste Symptome", lang)}</div>
+          {haeufigste.map(([id, n]) => (
+            <div key={id} className="row">
+              <div className="t">
+                <b>{t(SYMPTOM_LABEL[id], lang)}</b>
+              </div>
+              <div className="meta">{n}×</div>
+            </div>
+          ))}
+        </div>
+      )}
 
       <div className="card">
         <div className="card-h">{t("Energie pro Phase", lang)}</div>
@@ -214,7 +253,7 @@ export function CycleHistory({
           const belastbar = tally.average !== null && tally.days >= MIN_DAYS_FOR_INSIGHT;
           return (
             <div key={id} className="goal">
-              <div className="gi ic-orange">⚡</div>
+              <div className="gi" style={{ background: phaseStil(id).farbe }} />
               <div className="gt">
                 <b style={{ color: phaseColor(id) }}>{phaseLabel(id)}</b>
                 <div className="gbar">
@@ -222,7 +261,7 @@ export function CycleHistory({
                     style={{
                       // Skala 1–3 auf 0–100 %; ohne belastbare Grundlage bleibt der Balken leer.
                       width: belastbar ? `${Math.round((((tally.average as number) - 1) / 2) * 100)}%` : 0,
-                      background: "linear-gradient(90deg,#f5b860,#e8768c)",
+                      background: phaseStil(id).farbe,
                     }}
                   />
                 </div>

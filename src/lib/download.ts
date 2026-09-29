@@ -59,6 +59,50 @@ export async function downloadTextFile(filename: string, content: string) {
   URL.revokeObjectURL(url);
 }
 
+/**
+ * Wie `downloadTextFile`, fuer Binaerdateien (Zyklusbericht als PDF). Nativ:
+ * Datei in den Cache schreiben und das System-Teilen oeffnen – von dort geht
+ * sie in die Mail an die Praxis, in "Dateien" oder in einen Messenger.
+ */
+export async function teileBinaerdatei(filename: string, bytes: Uint8Array, mime: string): Promise<"geteilt" | "geladen" | "abgebrochen"> {
+  if (Capacitor.isNativePlatform()) {
+    let s = "";
+    for (let i = 0; i < bytes.length; i += 0x8000) s += String.fromCharCode(...bytes.subarray(i, i + 0x8000));
+    try {
+      const { uri } = await Filesystem.writeFile({ path: filename, data: btoa(s), directory: Directory.Cache });
+      await Share.share({ title: filename, url: uri });
+      return "geteilt";
+    } catch {
+      return "abgebrochen";
+    }
+  }
+  const blob = new Blob([bytes as BlobPart], { type: mime });
+  const nav = navigator as Navigator & {
+    canShare?: (data: { files: File[] }) => boolean;
+    share?: (data: { files: File[]; title?: string }) => Promise<void>;
+  };
+  if (nav.share && nav.canShare) {
+    const file = new File([blob], filename, { type: mime });
+    if (nav.canShare({ files: [file] })) {
+      try {
+        await nav.share({ files: [file], title: filename });
+        return "geteilt";
+      } catch {
+        return "abgebrochen";
+      }
+    }
+  }
+  const url = URL.createObjectURL(blob);
+  const a = document.createElement("a");
+  a.href = url;
+  a.download = filename;
+  document.body.appendChild(a);
+  a.click();
+  document.body.removeChild(a);
+  setTimeout(() => URL.revokeObjectURL(url), 2000);
+  return "geladen";
+}
+
 function formatRecipeBlock(recipe: Recipe, diet: DietType, scaleFactor: number, lang: Language): string {
   const lines: string[] = [];
   lines.push(`${mealLabel(recipe.mealType, lang).toUpperCase()}: ${getRecipeTitle(recipe, diet)}`);

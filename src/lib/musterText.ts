@@ -12,7 +12,7 @@ import type { Language, SymptomId } from "./types";
  * "du solltest". Was die Nutzerin daraus macht, entscheidet sie.
  */
 
-const SYMPTOM: Record<Language, Record<SymptomId, string>> = {
+const SYMPTOM: Record<Language, Partial<Record<SymptomId, string>>> = {
   de: { kopfschmerz: "Kopfschmerz", muedigkeit: "Müdigkeit", kraempfe: "Krämpfe", heisshunger: "Heißhunger", gute_laune: "Gute Laune" },
   en: { kopfschmerz: "Headache", muedigkeit: "Tiredness", kraempfe: "Cramps", heisshunger: "Cravings", gute_laune: "Good mood" },
   es: { kopfschmerz: "Dolor de cabeza", muedigkeit: "Cansancio", kraempfe: "Calambres", heisshunger: "Antojos", gute_laune: "Buen humor" },
@@ -35,7 +35,7 @@ function fensterText(f: Fenster, lang: Language): string {
 
 export function befundTitel(b: MusterBefund, lang: Language): string {
   if (b.reihe.art === "energie") return lang === "en" ? "Energy" : lang === "es" ? "Energía" : "Energie";
-  return SYMPTOM[lang][b.reihe.symptom];
+  return SYMPTOM[lang][b.reihe.symptom] ?? b.reihe.symptom;
 }
 
 /** z. B. "In den 4 Tagen vor der Periode öfter „Niedrig“: an 11 von 16 Tagen, sonst an 9 von 60." */

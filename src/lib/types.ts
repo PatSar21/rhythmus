@@ -167,7 +167,25 @@ export interface TrainingLogEntry {
   sets: TrainingSet[];
 }
 
-export type SymptomId = "kopfschmerz" | "muedigkeit" | "kraempfe" | "heisshunger" | "gute_laune";
+export type SymptomId =
+  | "kopfschmerz"
+  | "muedigkeit"
+  | "kraempfe"
+  | "heisshunger"
+  | "gute_laune"
+  // Seit dem Umbau auf das Handoff v4: mehr Koerper- und Stimmungssymptome und
+  // die Blutungsstaerke (eine pro Tag), die der Zyklusbericht auswertet.
+  | "rueckenschmerz"
+  | "brustspannen"
+  | "blaehbauch"
+  | "unreine_haut"
+  | "gereizt"
+  | "niedergeschlagen"
+  | "aengstlich"
+  | "blutung_schmier"
+  | "blutung_leicht"
+  | "blutung_mittel"
+  | "blutung_stark";
 
 /** An einem Tag angekreuzte Symptome/Stimmungen — freiwillig, unabhängig vom Energie-Check-in. */
 export interface SymptomLog {

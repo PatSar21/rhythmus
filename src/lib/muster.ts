@@ -1,6 +1,7 @@
 import { differenceInCalendarDays } from "date-fns";
 import { parseLocalDateKey } from "./cycle";
 import type { CompletedCycle } from "./history";
+import { istBlutung } from "./symptoms";
 import type { EnergyCheckIn, SymptomId, SymptomLog } from "./types";
 
 /**
@@ -134,7 +135,9 @@ export function energieBeobachtungen(checkIns: EnergyCheckIn[], zyklen: Complete
 export function symptomBeobachtungen(logs: SymptomLog[], zyklen: CompletedCycle[], symptom: SymptomId): Beobachtung[] {
   const out: Beobachtung[] = [];
   for (const l of logs) {
-    if (l.symptoms.length === 0) continue;
+    // Ein Tag nur mit Blutungsstaerke ist kein Symptom-Eintrag: Er laege fast
+    // immer in der Periode und wuerde dort lauter Nullen einschmuggeln.
+    if (!l.symptoms.some((s) => !istBlutung(s))) continue;
     const z = zuordnen(l.date, zyklen);
     if (z) out.push({ ...z, wert: l.symptoms.includes(symptom) ? 1 : 0 });
   }
