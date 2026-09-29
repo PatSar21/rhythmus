@@ -1,0 +1,62 @@
+================================================================================
+APP STORE — Version 1.7.0 (Build 35)                   Stand: 29.09.2026
+================================================================================
+
+BUILD
+  IPA:     ~/Desktop/Rhythmus-1.7.0-build35.ipa   (14.977.420 Bytes)
+  Archiv:  Xcode → Window → Organizer → „Rhythmus 1.7.0 (35)“
+           → Distribute App → App Store Connect → Upload
+           (oder die IPA mit Transporter hochladen)
+  Signatur: Apple Distribution: Patrick Sarpen (QGN239VM76)
+
+LAGE BEI APPLE
+  live        1.6.0, laut App-Store-Abfrage freigegeben am 29.09.2026
+  neu         1.7.0 – der Text beschreibt nur, was nach 1.6.0 kam
+
+SCREENSHOTS  jetzt 7 statt 6, alle im neuen Design:
+             store-screenshots/6.9-zoll{,-en,-es}/  (1320 × 2868)
+             store-screenshots/6.5-zoll{,-en,-es}/  (1284 × 2778)
+
+================================================================================
+NEUERUNGEN — Feld „Neuerungen in dieser Version", max. 4000 Zeichen
+================================================================================
+
+--- Deutsch ---
+
+Neues Design: klarer, kontrastreicher und leichter zu bedienen.
+
+Neu: der Zyklusbericht als PDF für deinen Arzttermin, auf dem Gerät erstellt. Symptome jetzt mit Blutungsstärke. Der Kalender ist ein Reiter unter Zyklus.
+
+Ernährung mit Fotos, 21 verschiedenen Gerichten pro Woche und einer Einkaufsliste nach Supermarkt-Bereichen. Training zum Abhaken, Übungen lassen sich tauschen und umbenennen. Einstellungen speichern sofort.
+
+
+--- Englisch (UK/US) ---
+
+New design: clearer, higher contrast and easier to use.
+
+New: a cycle report as a PDF for your appointment, created on your device. Symptoms now include bleeding intensity. The calendar is a tab under Cycle.
+
+Nutrition with photos, 21 different dishes a week and a shopping list sorted by supermarket section. Training you can tick off, with exercises you can swap and rename. Settings save instantly.
+
+
+--- Spanisch ---
+
+Nuevo diseño: más claro, con más contraste y más fácil de usar.
+
+Nuevo: un informe del ciclo en PDF para tu cita, creado en tu dispositivo. Los síntomas incluyen ahora la intensidad del sangrado. El calendario es una pestaña de Ciclo.
+
+Alimentación con fotos, 21 platos distintos por semana y una lista de la compra por secciones del súper. Entrenamiento para marcar, con ejercicios que puedes cambiar y renombrar. Los ajustes se guardan al instante.
+
+================================================================================
+WERBETEXT — max. 170 Zeichen, lässt sich ohne neue Prüfung ändern
+Gezählt: de 139, en 141, es 142 Zeichen.
+================================================================================
+
+--- Deutsch ---
+Neu: dein Zyklusbericht als PDF für den Arzttermin, auf deinem Gerät erstellt. Dazu ein neues Design, Rezeptfotos und Training zum Abhaken.
+
+--- Englisch ---
+New: your cycle report as a PDF for your appointment, created on your device. Plus a new design, recipe photos and training you can tick off.
+
+--- Spanisch ---
+Nuevo: tu informe del ciclo en PDF para tu cita, creado en tu dispositivo. Además, nuevo diseño, fotos de recetas y entrenamiento para marcar.

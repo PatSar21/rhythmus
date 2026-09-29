@@ -1,0 +1,56 @@
+================================================================================
+PLAY STORE — Version 1.7.0 (versionCode 34)            Stand: 29.09.2026
+================================================================================
+
+BUNDLE
+  Datei:       ~/Desktop/Rhythmus-1.7.0-code34.aab   (15.873.309 Bytes)
+  Version:     versionName 1.7.0, versionCode 34
+  Signatur:    mit android/rhythmus-upload.jks, jarsigner bestätigt
+  Web-Stand:   assets/index-Beyu8i-N.js, identisch in dist, beiden Hüllen
+               und live auf rhythmus.app
+  Größer als 1.6.0 (7,5 MB) wegen der 115 Rezeptfotos (7,9 MB).
+
+LAGE BEI PLAY
+  live        1.6.0 (code 33), am 29.09.2026 auf der Store-Seite geprüft
+  neu         1.7.0 (code 34) – der Text beschreibt nur, was nach 1.6.0 kam
+
+SCREENSHOTS  jetzt 7 statt 6 (neu: Zyklusbericht), alle im neuen Design:
+             play-assets/screenshots-annotated{,-en,-es}/ (beschriftet)
+             play-assets/screenshots{,-en,-es}/ (ohne Beschriftung)
+             Die alten bitte in allen drei Sprachen austauschen.
+FEATURE-GRAFIK  unverändert.
+
+RELEASENAME  (max. 50 Zeichen)
+
+  1.7.0 (34) Neues Design, Zyklusbericht, Fotos
+
+================================================================================
+VERSIONSHINWEISE — Feld „Was ist neu", max. 500 Zeichen je Sprache
+Gezählt am 29.09.2026: de-DE 428, en-US 401, es-ES 450 Zeichen.
+================================================================================
+
+--- de-DE ---
+
+Neues Design: klarer, kontrastreicher und leichter zu bedienen.
+
+Neu: der Zyklusbericht als PDF für deinen Arzttermin, auf dem Gerät erstellt. Symptome jetzt mit Blutungsstärke. Der Kalender ist ein Reiter unter Zyklus.
+
+Ernährung mit Fotos, 21 verschiedenen Gerichten pro Woche und einer Einkaufsliste nach Supermarkt-Bereichen. Training zum Abhaken, Übungen lassen sich tauschen und umbenennen. Einstellungen speichern sofort.
+
+
+--- en-US ---
+
+New design: clearer, higher contrast and easier to use.
+
+New: a cycle report as a PDF for your appointment, created on your device. Symptoms now include bleeding intensity. The calendar is a tab under Cycle.
+
+Nutrition with photos, 21 different dishes a week and a shopping list sorted by supermarket section. Training you can tick off, with exercises you can swap and rename. Settings save instantly.
+
+
+--- es-ES ---
+
+Nuevo diseño: más claro, con más contraste y más fácil de usar.
+
+Nuevo: un informe del ciclo en PDF para tu cita, creado en tu dispositivo. Los síntomas incluyen ahora la intensidad del sangrado. El calendario es una pestaña de Ciclo.
+
+Alimentación con fotos, 21 platos distintos por semana y una lista de la compra por secciones del súper. Entrenamiento para marcar, con ejercicios que puedes cambiar y renombrar. Los ajustes se guardan al instante.
