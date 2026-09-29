@@ -1,10 +1,10 @@
 ================================================================================
-APP STORE — Version 1.7.0 (Build 35)                   Stand: 29.09.2026
+APP STORE — Version 1.7.0 (Build 37)                   Stand: 29.09.2026
 ================================================================================
 
 BUILD
-  IPA:     ~/Desktop/Rhythmus-1.7.0-build35.ipa   (14.977.420 Bytes)
-  Archiv:  Xcode → Window → Organizer → „Rhythmus 1.7.0 (35)“
+  IPA:     ~/Desktop/Rhythmus-1.7.0-build37.ipa   (14.977.414 Bytes)
+  Archiv:  Xcode → Window → Organizer → „Rhythmus 1.7.0 (37)“
            → Distribute App → App Store Connect → Upload
            (oder die IPA mit Transporter hochladen)
   Signatur: Apple Distribution: Patrick Sarpen (QGN239VM76)

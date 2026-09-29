@@ -1,18 +1,19 @@
 ================================================================================
-PLAY STORE — Version 1.7.0 (versionCode 34)            Stand: 29.09.2026
+PLAY STORE — Version 1.7.0 (versionCode 37)            Stand: 29.09.2026
 ================================================================================
 
 BUNDLE
-  Datei:       ~/Desktop/Rhythmus-1.7.0-code34.aab   (15.873.309 Bytes)
-  Version:     versionName 1.7.0, versionCode 34
+  Datei:       ~/Desktop/Rhythmus-1.7.0-code37.aab   (15.873.330 Bytes)
+  Version:     versionName 1.7.0, versionCode 37
   Signatur:    mit android/rhythmus-upload.jks, jarsigner bestätigt
   Web-Stand:   assets/index-Beyu8i-N.js, identisch in dist, beiden Hüllen
                und live auf rhythmus.app
   Größer als 1.6.0 (7,5 MB) wegen der 115 Rezeptfotos (7,9 MB).
 
 LAGE BEI PLAY
-  live        1.6.0 (code 33), am 29.09.2026 auf der Store-Seite geprüft
-  neu         1.7.0 (code 34) – der Text beschreibt nur, was nach 1.6.0 kam
+  live        1.6.0 (code 36), am 29.09.2026 auf der Store-Seite geprüft
+              (im Projekt stand 33 – in einer anderen Sitzung wurde nachgebaut)
+  neu         1.7.0 (code 37) – der Text beschreibt nur, was nach 1.6.0 kam
 
 SCREENSHOTS  jetzt 7 statt 6 (neu: Zyklusbericht), alle im neuen Design:
              play-assets/screenshots-annotated{,-en,-es}/ (beschriftet)
@@ -22,7 +23,7 @@ FEATURE-GRAFIK  unverändert.
 
 RELEASENAME  (max. 50 Zeichen)
 
-  1.7.0 (34) Neues Design, Zyklusbericht, Fotos
+  1.7.0 (37) Neues Design, Zyklusbericht, Fotos
 
 ================================================================================
 VERSIONSHINWEISE — Feld „Was ist neu", max. 500 Zeichen je Sprache
