@@ -482,5 +482,117 @@
  "heute genommen": [
   "taken today",
   "tomados hoy"
+ ],
+ "+ Vorschlag aus der Übungsliste": [
+  "+ Suggestion from the exercise list",
+  "+ Sugerencia de la lista de ejercicios"
+ ],
+ "Auf Vorschlag zurücksetzen": [
+  "Reset to suggestion",
+  "Volver a la sugerencia"
+ ],
+ "Eigene Übung": [
+  "Your own exercise",
+  "Ejercicio propio"
+ ],
+ "Fertig": [
+  "Done",
+  "Listo"
+ ],
+ "Ganze Studienlage lesen": [
+  "Read the full evidence",
+  "Leer toda la evidencia"
+ ],
+ "Name der Einheit": [
+  "Session name",
+  "Nombre de la sesión"
+ ],
+ "Tauschen": [
+  "Swap",
+  "Cambiar"
+ ],
+ "Training gespeichert": [
+  "Workout saved",
+  "Entrenamiento guardado"
+ ],
+ "Weniger anzeigen": [
+  "Show less",
+  "Mostrar menos"
+ ],
+ "Wiederholungen": [
+  "Reps",
+  "Repeticiones"
+ ],
+ "Goblet Squat": [
+  "Goblet squat",
+  "Sentadilla goblet"
+ ],
+ "Beinpresse": [
+  "Leg press",
+  "Prensa de piernas"
+ ],
+ "Step-ups": [
+  "Step-ups",
+  "Subidas al banco"
+ ],
+ "Hip Thrust": [
+  "Hip thrust",
+  "Hip thrust"
+ ],
+ "Seitlicher Ausfallschritt": [
+  "Lateral lunge",
+  "Zancada lateral"
+ ],
+ "Kurzhantel-Bankdrücken": [
+  "Dumbbell bench press",
+  "Press de banca con mancuernas"
+ ],
+ "Rudern am Kabel": [
+  "Cable row",
+  "Remo en polea"
+ ],
+ "Seitheben": [
+  "Lateral raises",
+  "Elevaciones laterales"
+ ],
+ "Rudern mit Band": [
+  "Band row",
+  "Remo con banda"
+ ],
+ "Hammercurls": [
+  "Hammer curls",
+  "Curl martillo"
+ ],
+ "Seitstütz": [
+  "Side plank",
+  "Plancha lateral"
+ ],
+ "Mountain Climbers": [
+  "Mountain climbers",
+  "Escaladores"
+ ],
+ "Hampelmann": [
+  "Jumping jacks",
+  "Saltos de tijera"
+ ],
+ "Bergauf gehen": [
+  "Uphill walking",
+  "Caminar cuesta arriba"
+ ],
+ "Sek. pro Seite": [
+  "sec per side",
+  "s por lado"
+ ],
+ "Sek.": [
+  "sec",
+  "s"
+ ],
+ "Min.": [
+  "min",
+  "min"
+ ],
+ "pro Seite": [
+  "per side",
+  "por lado"
  ]
 }

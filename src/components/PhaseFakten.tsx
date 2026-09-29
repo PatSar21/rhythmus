@@ -3,7 +3,7 @@ import type { CyclePhaseId, Language } from "../lib/types";
 import { FaktenKarte } from "./FaktenKarte";
 
 /** "Was bekannt ist" zu einer Zyklusphase. `themen` begrenzt die Auswahl – die Trainingsseite zeigt nur "training". */
-export function PhaseFakten({ phase, lang, themen }: { phase: CyclePhaseId; lang: Language; themen?: Thema[] }) {
+export function PhaseFakten({ phase, lang, themen, aufklappbar }: { phase: CyclePhaseId; lang: Language; themen?: Thema[]; aufklappbar?: boolean }) {
   return (
     <FaktenKarte
       titel={WAS_BEKANNT_IST[lang]}
@@ -11,6 +11,7 @@ export function PhaseFakten({ phase, lang, themen }: { phase: CyclePhaseId; lang
       themaLabel={(t) => THEMA_LABEL[lang][t as Thema]}
       lang={lang}
       fuss={NUR_NATUERLICHER_ZYKLUS[lang]}
+      aufklappbar={aufklappbar}
     />
   );
 }

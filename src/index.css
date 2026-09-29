@@ -3937,3 +3937,122 @@ details.why[open] > summary::after {
   position: absolute;
   inset: -10px;
 }
+
+.edit.mehr {
+  min-height: 44px;
+  display: inline-flex;
+  align-items: center;
+}
+
+/* ---------- Training (Handoff v4) ---------- */
+.wochentage {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 6px;
+}
+.wtag {
+  height: 64px;
+  border-radius: 14px;
+  border: none;
+  background: var(--cream);
+  color: var(--ink);
+  font-family: inherit;
+  font-size: 12.5px;
+  font-weight: 700;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  cursor: pointer;
+  padding: 0;
+}
+.wtag.heute {
+  background: var(--tint-coral);
+}
+.wtag.an {
+  background: var(--darkpurple);
+  color: var(--cream);
+}
+.anpassen-zeile {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin: 14px 0 4px;
+  padding-top: 12px;
+  border-top: 1px solid var(--line);
+  font-size: 13px;
+  color: var(--muted);
+}
+.knopf {
+  min-height: 44px;
+  padding: 0 16px;
+  border-radius: 12px;
+  border: none;
+  font-family: inherit;
+  font-size: 13.5px;
+  font-weight: 700;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  flex-shrink: 0;
+}
+.knopf.rosa {
+  background: var(--tint-coral);
+  color: var(--coral-deep);
+}
+.knopf.dunkel {
+  background: var(--darkpurple);
+  color: var(--cream);
+}
+.knopf.hell {
+  background: var(--card);
+  border: 1.5px solid var(--line-strong);
+  color: var(--ink);
+  padding: 0 10px;
+  font-size: 12.5px;
+}
+.knopf.entfernen {
+  background: var(--tint-coral);
+  color: var(--coral-deep);
+  width: 44px;
+  padding: 0;
+}
+.bearbeiten {
+  margin-top: 10px;
+}
+.bearb-uebung {
+  padding: 12px 0;
+  border-bottom: 1px solid var(--line);
+}
+.bearb-zeile {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+.bearb-zeile .tinput {
+  flex: 1;
+  min-width: 0;
+}
+.bearb-stepper {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 8px;
+}
+.bearbeiten .addfield button:disabled {
+  background: #b3a6bf;
+  color: #fff;
+  cursor: default;
+}
+.bearb-stepper .pillen-stepper span {
+  min-width: 62px;
+  font-size: 12.5px;
+}
+.bearb-stepper .pillen-stepper button {
+  width: 36px;
+  height: 40px;
+}
