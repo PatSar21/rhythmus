@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 import { RECIPES } from "./recipes";
-import { CYCLE_PHASES, MEAL_ORDER, getPhaseRecipes, getRecipePool } from "./content";
+import { CYCLE_PHASES, MEAL_ORDER, getMenues, getPhaseRecipes, getRecipePool, getTagesMenue } from "./content";
 import { getRecipeTitle } from "./nutrition";
 import type { MealType, Season } from "./types";
 
@@ -110,5 +110,45 @@ describe("getPhaseRecipes", () => {
     const imMaerz = new Set(getPhaseRecipes(phase, new Date(2026, 2, 15)).map((r) => r.title));
     const imDezember = getPhaseRecipes(phase, new Date(2026, 11, 15)).map((r) => r.title);
     expect(imDezember.some((t) => !imMaerz.has(t))).toBe(true);
+  });
+});
+
+describe("getMenues", () => {
+  // Ein realistischer Verlauf: 28-Tage-Zyklus, fuenf Tage Periode, Eisprung um Tag 14.
+  const phaseAm = (versatz: number) => (datum: Date) => {
+    const tag = ((Math.floor(datum.getTime() / 86_400_000) + versatz) % 28 + 28) % 28 + 1;
+    const id = tag <= 5 ? "menstruation" : tag <= 12 ? "follikel" : tag <= 15 ? "ovulation" : "luteal";
+    return CYCLE_PHASES.find((p) => p.id === id)!;
+  };
+
+  it("zeigt in sieben aufeinanderfolgenden Tagen 21 verschiedene Gerichte, ein Jahr lang", () => {
+    for (const versatz of [0, 5, 11, 19]) {
+      const jahr = getMenues(new Date(2027, 0, 1), 365, phaseAm(versatz));
+      for (let i = 0; i + 7 <= jahr.length; i++) {
+        const titel = jahr.slice(i, i + 7).flat().map((r) => r.title);
+        expect(new Set(titel).size, `Versatz ${versatz}, ab Tag ${i}`).toBe(21);
+      }
+    }
+  });
+
+  it("liefert fuer einen Tag dasselbe, egal ob einzeln oder in der Woche gefragt", () => {
+    const pa = phaseAm(3);
+    const woche = getMenues(new Date(2027, 4, 10), 7, pa);
+    for (let i = 0; i < 7; i++) {
+      const tag = getTagesMenue(new Date(2027, 4, 10 + i), pa);
+      expect(tag.map((r) => r.title)).toEqual(woche[i].map((r) => r.title));
+    }
+  });
+
+  it("haelt sich an Phase und Jahreszeit des Tages", () => {
+    const pa = phaseAm(7);
+    const tage = getMenues(new Date(2027, 2, 1), 60, pa);
+    tage.forEach((menue, i) => {
+      const datum = new Date(2027, 2, 1 + i);
+      for (const r of menue) {
+        expect(r.phases).toContain(pa(datum).id);
+      }
+      expect(menue.map((r) => r.mealType)).toEqual(MEAL_ORDER);
+    });
   });
 });

@@ -1,8 +1,8 @@
 import { addDays } from "date-fns";
 import { useAppState } from "../context/AppState";
 import { getCycleInfo, getEffectiveCycleParams, toLocalDateKey } from "../lib/cycle";
-import { getCyclePhase, getPhaseRecipes } from "../lib/content";
-import type { Recipe } from "../lib/types";
+import { getCyclePhase, getMenues } from "../lib/content";
+import type { CyclePhase, Recipe } from "../lib/types";
 
 export interface Wochentag {
   datum: Date;
@@ -19,26 +19,33 @@ export interface Wochentag {
  * im Wochen-Tab stehen. Zweimal gerechnet hiesse zweimal die Chance, dass die
  * beiden auseinanderlaufen.
  */
-export function useWoche(): Wochentag[] {
+/**
+ * Die Phase an einem beliebigen Tag, aus Periodenbeginn, Zykluslaenge und den
+ * eingetragenen Perioden. Das Menue eines Tages haengt auch an den Tagen davor
+ * (siehe `getMenues`), deshalb braucht es die Phase fuer mehr als nur heute.
+ */
+export function usePhaseAm(): (datum: Date) => CyclePhase {
   const { profile, periodLogs } = useAppState();
   const cycleParams = getEffectiveCycleParams(profile.lastPeriodStart, profile.cycleLength, periodLogs);
-  const heute = new Date();
-
-  return Array.from({ length: 7 }, (_, i) => {
-    const datum = addDays(heute, i);
-    const { phase } = getCycleInfo(
-      cycleParams.lastPeriodStart,
-      cycleParams.cycleLength,
-      datum,
-      cycleParams.menstruationLength,
-      periodLogs,
+  return (datum: Date) =>
+    getCyclePhase(
+      getCycleInfo(cycleParams.lastPeriodStart, cycleParams.cycleLength, datum, cycleParams.menstruationLength, periodLogs)
+        .phase,
     );
-    const rawPhase = getCyclePhase(phase);
+}
+
+export function useWoche(): Wochentag[] {
+  const phaseAm = usePhaseAm();
+  const heute = new Date();
+  const menues = getMenues(heute, 7, phaseAm);
+
+  return menues.map((rawRecipes, i) => {
+    const datum = addDays(heute, i);
     return {
       datum,
       datumKey: toLocalDateKey(datum),
-      phaseId: rawPhase.id,
-      rawRecipes: getPhaseRecipes(rawPhase, datum),
+      phaseId: phaseAm(datum).id,
+      rawRecipes,
     };
   });
 }

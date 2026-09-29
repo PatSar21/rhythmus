@@ -7,7 +7,6 @@ import {
   getCyclePhase,
   getLifeStage,
   phaseLebensmittel,
-  getPhaseRecipes,
   getShoppingList,
   translatePhase,
   translateLifeStage,
@@ -101,14 +100,14 @@ export default function NutritionPage() {
   const rawPhase = getCyclePhase(phaseId);
   const phase = translatePhase(rawPhase, lang);
   const targets = getNutritionTargets(profile, getLifeStage(profile.lifeStage));
-  const rawRecipes = getPhaseRecipes(rawPhase);
+  const woche = useWoche();
+  const rawRecipes = woche[0].rawRecipes;
   const recipes = rawRecipes.map((r) => translateRecipe(r, lang));
   const shoppingList = getShoppingList(rawRecipes, profile.dietType, targets.scaleFactor, lang);
 
   // Die Woche wird immer berechnet, nicht erst beim Umschalten: Der Einkauf-Tab
   // braucht dieselben Gerichte, und zweimal rechnen hiesse zweimal die Chance,
   // dass Wochenplan und Wocheneinkauf auseinanderlaufen.
-  const woche = useWoche();
   const wochenRezepte = woche.flatMap((tag) => tag.rawRecipes);
   const wochenEinkauf = getShoppingList(wochenRezepte, profile.dietType, targets.scaleFactor, lang);
 

@@ -7,7 +7,7 @@ import {
   MEAL_ORDER,
   getCyclePhase,
   getLifeStage,
-  getPhaseRecipes,
+  getTagesMenue,
   getShoppingList,
   translatePhase,
   translateRecipe,
@@ -26,6 +26,7 @@ import { SourceNote } from "../components/Sources";
 import { leseHerkunft, mitHerkunft } from "../lib/herkunft";
 import { datePattern, t } from "../lib/i18n";
 import type { CyclePhaseId, MealType } from "../lib/types";
+import { usePhaseAm } from "../components/useWoche";
 
 /**
  * Ein einzelnes Gericht auf einer eigenen Seite.
@@ -37,7 +38,7 @@ import type { CyclePhaseId, MealType } from "../lib/types";
  * der App und kam nicht dahin zurueck, wo sie hergekommen war.
  *
  * Welches Gericht gemeint ist, steht vollstaendig in der Adresse: Phase,
- * Mahlzeit und Datum bestimmen es eindeutig, weil `getPhaseRecipes` fuer diese
+ * Mahlzeit und Datum bestimmen es eindeutig, weil `getTagesMenue` fuer diese
  * drei Angaben immer dasselbe liefert. Damit ueberlebt die Seite Neuladen,
  * Teilen und den Zurueck-Knopf des Systems.
  */
@@ -57,7 +58,8 @@ export default function RecipePage() {
   const lifeStage = getLifeStage(profile.lifeStage);
   const { scaleFactor, calorieTarget } = getNutritionTargets(profile, lifeStage);
 
-  const tagesRezepte = getPhaseRecipes(rawPhase, datum);
+  const phaseAm = usePhaseAm();
+  const tagesRezepte = getTagesMenue(datum, phaseAm);
   const rawRecipe = tagesRezepte.find((r) => r.mealType === mealType);
 
   // Der Zyklus wird nur fuer die Kopfzeile gebraucht; das Gericht selbst haengt

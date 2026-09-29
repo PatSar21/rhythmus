@@ -82,6 +82,23 @@ export function waehleAusPool<T>(pool: T[], tagesnummer: number, salt: number): 
 }
 
 /**
+ * Der ganze Pool in der Reihenfolge, in der er ab diesem Tag drankaeme: vorne das
+ * Gericht von `waehleAusPool`, dahinter die restlichen des Blocks. Dient als
+ * Ausweichliste, wenn das erste Gericht diese Woche schon auf dem Tisch stand.
+ */
+export function poolAbTag<T>(pool: T[], tagesnummer: number, salt: number): T[] {
+  const laenge = pool.length;
+  if (laenge <= 2) {
+    const erstes = waehleAusPool(pool, tagesnummer, salt);
+    return erstes === undefined ? [] : [erstes, ...pool.filter((p) => p !== erstes)];
+  }
+  const block = Math.floor(tagesnummer / laenge);
+  const position = tagesnummer - block * laenge;
+  const reihenfolge = entstoerteReihenfolge(laenge, block, salt);
+  return [...reihenfolge.slice(position), ...reihenfolge.slice(0, position)].map((i) => pool[i]);
+}
+
+/**
  * Fortlaufende Nummer des *lokalen* Kalendertags.
  *
  * Bewusst nicht `Math.floor(date.getTime() / 86_400_000)`: das zaehlt UTC-Tage und springt

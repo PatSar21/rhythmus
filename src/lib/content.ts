@@ -14,7 +14,7 @@ import { adaptIngredientName, formatIngredient } from "./nutrition";
 import { getSeason } from "./cycle";
 import { t, translateUnit } from "./i18n";
 import { RECIPES } from "./recipes";
-import { tagesnummer, waehleAusPool } from "./mealRotation";
+import { poolAbTag, tagesnummer, waehleAusPool } from "./mealRotation";
 
 // Nur noch Name und Altersspanne. Die Anweisungslisten ("Krafttraining 4x/Woche",
 // "Kalzium 1200–1500 mg", "+300 kcal ab 2. Trimester", Supplemente nach Profil)
@@ -265,6 +265,53 @@ export function getPhaseRecipes(phase: CyclePhase, onDate: Date = new Date()): R
     const gericht = waehleAusPool(pool, tag, phasenSalz * MEAL_ORDER.length + mealIndex);
     return gericht ? [gericht] : [];
   });
+}
+
+/**
+ * Wie weit ein Menue zurueckschaut: In sieben aufeinanderfolgenden Tagen steht kein
+ * Gericht zweimal auf dem Tisch (Regel aus dem Design-Handoff v4: 21 verschiedene
+ * Gerichte pro Woche).
+ *
+ * `getPhaseRecipes` allein kann das nicht zusagen. Es kennt nur die Phase *eines*
+ * Tages, und ein Gericht, das zu zwei Phasen passt, kam bei einem Phasenwechsel
+ * mitten in der Woche ein zweites Mal. Hier wird deshalb Tag fuer Tag gerechnet und
+ * jedes Gericht uebersprungen, das in den sechs Tagen davor schon dran war.
+ *
+ * Damit jeder Tag auf jedem Bildschirm dasselbe Menue zeigt, beginnt die Rechnung
+ * immer an einem festen Anker (alle 28 Tage) mit 14 Tagen Vorlauf – egal, ob die
+ * Wochenansicht, der Kalender oder ein einzelnes Rezept fragt.
+ */
+const MENUE_FENSTER = 7;
+const ANKER_ABSTAND = 28;
+const VORLAUF = 14;
+
+export function getMenues(start: Date, tage: number, phaseAm: (datum: Date) => CyclePhase): Recipe[][] {
+  const startNr = tagesnummer(start);
+  const ankerNr = Math.floor(startNr / ANKER_ABSTAND) * ANKER_ABSTAND - VORLAUF;
+  const ergebnis: Recipe[][] = [];
+  const verlauf: Recipe[][] = [];
+  for (let nr = ankerNr; nr < startNr + tage; nr++) {
+    const datum = new Date(start.getFullYear(), start.getMonth(), start.getDate() + (nr - startNr));
+    const phase = phaseAm(datum);
+    const season = getSeason(datum);
+    const phasenSalz = Math.max(0, PHASE_ORDER.indexOf(phase.id));
+    const zuletzt = new Set(verlauf.slice(-(MENUE_FENSTER - 1)).flat());
+    const vortag = new Set(verlauf.at(-1) ?? []);
+    const menue = MEAL_ORDER.flatMap((mealType, mealIndex) => {
+      const kandidaten = poolAbTag(getRecipePool(phase.id, season, mealType), nr, phasenSalz * MEAL_ORDER.length + mealIndex);
+      const gericht =
+        kandidaten.find((r) => !zuletzt.has(r)) ?? kandidaten.find((r) => !vortag.has(r)) ?? kandidaten[0];
+      return gericht ? [gericht] : [];
+    });
+    verlauf.push(menue);
+    if (nr >= startNr) ergebnis.push(menue);
+  }
+  return ergebnis;
+}
+
+/** Das Menue eines einzelnen Tages, im Zusammenhang der Tage davor (siehe `getMenues`). */
+export function getTagesMenue(datum: Date, phaseAm: (datum: Date) => CyclePhase): Recipe[] {
+  return getMenues(datum, 1, phaseAm)[0];
 }
 
 /** Aggregiert die Zutaten eines Satzes bereits ausgewählter Rezepte zu einer Einkaufsliste, angepasst an Ernährungsform, Portionsgröße und Sprache. */

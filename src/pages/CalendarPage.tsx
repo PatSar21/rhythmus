@@ -13,7 +13,7 @@ import {
 } from "../lib/cycle";
 import {
   getCyclePhase,
-  getPhaseRecipes,
+  getTagesMenue,
   getWeeklyWorkout,
   translatePhase,
   translateRecipe,
@@ -24,6 +24,7 @@ import { SubPage } from "../components/AppScreen";
 import { t, datePattern } from "../lib/i18n";
 import { ENERGY_EMOJI, findCheckIn } from "../lib/energy";
 import type { Language, MealType, PeriodLog } from "../lib/types";
+import { usePhaseAm } from "../components/useWoche";
 
 const WEEKDAYS_DE = ["M", "D", "M", "D", "F", "S", "S"];
 const WEEKDAYS_EN = ["M", "T", "W", "T", "F", "S", "S"];
@@ -67,6 +68,7 @@ export default function CalendarPage() {
     cycleParams.menstruationLength,
     periodLogs,
   );
+  const phaseAm = usePhaseAm();
   const selectedRawPhase = getCyclePhase(selectedInfo.phase);
   const selectedPhase = translatePhase(selectedRawPhase, lang);
   const selectedCheckIn = findCheckIn(checkIns, selected);
@@ -81,7 +83,7 @@ export default function CalendarPage() {
   );
   // Saison hängt vom ausgewählten Tag ab, nicht vom heutigen Datum – sonst zeigen vergangene
   // Tage aus einer anderen Jahreszeit fälschlich die aktuellen Rezepte.
-  const selectedRecipes = getPhaseRecipes(selectedRawPhase, selected).map((r) => translateRecipe(r, lang));
+  const selectedRecipes = getTagesMenue(selected, phaseAm).map((r) => translateRecipe(r, lang));
 
   return (
     <SubPage
