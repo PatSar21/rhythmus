@@ -2,6 +2,7 @@ import { lazy, Suspense, useEffect, useState } from "react";
 import { BrowserRouter, Navigate, Route, Routes, useLocation } from "react-router-dom";
 import { AppStateProvider, useAppState } from "./context/AppState";
 import { BottomNav } from "./components/BottomNav";
+import { ToastProvider } from "./components/Toast";
 import { useSwipeNavigation } from "./components/useSwipeNavigation";
 import { Walkthrough, walkthroughSeen } from "./components/Walkthrough";
 import { applyPageMeta, metaForPath } from "./lib/pageMeta";
@@ -112,6 +113,7 @@ function Shell() {
     /^\/themen\/[^/]+$/.test(location.pathname);
 
   return (
+    <ToastProvider lang={profile.language}>
     <div className="app-shell">
       {showTour && <Walkthrough onClose={() => setShowTour(false)} />}
       <Suspense fallback={<Laden />}>
@@ -140,6 +142,7 @@ function Shell() {
       </Suspense>
       {!hideNav && <BottomNav />}
     </div>
+    </ToastProvider>
   );
 }
 

@@ -81,6 +81,10 @@ interface AppStateValue {
   /** Datumsschlüssel der Tage, an denen das Training abgehakt wurde. */
   completedWorkouts: string[];
   toggleWorkoutDone: (date: string) => Promise<void>;
+  /** Abgehakte Uebungen je Tag (Handoff v4: Uebungsliste zum Abhaken). */
+  doneExercises: Record<string, string[]>;
+  toggleExerciseDone: (date: string, exerciseName: string) => void;
+  resetExercisesDone: (date: string) => void;
   customSupplements: CustomSupplement[];
   updateCustomSupplement: (id: string, patch: Partial<Omit<CustomSupplement, "id">>) => Promise<void>;
   supplementOverrides: SupplementOverride[];
@@ -111,6 +115,7 @@ const KEYS = {
   /** Gesetzt, sobald die Abweichungen auf die Auswahl-Logik umgezogen sind. */
   supplementAuswahl: `${PREFIX}supplementAuswahl`,
   completedWorkouts: `${PREFIX}completedWorkouts`,
+  doneExercises: `${PREFIX}doneExercises`,
 } as const;
 
 function readStored<T>(key: string, fallback: T): T {
@@ -186,6 +191,7 @@ export function AppStateProvider({ children }: { children: ReactNode }) {
     readSupplementOverrides(),
   );
   const [completedWorkouts, setCompletedWorkouts] = useState<string[]>(() => readStored(KEYS.completedWorkouts, []));
+  const [doneExercises, setDoneExercises] = useState<Record<string, string[]>>(() => readStored(KEYS.doneExercises, {}));
 
   async function saveProfile(next: UserProfile) {
     setProfileState(next);
@@ -348,6 +354,32 @@ export function AppStateProvider({ children }: { children: ReactNode }) {
     });
   }
 
+  function toggleExerciseDone(date: string, exerciseName: string) {
+    setDoneExercises((prev) => {
+      const tag = prev[date] ?? [];
+      const nextTag = tag.includes(exerciseName) ? tag.filter((n) => n !== exerciseName) : [...tag, exerciseName];
+      // Nur die letzten 60 Tage behalten; aeltere Haekchen braucht niemand mehr,
+      // gezaehlt wird die Woche ueber `completedWorkouts`.
+      const grenze = new Date();
+      grenze.setDate(grenze.getDate() - 60);
+      const grenzKey = grenze.toISOString().slice(0, 10);
+      const next: Record<string, string[]> = {};
+      for (const [k, v] of Object.entries({ ...prev, [date]: nextTag })) if (k >= grenzKey && v.length) next[k] = v;
+      writeStored(KEYS.doneExercises, next);
+      return next;
+    });
+  }
+
+  function resetExercisesDone(date: string) {
+    setDoneExercises((prev) => {
+      if (!prev[date]) return prev;
+      const next = { ...prev };
+      delete next[date];
+      writeStored(KEYS.doneExercises, next);
+      return next;
+    });
+  }
+
   async function toggleWorkoutDone(date: string) {
     setCompletedWorkouts((prev) => {
       const abgehakt = !prev.includes(date);
@@ -425,6 +457,7 @@ export function AppStateProvider({ children }: { children: ReactNode }) {
     setCustomSupplements(readStored(KEYS.customSupplements, []));
     setSupplementOverrides(readSupplementOverrides());
     setCompletedWorkouts(readStored(KEYS.completedWorkouts, []));
+    setDoneExercises(readStored(KEYS.doneExercises, {}));
   }
 
   async function signOut() {
@@ -451,6 +484,7 @@ export function AppStateProvider({ children }: { children: ReactNode }) {
     setCustomSupplements([]);
     setSupplementOverrides([]);
     setCompletedWorkouts([]);
+    setDoneExercises({});
     return { error: null };
   }
 
@@ -489,6 +523,9 @@ export function AppStateProvider({ children }: { children: ReactNode }) {
         toggleSupplementIntake,
         completedWorkouts,
         toggleWorkoutDone,
+        doneExercises,
+        toggleExerciseDone,
+        resetExercisesDone,
         customSupplements,
         updateCustomSupplement,
         supplementOverrides,

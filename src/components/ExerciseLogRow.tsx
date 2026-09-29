@@ -9,10 +9,12 @@ interface ExerciseLogRowProps {
   onRemoveSet: (index: number) => void;
   lang: Language;
   note?: string;
+  /** In der Abhakliste steht der Name schon in der Zeile darueber. */
+  ohneKopf?: boolean;
 }
 
 /** Satz-Logger im Design-System-Stil: Kopfzeile, Satz-Pillen, gestrichelter Hinzufügen-Button. */
-export function ExerciseLogRow({ exercise, loggedSets, onAddSet, onRemoveSet, lang, note }: ExerciseLogRowProps) {
+export function ExerciseLogRow({ exercise, loggedSets, onAddSet, onRemoveSet, lang, note, ohneKopf }: ExerciseLogRowProps) {
   const [showForm, setShowForm] = useState(false);
   const [weight, setWeight] = useState("");
   const [reps, setReps] = useState("");
@@ -28,12 +30,14 @@ export function ExerciseLogRow({ exercise, loggedSets, onAddSet, onRemoveSet, la
 
   return (
     <div>
-      <div className="exhead">
-        <b>{exercise.name}</b>
-        <span>
-          {exercise.sets} {t(exercise.sets === 1 ? "Satz" : "Sätze", lang)} · {exercise.reps}
-        </span>
-      </div>
+      {!ohneKopf && (
+        <div className="exhead">
+          <b>{exercise.name}</b>
+          <span>
+            {exercise.sets} {t(exercise.sets === 1 ? "Satz" : "Sätze", lang)} · {exercise.reps}
+          </span>
+        </div>
+      )}
       {note && <div className="exdesc">{note}</div>}
 
       {loggedSets.length > 0 && (
@@ -71,14 +75,10 @@ export function ExerciseLogRow({ exercise, loggedSets, onAddSet, onRemoveSet, la
             className="tinput w-20"
             autoFocus
           />
-          <button
-            onClick={handleAdd}
-            className="shrink-0 rounded-[11px] border-none px-3.5 py-2.5 text-sm font-bold text-white"
-            style={{ background: "linear-gradient(135deg, var(--coral), var(--orange))" }}
-          >
+          <button onClick={handleAdd} className="satz-ok" aria-label={t("Satz speichern", lang)}>
             ✓
           </button>
-          <button onClick={() => setShowForm(false)} className="shrink-0 text-xs" style={{ color: "var(--muted)" }}>
+          <button onClick={() => setShowForm(false)} className="satz-abbrechen">
             {t("Abbrechen", lang)}
           </button>
         </div>

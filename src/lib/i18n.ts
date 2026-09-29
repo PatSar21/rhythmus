@@ -2183,6 +2183,18 @@ const DE_EN: Record<string, string> = {
   "Gefüllte Aubergine mit Bulgur, Kichererbsen und Pflanzenjoghurt": "Stuffed aubergine with bulgur, chickpeas and plant-based yogurt",
   "Gegrillter Räuchertofu mit Quinoa-Tabouleh und Kürbiskernen": "Grilled smoked tofu with quinoa tabbouleh and pumpkin seeds",
   "Rosenkohl-Hirse-Pfanne mit Walnüssen und veganem Frischkäse": "Brussels sprouts and millet pan with walnuts and vegan cream cheese",
+  "Satz speichern": "Save set",
+  "Rückgängig": "Undo",
+  "Einheit geschafft 💪": "Session done 💪",
+  "Periode beendet ✓": "Period ended ✓",
+  "Periode eingetragen ✓": "Period logged ✓",
+  "Eisprung (errechnet)": "Ovulation (calculated)",
+  "Heute im Zyklus": "Today in your cycle",
+  "Periode läuft seit": "Period since",
+  "Periode beendet": "Period ended",
+  "Übungen": "exercises",
+  "Min": "min",
+  "3 Rezeptideen für heute →": "3 recipe ideas for today →",
 };
 
 /** Deutsch → Spanisch. Aufbau wie DE_EN; fehlt ein Eintrag, bleibt der deutsche Text stehen. */
@@ -4472,6 +4484,18 @@ const DE_ES: Record<string, string> = {
   "Gefüllte Aubergine mit Bulgur, Kichererbsen und Pflanzenjoghurt": "Berenjena rellena de bulgur y garbanzos con yogur vegetal",
   "Gegrillter Räuchertofu mit Quinoa-Tabouleh und Kürbiskernen": "Tofu ahumado a la parrilla con tabulé de quinoa y pipas de calabaza",
   "Rosenkohl-Hirse-Pfanne mit Walnüssen und veganem Frischkäse": "Salteado de coles de Bruselas y mijo con nueces y queso crema vegano",
+  "Satz speichern": "Guardar serie",
+  "Rückgängig": "Deshacer",
+  "Einheit geschafft 💪": "Sesión completada 💪",
+  "Periode beendet ✓": "Regla terminada ✓",
+  "Periode eingetragen ✓": "Regla anotada ✓",
+  "Eisprung (errechnet)": "Ovulación (calculada)",
+  "Heute im Zyklus": "Hoy en tu ciclo",
+  "Periode läuft seit": "Regla desde el",
+  "Periode beendet": "Regla terminada",
+  "Übungen": "ejercicios",
+  "Min": "min",
+  "3 Rezeptideen für heute →": "3 ideas de recetas para hoy →",
 };
 
 const UNIT_EN: Record<string, string> = {
