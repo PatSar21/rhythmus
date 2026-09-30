@@ -26,7 +26,7 @@ TEXTE = {
         (4, "03-ernaehrung", "21 Gerichte pro Woche", "Mit Foto, Rezept und Einkaufsliste"),
         (5, "04-training", "Training zum Abhaken", "Dein Wochenplan, frei anpassbar"),
         (6, "05-wissen", "Wissen rund um die Frau", "20 Artikel und 31 Mythen, alle mit Quelle"),
-        (7, "07-bericht", "Fragen für deinen Arzttermin", "Aus deinen Einträgen, mit Quelle"),
+        (7, "07-bericht", "Themen für deinen Arzttermin", "Zum Mitnehmen, ohne Diagnose"),
         (8, "08-daten", "Was die App über dich weiß", "Alles auf deinem Gerät, zum Nachsehen"),
     ],
     "en": [
@@ -36,7 +36,7 @@ TEXTE = {
         (4, "03-nutrition", "21 dishes a week", "With photo, recipe and shopping list"),
         (5, "04-training", "Training to tick off", "Your weekly plan, fully adjustable"),
         (6, "05-knowledge", "Knowledge for women", "20 articles and 31 myths, all sourced"),
-        (7, "07-report", "Questions for your appointment", "From your entries, with sources"),
+        (7, "07-report", "Topics for your appointment", "To take along, no diagnosis"),
         (8, "08-data", "What the app knows about you", "All on your device, for you to check"),
     ],
     "es": [
@@ -46,7 +46,7 @@ TEXTE = {
         (4, "03-alimentacion", "21 platos por semana", "Con foto, receta y lista de la compra"),
         (5, "04-entrenamiento", "Entrenamiento para marcar", "Tu plan semanal, totalmente ajustable"),
         (6, "05-conocimiento", "Salud de la mujer", "20 artículos y 31 mitos, todos con fuente"),
-        (7, "07-informe", "Preguntas para tu consulta", "A partir de tus registros, con fuentes"),
+        (7, "07-informe", "Temas para tu consulta", "Para llevar, sin diagnóstico"),
         (8, "08-datos", "Lo que la app sabe de ti", "Todo en tu dispositivo, para comprobarlo"),
     ],
 }

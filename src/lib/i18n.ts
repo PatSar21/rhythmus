@@ -2523,6 +2523,9 @@ const DE_EN: Record<string, string> = {
   "Eine Seite in der App zeigt alles, was gespeichert ist, und jeden Netzwerkzugriff. Auf unseren Servern liegt nichts.": "A page in the app shows everything that's stored and every network request. Nothing sits on our servers.",
   "Ansehen": "Take a look",
   "Was wir geändert haben": "What we've changed",
+  "Hintergrund im Wissensbereich": "Background in the knowledge section",
+  "Themen für deinen Arzttermin": "Topics for your appointment",
+  "Der Zyklusbericht schlägt Themen und Fragen vor, die du ansprechen kannst. Rhythmus bewertet deine Gesundheit nicht und stellt keine Diagnose.": "The cycle report suggests topics and questions you can raise. Rhythmus doesn't assess your health and doesn't diagnose.",
 };
 
 /** Deutsch → Spanisch. Aufbau wie DE_EN; fehlt ein Eintrag, bleibt der deutsche Text stehen. */
@@ -5152,6 +5155,9 @@ const DE_ES: Record<string, string> = {
   "Eine Seite in der App zeigt alles, was gespeichert ist, und jeden Netzwerkzugriff. Auf unseren Servern liegt nichts.": "Una página de la app muestra todo lo guardado y cada acceso a la red. En nuestros servidores no hay nada.",
   "Ansehen": "Ver",
   "Was wir geändert haben": "Lo que hemos cambiado",
+  "Hintergrund im Wissensbereich": "Más información en Saber",
+  "Themen für deinen Arzttermin": "Temas para tu consulta",
+  "Der Zyklusbericht schlägt Themen und Fragen vor, die du ansprechen kannst. Rhythmus bewertet deine Gesundheit nicht und stellt keine Diagnose.": "El informe del ciclo propone temas y preguntas que puedes plantear. Rhythmus no valora tu salud ni hace diagnósticos.",
 };
 
 const UNIT_EN: Record<string, string> = {

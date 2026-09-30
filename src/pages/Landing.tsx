@@ -66,7 +66,7 @@ export default function Landing({
   const pruefbar: { icon: IconName; title: string; text: string; href?: string }[] = [
     { icon: "check", title: "Mythen-Check", text: "31 verbreitete Behauptungen zu Zyklus, Training und Frauengesundheit, jede mit Urteil und Quelle.", href: WEB.mythen[lang] },
     { icon: "swap", title: "Was wir geändert haben", text: "Jede Änderung, die neue Studien oder eigene Prüfungen ausgelöst haben, mit Vorher, Jetzt und Begründung.", href: WEB.aenderungen[lang] },
-    { icon: "doc", title: "Fragen für deinen Arzttermin", text: "Erreichen deine Einträge eine Schwelle aus unseren Quellen, nennt der Zyklusbericht passende Fragen. Eine Diagnose ist das nicht." },
+    { icon: "doc", title: "Themen für deinen Arzttermin", text: "Der Zyklusbericht schlägt Themen und Fragen vor, die du ansprechen kannst. Rhythmus bewertet deine Gesundheit nicht und stellt keine Diagnose." },
     { icon: "lock", title: "Was die App über dich weiß", text: "Eine Seite in der App zeigt alles, was gespeichert ist, und jeden Netzwerkzugriff. Auf unseren Servern liegt nichts." },
   ];
 

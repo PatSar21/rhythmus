@@ -136,7 +136,7 @@ export default function BerichtPage() {
               </ul>
               {art && (
                 <Link to={mitHerkunft(`/themen/${a.artikel}`, "/zyklus/bericht")} className="mythos-link">
-                  {t("Zum Artikel", lang)}: {ansicht(art, lang).title}
+                  {t("Hintergrund im Wissensbereich", lang)} →
                 </Link>
               )}
             </section>

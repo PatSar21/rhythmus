@@ -2,7 +2,7 @@ BETREFF
 Bitte um fachliche Durchsicht: Zyklus-App Rhythmus (etwa 30 Minuten)
 
 ANHANG
-Rhythmus-Fachpruefung-1.8.0.pdf
+Rhythmus-Fachpruefung-1.8.1.pdf
 
 --------------------------------------------------------------------------------
 
@@ -16,7 +16,6 @@ Hätten Sie Zeit, sich die Punkte M21 bis M25 und M28 in der Unterlage im Anhang
 
 [HONORAR – vor dem Versand eine Zeile wählen:]
 [a] Ein Honorar können wir leider nicht zahlen, weil Rhythmus nichts einnimmt.
-[b] Für Ihre Zeit bieten wir ein Honorar von [Betrag] an.
 
 Wenn Sie möchten, nennen wir Sie in der App als fachliche Durchsicht, aber nur mit Ihrer ausdrücklichen Zustimmung.
 

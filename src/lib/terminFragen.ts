@@ -15,6 +15,11 @@ import { WECHSELJAHRE_IDS } from "./symptoms";
  * dass die Quellen dort stehen.
  *
  * Ein Anlass heißt "darüber lohnt es sich zu sprechen", nicht "auffällig".
+ *
+ * Seit 1.8.1 nennen Hinweise und Fragen keine Krankheiten mehr (etwa
+ * Endometriose oder Gerinnungsstörung). Sie stehen in den verlinkten Artikeln als
+ * allgemeine Information; neben den eigenen Daten einer Person würden sie wie
+ * eine Bewertung wirken. `terminFragen.test.ts` hält das fest.
  */
 
 export type AnlassId =
@@ -101,37 +106,39 @@ const DE: Texte = {
       ]
         .filter(Boolean)
         .join(" "),
-    hinweis: "Eine Periode über sieben Tage zählt der NHS zu den Anzeichen einer starken Blutung. Starke Blutungen sind einer der Hauptgründe für Eisenmangel und werden oft als normal abgetan; in einer großen Auswertung lag bei 30 % eine Störung der Blutgerinnung vor.",
+    hinweis: "Eine Periode über sieben Tage zählt der NHS zu den Anzeichen einer starken Blutung. Starke Blutungen werden oft als normal abgetan, dabei lässt sich ärztlich klären, woher sie kommen.",
     fragen: () => [
+      "Woran könnte die starke Blutung liegen, und was sollten wir untersuchen?",
       "Können wir mein Ferritin bestimmen, nicht nur das Blutbild?",
-      "Sollte eine Störung der Blutgerinnung abgeklärt werden?",
       "Welche Behandlungen kämen infrage, falls die Blutung mich einschränkt?",
     ],
   },
   kraempfe: {
     titel: "Regelmäßig Krämpfe",
     beobachtung: (w) => `Krämpfe hast du in ${w.k} von ${w.n} Zyklen eingetragen, im Schnitt an ${w.tage} Tagen pro Zyklus.`,
-    hinweis: "Wie stark sie sind, weißt nur du. Werfen sie dich regelmäßig aus Schule, Arbeit oder Training oder reichen Schmerzmittel nicht, ist das kein normales Maß. Das darfst du in der Praxis genau so sagen und ausdrücklich nach Endometriose fragen.",
+    hinweis: "Wie stark sie sind, weißt nur du. Werfen sie dich regelmäßig aus Schule, Arbeit oder Training oder reichen Schmerzmittel nicht, ist das kein normales Maß. Das darfst du in der Praxis genau so sagen.",
     fragen: () => [
-      "Könnte Endometriose dahinterstecken?",
-      "Wäre ein Ultraschall durch die Scheide sinnvoll?",
+      "Woran könnten die Schmerzen liegen, und was lässt sich untersuchen?",
       "Was kann ich tun, wenn Schmerzmittel nicht reichen?",
     ],
   },
   muedigkeit: {
     titel: "Häufig müde",
     beobachtung: (w) => `Müdigkeit hast du an ${w.tage} Tagen eingetragen, in ${w.k} von ${w.n} Zyklen.`,
-    hinweis: "Müdigkeit hat viele mögliche Ursachen. Eine davon ist Eisenmangel, und den schließt ein normales Blutbild nicht aus: Das Hämoglobin fällt erst, wenn die Speicher leer sind.",
-    fragen: () => ["Können wir mein Ferritin bestimmen?", "Welche Grenze verwendet das Labor, und was bedeutet mein Wert?"],
+    hinweis: "Müdigkeit hat viele mögliche Ursachen. Manche lassen sich im Blut messen, und ein normales Blutbild zeigt nicht alle davon.",
+    fragen: () => [
+      "Welche Blutwerte wären bei mir sinnvoll, zum Beispiel das Ferritin?",
+      "Welche Grenze verwendet das Labor, und was bedeutet mein Wert?",
+    ],
   },
   stimmung: {
     titel: "Stimmungstiefs vor der Periode",
     beobachtung: (w) => `In ${w.k} von ${w.n} Zyklen hast du in der Woche vor der Periode „gereizt“, „niedergeschlagen“ oder „ängstlich“ eingetragen.`,
-    hinweis: "Ob das eine PMDS ist, klärt erst ein Tagebuch über zwei Zyklen nach den Diagnosekriterien; die Auswahl in Rhythmus ist dafür zu klein. Bleiben die Beschwerden auch nach der Periode, kann etwas anderes dahinterstecken.",
+    hinweis: "Ob hinter Stimmungstiefs vor der Periode mehr steckt, klärt sich erst mit einem ausführlicheren Tagebuch über mindestens zwei Zyklen; die Auswahl in Rhythmus ist dafür zu klein. Bleiben die Beschwerden auch nach der Periode, lohnt es sich, auch das anzusprechen.",
     fragen: () => [
-      "Ist ein Symptomtagebuch nach den Diagnosekriterien für mich sinnvoll?",
-      "Wie unterscheidet man PMDS davon, dass sich etwas anderes vor der Periode verstärkt?",
-      "Welche Behandlungen gibt es?",
+      "Wäre ein ausführlicheres Symptomtagebuch für mich sinnvoll?",
+      "Was kann hinter Stimmungstiefs vor der Periode stecken?",
+      "Welche Unterstützung gibt es?",
     ],
   },
   peri_beschwerden: {
@@ -153,14 +160,19 @@ const DE: Texte = {
   peri_blutung_nach_pause: {
     titel: "Blutung nach mehr als zwölf Monaten Pause",
     beobachtung: (w) => `Zwischen zwei eingetragenen Perioden liegen bei dir ${w.tage} Tage. Falls du dazwischen nur nichts eingetragen hast, trifft das nicht zu.`,
-    hinweis: "Wer zwölf Monate oder länger keine Periode hatte und wieder blutet, sollte das abklären lassen. Meist ist es harmlos, selten ist es ein Zeichen für Krebs.",
-    fragen: () => ["Ich hatte über ein Jahr keine Periode und habe wieder geblutet. Was sollten wir untersuchen?"],
+    hinweis: "Wer zwölf Monate oder länger keine Periode hatte und wieder blutet, sollte das ärztlich abklären lassen, auch wenn es meist harmlos ist.",
+    fragen: () => [
+      "Ich hatte über ein Jahr keine Periode und habe wieder geblutet. Was sollten wir untersuchen?",
+    ],
   },
   peri_frueh: {
     titel: "Wechseljahre vor 45",
     beobachtung: (w) => `Du bist ${w.alter} und hast als Lebensphase Perimenopause oder Menopause eingestellt.`,
-    hinweis: "Beginnen die Wechseljahre vor 45, rät der NHS, die fehlenden Hormone zu ersetzen, weil Knochen und Herz sonst stärker gefährdet sind. Das gehört ärztlich besprochen.",
-    fragen: () => ["Könnten das frühe Wechseljahre sein?", "Was bedeutet das für meine Knochen und mein Herz, und was kann ich tun?"],
+    hinweis: "Beginnen die Wechseljahre vor 45, rät der NHS zu einem ärztlichen Gespräch, weil das Folgen für Knochen und Herz haben kann.",
+    fragen: () => [
+      "Was bedeutet es, wenn die Wechseljahre bei mir so früh beginnen?",
+      "Was heißt das für meine Knochen und mein Herz, und was kann ich tun?",
+    ],
   },
 };
 
@@ -190,33 +202,39 @@ const EN: Texte = {
       ]
         .filter(Boolean)
         .join(" "),
-    hinweis: "The NHS counts a period lasting more than seven days as a sign of heavy bleeding. Heavy periods are one of the main causes of iron deficiency and are often brushed off as normal; in one large analysis, 30 % had a bleeding disorder.",
+    hinweis: "The NHS counts a period lasting more than seven days as a sign of heavy bleeding. Heavy periods are often brushed off as normal, even though a doctor can find out where they come from.",
     fragen: () => [
+      "What could be causing the heavy bleeding, and what should we check?",
       "Can we check my ferritin, not just my blood count?",
-      "Should a bleeding disorder be ruled out?",
       "What treatments are there if the bleeding affects my daily life?",
     ],
   },
   kraempfe: {
     titel: "Regular cramps",
     beobachtung: (w) => `You logged cramps in ${w.k} of ${w.n} cycles, on ${w.tage} days per cycle on average.`,
-    hinweis: "Only you know how bad they are. If they regularly keep you from school, work or training, or painkillers don't help, that's not a normal amount. You can say exactly that at your appointment and ask about endometriosis directly.",
-    fragen: () => ["Could endometriosis be behind this?", "Would a transvaginal ultrasound make sense?", "What can I do if painkillers don't help?"],
+    hinweis: "Only you know how bad they are. If they regularly keep you from school, work or training, or painkillers don't help, that's not a normal amount. You can say exactly that at your appointment.",
+    fragen: () => [
+      "What could be causing the pain, and what can be checked?",
+      "What can I do if painkillers don't help?",
+    ],
   },
   muedigkeit: {
     titel: "Often tired",
     beobachtung: (w) => `You logged tiredness on ${w.tage} days, in ${w.k} of ${w.n} cycles.`,
-    hinweis: "Tiredness has many possible causes. One is iron deficiency, which a normal blood count doesn't rule out: haemoglobin only drops once the stores are empty.",
-    fragen: () => ["Can we check my ferritin?", "What cut-off does the lab use, and what does my value mean?"],
+    hinweis: "Tiredness has many possible causes. Some can be measured in the blood, and a normal blood count doesn't show all of them.",
+    fragen: () => [
+      "Which blood tests would make sense for me, for example ferritin?",
+      "What cut-off does the lab use, and what does my value mean?",
+    ],
   },
   stimmung: {
     titel: "Mood lows before your period",
     beobachtung: (w) => `In ${w.k} of ${w.n} cycles you logged “irritable”, “low mood” or “anxious” in the week before your period.`,
-    hinweis: "Whether it's PMDD can only be settled by a diary kept over two cycles against the diagnostic criteria; the options in Rhythmus are too limited for that. If the symptoms continue after your period, something else may be behind them.",
+    hinweis: "Whether there's more behind mood lows before your period only becomes clear with a more detailed diary over at least two cycles; the options in Rhythmus are too limited for that. If the symptoms continue after your period, that's worth mentioning too.",
     fragen: () => [
-      "Would a symptom diary based on the diagnostic criteria make sense for me?",
-      "How do you tell PMDD apart from something else getting worse before a period?",
-      "What treatments are there?",
+      "Would a more detailed symptom diary make sense for me?",
+      "What can be behind mood lows before a period?",
+      "What support is available?",
     ],
   },
   peri_beschwerden: {
@@ -238,14 +256,19 @@ const EN: Texte = {
   peri_blutung_nach_pause: {
     titel: "Bleeding after more than twelve months without a period",
     beobachtung: (w) => `There are ${w.tage} days between two of your logged periods. If you just didn't log anything in between, this doesn't apply.`,
-    hinweis: "If you've had no period for twelve months or longer and bleed again, have it checked. It's usually harmless; rarely it's a sign of cancer.",
-    fragen: () => ["I had no period for over a year and then bled again. What should we check?"],
+    hinweis: "If you've had no period for twelve months or longer and bleed again, have it checked by a doctor, even though it's usually harmless.",
+    fragen: () => [
+      "I had no period for over a year and then bled again. What should we check?",
+    ],
   },
   peri_frueh: {
     titel: "Menopause before 45",
     beobachtung: (w) => `You're ${w.alter} and have set perimenopause or menopause as your life stage.`,
-    hinweis: "If menopause starts before 45, the NHS advises replacing the missing hormones, because bones and heart are otherwise at greater risk. That's one to discuss with a doctor.",
-    fragen: () => ["Could this be early menopause?", "What does it mean for my bones and heart, and what can I do?"],
+    hinweis: "If menopause starts before 45, the NHS advises talking to a doctor, because it can affect bones and heart.",
+    fragen: () => [
+      "What does it mean if my menopause starts this early?",
+      "What does it mean for my bones and heart, and what can I do?",
+    ],
   },
 };
 
@@ -275,33 +298,39 @@ const ES: Texte = {
       ]
         .filter(Boolean)
         .join(" "),
-    hinweis: "El NHS cuenta una regla de más de siete días entre las señales de sangrado abundante. Las reglas abundantes son una de las principales causas de falta de hierro y a menudo se les quita importancia; en un gran análisis, el 30 % tenía un trastorno de la coagulación.",
+    hinweis: "El NHS cuenta una regla de más de siete días entre las señales de sangrado abundante. A las reglas abundantes se les suele quitar importancia, aunque un médico puede averiguar de dónde vienen.",
     fragen: () => [
+      "¿A qué podría deberse el sangrado abundante y qué deberíamos revisar?",
       "¿Podemos medir mi ferritina, no solo el hemograma?",
-      "¿Habría que descartar un trastorno de la coagulación?",
       "¿Qué tratamientos hay si el sangrado me limita?",
     ],
   },
   kraempfe: {
     titel: "Calambres frecuentes",
     beobachtung: (w) => `Registraste calambres en ${w.k} de ${w.n} ciclos, de media ${w.tage} días por ciclo.`,
-    hinweis: "Solo tú sabes cuánto duelen. Si a menudo te apartan de clase, del trabajo o del entrenamiento, o los analgésicos no bastan, no es normal. Puedes decirlo así en la consulta y preguntar directamente por la endometriosis.",
-    fragen: () => ["¿Podría haber una endometriosis detrás?", "¿Tendría sentido una ecografía transvaginal?", "¿Qué puedo hacer si los analgésicos no bastan?"],
+    hinweis: "Solo tú sabes cuánto duelen. Si a menudo te apartan de clase, del trabajo o del entrenamiento, o los analgésicos no bastan, no es normal. Puedes decirlo así en la consulta.",
+    fragen: () => [
+      "¿A qué podría deberse el dolor y qué se puede revisar?",
+      "¿Qué puedo hacer si los analgésicos no bastan?",
+    ],
   },
   muedigkeit: {
     titel: "Cansancio frecuente",
     beobachtung: (w) => `Registraste cansancio ${w.tage} días, en ${w.k} de ${w.n} ciclos.`,
-    hinweis: "El cansancio tiene muchas causas posibles. Una es la falta de hierro, que un hemograma normal no descarta: la hemoglobina solo baja cuando las reservas ya están vacías.",
-    fragen: () => ["¿Podemos medir mi ferritina?", "¿Qué límite usa el laboratorio y qué significa mi valor?"],
+    hinweis: "El cansancio tiene muchas causas posibles. Algunas se pueden medir en sangre, y un hemograma normal no las muestra todas.",
+    fragen: () => [
+      "¿Qué análisis de sangre tendrían sentido para mí, por ejemplo la ferritina?",
+      "¿Qué límite usa el laboratorio y qué significa mi valor?",
+    ],
   },
   stimmung: {
     titel: "Bajones de ánimo antes de la regla",
     beobachtung: (w) => `En ${w.k} de ${w.n} ciclos registraste «irritable», «decaída» o «ansiosa» en la semana antes de la regla.`,
-    hinweis: "Si es TDPM solo lo aclara un diario de dos ciclos según los criterios diagnósticos; las opciones de Rhythmus no bastan para eso. Si los síntomas siguen después de la regla, puede haber otra causa.",
+    hinweis: "Si hay algo más detrás de los bajones de ánimo antes de la regla solo se aclara con un diario más detallado de al menos dos ciclos; las opciones de Rhythmus no bastan para eso. Si los síntomas siguen después de la regla, también conviene comentarlo.",
     fragen: () => [
-      "¿Tendría sentido para mí un diario de síntomas según los criterios diagnósticos?",
-      "¿Cómo se distingue el TDPM de otra cosa que empeora antes de la regla?",
-      "¿Qué tratamientos hay?",
+      "¿Tendría sentido para mí un diario de síntomas más detallado?",
+      "¿Qué puede haber detrás de los bajones de ánimo antes de la regla?",
+      "¿Qué apoyo existe?",
     ],
   },
   peri_beschwerden: {
@@ -323,14 +352,19 @@ const ES: Texte = {
   peri_blutung_nach_pause: {
     titel: "Sangrado tras más de doce meses sin regla",
     beobachtung: (w) => `Entre dos de tus reglas registradas hay ${w.tage} días. Si simplemente no registraste nada entre medias, esto no se aplica.`,
-    hinweis: "Si llevas doce meses o más sin regla y vuelves a sangrar, hay que revisarlo. Suele ser inofensivo; rara vez es señal de cáncer.",
-    fragen: () => ["Estuve más de un año sin regla y he vuelto a sangrar. ¿Qué deberíamos revisar?"],
+    hinweis: "Si llevas doce meses o más sin regla y vuelves a sangrar, pide que lo revise un médico, aunque suele ser inofensivo.",
+    fragen: () => [
+      "Estuve más de un año sin regla y he vuelto a sangrar. ¿Qué deberíamos revisar?",
+    ],
   },
   peri_frueh: {
     titel: "Menopausia antes de los 45",
     beobachtung: (w) => `Tienes ${w.alter} años y has elegido perimenopausia o menopausia como etapa vital.`,
-    hinweis: "Si la menopausia empieza antes de los 45, el NHS aconseja reponer las hormonas que faltan, porque si no los huesos y el corazón corren más riesgo. Conviene hablarlo con un médico.",
-    fragen: () => ["¿Podría ser una menopausia precoz?", "¿Qué significa para mis huesos y mi corazón, y qué puedo hacer?"],
+    hinweis: "Si la menopausia empieza antes de los 45, el NHS aconseja hablarlo con un médico, porque puede afectar a los huesos y al corazón.",
+    fragen: () => [
+      "¿Qué significa que mi menopausia empiece tan pronto?",
+      "¿Qué significa para mis huesos y mi corazón, y qué puedo hacer?",
+    ],
   },
 };
 
@@ -339,24 +373,24 @@ const TEXTE: Record<Language, Texte> = { de: DE, en: EN, es: ES };
 /** Überschrift und Leerfall, damit Seite und PDF dasselbe sagen. */
 export const TERMIN_UI: Record<Language, { titel: string; einleitung: string; fragen: string; leer: string; kein: string }> = {
   de: {
-    titel: "Für dein Gespräch",
-    einleitung: "Wo deine Einträge eine Schwelle erreichen, die unsere Quellen als Anlass für ein Gespräch nennen, steht das hier, mit Fragen, die du stellen kannst. Das ist keine Diagnose.",
+    titel: "Themen für deinen Termin",
+    einleitung: "Hier stehen Themen, die du beim nächsten Termin ansprechen kannst, passend zu deinen Einträgen und zu dem, was unsere Wissen-Artikel mit Quelle beschreiben. Rhythmus bewertet deine Gesundheit nicht und stellt keine Diagnose.",
     fragen: "Fragen, die du stellen kannst",
-    leer: "Deine Einträge erreichen keine der Schwellen, die wir mit Quelle kennen. Das heißt nicht, dass alles in Ordnung ist: Was dich beschäftigt, gehört trotzdem ins Gespräch.",
+    leer: "Aus deinen Einträgen ergibt sich gerade kein Thema aus unseren Artikeln. Was dich beschäftigt, gehört trotzdem ins Gespräch.",
     kein: "Für diesen Abschnitt braucht es mindestens zwei abgeschlossene Zyklen.",
   },
   en: {
-    titel: "For your appointment",
-    einleitung: "Where your entries reach a threshold our sources name as a reason to talk to a doctor, it's listed here, with questions you can ask. This is not a diagnosis.",
+    titel: "Topics for your appointment",
+    einleitung: "Here are topics you can raise at your next appointment, based on your entries and on what our knowledge articles describe with sources. Rhythmus doesn't assess your health and doesn't diagnose.",
     fragen: "Questions you can ask",
-    leer: "Your entries don't reach any of the thresholds we know from sources. That doesn't mean everything is fine: whatever is on your mind still belongs in the conversation.",
+    leer: "Right now your entries don't point to any topic from our articles. Whatever is on your mind still belongs in the conversation.",
     kein: "This section needs at least two completed cycles.",
   },
   es: {
-    titel: "Para tu consulta",
-    einleitung: "Cuando tus registros alcanzan un umbral que nuestras fuentes señalan como motivo para consultar, aparece aquí, con preguntas que puedes hacer. No es un diagnóstico.",
+    titel: "Temas para tu consulta",
+    einleitung: "Aquí tienes temas que puedes plantear en tu próxima consulta, según tus registros y lo que describen nuestros artículos con fuentes. Rhythmus no valora tu salud ni hace diagnósticos.",
     fragen: "Preguntas que puedes hacer",
-    leer: "Tus registros no alcanzan ninguno de los umbrales que conocemos con fuente. Eso no significa que todo esté bien: lo que te preocupe también tiene sitio en la consulta.",
+    leer: "Ahora mismo tus registros no apuntan a ningún tema de nuestros artículos. Lo que te preocupe también tiene sitio en la consulta.",
     kein: "Para este apartado hacen falta al menos dos ciclos completos.",
   },
 };

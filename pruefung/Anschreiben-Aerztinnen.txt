@@ -2,7 +2,7 @@ BETREFF
 Bitte um fachliche Durchsicht: Zyklus-App Rhythmus (etwa 45 Minuten)
 
 ANHANG
-Rhythmus-Fachpruefung-1.8.0.pdf
+Rhythmus-Fachpruefung-1.8.1.pdf
 
 --------------------------------------------------------------------------------
 
@@ -10,12 +10,12 @@ Guten Tag Frau Dr. [Name],
 
 wir entwickeln Rhythmus, eine kostenlose Zyklus-App ohne Werbung, ohne Abo und ohne Konto. Alle Daten bleiben auf dem Gerät der Nutzerin.
 
-In der neuen Version schlägt der Zyklusbericht Fragen für den Arzttermin vor, wenn die eigenen Einträge bestimmte Schwellen erreichen, etwa Zyklen außerhalb von 21 bis 35 Tagen oder Perioden über sieben Tage. Dazu kommen ein Modus für die Perimenopause und ein Mythen-Check mit 31 Aussagen. Jede Aussage stützt sich auf eine Quelle. Eine Diagnose stellt die App nicht.
+In der neuen Version schlägt der Zyklusbericht Themen und Fragen für den Arzttermin vor, passend zu den eigenen Einträgen, etwa bei Zyklen außerhalb von 21 bis 35 Tagen oder Perioden über sieben Tage. Dazu kommen ein Modus für die Perimenopause und ein Mythen-Check mit 31 Aussagen. Jede Aussage stützt sich auf eine Quelle. Eine Diagnose stellt die App nicht.
 
 Bevor Nutzerinnen das sehen, möchten wir es fachlich prüfen lassen. Hätten Sie Zeit, sich die Unterlage im Anhang anzusehen? Das dauert etwa 45 Minuten. Jeder Punkt hat eine Kennung, eine kurze Antwort wie „T4: Schwelle zu niedrig“ reicht völlig.
 
 Vor allem interessiert uns:
-- Sind die Schwellen vertretbar, besonders die, die wir selbst gesetzt haben?
+- Sind die Regeln vertretbar, besonders die, die wir selbst gesetzt haben?
 - Stimmen die Hinweise, und könnte eine Formulierung unnötig beunruhigen?
 - Fehlt ein Anlass, bei dem Frauen oft zu spät in die Praxis kommen?
 

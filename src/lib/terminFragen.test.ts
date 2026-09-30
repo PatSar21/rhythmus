@@ -85,4 +85,23 @@ describe("Termin vorbereiten", () => {
       expect(a.fragen[0], lang).toContain("19");
     }
   });
+
+  it("nennt in Hinweisen und Fragen keine Krankheiten (seit 1.8.1)", async () => {
+    const { TERMIN_UI } = await import("./terminFragen");
+    const krankheit = /endometrio|gerinnung|coagul|bleeding disorder|pmds|pmdd|tdpm|krebs|cancer|cáncer|eisenmangel|iron deficiency|falta de hierro/i;
+    // Alle Anlässe einmal auslösen: kurze Zyklen, lange Perioden, viele Symptome, dazu beide Wechseljahres-Phasen.
+    const { logs, starts } = perioden([19, 20, 45, 50], 9);
+    const sym: SymptomLog[] = starts.flatMap((s) =>
+      [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12].map((t) => ({ date: k(addDays(s, t - 6)), symptoms: ["kraempfe", "muedigkeit", "gereizt", "hitzewallung"] as SymptomId[] })),
+    );
+    for (const lang of ["de", "en", "es"] as const) {
+      expect(JSON.stringify(TERMIN_UI[lang]), lang).not.toMatch(krankheit);
+      for (const kontext of [{}, { lifeStage: "perimenopause", alter: 42 }]) {
+        const heute = addDays(starts[starts.length - 1], 120);
+        const liste = terminAnlaesse(baueZyklusbericht(logs, sym, "alle", heute), logs, sym, lang, heute, kontext);
+        expect(liste.length, lang).toBeGreaterThan(3);
+        for (const a of liste) expect(`${a.titel} ${a.hinweis} ${a.fragen.join(" ")}`, `${a.id}/${lang}`).not.toMatch(krankheit);
+      }
+    }
+  });
 });

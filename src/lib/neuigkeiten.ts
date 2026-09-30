@@ -26,9 +26,9 @@ export const NEUIGKEITEN: NeuEintrag[] = [
     id: "termin",
     ziel: "/zyklus/bericht",
     text: {
-      de: ["Fragen für deinen Arzttermin", "Der Zyklusbericht nennt jetzt Fragen, wenn deine Einträge einen Anlass geben."],
-      en: ["Questions for your appointment", "The cycle report now suggests questions when your entries give a reason to."],
-      es: ["Preguntas para tu consulta", "El informe del ciclo propone preguntas cuando tus registros dan motivo."],
+      de: ["Themen für deinen Arzttermin", "Der Zyklusbericht schlägt Themen und Fragen vor, die du ansprechen kannst."],
+      en: ["Topics for your appointment", "The cycle report suggests topics and questions you can raise."],
+      es: ["Temas para tu consulta", "El informe del ciclo propone temas y preguntas que puedes plantear."],
     },
   },
   {
