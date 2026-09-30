@@ -1,4 +1,4 @@
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { Link } from "react-router-dom";
 import { useAppState } from "../context/AppState";
 import { AppScreen } from "../components/AppScreen";
@@ -8,6 +8,7 @@ import { mitHerkunft } from "../lib/herkunft";
 import { toLocalDateKey } from "../lib/cycle";
 import { baueListe, meineListe } from "../lib/supplementList";
 import { MYTHEN } from "../lib/mythen";
+import { AENDERUNGEN_UI, UPDATES, leseGesehen, startStandSetzen, ungesehen } from "../lib/evidenzUpdates";
 import { ARTIKEL, TEILS_DEUTSCH, THEMA_LABEL, THEMEN_REIHENFOLGE, ansicht, lesezeit, type Thema } from "../lib/wissen";
 
 /**
@@ -20,6 +21,8 @@ export default function WissenPage() {
   const lang = profile.language;
   const [suche, setSuche] = useState("");
   const [thema, setThema] = useState<Thema | "alle">("alle");
+  const [neu] = useState(() => ungesehen(leseGesehen()));
+  useEffect(() => startStandSetzen(), []);
 
   const liste = ARTIKEL.map((a) => ansicht(a, lang)).sort((x, y) => Number(y.uebersetzt) - Number(x.uebersetzt));
   const hinweis = liste.some((a) => !a.uebersetzt) ? TEILS_DEUTSCH[lang] : null;
@@ -62,6 +65,20 @@ export default function WissenPage() {
         <div className="t">
           <b>{t("Mythen-Check", lang)}</b>
           <span>{`${MYTHEN.length} ${t("verbreitete Behauptungen, geprüft mit Quelle", lang)}`}</span>
+        </div>
+        <Icon name="chevron" size={18} className="chev" />
+      </Link>
+
+      <Link to="/themen/aenderungen" className="card supp-karte">
+        <div className="dot ic-blue">
+          <Icon name="swap" />
+        </div>
+        <div className="t">
+          <b>
+            {AENDERUNGEN_UI[lang].titel}
+            {neu > 0 && <span className="urteil ic-coral" style={{ marginLeft: 8, verticalAlign: "middle", whiteSpace: "nowrap" }}>{`${neu} ${t("neu", lang)}`}</span>}
+          </b>
+          <span>{`${UPDATES.length} ${t("Änderungen mit Begründung und Quelle", lang)}`}</span>
         </div>
         <Icon name="chevron" size={18} className="chev" />
       </Link>

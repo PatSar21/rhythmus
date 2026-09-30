@@ -2499,6 +2499,10 @@ const DE_EN: Record<string, string> = {
   "Schalte den Flugmodus ein und benutze die App weiter. Alles funktioniert, weil nichts davon ein Netz braucht. Mitnehmen oder löschen kannst du deine Daten jederzeit selbst:": "Switch on flight mode and keep using the app. Everything works, because none of it needs a connection. You can take your data with you or delete it at any time:",
   "Fragen für das Gespräch": "Questions for your appointment",
   "← Zyklusbericht": "← Cycle report",
+  "← Was wir geändert haben": "← What we've changed",
+  "neu": "new",
+  "Änderungen mit Begründung und Quelle": "changes, each with reasons and sources",
+  "Zuletzt gesehene Änderungen": "Last changes you've seen",
 };
 
 /** Deutsch → Spanisch. Aufbau wie DE_EN; fehlt ein Eintrag, bleibt der deutsche Text stehen. */
@@ -5104,6 +5108,10 @@ const DE_ES: Record<string, string> = {
   "Schalte den Flugmodus ein und benutze die App weiter. Alles funktioniert, weil nichts davon ein Netz braucht. Mitnehmen oder löschen kannst du deine Daten jederzeit selbst:": "Activa el modo avión y sigue usando la app. Todo funciona, porque nada de ello necesita conexión. Puedes llevarte tus datos o borrarlos cuando quieras:",
   "Fragen für das Gespräch": "Preguntas para la consulta",
   "← Zyklusbericht": "← Informe del ciclo",
+  "← Was wir geändert haben": "← Lo que hemos cambiado",
+  "neu": "nuevo",
+  "Änderungen mit Begründung und Quelle": "cambios con motivo y fuente",
+  "Zuletzt gesehene Änderungen": "Últimos cambios vistos",
 };
 
 const UNIT_EN: Record<string, string> = {

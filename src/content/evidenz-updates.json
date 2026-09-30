@@ -1,0 +1,198 @@
+{
+ "updates": [
+  {
+   "id": "training-phase-anweisungen",
+   "datum": "2026-09-28",
+   "version": "1.6.0",
+   "artikel": "zyklusbasiertes-training-evidenz",
+   "quellen": [
+    "dsouza2026",
+    "schlie2025",
+    "munteanu2026"
+   ],
+   "de": {
+    "titel": "Keine Trainingsanweisungen mehr je Zyklusphase",
+    "vorher": "Die Phasentexte empfahlen, was in welcher Zyklushälfte zu trainieren sei, etwa schwerer in der ersten Hälfte.",
+    "jetzt": "Zu jeder Phase steht, was die Forschung weiß, mit Einstufung und Quelle. Dein Wochenplan bleibt, wie du ihn eingestellt hast; gesteuert wird über deinen täglichen Check-in.",
+    "warum": "Eine randomisierte Studie von 2026 hat Training nach Zyklusphase direkt getestet: Alle Varianten legten gleich stark zu. Eine Übersicht von 2025 fand Kraft über den Zyklus weitgehend gleich, eine weitere Studie von 2026 fand die Motivation am Tag wichtiger als die Phase."
+   },
+   "en": {
+    "titel": "No more training instructions by cycle phase",
+    "vorher": "The phase texts recommended what to train in which half of the cycle, for example heavier in the first half.",
+    "jetzt": "Each phase now shows what research knows, with a rating and a source. Your weekly plan stays as you set it; your daily check-in does the steering.",
+    "warum": "A 2026 randomised trial tested phase-based training directly: every variant gained the same. A 2025 review found strength largely unchanged across the cycle, and another 2026 study found motivation on the day mattered more than the phase."
+   },
+   "es": {
+    "titel": "Ya no hay instrucciones de entrenamiento por fase del ciclo",
+    "vorher": "Los textos de cada fase recomendaban qué entrenar en cada mitad del ciclo, por ejemplo más peso en la primera.",
+    "jetzt": "Cada fase muestra lo que sabe la investigación, con valoración y fuente. Tu plan semanal se queda como lo configuraste; lo que manda es tu registro diario.",
+    "warum": "Un ensayo aleatorizado de 2026 puso a prueba el entrenamiento por fases: todas las variantes ganaron lo mismo. Una revisión de 2025 vio la fuerza casi igual a lo largo del ciclo, y otro estudio de 2026 vio más peso en la motivación del día que en la fase."
+   }
+  },
+  {
+   "id": "protein-dge",
+   "datum": "2026-09-28",
+   "version": "1.6.0",
+   "artikel": "protein-bedarf-frauen-krafttraining",
+   "quellen": [
+    "dgeProtein",
+    "jaeger2017",
+    "sims2023"
+   ],
+   "de": {
+    "titel": "Proteinziel nach DGE statt 1,7 bis 2,0 g für alle",
+    "vorher": "Die App setzte für alle ein Proteinziel von 1,7 bis 2,0 g pro Kilogramm Körpergewicht.",
+    "jetzt": "Das Ziel folgt den Referenzwerten der DGE: 0,8 g pro Kilogramm, ab 65 Jahren 1,0 g. Die Spanne der ISSN von 1,4 bis 2,0 g steht daneben als Hinweis für alle, die regelmäßig Kraft trainieren.",
+    "warum": "Die höhere Spanne gilt nach der ISSN für Menschen, die trainieren, und ihre Datenbasis bei Frauen ist schmal: Ein Großteil der Studien wurde mit Männern gemacht. Als Ziel für alle war sie deshalb nicht gedeckt."
+   },
+   "en": {
+    "titel": "Protein target from the DGE instead of 1.7 to 2.0 g for everyone",
+    "vorher": "The app set a protein target of 1.7 to 2.0 g per kilogram of body weight for everyone.",
+    "jetzt": "The target follows the German Nutrition Society's reference values: 0.8 g per kilogram, 1.0 g from age 65. The ISSN range of 1.4 to 2.0 g is shown alongside as a note for anyone who strength-trains regularly.",
+    "warum": "According to the ISSN, the higher range applies to people who train, and its evidence base in women is thin: most of the studies were done with men. So it didn't hold up as a target for everyone."
+   },
+   "es": {
+    "titel": "Objetivo de proteína según la DGE en vez de 1,7 a 2,0 g para todas",
+    "vorher": "La app fijaba para todas un objetivo de 1,7 a 2,0 g de proteína por kilo de peso.",
+    "jetzt": "El objetivo sigue los valores de referencia de la Sociedad Alemana de Nutrición: 0,8 g por kilo, 1,0 g a partir de los 65. El rango de la ISSN, de 1,4 a 2,0 g, aparece al lado como nota para quien entrena fuerza con regularidad.",
+    "warum": "Según la ISSN, el rango más alto es para quien entrena, y su base de datos en mujeres es escasa: la mayoría de los estudios se hicieron con hombres. Como objetivo para todas no estaba respaldado."
+   }
+  },
+  {
+   "id": "lebensphasen-sachtexte",
+   "datum": "2026-09-28",
+   "version": "1.6.0",
+   "artikel": null,
+   "quellen": [
+    "who2020",
+    "dgeCalcium",
+    "dgeEnergie"
+   ],
+   "de": {
+    "titel": "Lebensphasen: Empfehlungen an die Quellen angepasst",
+    "vorher": "Unter anderem standen dort Krafttraining viermal pro Woche, 1200 bis 1500 mg Kalzium und in der Schwangerschaft 300 kcal mehr ab dem zweiten Drittel.",
+    "jetzt": "Die Texte geben wieder, was WHO und DGE sagen: Krafttraining an zwei oder mehr Tagen, 1000 mg Kalzium, in der Schwangerschaft etwa 250 kcal mehr im zweiten und 500 kcal im dritten Drittel.",
+    "warum": "Die alten Zahlen ließen sich keiner aktuellen Empfehlung zuordnen. Bei einer Durchsicht Satz für Satz haben wir sie durch die Werte ersetzt, die die Fachstellen tatsächlich nennen."
+   },
+   "en": {
+    "titel": "Life stages: recommendations brought in line with the sources",
+    "vorher": "Among other things, they said strength training four times a week, 1,200 to 1,500 mg of calcium, and 300 extra kcal in pregnancy from the second trimester.",
+    "jetzt": "The texts now reflect what the WHO and the German Nutrition Society say: strength training on two or more days, 1,000 mg of calcium, and in pregnancy about 250 extra kcal in the second and 500 in the third trimester.",
+    "warum": "The old numbers couldn't be traced to any current recommendation. Going through sentence by sentence, we replaced them with the values these bodies actually give."
+   },
+   "es": {
+    "titel": "Etapas vitales: recomendaciones ajustadas a las fuentes",
+    "vorher": "Entre otras cosas, decían fuerza cuatro veces por semana, de 1200 a 1500 mg de calcio y 300 kcal más en el embarazo a partir del segundo trimestre.",
+    "jetzt": "Los textos recogen lo que dicen la OMS y la Sociedad Alemana de Nutrición: fuerza dos o más días, 1000 mg de calcio y, en el embarazo, unas 250 kcal más en el segundo trimestre y 500 en el tercero.",
+    "warum": "Las cifras antiguas no correspondían a ninguna recomendación actual. Revisando frase por frase, las sustituimos por los valores que dan de verdad esos organismos."
+   }
+  },
+  {
+   "id": "dein-muster",
+   "datum": "2026-09-28",
+   "version": "1.6.0",
+   "artikel": "zyklusbasiertes-training-evidenz",
+   "quellen": [
+    "sims2023"
+   ],
+   "de": {
+    "titel": "„Dein Muster“ ersetzt „Was auffällt“",
+    "vorher": "Die App meldete die Phase mit der niedrigsten Energie und Symptome, die sich in einer Phase häuften, schon nach wenigen Tagen.",
+    "jetzt": "„Dein Muster“ meldet nur, was an derselben Stelle im Zyklus wiederkehrt, rechnet Wochentage heraus und muss sich zweimal hintereinander bestätigen.",
+    "warum": "In einer eigenen Simulation erfand das alte Vorgehen bei 84 bis 91 % der Nutzerinnen ein Muster, auch ohne echten Zusammenhang. Die ISSN empfiehlt Sportlerinnen, eigene Muster zu beobachten; dann muss die Auswertung aber Zufall von Signal trennen können."
+   },
+   "en": {
+    "titel": "“Your pattern” replaces “What stands out”",
+    "vorher": "The app reported the phase with the lowest energy and symptoms that clustered in a phase after only a few days.",
+    "jetzt": "“Your pattern” only reports what recurs at the same point in your cycle, corrects for weekdays and has to be confirmed twice in a row.",
+    "warum": "In our own simulation, the old approach invented a pattern for 84 to 91 % of users, even with no real link. The ISSN advises female athletes to watch their own patterns, but then the analysis has to be able to tell chance from signal."
+   },
+   "es": {
+    "titel": "«Tu patrón» sustituye a «Lo que destaca»",
+    "vorher": "La app señalaba la fase con menos energía y los síntomas que se acumulaban en una fase después de pocos días.",
+    "jetzt": "«Tu patrón» solo señala lo que se repite en el mismo punto del ciclo, descuenta el día de la semana y tiene que confirmarse dos veces seguidas.",
+    "warum": "En una simulación propia, el método antiguo se inventaba un patrón en el 84 a 91 % de las usuarias, aunque no hubiera relación real. La ISSN aconseja a las deportistas observar sus propios patrones, pero entonces el análisis tiene que distinguir el azar de la señal."
+   }
+  },
+  {
+   "id": "supplemente-keine-automatik",
+   "datum": "2026-09-24",
+   "version": "1.5.5",
+   "artikel": null,
+   "quellen": [
+    "odsIron"
+   ],
+   "de": {
+    "titel": "Supplemente: keine Vorbelegung und nichts mehr nach Zyklusphase",
+    "vorher": "Die Supplementliste war vorbelegt, und die App schlug die Einnahme je nach Zyklusphase vor.",
+    "jetzt": "Auf deiner Liste steht nur, was du selbst anlegst. Nichts richtet sich nach der Zyklusphase, und Eisen steht dort mit dem Hinweis, erst den Ferritinwert bestimmen zu lassen.",
+    "warum": "Für eine Einnahme nach Zyklusphase haben wir keinen Beleg gefunden. Und manches gehört nicht ungefragt auf eine Tagesliste: Zu viel Eisen ist nicht harmlos, und Johanniskraut kann hormonelle Verhütung abschwächen."
+   },
+   "en": {
+    "titel": "Supplements: nothing pre-filled and nothing by cycle phase",
+    "vorher": "The supplement list came pre-filled, and the app suggested intake by cycle phase.",
+    "jetzt": "Your list only contains what you add yourself. Nothing follows the cycle phase, and iron comes with the note to have your ferritin checked first.",
+    "warum": "We found no evidence for timing supplements by cycle phase. And some things don't belong on a daily list unasked: too much iron isn't harmless, and St John's wort can weaken hormonal contraception."
+   },
+   "es": {
+    "titel": "Suplementos: nada precargado y nada según la fase",
+    "vorher": "La lista de suplementos venía rellenada y la app proponía tomarlos según la fase del ciclo.",
+    "jetzt": "En tu lista solo está lo que añades tú. Nada depende de la fase, y el hierro lleva la nota de medir antes la ferritina.",
+    "warum": "No encontramos pruebas para tomar suplementos según la fase. Y hay cosas que no deben aparecer sin preguntar en una lista diaria: el exceso de hierro no es inocuo y la hierba de San Juan puede debilitar los anticonceptivos hormonales."
+   }
+  },
+  {
+   "id": "eisen-ferritin",
+   "datum": "2026-09-22",
+   "version": "1.5.2",
+   "artikel": "eisen-periode-sport",
+   "quellen": [
+    "pasricha2021",
+    "pengelly2025"
+   ],
+   "de": {
+    "titel": "Eisen: Ferritin statt nur Blutbild",
+    "vorher": "Beim Thema Eisen verwies die App auf ein Blutbild.",
+    "jetzt": "Die App nennt ausdrücklich den Ferritinwert, in allen drei Sprachen.",
+    "warum": "Ein normales Hämoglobin schließt leere Eisenspeicher nicht aus, es fällt erst spät. Bei Sportlerinnen war die Ausdauerleistung schon bei niedrigem Ferritin schlechter."
+   },
+   "en": {
+    "titel": "Iron: ferritin, not just a blood count",
+    "vorher": "On iron, the app pointed to a blood count.",
+    "jetzt": "The app now names the ferritin value explicitly, in all three languages.",
+    "warum": "Normal haemoglobin doesn't rule out empty iron stores; it only drops late. In female athletes, endurance performance was already worse at low ferritin."
+   },
+   "es": {
+    "titel": "Hierro: ferritina, no solo hemograma",
+    "vorher": "Sobre el hierro, la app remitía a un hemograma.",
+    "jetzt": "La app nombra de forma explícita la ferritina, en los tres idiomas.",
+    "warum": "Una hemoglobina normal no descarta reservas de hierro vacías; baja tarde. En deportistas, el rendimiento de resistencia ya era peor con la ferritina baja."
+   }
+  },
+  {
+   "id": "training-phase-auswertung",
+   "datum": "2026-09-08",
+   "version": null,
+   "artikel": null,
+   "quellen": [],
+   "de": {
+    "titel": "Auswertung „Training nach Zyklusphase“ gebaut und wieder entfernt",
+    "vorher": "Geplant war eine Auswertung, in welcher Phase du am häufigsten trainierst.",
+    "jetzt": "Es gibt sie nicht. Wir haben sie am selben Tag wieder herausgenommen.",
+    "warum": "Unsere Prüfung ergab: Bei einem Zyklus von genau 28 Tagen fällt jede Phase immer auf dieselben Wochentage. Die Auswertung hätte bei festem Wochenplan ein Muster gemeldet, das reiner Kalender ist, und mehr Daten hätten den Fehler nur gefestigt."
+   },
+   "en": {
+    "titel": "“Training by cycle phase” analysis built and removed again",
+    "vorher": "The plan was an analysis of the phase in which you train most often.",
+    "jetzt": "It doesn't exist. We took it out again the same day.",
+    "warum": "Our check showed that with a cycle of exactly 28 days, each phase always falls on the same weekdays. With a fixed weekly plan, the analysis would have reported a pattern that is purely the calendar, and more data would only have entrenched the error."
+   },
+   "es": {
+    "titel": "Análisis «entrenamiento por fase» creado y retirado",
+    "vorher": "La idea era analizar en qué fase entrenas más a menudo.",
+    "jetzt": "No existe. Lo quitamos el mismo día.",
+    "warum": "Nuestra comprobación mostró que, con un ciclo de exactamente 28 días, cada fase cae siempre en los mismos días de la semana. Con un plan semanal fijo, el análisis habría mostrado un patrón que es solo el calendario, y más datos solo habrían afianzado el error."
+   }
+  }
+ ]
+}

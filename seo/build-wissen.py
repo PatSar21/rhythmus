@@ -282,7 +282,7 @@ def build_overview() -> None:
     content = (
         f'<div class="kicker">Rhythmus</div><h1>{OVERVIEW["title"]}</h1>'
         f'<p class="lead">{OVERVIEW["lead"]}</p>'
-        f'<div class="cards">{mythen_karte("de")}{cards}</div>'
+        f'<div class="cards">{mythen_karte("de")}{aenderungen_karte("de")}{cards}</div>'
         '<p style="margin-top:30px">Einige Artikel gibt es auch auf Englisch und Spanisch: '
         '<a href="/en/knowledge/" hreflang="en" lang="en">English</a> · '
         '<a href="/es/conocimiento/" hreflang="es" lang="es">Español</a></p>'
@@ -511,7 +511,7 @@ def build_overview_i18n(lang: str) -> None:
     content = (
         f'<div class="kicker">Rhythmus</div><h1>{L["ov_title"]}</h1>'
         f'<p class="lead">{L["ov_lead"]}</p>'
-        f'<div class="cards">{mythen_karte(lang)}{cards}</div>'
+        f'<div class="cards">{mythen_karte(lang)}{aenderungen_karte(lang)}{cards}</div>'
         # Der Verweis aufs Deutsche nur, solange dort noch Artikel ohne Übersetzung stehen.
         + (f'<p style="margin-top:36px">{L["german"]} <a href="/wissen/">{L["german_link"]}</a></p>'
            if len(liste) < len(ARTICLES) else "")
@@ -652,6 +652,132 @@ def mythen_karte(lang: str) -> str:
             f'<p>{M["karte_p"].format(n=len(MYTHEN))}</p><div class="more">{M["karte"]}</div></a>')
 
 
+# -------------------------------------------------- Was wir geändert haben ----
+# Seit dem 30.09.2026: src/content/evidenz-updates.json, dieselbe Datei wie in
+# der App (/themen/aenderungen). Quellen kommen aus wissen.json oder, wo sie nur
+# in der App stehen, aus src/lib/sources.ts.
+
+UPDATES = sorted(json.loads((HERE.parent / "src" / "content" / "evidenz-updates.json").read_text(encoding="utf-8"))["updates"],
+                 key=lambda u: u["datum"], reverse=True)
+
+_SRC_TS = (HERE.parent / "src" / "lib" / "sources.ts").read_text(encoding="utf-8")
+
+
+def quelle_any(sid: str):
+    if sid in SOURCES:
+        return SOURCES[sid]
+    m = re.search(r"\n  " + re.escape(sid) + r': \{\s*authors: "([^"]*)",\s*title: "([^"]*)",\s*publisher: "([^"]*)",\s*url: "([^"]*)"', _SRC_TS)
+    if not m:
+        raise KeyError(sid)
+    return tuple(html.escape(x, quote=False) if i < 3 else x for i, x in enumerate(m.groups()))
+
+
+AENDERUNGEN_SEITE = {
+    "de": {"pfad": "/wissen/aenderungen/", "out": OUT / "aenderungen", "kicker": "Wissen",
+           "title": "Was wir geändert haben – und warum",
+           "meta": "Was wir an Rhythmus geändert haben, weil die Studienlage es verlangt | Rhythmus",
+           "desc": "Jede inhaltliche Änderung an der Zyklus-App Rhythmus mit Datum, Vorher, Jetzt und Begründung – auch Funktionen, die wir nach eigener Prüfung wieder entfernt haben.",
+           "lead": "Wenn neue Studien oder eine eigene Prüfung zeigen, dass etwas in Rhythmus nicht stimmt, ändern wir es und schreiben es hier auf: was vorher war, was jetzt gilt und warum.",
+           "vorher": "Vorher", "jetzt": "Jetzt", "warum": "Warum", "version": "Version", "nie": "nie veröffentlicht",
+           "eigene": "Grund war eine eigene Prüfung.", "mehr": "Mehr dazu:", "quellen": "Quellen", "zur_quelle": "Zur Quelle",
+           "back": "← Alle Beiträge", "karte": "Zu den Änderungen →", "locale": "de-DE",
+           "karte_p": "{n} Änderungen an der App, jede mit Vorher, Jetzt, Begründung und Quelle."},
+    "en": {"pfad": "/en/knowledge/changes/", "out": SPRACHEN["en"]["out"] / "changes", "kicker": "Knowledge",
+           "title": "What we've changed – and why",
+           "meta": "What we've changed in Rhythmus because the evidence called for it | Rhythmus",
+           "desc": "Every content change to the Rhythmus cycle app with date, before, now and reasons – including features we removed again after our own checks.",
+           "lead": "When new studies or our own checks show that something in Rhythmus isn't right, we change it and note it here: what it was before, what applies now and why.",
+           "vorher": "Before", "jetzt": "Now", "warum": "Why", "version": "Version", "nie": "never released",
+           "eigene": "The reason was our own check.", "mehr": "More on this:", "quellen": "Sources", "zur_quelle": "View source",
+           "back": "← All articles", "karte": "See the changes →", "locale": "en-GB",
+           "karte_p": "{n} changes to the app, each with before, now, reasons and sources."},
+    "es": {"pfad": "/es/conocimiento/cambios/", "out": SPRACHEN["es"]["out"] / "cambios", "kicker": "Conocimiento",
+           "title": "Lo que hemos cambiado y por qué",
+           "meta": "Lo que hemos cambiado en Rhythmus porque lo pedían los estudios | Rhythmus",
+           "desc": "Cada cambio de contenido en la app de ciclo Rhythmus con fecha, antes, ahora y motivo, también funciones que retiramos tras comprobarlas.",
+           "lead": "Cuando nuevos estudios o una comprobación propia muestran que algo en Rhythmus no está bien, lo cambiamos y lo anotamos aquí: qué había antes, qué vale ahora y por qué.",
+           "vorher": "Antes", "jetzt": "Ahora", "warum": "Por qué", "version": "Versión", "nie": "nunca publicado",
+           "eigene": "El motivo fue una comprobación propia.", "mehr": "Más información:", "quellen": "Fuentes", "zur_quelle": "Ver fuente",
+           "back": "← Todos los artículos", "karte": "Ver los cambios →", "locale": "es-ES",
+           "karte_p": "{n} cambios en la app, cada uno con antes, ahora, motivo y fuente."},
+}
+
+MONAT_NAME = {"de": MONATE_DE, **MONATE}
+
+
+def datum_lang(iso: str, lang: str) -> str:
+    j, m, t = iso.split("-")
+    name = MONAT_NAME[lang][int(m) - 1]
+    return {"de": f"{int(t)}. {name} {j}", "en": f"{int(t)} {name} {j}", "es": f"{int(t)} de {name} de {j}"}[lang]
+
+
+AENDERUNGEN_CSS = """
+.aend dl{margin-top:10px;display:grid;grid-template-columns:auto 1fr;gap:8px 14px;font-size:15.5px}
+.aend dt{font-size:12px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--soft);padding-top:3px}
+.aend dd{margin:0}
+.aend .kopf{font-size:13px;color:var(--soft)}
+@media (max-width:420px){.aend dl{grid-template-columns:1fr;gap:2px}.aend dd{margin-bottom:8px}}
+"""
+
+
+def build_aenderungen(lang: str) -> None:
+    M = AENDERUNGEN_SEITE[lang]
+    teile = []
+    for u in UPDATES:
+        tx = u[lang]
+        mehr = ""
+        if u["artikel"]:
+            art = _NACH_SLUG[u["artikel"]]
+            f = art["i18n"].get(lang) if lang != "de" else None
+            href = f'/wissen/{art["slug"]}/' if lang == "de" else url_fuer(art["slug"], lang)
+            mehr = f'<p class="mehr">{M["mehr"]} <a href="{href}">{f["title"] if f else art["title"]}</a></p>'
+        if u["quellen"]:
+            rows = []
+            for sid in u["quellen"]:
+                authors, title, publisher, url = quelle_any(sid)
+                if lang != "de":
+                    authors, publisher = quelle_lokal(authors, lang), quelle_lokal(publisher, lang)
+                rows.append(f'<li>{authors}: <em>{title}</em>. {publisher}. '
+                            f'<a href="{url}" rel="noopener nofollow" target="_blank">{M["zur_quelle"]}</a></li>')
+            quellen = f'<details><summary>{M["quellen"]} ({len(rows)})</summary><ol>{"".join(rows)}</ol></details>'
+        else:
+            quellen = f'<p class="mehr">{M["eigene"]}</p>'
+        ver = f'{M["version"]} {u["version"]}' if u["version"] else M["nie"]
+        teile.append(
+            f'<section class="mythos aend" id="{u["id"]}"><p class="kopf">{datum_lang(u["datum"], lang)} · {ver}</p>'
+            f'<h2>{tx["titel"]}</h2><dl><dt>{M["vorher"]}</dt><dd>{tx["vorher"]}</dd>'
+            f'<dt>{M["jetzt"]}</dt><dd>{tx["jetzt"]}</dd><dt>{M["warum"]}</dt><dd>{tx["warum"]}</dd></dl>'
+            f'{mehr}{quellen}</section>'
+        )
+    L = SPRACHEN.get(lang)
+    zeile = " · ".join(f'<a href="{AENDERUNGEN_SEITE[l]["pfad"]}" hreflang="{l}" lang="{l}">{SPRACHNAME[l]}</a>'
+                       for l in AENDERUNGEN_SEITE if l != lang)
+    content = (
+        f'<div class="kicker">{M["kicker"]}</div><h1>{M["title"]}</h1><p class="lead">{M["lead"]}</p>'
+        f'<p class="stand">{AUCH_AUF[lang]} {zeile}</p>'
+        + "".join(teile)
+        + (f'<div class="box"><h2>{L["try_h"]}</h2><p>{L["try_p"]}</p><a class="cta" href="/">{L["open"]}</a></div>' if L else
+           '<div class="box"><h2>Rhythmus ausprobieren</h2><p>Zyklus, Training und Ernährung in einer App. Kostenlos, '
+           'werbefrei, ohne Konto – deine Daten bleiben auf deinem Gerät.</p><a class="cta" href="/">Jetzt öffnen</a></div>')
+        + f'<a class="back" href="{"/wissen/" if lang == "de" else L["base"]}">{M["back"]}</a>'
+    )
+    shell = SHELL if lang == "de" else shell_fuer(lang)
+    canonical = f"{SITE}{M['pfad']}"
+    alt = "\n".join([f'<link rel="alternate" hreflang="{l}" href="{SITE}{X["pfad"]}">' for l, X in AENDERUNGEN_SEITE.items()]
+                    + [f'<link rel="alternate" hreflang="x-default" href="{SITE}{AENDERUNGEN_SEITE["de"]["pfad"]}">'])
+    page = shell.format(meta_title=esc(M["meta"]), description=esc(M["desc"]), canonical=canonical, og_title=esc(M["title"]),
+                        og_type="article", site=SITE, css=CSS + MYTHEN_CSS + AENDERUNGEN_CSS, jsonld="", content=content)
+    page = page.replace(f'<link rel="canonical" href="{canonical}">', f'<link rel="canonical" href="{canonical}">\n{alt}')
+    M["out"].mkdir(parents=True, exist_ok=True)
+    (M["out"] / "index.html").write_text(page, encoding="utf-8")
+
+
+def aenderungen_karte(lang: str) -> str:
+    M = AENDERUNGEN_SEITE[lang]
+    return (f'<a class="card" href="{M["pfad"]}"><h2>{M["title"]}</h2>'
+            f'<p>{M["karte_p"].format(n=len(UPDATES))}</p><div class="more">{M["karte"]}</div></a>')
+
+
 def main() -> None:
     build_overview()
     for art in ARTICLES:
@@ -660,6 +786,8 @@ def main() -> None:
     for lang in MYTHEN_SEITE:
         build_mythen(lang)
         print(f"{MYTHEN_SEITE[lang]['out']}/index.html")
+        build_aenderungen(lang)
+        print(f"{AENDERUNGEN_SEITE[lang]['out']}/index.html")
     for art in ARTICLES:
         print(f"{OUT}/{art['slug']}/index.html")
     for lang in SPRACHEN:

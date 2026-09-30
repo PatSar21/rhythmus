@@ -42,6 +42,7 @@ const BEREICHE: Record<string, Bereich> = {
   "rhythmus:reviewAsked": { label: "Bewertungsfrage gestellt", gruppe: "technik" },
   "rhythmus:updateGeprueft": { label: "Letzte Update-Abfrage", gruppe: "technik" },
   "rhythmus:updateWeggewischt": { label: "Weggewischter Update-Hinweis", gruppe: "technik" },
+  "rhythmus:evidenzGesehen": { label: "Zuletzt gesehene Änderungen", gruppe: "technik" },
   "rhythmus-theme": { label: "Farbschema", gruppe: "technik" },
 };
 

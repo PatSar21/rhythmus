@@ -1346,5 +1346,29 @@
  "← Zyklusbericht": [
   "← Cycle report",
   "← Informe del ciclo"
+ ],
+ "← Was wir geändert haben": [
+  "← What we've changed",
+  "← Lo que hemos cambiado"
+ ],
+ "Version": [
+  "Version",
+  "Versión"
+ ],
+ "Neu": [
+  "New",
+  "Nuevo"
+ ],
+ "neu": [
+  "new",
+  "nuevo"
+ ],
+ "Änderungen mit Begründung und Quelle": [
+  "changes, each with reasons and sources",
+  "cambios con motivo y fuente"
+ ],
+ "Zuletzt gesehene Änderungen": [
+  "Last changes you've seen",
+  "Últimos cambios vistos"
  ]
 }

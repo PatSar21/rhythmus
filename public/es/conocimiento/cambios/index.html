@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lo que hemos cambiado en Rhythmus porque lo pedían los estudios | Rhythmus</title>
+<meta name="description" content="Cada cambio de contenido en la app de ciclo Rhythmus con fecha, antes, ahora y motivo, también funciones que retiramos tras comprobarlas.">
+<link rel="canonical" href="https://rhythmus.app/es/conocimiento/cambios/">
+<link rel="alternate" hreflang="de" href="https://rhythmus.app/wissen/aenderungen/">
+<link rel="alternate" hreflang="en" href="https://rhythmus.app/en/knowledge/changes/">
+<link rel="alternate" hreflang="es" href="https://rhythmus.app/es/conocimiento/cambios/">
+<link rel="alternate" hreflang="x-default" href="https://rhythmus.app/wissen/aenderungen/">
+<meta name="theme-color" content="#faf3ec">
+<link rel="icon" type="image/png" href="/favicon.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="stylesheet" href="/fonts/fonts.css">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Rhythmus">
+<meta property="og:locale" content="es_ES">
+<meta property="og:url" content="https://rhythmus.app/es/conocimiento/cambios/">
+<meta property="og:title" content="Lo que hemos cambiado y por qué">
+<meta property="og:description" content="Cada cambio de contenido en la app de ciclo Rhythmus con fecha, antes, ahora y motivo, también funciones que retiramos tras comprobarlas.">
+<meta property="og:image" content="https://rhythmus.app/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Lo que hemos cambiado y por qué">
+<meta name="twitter:description" content="Cada cambio de contenido en la app de ciclo Rhythmus con fecha, antes, ahora y motivo, también funciones que retiramos tras comprobarlas.">
+<meta name="twitter:image" content="https://rhythmus.app/og-image.png">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+:root{
+  --bg:#faf3ec; --card:#fffdfb; --ink:#4a3b5c; --soft:#8a7d97;
+  --coral:#e8768c; --orange:#f5b860; --blue:#6fa8c4; --purple:#8b7ba8;
+  --line:rgba(74,59,92,.12); --warnbg:rgba(245,184,96,.14);
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --bg:#14101a; --card:#1e1826; --ink:#f3eef7; --soft:#a99cb6;
+    --line:rgba(243,238,247,.14); --warnbg:rgba(245,184,96,.10);
+  }
+}
+html{-webkit-text-size-adjust:100%}
+body{background:var(--bg);color:var(--ink);font-family:Poppins,-apple-system,BlinkMacSystemFont,
+     "Segoe UI",sans-serif;line-height:1.65;-webkit-font-smoothing:antialiased}
+.wrap{max-width:720px;margin:0 auto;padding:0 22px}
+header{border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;
+             padding-top:16px;padding-bottom:16px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink)}
+.brand img{width:34px;height:34px;border-radius:50%}
+.brand span{font-weight:600;font-size:17px;letter-spacing:.2px}
+.cta{display:inline-block;background:var(--coral);color:#fff;text-decoration:none;
+     font-weight:500;font-size:14px;padding:9px 16px;border-radius:99px;white-space:nowrap}
+main{padding:40px 0 8px}
+.kicker{font-size:12.5px;font-weight:600;letter-spacing:.10em;text-transform:uppercase;
+        color:var(--coral);margin-bottom:12px}
+h1{font-size:clamp(27px,5.2vw,38px);line-height:1.22;font-weight:600;letter-spacing:-.4px}
+.lead{margin-top:18px;font-size:17.5px;color:var(--soft);line-height:1.6}
+.stand{margin-top:8px;font-size:13px;color:var(--soft)}
+article h2{font-size:21px;font-weight:600;margin-top:38px;letter-spacing:-.2px}
+article p{margin-top:15px;font-size:16.5px}
+article ul{margin-top:15px;padding-left:20px}
+article li{margin-top:9px;font-size:16.5px}
+article strong{font-weight:600}
+.warn{margin-top:22px;background:var(--warnbg);border-left:3px solid var(--orange);
+      border-radius:0 12px 12px 0;padding:15px 18px;font-size:15.5px}
+.sources{margin-top:46px;border-top:1px solid var(--line);padding-top:26px}
+.sources h2{font-size:13px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;
+            color:var(--soft);margin:0}
+.sources ol{margin-top:14px;padding-left:19px}
+.sources li{margin-top:12px;font-size:13.5px;line-height:1.55;color:var(--soft)}
+.sources a{color:var(--purple)}
+.box{margin-top:40px;background:var(--card);border:1px solid var(--line);border-radius:18px;
+     padding:24px}
+.box h2{margin:0;font-size:19px;font-weight:600}
+.box p{margin-top:10px;font-size:15.5px;color:var(--soft)}
+.box .cta{margin-top:18px}
+.cards{margin-top:34px;display:grid;gap:16px}
+.card{display:block;background:var(--card);border:1px solid var(--line);border-radius:18px;
+      padding:22px;text-decoration:none;color:inherit}
+.card h2{font-size:19px;font-weight:600;line-height:1.3}
+.card p{margin-top:9px;font-size:15px;color:var(--soft)}
+.card .more{margin-top:14px;font-size:14px;font-weight:500;color:var(--coral)}
+.back{display:inline-block;margin-top:44px;font-size:14.5px;color:var(--purple);
+      text-decoration:none}
+footer{margin-top:56px;border-top:1px solid var(--line);padding:26px 0 44px;
+       font-size:13.5px;color:var(--soft)}
+footer nav{display:flex;flex-wrap:wrap;gap:8px 18px}
+footer a{color:var(--soft)}
+footer .fine{margin-top:14px;line-height:1.55}
+a{color:var(--purple)}
+
+.urteil{display:inline-block;font-size:11.5px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;
+        padding:4px 10px;border-radius:8px}
+.u-stimmt{background:rgba(47,122,79,.12);color:#2f7a4f}
+.u-teils{background:rgba(245,184,96,.2);color:#8a520f}
+.u-nicht_belegt{background:rgba(26,111,192,.1);color:#1a6fc0}
+.u-stimmt_nicht{background:rgba(200,64,95,.1);color:#a8324f}
+@media (prefers-color-scheme: dark){
+  .u-stimmt{color:#7cc89a}.u-teils{color:#f5c47a}.u-nicht_belegt{color:#6fb0ee}.u-stimmt_nicht{color:#f39ab0}
+}
+.mythos{margin-top:18px;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px 22px}
+.mythos h2{margin-top:10px;font-size:18px;font-weight:600;line-height:1.4}
+.mythos p{margin-top:8px;font-size:15.5px}
+.mythos .mehr{font-size:14px;color:var(--soft)}
+.mythos details{margin-top:10px;font-size:13.5px;color:var(--soft)}
+.mythos summary{cursor:pointer}
+.mythos ol{margin-top:8px;padding-left:19px}
+.mythos li{margin-top:8px;line-height:1.5}
+.erkl{margin-top:22px;font-size:14.5px;color:var(--soft)}
+
+.aend dl{margin-top:10px;display:grid;grid-template-columns:auto 1fr;gap:8px 14px;font-size:15.5px}
+.aend dt{font-size:12px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--soft);padding-top:3px}
+.aend dd{margin:0}
+.aend .kopf{font-size:13px;color:var(--soft)}
+@media (max-width:420px){.aend dl{grid-template-columns:1fr;gap:2px}.aend dd{margin-bottom:8px}}
+</style>
+
+</head>
+<body>
+<header><div class="wrap">
+  <a class="brand" href="/"><img src="/logo-mark.png" alt=""><span>rhythmus</span></a>
+  <a class="cta" href="/">Abrir la app</a>
+</div></header>
+<main><div class="wrap">
+<div class="kicker">Conocimiento</div><h1>Lo que hemos cambiado y por qué</h1><p class="lead">Cuando nuevos estudios o una comprobación propia muestran que algo en Rhythmus no está bien, lo cambiamos y lo anotamos aquí: qué había antes, qué vale ahora y por qué.</p><p class="stand">También en: <a href="/wissen/aenderungen/" hreflang="de" lang="de">Deutsch</a> · <a href="/en/knowledge/changes/" hreflang="en" lang="en">English</a></p><section class="mythos aend" id="training-phase-anweisungen"><p class="kopf">28 de septiembre de 2026 · Versión 1.6.0</p><h2>Ya no hay instrucciones de entrenamiento por fase del ciclo</h2><dl><dt>Antes</dt><dd>Los textos de cada fase recomendaban qué entrenar en cada mitad del ciclo, por ejemplo más peso en la primera.</dd><dt>Ahora</dt><dd>Cada fase muestra lo que sabe la investigación, con valoración y fuente. Tu plan semanal se queda como lo configuraste; lo que manda es tu registro diario.</dd><dt>Por qué</dt><dd>Un ensayo aleatorizado de 2026 puso a prueba el entrenamiento por fases: todas las variantes ganaron lo mismo. Una revisión de 2025 vio la fuerza casi igual a lo largo del ciclo, y otro estudio de 2026 vio más peso en la motivación del día que en la fase.</dd></dl><p class="mehr">Más información: <a href="/es/conocimiento/entrenamiento-segun-ciclo-evidencia/">Entrenamiento según el ciclo: qué está demostrado de verdad</a></p><details><summary>Fuentes (3)</summary><ol><li>D'Souza, A. C., Van Every, D. W., Bhinder, A. et al. (2026): <em>Menstrual Cycle Phase Does Not Influence Training-Induced Muscle Hypertrophy or Strength: A Randomized Controlled Trial</em>. Medicine &amp; Science in Sports &amp; Exercise 58(10), 2255&ndash;2273. <a href="https://pubmed.ncbi.nlm.nih.gov/42160459/" rel="noopener nofollow" target="_blank">Ver fuente</a></li><li>Schlie, J., Krassowski, V. &amp; Schmidt, A. (2025): <em>Effects of menstrual cycle phases on athletic performance and related physiological outcomes: a systematic review of studies using high methodological standards</em>. Journal of Applied Physiology 139(3), 650&ndash;667. <a href="https://pubmed.ncbi.nlm.nih.gov/40695607/" rel="noopener nofollow" target="_blank">Ver fuente</a></li><li>Munteanu, G., Halson, S. L., Huynh, M. et al. (2026): <em>The Effect of Menstrual Cycle Phase, Symptoms, Motivation, and Readiness to Perform on Resistance Training Performance</em>. Sports Medicine 56(9), 2325&ndash;2339. <a href="https://pubmed.ncbi.nlm.nih.gov/42177355/" rel="noopener nofollow" target="_blank">Ver fuente</a></li></ol></details></section><section class="mythos aend" id="protein-dge"><p class="kopf">28 de septiembre de 2026 · Versión 1.6.0</p><h2>Objetivo de proteína según la DGE en vez de 1,7 a 2,0 g para todas</h2><dl><dt>Antes</dt><dd>La app fijaba para todas un objetivo de 1,7 a 2,0 g de proteína por kilo de peso.</dd><dt>Ahora</dt><dd>El objetivo sigue los valores de referencia de la Sociedad Alemana de Nutrición: 0,8 g por kilo, 1,0 g a partir de los 65. El rango de la ISSN, de 1,4 a 2,0 g, aparece al lado como nota para quien entrena fuerza con regularidad.</dd><dt>Por qué</dt><dd>Según la ISSN, el rango más alto es para quien entrena, y su base de datos en mujeres es escasa: la mayoría de los estudios se hicieron con hombres. Como objetivo para todas no estaba respaldado.</dd></dl><p class="mehr">Más información: <a href="/es/conocimiento/proteina-mujeres-entrenamiento-fuerza/">¿Cuánta proteína necesitas si entrenas?</a></p><details><summary>Fuentes (3)</summary><ol><li>Sociedad Alemana de Nutrición (DGE) (valores de referencia, 2017): <em>Referenzwerte für die Nährstoffzufuhr: Protein</em>. DGE. <a href="https://www.dge.de/wissenschaft/referenzwerte/protein/" rel="noopener nofollow" target="_blank">Ver fuente</a></li><li>Jäger, R. et al. (2017): <em>International Society of Sports Nutrition Position Stand: Protein and Exercise</em>. Journal of the International Society of Sports Nutrition 14, 20. <a href="https://pubmed.ncbi.nlm.nih.gov/28642676/" rel="noopener nofollow" target="_blank">Ver fuente</a></li><li>Sims, S. T., Kerksick, C. M., Smith-Ryan, A. E. et al. (2023): <em>International Society of Sports Nutrition Position Stand: Nutritional Concerns of the Female Athlete</em>. Journal of the International Society of Sports Nutrition 20(1). <a href="https://pubmed.ncbi.nlm.nih.gov/37221858/" rel="noopener nofollow" target="_blank">Ver fuente</a></li></ol></details></section><section class="mythos aend" id="lebensphasen-sachtexte"><p class="kopf">28 de septiembre de 2026 · Versión 1.6.0</p><h2>Etapas vitales: recomendaciones ajustadas a las fuentes</h2><dl><dt>Antes</dt><dd>Entre otras cosas, decían fuerza cuatro veces por semana, de 1200 a 1500 mg de calcio y 300 kcal más en el embarazo a partir del segundo trimestre.</dd><dt>Ahora</dt><dd>Los textos recogen lo que dicen la OMS y la Sociedad Alemana de Nutrición: fuerza dos o más días, 1000 mg de calcio y, en el embarazo, unas 250 kcal más en el segundo trimestre y 500 en el tercero.</dd><dt>Por qué</dt><dd>Las cifras antiguas no correspondían a ninguna recomendación actual. Revisando frase por frase, las sustituimos por los valores que dan de verdad esos organismos.</dd></dl><details><summary>Fuentes (3)</summary><ol><li>Bull, F. C., Al-Ansari, S. S., Biddle, S. et al. (2020): <em>World Health Organization 2020 guidelines on physical activity and sedentary behaviour</em>. British Journal of Sports Medicine 54(24), 1451–1462. <a href="https://pubmed.ncbi.nlm.nih.gov/33239350/" rel="noopener nofollow" target="_blank">Ver fuente</a></li><li>Sociedad Alemana de Nutrición (DGE) (valores de referencia, 2013): <em>Referenzwerte für die Nährstoffzufuhr: Calcium</em>. DGE. <a href="https://www.dge.de/wissenschaft/referenzwerte/calcium/" rel="noopener nofollow" target="_blank">Ver fuente</a></li><li>Sociedad Alemana de Nutrición (DGE) (valores de referencia, 2015): <em>Referenzwerte für die Nährstoffzufuhr: Energie</em>. DGE. <a href="https://www.dge.de/wissenschaft/referenzwerte/energie/" rel="noopener nofollow" target="_blank">Ver fuente</a></li></ol></details></section><section class="mythos aend" id="dein-muster"><p class="kopf">28 de septiembre de 2026 · Versión 1.6.0</p><h2>«Tu patrón» sustituye a «Lo que destaca»</h2><dl><dt>Antes</dt><dd>La app señalaba la fase con menos energía y los síntomas que se acumulaban en una fase después de pocos días.</dd><dt>Ahora</dt><dd>«Tu patrón» solo señala lo que se repite en el mismo punto del ciclo, descuenta el día de la semana y tiene que confirmarse dos veces seguidas.</dd><dt>Por qué</dt><dd>En una simulación propia, el método antiguo se inventaba un patrón en el 84 a 91 % de las usuarias, aunque no hubiera relación real. La ISSN aconseja a las deportistas observar sus propios patrones, pero entonces el análisis tiene que distinguir el azar de la señal.</dd></dl><p class="mehr">Más información: <a href="/es/conocimiento/entrenamiento-segun-ciclo-evidencia/">Entrenamiento según el ciclo: qué está demostrado de verdad</a></p><details><summary>Fuentes (1)</summary><ol><li>Sims, S. T., Kerksick, C. M., Smith-Ryan, A. E. et al. (2023): <em>International Society of Sports Nutrition Position Stand: Nutritional Concerns of the Female Athlete</em>. Journal of the International Society of Sports Nutrition 20(1). <a href="https://pubmed.ncbi.nlm.nih.gov/37221858/" rel="noopener nofollow" target="_blank">Ver fuente</a></li></ol></details></section><section class="mythos aend" id="supplemente-keine-automatik"><p class="kopf">24 de septiembre de 2026 · Versión 1.5.5</p><h2>Suplementos: nada precargado y nada según la fase</h2><dl><dt>Antes</dt><dd>La lista de suplementos venía rellenada y la app proponía tomarlos según la fase del ciclo.</dd><dt>Ahora</dt><dd>En tu lista solo está lo que añades tú. Nada depende de la fase, y el hierro lleva la nota de medir antes la ferritina.</dd><dt>Por qué</dt><dd>No encontramos pruebas para tomar suplementos según la fase. Y hay cosas que no deben aparecer sin preguntar en una lista diaria: el exceso de hierro no es inocuo y la hierba de San Juan puede debilitar los anticonceptivos hormonales.</dd></dl><details><summary>Fuentes (1)</summary><ol><li>National Institutes of Health, Office of Dietary Supplements: <em>Iron — Fact Sheet for Health Professionals</em>. NIH ODS. <a href="https://ods.od.nih.gov/factsheets/Iron-HealthProfessional/" rel="noopener nofollow" target="_blank">Ver fuente</a></li></ol></details></section><section class="mythos aend" id="eisen-ferritin"><p class="kopf">22 de septiembre de 2026 · Versión 1.5.2</p><h2>Hierro: ferritina, no solo hemograma</h2><dl><dt>Antes</dt><dd>Sobre el hierro, la app remitía a un hemograma.</dd><dt>Ahora</dt><dd>La app nombra de forma explícita la ferritina, en los tres idiomas.</dd><dt>Por qué</dt><dd>Una hemoglobina normal no descarta reservas de hierro vacías; baja tarde. En deportistas, el rendimiento de resistencia ya era peor con la ferritina baja.</dd></dl><p class="mehr">Más información: <a href="/es/conocimiento/hierro-regla-deporte/">Hierro, regla y deporte: primero medir, después tomar</a></p><details><summary>Fuentes (2)</summary><ol><li>Pasricha, S.-R., Tye-Din, J., Muckenthaler, M. U. &amp; Swinkels, D. W. (2021): <em>Iron deficiency</em>. The Lancet 397(10270), 233&ndash;248. <a href="https://pubmed.ncbi.nlm.nih.gov/33285139/" rel="noopener nofollow" target="_blank">Ver fuente</a></li><li>Pengelly, M., Pumpa, K., Pyne, D. B. &amp; Etxebarria, N. (2025): <em>Iron deficiency, supplementation, and sports performance in female athletes: A systematic review</em>. Journal of Sport and Health Science 14, 101009. <a href="https://pubmed.ncbi.nlm.nih.gov/39536912/" rel="noopener nofollow" target="_blank">Ver fuente</a></li></ol></details></section><section class="mythos aend" id="training-phase-auswertung"><p class="kopf">8 de septiembre de 2026 · nunca publicado</p><h2>Análisis «entrenamiento por fase» creado y retirado</h2><dl><dt>Antes</dt><dd>La idea era analizar en qué fase entrenas más a menudo.</dd><dt>Ahora</dt><dd>No existe. Lo quitamos el mismo día.</dd><dt>Por qué</dt><dd>Nuestra comprobación mostró que, con un ciclo de exactamente 28 días, cada fase cae siempre en los mismos días de la semana. Con un plan semanal fijo, el análisis habría mostrado un patrón que es solo el calendario, y más datos solo habrían afianzado el error.</dd></dl><p class="mehr">El motivo fue una comprobación propia.</p></section><div class="box"><h2>Prueba Rhythmus</h2><p>Ciclo, entrenamiento y alimentación en una app. Gratis, sin publicidad y sin cuenta: tus datos se quedan en tu dispositivo.</p><a class="cta" href="/">Abrir ahora</a></div><a class="back" href="/es/conocimiento/">← Todos los artículos</a>
+</div></main>
+<footer><div class="wrap">
+  <nav>
+    <a href="/">Inicio</a>
+    <a href="/es/conocimiento/">Conocimiento</a>
+    <a href="/hilfe">Ayuda</a>
+    <a href="/datenschutz">Privacidad (en alemán)</a>
+    <a href="/impressum">Aviso legal (en alemán)</a>
+    <a href="mailto:contact@rhythmus.app">Contacto</a>
+  </nav>
+  <p class="fine">Rhythmus es gratuito y sin publicidad. El contenido de esta página no sustituye el consejo médico.</p>
+</div></footer>
+</body>
+</html>
