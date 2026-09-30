@@ -1,0 +1,117 @@
+================================================================================
+APP STORE — Version 1.8.0 (Build 38)                   Stand: 30.09.2026
+================================================================================
+
+BUILD
+  IPA:     ~/Desktop/Rhythmus-1.8.0-build38.ipa   (15.332.323 Bytes)
+  Archiv:  Xcode → Window → Organizer → „Rhythmus 1.8.0 (38)“
+           → Distribute App → App Store Connect → Upload
+           (oder die IPA mit Transporter hochladen)
+  Signatur: Apple Distribution: Patrick Sarpen (QGN239VM76)
+
+LAGE BEI APPLE (vor dem Einreichen prüfen)
+  live        1.6.0 (App-Store-Abfrage am 30.09.2026)
+  eingereicht 1.7.0 (Build 37)
+
+  FALL A  1.7.0 wird freigegeben → neue Version 1.8.0 anlegen, Text A
+  FALL B  1.7.0 noch in Prüfung und 1.8.0 soll stattdessen raus →
+          1.7.0 aus der Prüfung nehmen, 1.8.0 anlegen, Build 38 zuweisen,
+          Text B (trägt 1.7.0 mit). Build 37 bleibt dann ungenutzt.
+
+  Beide Wege: den Build der Version zuweisen UND „Zur Prüfung einreichen“.
+
+SCREENSHOTS  unverändert von 1.7.0.
+
+================================================================================
+NEUERUNGEN, TEXT A — 1.7.0 ist schon live
+================================================================================
+
+--- Deutsch ---
+
+Die nächste Periode steht jetzt als Spanne da, berechnet aus deinen eigenen Zyklen.
+
+Eigene Experimente: Prüfe an dir selbst Fragen wie „Schlafe ich besser ohne Koffein nach 14 Uhr?“
+
+Unter Wissen: ein Mythen-Check mit 31 Behauptungen und Quellen und eine Liste, was wir geändert haben und warum.
+
+Der Zyklusbericht schlägt Fragen für den Arzttermin vor. Unter Profil siehst du alles, was die App über dich gespeichert hat.
+
+Für die Perimenopause: passende Symptome und ehrlichere Vorhersagen.
+
+
+--- Englisch (UK/US) ---
+
+Your next period now shows as a range, calculated from your own cycles.
+
+Your own experiments: test questions like “Do I sleep better without caffeine after 2 pm?” on yourself.
+
+Under Knowledge: a myth check with 31 claims and sources, and a list of what we've changed and why.
+
+The cycle report suggests questions for your appointment. Under Profile you can see everything the app has stored about you.
+
+For perimenopause: matching symptoms and more honest predictions.
+
+
+--- Spanisch ---
+
+Tu próxima regla aparece ahora como un rango, calculado a partir de tus propios ciclos.
+
+Tus propios experimentos: pon a prueba preguntas como «¿Duermo mejor sin cafeína después de las 14 h?».
+
+En Saber: mitos a prueba, 31 afirmaciones con fuentes, y una lista de lo que hemos cambiado y por qué.
+
+El informe del ciclo propone preguntas para tu consulta. En Perfil ves todo lo que la app ha guardado sobre ti.
+
+Para la perimenopausia: síntomas adecuados y predicciones más honestas.
+
+
+================================================================================
+NEUERUNGEN, TEXT B — noch 1.6.0 live
+================================================================================
+
+--- Deutsch ---
+
+Neues Design mit Rezeptfotos, 21 Gerichten pro Woche und Training zum Abhaken.
+
+Der Zyklusbericht als PDF, jetzt mit Fragen für den Arzttermin. Die nächste Periode steht als Spanne aus deinen eigenen Zyklen da.
+
+Neu: eigene Experimente, ein Mythen-Check mit 31 Behauptungen und Quellen und eine Liste, was wir geändert haben und warum. Unter Profil siehst du alles, was die App über dich gespeichert hat.
+
+Für die Perimenopause: passende Symptome und ehrlichere Vorhersagen.
+
+
+--- Englisch (UK/US) ---
+
+A new design with recipe photos, 21 dishes a week and training you can tick off.
+
+The cycle report as a PDF, now with questions for your appointment. Your next period shows as a range from your own cycles.
+
+New: your own experiments, a myth check with 31 claims and sources, and a list of what we've changed and why. Under Profile you can see everything the app has stored about you.
+
+For perimenopause: matching symptoms and more honest predictions.
+
+
+--- Spanisch ---
+
+Nuevo diseño con fotos de recetas, 21 platos por semana y entrenamiento para marcar.
+
+El informe del ciclo en PDF, ahora con preguntas para tu consulta. Tu próxima regla aparece como un rango según tus propios ciclos.
+
+Nuevo: tus propios experimentos, mitos a prueba con 31 afirmaciones y fuentes, y una lista de lo que hemos cambiado y por qué. En Perfil ves todo lo que la app ha guardado sobre ti.
+
+Para la perimenopausia: síntomas adecuados y predicciones más honestas.
+
+
+================================================================================
+WERBETEXT — max. 170 Zeichen, lässt sich ohne neue Prüfung ändern
+Gezählt: de 138, en 131, es 136 Zeichen.
+================================================================================
+
+--- Deutsch ---
+Neu: Mythen-Check mit Quellen, Fragen für deinen Arzttermin und eine Seite, die zeigt, was die App über dich weiß. Alles auf deinem Gerät.
+
+--- Englisch ---
+New: a myth check with sources, questions for your appointment and a page showing what the app knows about you. All on your device.
+
+--- Spanisch ---
+Nuevo: mitos a prueba con fuentes, preguntas para tu consulta y una página que muestra lo que la app sabe de ti. Todo en tu dispositivo.
