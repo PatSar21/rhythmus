@@ -21,6 +21,21 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://rhythmus.app/wissen/mythen-check/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://rhythmus.app/en/knowledge/myth-check/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://rhythmus.app/es/conocimiento/mitos/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://rhythmus.app/wissen/kostenlose-zyklus-app-ohne-werbung/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>

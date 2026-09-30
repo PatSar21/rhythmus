@@ -2432,6 +2432,14 @@ const DE_EN: Record<string, string> = {
   "z. B. Mittagspause draußen": "e.g. Lunch break outdoors",
   "In mindestens einem Zyklus fehlen Einträge im Zeitfenster oder außerhalb.": "In at least one cycle there are no entries inside or outside the time window.",
   "Es braucht mindestens 8 bewertete Tage mit und 8 ohne.": "It needs at least 8 rated days with and 8 without.",
+  "Mythen-Check": "Myth check",
+  "← Mythen-Check": "← Myth check",
+  "Behauptungen, jede mit Quelle": "claims, each with a source",
+  "verbreitete Behauptungen, geprüft mit Quelle": "common claims, checked against sources",
+  "Behauptung suchen": "Search claims",
+  "Urteil": "Verdict",
+  "Keine Behauptung passt zu deiner Suche.": "No claim matches your search.",
+  "Zum Artikel": "Read the article",
 };
 
 /** Deutsch → Spanisch. Aufbau wie DE_EN; fehlt ein Eintrag, bleibt der deutsche Text stehen. */
@@ -4970,6 +4978,14 @@ const DE_ES: Record<string, string> = {
   "z. B. Mittagspause draußen": "p. ej., Salir a comer fuera",
   "In mindestens einem Zyklus fehlen Einträge im Zeitfenster oder außerhalb.": "En al menos un ciclo faltan anotaciones dentro o fuera del periodo.",
   "Es braucht mindestens 8 bewertete Tage mit und 8 ohne.": "Hacen falta al menos 8 días valorados con y 8 sin.",
+  "Mythen-Check": "Mitos a prueba",
+  "← Mythen-Check": "← Mitos a prueba",
+  "Behauptungen, jede mit Quelle": "afirmaciones, cada una con su fuente",
+  "verbreitete Behauptungen, geprüft mit Quelle": "afirmaciones frecuentes, contrastadas con fuentes",
+  "Behauptung suchen": "Buscar afirmación",
+  "Urteil": "Veredicto",
+  "Keine Behauptung passt zu deiner Suche.": "Ninguna afirmación coincide con tu búsqueda.",
+  "Zum Artikel": "Ver el artículo",
 };
 
 const UNIT_EN: Record<string, string> = {

@@ -282,7 +282,7 @@ def build_overview() -> None:
     content = (
         f'<div class="kicker">Rhythmus</div><h1>{OVERVIEW["title"]}</h1>'
         f'<p class="lead">{OVERVIEW["lead"]}</p>'
-        f'<div class="cards">{cards}</div>'
+        f'<div class="cards">{mythen_karte("de")}{cards}</div>'
         '<p style="margin-top:30px">Einige Artikel gibt es auch auf Englisch und Spanisch: '
         '<a href="/en/knowledge/" hreflang="en" lang="en">English</a> · '
         '<a href="/es/conocimiento/" hreflang="es" lang="es">Español</a></p>'
@@ -511,7 +511,7 @@ def build_overview_i18n(lang: str) -> None:
     content = (
         f'<div class="kicker">Rhythmus</div><h1>{L["ov_title"]}</h1>'
         f'<p class="lead">{L["ov_lead"]}</p>'
-        f'<div class="cards">{cards}</div>'
+        f'<div class="cards">{mythen_karte(lang)}{cards}</div>'
         # Der Verweis aufs Deutsche nur, solange dort noch Artikel ohne Übersetzung stehen.
         + (f'<p style="margin-top:36px">{L["german"]} <a href="/wissen/">{L["german_link"]}</a></p>'
            if len(liste) < len(ARTICLES) else "")
@@ -527,11 +527,139 @@ def build_overview_i18n(lang: str) -> None:
     (L["out"] / "index.html").write_text(page, encoding="utf-8")
 
 
+# ------------------------------------------------------- Mythen-Check ----
+# Seit dem 30.09.2026: src/content/mythen.json, dieselbe Datei wie in der App.
+# Jede Antwort gibt nur wieder, was im verlinkten Artikel mit derselben Quelle
+# steht (geprüft in src/lib/mythen.test.ts).
+
+MYTHEN = json.loads((HERE.parent / "src" / "content" / "mythen.json").read_text(encoding="utf-8"))["mythen"]
+
+MYTHEN_SEITE = {
+    "de": {"pfad": "/wissen/mythen-check/", "out": OUT / "mythen-check", "kicker": "Wissen",
+           "title": "Mythen-Check: Zyklus, Training, Frauengesundheit",
+           "meta": "Mythen-Check: Was an Zyklus-Mythen dran ist – mit Quellen | Rhythmus",
+           "desc": "Eisprung an Tag 14, kein Sport während der Periode, Training nach Zyklusphase: {n} verbreitete Behauptungen, jede mit Urteil und Quelle.",
+           "lead": "{n} Behauptungen, die man oft hört – geprüft an den Studien und Leitlinien, auf die sich unsere Artikel stützen. Wo es mehr zu sagen gibt, steht es im verlinkten Artikel.",
+           "labels": {"stimmt": "Stimmt", "teils": "Teilweise", "nicht_belegt": "Nicht belegt", "stimmt_nicht": "Stimmt nicht"},
+           "erkl": "„Stimmt“ und „Stimmt nicht“ heißt: Die Quellen sprechen klar dafür oder dagegen. „Teilweise“: Ein Kern ist richtig, die Behauptung geht darüber hinaus. „Nicht belegt“: Die Studien zeigen den behaupteten Nutzen nicht.",
+           "mehr": "Mehr dazu:", "quellen": "Quellen", "zur_quelle": "Zur Quelle", "anf": ("„", "“"),
+           "back": "← Alle Beiträge", "karte": "Zum Mythen-Check →",
+           "karte_p": "{n} verbreitete Behauptungen zu Zyklus, Training und Frauengesundheit – jede mit Urteil und Quelle."},
+    "en": {"pfad": "/en/knowledge/myth-check/", "out": SPRACHEN["en"]["out"] / "myth-check", "kicker": "Knowledge",
+           "title": "Myth check: cycle, training, women's health",
+           "meta": "Myth check: what's true about common cycle myths – with sources | Rhythmus",
+           "desc": "Ovulation on day 14, no exercise on your period, training by cycle phase: {n} common claims, each with a verdict and a source.",
+           "lead": "{n} claims you hear a lot, checked against the studies and guidelines our articles are built on. Where there's more to say, it's in the linked article.",
+           "labels": {"stimmt": "True", "teils": "Partly", "nicht_belegt": "Not supported", "stimmt_nicht": "False"},
+           "erkl": "“True” and “False” mean the sources clearly support or contradict the claim. “Partly”: there's something to it, but the claim goes further. “Not supported”: the studies don't show the claimed benefit.",
+           "mehr": "More on this:", "quellen": "Sources", "zur_quelle": "View source", "anf": ("“", "”"),
+           "back": "← All articles", "karte": "Go to the myth check →",
+           "karte_p": "{n} common claims about cycles, training and women's health, each with a verdict and a source."},
+    "es": {"pfad": "/es/conocimiento/mitos/", "out": SPRACHEN["es"]["out"] / "mitos", "kicker": "Conocimiento",
+           "title": "Mitos a prueba: ciclo, entrenamiento y salud de la mujer",
+           "meta": "Mitos a prueba: qué hay de cierto en los mitos del ciclo, con fuentes | Rhythmus",
+           "desc": "Ovulación el día 14, nada de deporte con la regla, entrenar según la fase: {n} afirmaciones frecuentes, cada una con veredicto y fuente.",
+           "lead": "{n} afirmaciones que se oyen a menudo, contrastadas con los estudios y guías en los que se basan nuestros artículos. Donde hay más que decir, está en el artículo enlazado.",
+           "labels": {"stimmt": "Cierto", "teils": "En parte", "nicht_belegt": "Sin pruebas", "stimmt_nicht": "Falso"},
+           "erkl": "«Cierto» y «Falso» significan que las fuentes respaldan o contradicen claramente la afirmación. «En parte»: hay algo de verdad, pero la afirmación va más allá. «Sin pruebas»: los estudios no muestran el beneficio que se afirma.",
+           "mehr": "Más información:", "quellen": "Fuentes", "zur_quelle": "Ver fuente", "anf": ("«", "»"),
+           "back": "← Todos los artículos", "karte": "Ver los mitos →",
+           "karte_p": "{n} afirmaciones frecuentes sobre el ciclo, el entrenamiento y la salud de la mujer, cada una con veredicto y fuente."},
+}
+
+MYTHEN_CSS = """
+.urteil{display:inline-block;font-size:11.5px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;
+        padding:4px 10px;border-radius:8px}
+.u-stimmt{background:rgba(47,122,79,.12);color:#2f7a4f}
+.u-teils{background:rgba(245,184,96,.2);color:#8a520f}
+.u-nicht_belegt{background:rgba(26,111,192,.1);color:#1a6fc0}
+.u-stimmt_nicht{background:rgba(200,64,95,.1);color:#a8324f}
+@media (prefers-color-scheme: dark){
+  .u-stimmt{color:#7cc89a}.u-teils{color:#f5c47a}.u-nicht_belegt{color:#6fb0ee}.u-stimmt_nicht{color:#f39ab0}
+}
+.mythos{margin-top:18px;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px 22px}
+.mythos h2{margin-top:10px;font-size:18px;font-weight:600;line-height:1.4}
+.mythos p{margin-top:8px;font-size:15.5px}
+.mythos .mehr{font-size:14px;color:var(--soft)}
+.mythos details{margin-top:10px;font-size:13.5px;color:var(--soft)}
+.mythos summary{cursor:pointer}
+.mythos ol{margin-top:8px;padding-left:19px}
+.mythos li{margin-top:8px;line-height:1.5}
+.erkl{margin-top:22px;font-size:14.5px;color:var(--soft)}
+"""
+
+
+def mythen_alternates() -> str:
+    z = [f'<link rel="alternate" hreflang="{l}" href="{SITE}{M["pfad"]}">' for l, M in MYTHEN_SEITE.items()]
+    z.append(f'<link rel="alternate" hreflang="x-default" href="{SITE}{MYTHEN_SEITE["de"]["pfad"]}">')
+    return "\n".join(z)
+
+
+def build_mythen(lang: str) -> None:
+    M = MYTHEN_SEITE[lang]
+    n = len(MYTHEN)
+    eintraege = []
+    for m in MYTHEN:
+        tx = m[lang]
+        art = _NACH_SLUG[m["artikel"]]
+        f = art["i18n"].get(lang) if lang != "de" else None
+        titel = f["title"] if f else art["title"]
+        href = f'/wissen/{art["slug"]}/' if lang == "de" else url_fuer(art["slug"], lang)
+        quellen = []
+        for sid in m["quellen"]:
+            authors, title, publisher, url = SOURCES[sid]
+            if lang != "de":
+                authors, publisher = quelle_lokal(authors, lang), quelle_lokal(publisher, lang)
+            quellen.append(f'<li>{authors}: <em>{title}</em>. {publisher}. '
+                           f'<a href="{url}" rel="noopener nofollow" target="_blank">{M["zur_quelle"]}</a></li>')
+        eintraege.append(
+            f'<section class="mythos" id="{m["id"]}">'
+            f'<span class="urteil u-{m["urteil"]}">{M["labels"][m["urteil"]]}</span>'
+            f'<h2>{M["anf"][0]}{tx["behauptung"]}{M["anf"][1]}</h2>'
+            f'<p>{tx["antwort"]}</p>'
+            f'<p class="mehr">{M["mehr"]} <a href="{href}">{titel}</a></p>'
+            f'<details><summary>{M["quellen"]} ({len(quellen)})</summary><ol>{"".join(quellen)}</ol></details>'
+            "</section>"
+        )
+    L = SPRACHEN.get(lang)
+    zeile = " · ".join(
+        f'<a href="{MYTHEN_SEITE[l]["pfad"]}" hreflang="{l}" lang="{l}">{SPRACHNAME[l]}</a>' for l in MYTHEN_SEITE if l != lang)
+    content = (
+        f'<div class="kicker">{M["kicker"]}</div><h1>{M["title"]}</h1>'
+        f'<p class="lead">{M["lead"].format(n=n)}</p>'
+        f'<p class="stand">{AUCH_AUF[lang]} {zeile}</p>'
+        f'<p class="erkl">{M["erkl"]}</p>'
+        + "".join(eintraege)
+        + (f'<div class="box"><h2>{L["try_h"]}</h2><p>{L["try_p"]}</p><a class="cta" href="/">{L["open"]}</a></div>' if L else
+           '<div class="box"><h2>Rhythmus ausprobieren</h2><p>Zyklus, Training und Ernährung in einer App. Kostenlos, '
+           'werbefrei, ohne Konto – deine Daten bleiben auf deinem Gerät.</p><a class="cta" href="/">Jetzt öffnen</a></div>')
+        + f'<a class="back" href="{"/wissen/" if lang == "de" else L["base"]}">{M["back"]}</a>'
+    )
+    shell = SHELL if lang == "de" else shell_fuer(lang)
+    canonical = f"{SITE}{M['pfad']}"
+    page = shell.format(
+        meta_title=esc(M["meta"]), description=esc(M["desc"].format(n=n)), canonical=canonical,
+        og_title=esc(M["title"]), og_type="article", site=SITE, css=CSS + MYTHEN_CSS, jsonld="", content=content,
+    )
+    page = page.replace(f'<link rel="canonical" href="{canonical}">', f'<link rel="canonical" href="{canonical}">\n{mythen_alternates()}')
+    M["out"].mkdir(parents=True, exist_ok=True)
+    (M["out"] / "index.html").write_text(page, encoding="utf-8")
+
+
+def mythen_karte(lang: str) -> str:
+    M = MYTHEN_SEITE[lang]
+    return (f'<a class="card" href="{M["pfad"]}"><h2>{M["title"]}</h2>'
+            f'<p>{M["karte_p"].format(n=len(MYTHEN))}</p><div class="more">{M["karte"]}</div></a>')
+
+
 def main() -> None:
     build_overview()
     for art in ARTICLES:
         build_article(art)
     print(f"{OUT}/index.html")
+    for lang in MYTHEN_SEITE:
+        build_mythen(lang)
+        print(f"{MYTHEN_SEITE[lang]['out']}/index.html")
     for art in ARTICLES:
         print(f"{OUT}/{art['slug']}/index.html")
     for lang in SPRACHEN:

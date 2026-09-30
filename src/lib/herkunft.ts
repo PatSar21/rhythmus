@@ -20,6 +20,7 @@ const BEKANNTE_HERKUNFT: Record<string, string> = {
   "/sport": "← Training",
   "/supplemente": "← Supplemente",
   "/themen": "← Wissen",
+  "/themen/mythen": "← Mythen-Check",
   "/kalender": "← Kalender",
   "/zyklus?tab=kalender": "← Kalender",
   "/zyklus?tab=verlauf": "← Zyklus",

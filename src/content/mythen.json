@@ -1,0 +1,639 @@
+{
+ "mythen": [
+  {
+   "id": "training-nach-phase",
+   "urteil": "nicht_belegt",
+   "artikel": "zyklusbasiertes-training-evidenz",
+   "quellen": [
+    "dsouza2026"
+   ],
+   "de": {
+    "behauptung": "Wer nach Zyklusphase trainiert, baut mehr Muskeln auf.",
+    "antwort": "Eine randomisierte Studie von 2026 hat genau das getestet. Alle trainierten Varianten legten gleich stark an Muskelmasse und Kraft zu, egal ob das meiste Volumen in der ersten oder der zweiten Zyklushälfte lag. Entscheidend war die Trainingsmenge insgesamt."
+   },
+   "en": {
+    "behauptung": "Training by cycle phase builds more muscle.",
+    "antwort": "A randomised trial from 2026 tested exactly this. Every trained variant gained the same amount of muscle and strength, whether most of the volume fell in the first or the second half of the cycle. What mattered was the total amount of training."
+   },
+   "es": {
+    "behauptung": "Entrenar según la fase del ciclo aumenta más la masa muscular.",
+    "antwort": "Un ensayo aleatorizado de 2026 lo puso a prueba. Todas las variantes entrenadas ganaron la misma masa muscular y fuerza, tanto si el mayor volumen caía en la primera como en la segunda mitad del ciclo. Lo que contó fue la cantidad total de entrenamiento."
+   }
+  },
+  {
+   "id": "staerker-erste-haelfte",
+   "urteil": "nicht_belegt",
+   "artikel": "zyklusbasiertes-training-evidenz",
+   "quellen": [
+    "schlie2025",
+    "munteanu2026"
+   ],
+   "de": {
+    "behauptung": "In der ersten Zyklushälfte bist du stärker.",
+    "antwort": "Eine Übersicht von 2025, die nur Studien mit gemessenen Hormonwerten auswertete, fand Maximal- und Explosivkraft über den Zyklus weitgehend gleich. Eine Studie von 2026 sah nur minimale Unterschiede nach Phase. Deutlich mehr hing daran, wie motiviert die Frauen am jeweiligen Tag waren."
+   },
+   "en": {
+    "behauptung": "You're stronger in the first half of your cycle.",
+    "antwort": "A 2025 review that only included studies with measured hormone levels found maximal and explosive strength largely unchanged across the cycle. A 2026 study saw only minimal differences by phase. How motivated the women felt on the day mattered much more."
+   },
+   "es": {
+    "behauptung": "En la primera mitad del ciclo tienes más fuerza.",
+    "antwort": "Una revisión de 2025 que solo incluyó estudios con hormonas medidas encontró que la fuerza máxima y explosiva apenas cambia a lo largo del ciclo. Un estudio de 2026 vio diferencias mínimas según la fase. Pesó mucho más lo motivadas que estaban las mujeres ese día."
+   }
+  },
+  {
+   "id": "kein-sport-periode",
+   "urteil": "stimmt_nicht",
+   "artikel": "training-waehrend-der-periode",
+   "quellen": [
+    "schlie2025",
+    "britton2026"
+   ],
+   "de": {
+    "behauptung": "Während der Periode solltest du keinen Sport machen.",
+    "antwort": "Aus den Studien spricht nichts dagegen. Maximal- und Explosivkraft bleiben an den Blutungstagen weitgehend gleich, und beim maximalen Sauerstoffverbrauch fand eine Meta-Analyse von 2026 keinen signifikanten Unterschied. An einem Tag mit Krämpfen leichter zu machen, bleibt trotzdem eine gute Entscheidung, nur eben über den Tag und nicht über den Zyklus."
+   },
+   "en": {
+    "behauptung": "You shouldn't exercise during your period.",
+    "antwort": "The studies give no reason not to. Maximal and explosive strength stay largely the same on bleeding days, and a 2026 meta-analysis found no significant difference in maximal oxygen uptake. Taking it easier on a day with cramps is still a fine choice. It's a decision about the day, not about the cycle."
+   },
+   "es": {
+    "behauptung": "Durante la regla no deberías hacer deporte.",
+    "antwort": "Los estudios no dan motivos para evitarlo. La fuerza máxima y explosiva se mantiene casi igual los días de sangrado, y un metaanálisis de 2026 no encontró diferencias significativas en el consumo máximo de oxígeno. Bajar el ritmo un día con calambres sigue siendo buena idea, pero es una decisión sobre el día, no sobre el ciclo."
+   }
+  },
+  {
+   "id": "eisprung-tag-14",
+   "urteil": "stimmt_nicht",
+   "artikel": "wie-lang-ist-ein-normaler-zyklus",
+   "quellen": [
+    "sohda2017",
+    "clevelandLuteal"
+   ],
+   "de": {
+    "behauptung": "Der Eisprung ist an Tag 14.",
+    "antwort": "Das setzt einen festen 28-Tage-Zyklus voraus, und selbst dann trifft es nur bei einem Teil der Frauen zu. Große Mengen von Tracking-Daten zeigen eine erhebliche Streuung, zwischen Personen und bei derselben Person. Besser schätzt man vom Beginn der nächsten Periode rückwärts, weil die zweite Zyklushälfte stabiler ist als die erste."
+   },
+   "en": {
+    "behauptung": "Ovulation happens on day 14.",
+    "antwort": "That assumes a fixed 28-day cycle, and even then it only holds for some women. Large amounts of tracking data show a wide spread, both between people and within the same person. A better estimate counts back from the start of the next period, because the second half of the cycle is more stable than the first."
+   },
+   "es": {
+    "behauptung": "La ovulación es el día 14.",
+    "antwort": "Eso supone un ciclo fijo de 28 días, y aun así solo se cumple en parte de las mujeres. Grandes cantidades de datos de seguimiento muestran una gran dispersión, entre personas y en la misma persona. Se estima mejor contando hacia atrás desde el inicio de la siguiente regla, porque la segunda mitad del ciclo es más estable que la primera."
+   }
+  },
+  {
+   "id": "zyklus-28-tage",
+   "urteil": "stimmt_nicht",
+   "artikel": "wie-lang-ist-ein-normaler-zyklus",
+   "quellen": [
+    "acogCycle",
+    "sohda2017"
+   ],
+   "de": {
+    "behauptung": "Ein normaler Zyklus dauert 28 Tage.",
+    "antwort": "Als unauffällig gelten etwa 21 bis 35 Tage. Auch bei derselben Person schwankt die Länge von Monat zu Monat, das ist die Regel und nicht die Ausnahme. Einmal 26 und einmal 31 Tage ist kein Befund."
+   },
+   "en": {
+    "behauptung": "A normal cycle is 28 days long.",
+    "antwort": "Cycles of roughly 21 to 35 days count as normal. Length also varies from month to month in the same person; that's the rule, not the exception. 26 days one month and 31 the next is not a finding."
+   },
+   "es": {
+    "behauptung": "Un ciclo normal dura 28 días.",
+    "antwort": "Se consideran normales los ciclos de unos 21 a 35 días. La duración también varía de un mes a otro en la misma persona; es lo habitual, no la excepción. Un mes 26 días y otro 31 no es ningún hallazgo."
+   }
+  },
+  {
+   "id": "lutealphase-14",
+   "urteil": "teils",
+   "artikel": "lutealphase-was-passiert",
+   "quellen": [
+    "clevelandLuteal"
+   ],
+   "de": {
+    "behauptung": "Die zweite Zyklushälfte dauert immer 14 Tage.",
+    "antwort": "Rund vierzehn Tage sind typisch, der normale Bereich liegt laut Cleveland Clinic bei etwa zehn bis siebzehn Tagen. Sie schwankt aber deutlich weniger als die erste Hälfte. Deshalb rechnen Zyklus-Apps den Eisprung von der nächsten Periode aus zurück."
+   },
+   "en": {
+    "behauptung": "The second half of the cycle always lasts 14 days.",
+    "antwort": "About fourteen days is typical; Cleveland Clinic gives a normal range of roughly ten to seventeen. It does vary much less than the first half, though. That's why cycle apps count ovulation back from the next period."
+   },
+   "es": {
+    "behauptung": "La segunda mitad del ciclo siempre dura 14 días.",
+    "antwort": "Lo típico son unos catorce días; la Cleveland Clinic da un rango normal de unos diez a diecisiete. Eso sí, varía mucho menos que la primera mitad. Por eso las apps de ciclo calculan la ovulación hacia atrás desde la siguiente regla."
+   }
+  },
+  {
+   "id": "zunahme-fett",
+   "urteil": "stimmt_nicht",
+   "artikel": "wassereinlagerungen-vor-der-periode",
+   "quellen": [
+    "clevelandLuteal",
+    "acogCycle"
+   ],
+   "de": {
+    "behauptung": "Was du vor der Periode zunimmst, ist Fett.",
+    "antwort": "In der zweiten Zyklushälfte hält der Körper vermehrt Wasser zurück. Für mehr Körperfett innerhalb weniger Tage wäre ein erheblicher Energieüberschuss nötig. Wie stark das ausfällt, ist von Frau zu Frau sehr verschieden."
+   },
+   "en": {
+    "behauptung": "The weight you gain before your period is fat.",
+    "antwort": "In the second half of the cycle the body holds on to more water. Gaining body fat within a few days would take a large energy surplus. How much water you retain varies a lot from woman to woman."
+   },
+   "es": {
+    "behauptung": "El peso que ganas antes de la regla es grasa.",
+    "antwort": "En la segunda mitad del ciclo el cuerpo retiene más agua. Ganar grasa en pocos días exigiría un gran exceso de energía. Cuánta agua se retiene varía mucho de una mujer a otra."
+   }
+  },
+  {
+   "id": "mehr-hunger-vorher",
+   "urteil": "stimmt",
+   "artikel": "heisshunger-vor-der-periode",
+   "quellen": [
+    "tucker2025"
+   ],
+   "de": {
+    "behauptung": "Vor der Periode isst man mehr.",
+    "antwort": "Eine Meta-Analyse aus 15 Datensätzen mit 330 Teilnehmerinnen fand in der zweiten Zyklushälfte im Mittel 168 kcal mehr pro Tag. Der Hunger ist also real und keine Willensschwäche. Die Zahl ist ein Durchschnitt, dein eigener Wert kann deutlich daneben liegen."
+   },
+   "en": {
+    "behauptung": "People eat more before their period.",
+    "antwort": "A meta-analysis of 15 data sets with 330 participants found an average of 168 kcal more per day in the second half of the cycle. So the hunger is real and not a lack of willpower. The number is an average; yours can be quite different."
+   },
+   "es": {
+    "behauptung": "Antes de la regla se come más.",
+    "antwort": "Un metaanálisis de 15 conjuntos de datos con 330 participantes encontró de media 168 kcal más al día en la segunda mitad del ciclo. El hambre es real y no falta de voluntad. La cifra es una media; la tuya puede ser bastante distinta."
+   }
+  },
+  {
+   "id": "periode-weg-form",
+   "urteil": "stimmt_nicht",
+   "artikel": "periode-bleibt-aus-sport",
+   "quellen": [
+    "sims2023",
+    "nhsMissedPeriods"
+   ],
+   "de": {
+    "behauptung": "Bleibt die Periode beim Training aus, zeigt das gute Form.",
+    "antwort": "Oft steckt dahinter, dass über längere Zeit zu wenig Energie für Training und Grundumsatz da ist, im Sport RED-S genannt. Das ist ein Warnsignal, kein Leistungsnachweis. Bleibt die Periode drei Monate oder länger aus, gehört das in die gynäkologische Praxis, auch wenn du dich gut fühlst."
+   },
+   "en": {
+    "behauptung": "If your period stops while training, you're in great shape.",
+    "antwort": "Often it means there hasn't been enough energy for training and basic needs over a longer period, known in sport as RED-S. It's a warning sign, not proof of fitness. If your period has been gone for three months or longer, see a gynaecologist, even if you feel fine."
+   },
+   "es": {
+    "behauptung": "Si la regla desaparece al entrenar, es señal de buena forma.",
+    "antwort": "A menudo significa que durante un tiempo no ha habido energía suficiente para el entrenamiento y las necesidades básicas; en el deporte se llama RED-S. Es una señal de alarma, no una prueba de rendimiento. Si la regla lleva tres meses o más sin venir, consulta en ginecología aunque te encuentres bien."
+   }
+  },
+  {
+   "id": "periode-weg-eisen",
+   "urteil": "stimmt_nicht",
+   "artikel": "eisen-periode-sport",
+   "quellen": [
+    "sims2023",
+    "odsIron"
+   ],
+   "de": {
+    "behauptung": "Die Periode bleibt aus, weil Eisen fehlt.",
+    "antwort": "Meist ist die Reihenfolge andersherum: Eine starke Blutung kostet Eisen, ein Eisenmangel lässt die Blutung aber nicht verschwinden. Bleibt die Periode aus, steckt deutlich häufiger zu wenig verfügbare Energie dahinter. Wer dann zum Eisenpräparat greift, behandelt in der Regel das Falsche."
+   },
+   "en": {
+    "behauptung": "Your period stops because you're low on iron.",
+    "antwort": "It's usually the other way round: heavy bleeding costs iron, but iron deficiency doesn't make bleeding stop. When a period goes missing, too little available energy is a far more common cause. Reaching for iron tablets then usually treats the wrong thing."
+   },
+   "es": {
+    "behauptung": "La regla desaparece por falta de hierro.",
+    "antwort": "Suele ser al revés: un sangrado abundante hace perder hierro, pero la falta de hierro no hace que desaparezca el sangrado. Cuando falta la regla, la causa mucho más frecuente es la falta de energía disponible. Tomar hierro en ese caso suele tratar lo que no es."
+   }
+  },
+  {
+   "id": "eisen-auf-verdacht",
+   "urteil": "stimmt_nicht",
+   "artikel": "eisen-periode-sport",
+   "quellen": [
+    "odsIron",
+    "pasricha2021"
+   ],
+   "de": {
+    "behauptung": "Bei Müdigkeit schadet es nicht, einfach Eisen zu nehmen.",
+    "antwort": "Müdigkeit hat viele mögliche Ursachen, und zu viel Eisen ist nicht harmlos. Magen-Darm-Beschwerden sind häufig, und einen Überschuss wird der Körper nicht wirksam wieder los. Erst messen lassen, die Menge legt die Ärztin fest."
+   },
+   "en": {
+    "behauptung": "If you're tired, taking iron can't hurt.",
+    "antwort": "Tiredness has many possible causes, and too much iron isn't harmless. Stomach and gut complaints are common, and the body has no effective way to get rid of an excess. Get tested first and let your doctor set the dose."
+   },
+   "es": {
+    "behauptung": "Si estás cansada, tomar hierro no hace daño.",
+    "antwort": "El cansancio tiene muchas causas posibles y el exceso de hierro no es inocuo. Las molestias digestivas son frecuentes y el cuerpo no tiene una forma eficaz de eliminar lo que sobra. Primero hazte un análisis y deja que la dosis la fije tu médica."
+   }
+  },
+  {
+   "id": "blutbild-normal",
+   "urteil": "stimmt_nicht",
+   "artikel": "eisenmangel-ohne-blutarmut",
+   "quellen": [
+    "pasricha2021",
+    "galetti2021"
+   ],
+   "de": {
+    "behauptung": "Ein normales Blutbild schließt Eisenmangel aus.",
+    "antwort": "Das Hämoglobin fällt erst, wenn die Speicher schon leer sind. Den Füllstand zeigt das Ferritin. In einer Studie mit über 1.000 jungen Frauen begann der Körper schon unter etwa 50 µg/l, mehr Eisen aufzunehmen. Wo die Grenze genau liegt, ist umstritten."
+   },
+   "en": {
+    "behauptung": "A normal blood count rules out iron deficiency.",
+    "antwort": "Haemoglobin only drops once the stores are already empty. Ferritin shows how full they are. In a study of more than 1,000 young women, the body started absorbing more iron once ferritin fell below about 50 µg/l. Exactly where the cut-off lies is disputed."
+   },
+   "es": {
+    "behauptung": "Un hemograma normal descarta la falta de hierro.",
+    "antwort": "La hemoglobina solo baja cuando las reservas ya están vacías. Lo lleno que están lo indica la ferritina. En un estudio con más de 1.000 mujeres jóvenes, el cuerpo empezó a absorber más hierro por debajo de unos 50 µg/l. Dónde está exactamente el límite es discutido."
+   }
+  },
+  {
+   "id": "starke-blutung-eisen",
+   "urteil": "stimmt",
+   "artikel": "starke-regelblutung-wann-zu-viel",
+   "quellen": [
+    "munro2023",
+    "nhsHeavyPeriods"
+   ],
+   "de": {
+    "behauptung": "Eine starke Regelblutung kann zu Eisenmangel führen.",
+    "antwort": "Sie ist einer der Hauptgründe für Eisenmangel bei Frauen, mit und ohne Blutarmut. Eine Übersicht von 2023 beschreibt, dass beides oft als normal abgetan wird, von Betroffenen genauso wie in Arztpraxen."
+   },
+   "en": {
+    "behauptung": "Heavy periods can lead to iron deficiency.",
+    "antwort": "They're one of the main causes of iron deficiency in women, with or without anaemia. A 2023 review describes how both are often brushed off as normal, by women themselves and in doctors' surgeries alike."
+   },
+   "es": {
+    "behauptung": "Una regla abundante puede causar falta de hierro.",
+    "antwort": "Es una de las principales causas de falta de hierro en las mujeres, con o sin anemia. Una revisión de 2023 describe que ambas cosas se suelen quitar importancia, tanto las propias afectadas como en las consultas."
+   }
+  },
+  {
+   "id": "starke-blutung-harmlos",
+   "urteil": "stimmt_nicht",
+   "artikel": "starke-regelblutung-wann-zu-viel",
+   "quellen": [
+    "comishen2025"
+   ],
+   "de": {
+    "behauptung": "Hinter einer starken Blutung steckt so gut wie nie etwas.",
+    "antwort": "Eine Meta-Analyse von 2025 mit über 41.000 Patientinnen fand bei 30 % eine Störung der Blutgerinnung, bei Jugendlichen bei 39 %. Starke Blutungen, die dein Leben einschränken oder schon länger bestehen, gehören ärztlich abgeklärt."
+   },
+   "en": {
+    "behauptung": "There's almost never anything behind heavy bleeding.",
+    "antwort": "A 2025 meta-analysis of more than 41,000 patients found a bleeding disorder in 30 %, and in 39 % of adolescents. Heavy bleeding that disrupts your life or has gone on for a while should be checked by a doctor."
+   },
+   "es": {
+    "behauptung": "Detrás de un sangrado abundante casi nunca hay nada.",
+    "antwort": "Un metaanálisis de 2025 con más de 41.000 pacientes encontró un trastorno de la coagulación en el 30 %, y en el 39 % de las adolescentes. Un sangrado abundante que te limita o que dura desde hace tiempo debe revisarlo un médico."
+   }
+  },
+  {
+   "id": "regelschmerz-normal",
+   "urteil": "stimmt_nicht",
+   "artikel": "endometriose-symptome-diagnose",
+   "quellen": [
+    "whoEndometriose",
+    "decorte2025"
+   ],
+   "de": {
+    "behauptung": "Starke Regelschmerzen sind normal.",
+    "antwort": "Schmerzen, die dich regelmäßig aus Schule, Arbeit oder Training werfen oder bei denen Schmerzmittel nicht reichen, sind kein normales Maß. Dahinter kann Endometriose stecken. Laut WHO vergehen bis zur Diagnose im Schnitt 4 bis 12 Jahre."
+   },
+   "en": {
+    "behauptung": "Severe period pain is normal.",
+    "antwort": "Pain that regularly keeps you from school, work or training, or that painkillers don't touch, is not a normal amount. Endometriosis can be behind it. According to the WHO, diagnosis takes 4 to 12 years on average."
+   },
+   "es": {
+    "behauptung": "Un dolor de regla fuerte es normal.",
+    "antwort": "Un dolor que te aparta a menudo de clase, del trabajo o del entrenamiento, o que no cede con analgésicos, no es normal. Puede haber una endometriosis detrás. Según la OMS, el diagnóstico tarda de media entre 4 y 12 años."
+   }
+  },
+  {
+   "id": "endometriose-op",
+   "urteil": "stimmt_nicht",
+   "artikel": "endometriose-symptome-diagnose",
+   "quellen": [
+    "whoEndometriose",
+    "burghaus2026"
+   ],
+   "de": {
+    "behauptung": "Endometriose lässt sich nur mit einer Operation feststellen.",
+    "antwort": "Laut WHO lässt sie sich auch anhand der Beschwerden und mit Ultraschall oder MRT erkennen, und eine Behandlung kann ohne vorherige Operation beginnen. Die deutschsprachige Leitlinie von 2025 setzt bei der Untersuchung vor allem auf den Ultraschall durch die Scheide."
+   },
+   "en": {
+    "behauptung": "Endometriosis can only be diagnosed with surgery.",
+    "antwort": "According to the WHO it can also be identified from symptoms and imaging such as ultrasound or MRI, and treatment can start without surgery first. The 2025 German-language guideline puts transvaginal ultrasound at the centre of the examination."
+   },
+   "es": {
+    "behauptung": "La endometriosis solo se diagnostica con cirugía.",
+    "antwort": "Según la OMS también se puede identificar por los síntomas y con ecografía o resonancia, y el tratamiento puede empezar sin operar antes. La guía en lengua alemana de 2025 pone la ecografía transvaginal en el centro de la exploración."
+   }
+  },
+  {
+   "id": "pmds-einbildung",
+   "urteil": "stimmt_nicht",
+   "artikel": "pmds-mehr-als-pms",
+   "quellen": [
+    "reilly2024"
+   ],
+   "de": {
+    "behauptung": "PMDS bildet man sich ein.",
+    "antwort": "PMDS ist seit 2013 als eigene psychische Diagnose anerkannt. Eine Meta-Analyse von 2024 mit gut 50.000 Teilnehmerinnen kommt bei bestätigter Diagnose auf 3,2 %. Bestätigt ist sie, wenn die Beschwerden über zwei Zyklen fortlaufend notiert wurden."
+   },
+   "en": {
+    "behauptung": "PMDD is all in your head.",
+    "antwort": "PMDD has been recognised as a mental health diagnosis in its own right since 2013. A 2024 meta-analysis of about 50,000 participants puts it at 3.2 % when the diagnosis was confirmed. It counts as confirmed once symptoms have been recorded daily over two cycles."
+   },
+   "es": {
+    "behauptung": "El TDPM son imaginaciones.",
+    "antwort": "El TDPM está reconocido como diagnóstico psiquiátrico propio desde 2013. Un metaanálisis de 2024 con unas 50.000 participantes lo sitúa en el 3,2 % cuando el diagnóstico estaba confirmado. Se confirma cuando los síntomas se han anotado a diario durante dos ciclos."
+   }
+  },
+  {
+   "id": "stimmung-immer-pmds",
+   "urteil": "stimmt_nicht",
+   "artikel": "pmds-mehr-als-pms",
+   "quellen": [
+    "nolan2022"
+   ],
+   "de": {
+    "behauptung": "Wenn die Stimmung vor der Periode kippt, ist das immer PMDS.",
+    "antwort": "Bei manchen verstärken sich die Beschwerden einer bestehenden Erkrankung wie Depression, Panikstörung oder Essstörung vor der Periode, verschwinden danach aber nicht. Eine Übersicht von 2022 fand dafür bei mehreren psychischen Erkrankungen deutliche Hinweise. Das ist keine PMDS und wird anders behandelt."
+   },
+   "en": {
+    "behauptung": "If your mood crashes before your period, it's always PMDD.",
+    "antwort": "For some people, symptoms of an existing condition such as depression, panic disorder or an eating disorder get worse before the period but don't go away afterwards. A 2022 review found clear signs of this across several mental health conditions. That isn't PMDD, and it's treated differently."
+   },
+   "es": {
+    "behauptung": "Si el ánimo se hunde antes de la regla, siempre es TDPM.",
+    "antwort": "En algunas personas, los síntomas de un trastorno ya existente, como depresión, trastorno de pánico o de la conducta alimentaria, empeoran antes de la regla pero no desaparecen después. Una revisión de 2022 encontró indicios claros en varios trastornos. Eso no es TDPM y se trata de otra forma."
+   }
+  },
+  {
+   "id": "wechseljahre-50",
+   "urteil": "stimmt_nicht",
+   "artikel": "perimenopause-anzeichen",
+   "quellen": [
+    "nhsMenopause"
+   ],
+   "de": {
+    "behauptung": "Die Wechseljahre beginnen mit 50 und sind nach ein, zwei Jahren vorbei.",
+    "antwort": "Meist betreffen sie Frauen zwischen 45 und 55, sie können aber auch früher kommen. Die Beschwerden halten meist sieben bis neun Jahre an, manchmal länger, und verändern sich in dieser Zeit."
+   },
+   "en": {
+    "behauptung": "Menopause starts at 50 and is over in a year or two.",
+    "antwort": "It usually affects women between 45 and 55, but can come earlier. Symptoms typically last seven to nine years, sometimes longer, and change along the way."
+   },
+   "es": {
+    "behauptung": "La menopausia empieza a los 50 y pasa en uno o dos años.",
+    "antwort": "Suele llegar entre los 45 y los 55, pero puede adelantarse. Los síntomas duran normalmente de siete a nueve años, a veces más, y van cambiando con el tiempo."
+   }
+  },
+  {
+   "id": "peri-nicht-schwanger",
+   "urteil": "stimmt_nicht",
+   "artikel": "perimenopause-anzeichen",
+   "quellen": [
+    "nhsMenopause"
+   ],
+   "de": {
+    "behauptung": "In der Perimenopause kann man nicht mehr schwanger werden.",
+    "antwort": "Schwanger werden ist noch möglich. Der NHS rät, weiter zu verhüten: ab 50 bis ein Jahr nach der letzten Periode, zwischen 40 und 49 bis zwei Jahre danach."
+   },
+   "en": {
+    "behauptung": "You can't get pregnant during perimenopause.",
+    "antwort": "Pregnancy is still possible. The NHS advises continuing contraception: from 50, until one year after your last period; between 40 and 49, until two years after it."
+   },
+   "es": {
+    "behauptung": "En la perimenopausia ya no te puedes quedar embarazada.",
+    "antwort": "El embarazo todavía es posible. El NHS recomienda seguir usando anticonceptivos: a partir de los 50, hasta un año después de la última regla; entre los 40 y los 49, hasta dos años después."
+   }
+  },
+  {
+   "id": "inkontinenz-sprungsport",
+   "urteil": "stimmt_nicht",
+   "artikel": "beckenboden-inkontinenz-sport",
+   "quellen": [
+    "dominguez2026"
+   ],
+   "de": {
+    "behauptung": "Urinverlust beim Sport betrifft nur Sprungsportarten.",
+    "antwort": "Eine Auswertung von 2026 mit 32 Studien und über 4.600 Sportlerinnen zwischen 18 und 45 fand keinen deutlichen Unterschied zwischen Sportarten, auch nicht zwischen solchen mit und ohne Sprünge. Am klarsten hing die Häufigkeit mit der Trainingsmenge zusammen."
+   },
+   "en": {
+    "behauptung": "Leaking urine during sport only happens in jumping sports.",
+    "antwort": "A 2026 analysis of 32 studies with more than 4,600 female athletes aged 18 to 45 found no clear difference between sports, including between those with and without jumping. Frequency was most clearly linked to training volume."
+   },
+   "es": {
+    "behauptung": "Las pérdidas de orina en el deporte solo pasan en deportes con saltos.",
+    "antwort": "Un análisis de 2026 con 32 estudios y más de 4.600 deportistas de 18 a 45 años no encontró diferencias claras entre deportes, tampoco entre los que tienen saltos y los que no. Lo que más se relacionó con la frecuencia fue el volumen de entrenamiento."
+   }
+  },
+  {
+   "id": "beckenboden-hilft",
+   "urteil": "stimmt",
+   "artikel": "beckenboden-inkontinenz-sport",
+   "quellen": [
+    "dumoulin2018",
+    "haysmith2024"
+   ],
+   "de": {
+    "behauptung": "Beckenbodentraining hilft gegen Blasenschwäche.",
+    "antwort": "Laut einer Cochrane-Übersicht von 2018 kann gezieltes Beckenbodentraining Harninkontinenz heilen oder bessern. Eine weitere Cochrane-Übersicht von 2024 hält fest, dass die internationale Fachkonsultation es als erste Therapie empfiehlt."
+   },
+   "en": {
+    "behauptung": "Pelvic floor training helps with bladder leakage.",
+    "antwort": "According to a 2018 Cochrane review, targeted pelvic floor training can cure or improve urinary incontinence. Another Cochrane review from 2024 notes that the international consultation recommends it as first-line treatment."
+   },
+   "es": {
+    "behauptung": "El entrenamiento del suelo pélvico ayuda con las pérdidas de orina.",
+    "antwort": "Según una revisión Cochrane de 2018, el entrenamiento específico del suelo pélvico puede curar o mejorar la incontinencia urinaria. Otra revisión Cochrane de 2024 recoge que la consulta internacional lo recomienda como primer tratamiento."
+   }
+  },
+  {
+   "id": "rueckbildung-fuer-alle",
+   "urteil": "nicht_belegt",
+   "artikel": "beckenboden-inkontinenz-sport",
+   "quellen": [
+    "woodley2020"
+   ],
+   "de": {
+    "behauptung": "Ein Beckenbodenprogramm nach der Geburt beugt bei allen Blasenschwäche vor.",
+    "antwort": "Als allgemeines Programm für alle nach der Geburt bringt es laut Cochrane kaum etwas. Früh in der Schwangerschaft begonnen, senkt es bei Frauen ohne Beschwerden wahrscheinlich das Risiko, gegen Ende der Schwangerschaft und danach Urin zu verlieren."
+   },
+   "en": {
+    "behauptung": "A pelvic floor programme after birth prevents leakage for everyone.",
+    "antwort": "As a general programme for everyone after birth, it makes little difference according to Cochrane. Started early in pregnancy, it probably lowers the risk of leakage late in pregnancy and afterwards for women without symptoms."
+   },
+   "es": {
+    "behauptung": "Un programa de suelo pélvico tras el parto previene las pérdidas en todas.",
+    "antwort": "Como programa general para todas después del parto, apenas aporta según Cochrane. Empezado pronto en el embarazo, probablemente reduce el riesgo de pérdidas al final del embarazo y después en mujeres sin síntomas."
+   }
+  },
+  {
+   "id": "sex-schmerz-aushalten",
+   "urteil": "stimmt_nicht",
+   "artikel": "schmerzen-beim-sex",
+   "quellen": [
+    "morin2021"
+   ],
+   "de": {
+    "behauptung": "Schmerzen beim Sex muss man eben aushalten.",
+    "antwort": "Dafür gibt es Ursachen, die sich behandeln lassen. In einer randomisierten Studie mit 212 Frauen mit provozierter Vestibulodynie senkte Physiotherapie die Schmerzen beim Sex deutlicher als eine betäubende Salbe. Wenn Sex wiederholt wehtut, ist das ein Grund für einen Termin."
+   },
+   "en": {
+    "behauptung": "Pain during sex is something you just have to put up with.",
+    "antwort": "It has causes that can be treated. In a randomised trial of 212 women with provoked vestibulodynia, physiotherapy reduced pain during sex more than a numbing cream. If sex keeps hurting, that's reason enough to make an appointment."
+   },
+   "es": {
+    "behauptung": "El dolor en las relaciones sexuales hay que aguantarlo.",
+    "antwort": "Tiene causas que se pueden tratar. En un ensayo aleatorizado con 212 mujeres con vestibulodinia provocada, la fisioterapia redujo el dolor más que una crema anestésica. Si el sexo duele una y otra vez, es motivo suficiente para pedir cita."
+   }
+  },
+  {
+   "id": "sex-nach-geburt",
+   "urteil": "stimmt_nicht",
+   "artikel": "schmerzen-beim-sex",
+   "quellen": [
+    "banaei2021"
+   ],
+   "de": {
+    "behauptung": "Nach der Geburt sind Schmerzen beim Sex nach ein paar Wochen vorbei.",
+    "antwort": "Eine Meta-Analyse mit über 11.000 Frauen fand sie bei 42 % zwei Monate nach der Geburt und bei 22 % noch zwischen sechs und zwölf Monaten. Meist wird es mit der Zeit besser, aber nicht bei allen."
+   },
+   "en": {
+    "behauptung": "After giving birth, pain during sex goes away within a few weeks.",
+    "antwort": "A meta-analysis of more than 11,000 women found it in 42 % two months after birth and still in 22 % between six and twelve months. It usually improves over time, but not for everyone."
+   },
+   "es": {
+    "behauptung": "Tras el parto, el dolor en las relaciones desaparece en pocas semanas.",
+    "antwort": "Un metaanálisis con más de 11.000 mujeres lo encontró en el 42 % a los dos meses del parto y todavía en el 22 % entre los seis y los doce meses. Suele mejorar con el tiempo, pero no en todas."
+   }
+  },
+  {
+   "id": "herzinfarkt-anders",
+   "urteil": "teils",
+   "artikel": "herzinfarkt-frauen-anzeichen",
+   "quellen": [
+    "vanoosterhout2020",
+    "herzstiftung"
+   ],
+   "de": {
+    "behauptung": "Frauen haben beim Herzinfarkt ganz andere Anzeichen als Männer.",
+    "antwort": "Auch bei Frauen ist Brustschmerz das häufigste Anzeichen: 74 % hatten ihn, bei Männern 79 %. Frauen haben aber häufiger Schmerzen zwischen den Schulterblättern, Übelkeit oder Atemnot. Halten Brustschmerzen länger als fünf Minuten an: sofort 112."
+   },
+   "en": {
+    "behauptung": "Women have completely different heart attack signs from men.",
+    "antwort": "Chest pain is the most common sign in women too: 74 % had it, compared with 79 % of men. But women more often have pain between the shoulder blades, nausea or breathlessness. If chest pain lasts longer than five minutes, call emergency services straight away (112 in Europe)."
+   },
+   "es": {
+    "behauptung": "Las mujeres tienen señales de infarto totalmente distintas a las de los hombres.",
+    "antwort": "También en las mujeres el dolor en el pecho es la señal más frecuente: lo tuvo el 74 %, frente al 79 % de los hombres. Pero ellas tienen más a menudo dolor entre los omóplatos, náuseas o falta de aire. Si el dolor en el pecho dura más de cinco minutos, llama enseguida al 112."
+   }
+  },
+  {
+   "id": "herz-abwarten",
+   "urteil": "stimmt_nicht",
+   "artikel": "herzinfarkt-frauen-anzeichen",
+   "quellen": [
+    "hu2026",
+    "herzstiftung"
+   ],
+   "de": {
+    "behauptung": "Bei unklaren Beschwerden am Herzen wartet man besser erst ab.",
+    "antwort": "Frauen kommen im Schnitt später in der Klinik an als Männer, vor allem weil sie länger zögern, Hilfe zu holen. Die Deutsche Herzstiftung rät, auch bei Übelkeit, Atemnot oder Oberbauchschmerzen den Rettungsdienst zu rufen, wenn sie so stark sind wie nie zuvor."
+   },
+   "en": {
+    "behauptung": "With unclear heart symptoms, it's better to wait and see.",
+    "antwort": "On average women reach hospital later than men, mainly because they wait longer before getting help. The German Heart Foundation advises calling an ambulance for nausea, breathlessness or upper abdominal pain too, if they're stronger than ever before."
+   },
+   "es": {
+    "behauptung": "Ante molestias dudosas en el corazón, mejor esperar.",
+    "antwort": "De media, las mujeres llegan al hospital más tarde que los hombres, sobre todo porque tardan más en pedir ayuda. La Fundación Alemana del Corazón aconseja llamar a emergencias también por náuseas, falta de aire o dolor en la parte alta del abdomen si son más fuertes que nunca."
+   }
+  },
+  {
+   "id": "praeeklampsie-vorbei",
+   "urteil": "stimmt_nicht",
+   "artikel": "herzinfarkt-frauen-anzeichen",
+   "quellen": [
+    "inversetti2024"
+   ],
+   "de": {
+    "behauptung": "Eine Präeklampsie ist mit der Geburt erledigt.",
+    "antwort": "Nach einer Meta-Analyse von 2024 mit 22 Studien haben betroffene Frauen später etwa ein doppelt so hohes Risiko für Herz-Kreislauf-Erkrankungen. Erkennbar ist das schon in den ersten Jahren danach und noch Jahrzehnte später."
+   },
+   "en": {
+    "behauptung": "Pre-eclampsia is over once the baby is born.",
+    "antwort": "According to a 2024 meta-analysis of 22 studies, affected women later have about twice the risk of cardiovascular disease. It shows up in the first years afterwards and is still visible decades later."
+   },
+   "es": {
+    "behauptung": "La preeclampsia se acaba con el parto.",
+    "antwort": "Según un metaanálisis de 2024 con 22 estudios, las mujeres afectadas tienen después aproximadamente el doble de riesgo de enfermedad cardiovascular. Se nota ya en los primeros años y sigue viéndose décadas más tarde."
+   }
+  },
+  {
+   "id": "protein-mehr-besser",
+   "urteil": "nicht_belegt",
+   "artikel": "protein-bedarf-frauen-krafttraining",
+   "quellen": [
+    "jaeger2017"
+   ],
+   "de": {
+    "behauptung": "Je mehr Protein, desto mehr Muskeln.",
+    "antwort": "Die ISSN nennt 1,4 bis 2,0 g pro Kilogramm Körpergewicht und Tag als ausreichend für die meisten, die trainieren. Oberhalb dieser Spanne ist kein zusätzlicher Nutzen für den Muskelaufbau belegt."
+   },
+   "en": {
+    "behauptung": "The more protein, the more muscle.",
+    "antwort": "The ISSN gives 1.4 to 2.0 g per kilogram of body weight per day as enough for most people who train. Above that range, no extra benefit for building muscle has been shown."
+   },
+   "es": {
+    "behauptung": "Cuanta más proteína, más músculo.",
+    "antwort": "La ISSN indica de 1,4 a 2,0 g por kilo de peso corporal y día como suficiente para la mayoría de quienes entrenan. Por encima de ese rango no se ha demostrado ningún beneficio extra para ganar músculo."
+   }
+  },
+  {
+   "id": "studien-an-frauen",
+   "urteil": "stimmt_nicht",
+   "artikel": "protein-bedarf-frauen-krafttraining",
+   "quellen": [
+    "sims2023"
+   ],
+   "de": {
+    "behauptung": "Empfehlungen zur Sporternährung sind gut an Frauen untersucht.",
+    "antwort": "Ein Großteil der Studien wurde mit Männern gemacht, die Ergebnisse wurden anschließend übertragen. Darauf weist die ISSN in ihrem Positionspapier zu Sportlerinnen selbst hin. Die Empfehlungen sind deshalb Orientierung, keine Naturkonstante."
+   },
+   "en": {
+    "behauptung": "Sports nutrition advice has been well studied in women.",
+    "antwort": "Most of the studies were done with men and the results were then carried over. The ISSN points this out itself in its position stand on female athletes. The recommendations are a guide, not a law of nature."
+   },
+   "es": {
+    "behauptung": "Las recomendaciones de nutrición deportiva están bien estudiadas en mujeres.",
+    "antwort": "La mayoría de los estudios se hicieron con hombres y los resultados se trasladaron después. Lo señala la propia ISSN en su posicionamiento sobre deportistas mujeres. Las recomendaciones son una orientación, no una ley natural."
+   }
+  },
+  {
+   "id": "kalorienrechner-genau",
+   "urteil": "stimmt_nicht",
+   "artikel": "kalorienbedarf-frauen-berechnen",
+   "quellen": [
+    "mifflin1990"
+   ],
+   "de": {
+    "behauptung": "Ein Kalorienrechner sagt dir genau, wie viel du brauchst.",
+    "antwort": "Eine Formel mit vier Eingaben kann nicht abbilden, was zwischen zwei Menschen verschieden ist, etwa Muskelanteil oder wie viel man sich nebenbei bewegt. Bei zwei Frauen mit denselben Angaben kann der tatsächliche Verbrauch mehrere hundert Kilokalorien auseinanderliegen. Die Zahl ist ein Startpunkt, deine Beobachtung schlägt die Formel."
+   },
+   "en": {
+    "behauptung": "A calorie calculator tells you exactly how much you need.",
+    "antwort": "An equation with four inputs can't capture what differs between two people, such as muscle mass or how much you move without noticing. Two women entering the same details can differ by several hundred kilocalories in what they actually burn. The number is a starting point; what you observe beats the formula."
+   },
+   "es": {
+    "behauptung": "Una calculadora de calorías te dice exactamente cuánto necesitas.",
+    "antwort": "Una fórmula con cuatro datos no puede recoger lo que cambia entre dos personas, como la masa muscular o cuánto te mueves sin darte cuenta. Dos mujeres con los mismos datos pueden gastar varios cientos de kilocalorías de diferencia. La cifra es un punto de partida; lo que observas vale más que la fórmula."
+   }
+  }
+ ]
+}

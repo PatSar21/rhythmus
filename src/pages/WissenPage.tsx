@@ -7,6 +7,7 @@ import { t } from "../lib/i18n";
 import { mitHerkunft } from "../lib/herkunft";
 import { toLocalDateKey } from "../lib/cycle";
 import { baueListe, meineListe } from "../lib/supplementList";
+import { MYTHEN } from "../lib/mythen";
 import { ARTIKEL, TEILS_DEUTSCH, THEMA_LABEL, THEMEN_REIHENFOLGE, ansicht, lesezeit, type Thema } from "../lib/wissen";
 
 /**
@@ -53,6 +54,17 @@ export default function WissenPage() {
           </button>
         ))}
       </div>
+
+      <Link to="/themen/mythen" className="card supp-karte">
+        <div className="dot ic-coral">
+          <Icon name="check" />
+        </div>
+        <div className="t">
+          <b>{t("Mythen-Check", lang)}</b>
+          <span>{`${MYTHEN.length} ${t("verbreitete Behauptungen, geprüft mit Quelle", lang)}`}</span>
+        </div>
+        <Icon name="chevron" size={18} className="chev" />
+      </Link>
 
       <Link to="/supplemente" className="card supp-karte">
         <div className="dot ic-green">

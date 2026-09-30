@@ -1046,5 +1046,37 @@
  "Es braucht mindestens 8 bewertete Tage mit und 8 ohne.": [
   "It needs at least 8 rated days with and 8 without.",
   "Hacen falta al menos 8 días valorados con y 8 sin."
+ ],
+ "Mythen-Check": [
+  "Myth check",
+  "Mitos a prueba"
+ ],
+ "← Mythen-Check": [
+  "← Myth check",
+  "← Mitos a prueba"
+ ],
+ "Behauptungen, jede mit Quelle": [
+  "claims, each with a source",
+  "afirmaciones, cada una con su fuente"
+ ],
+ "verbreitete Behauptungen, geprüft mit Quelle": [
+  "common claims, checked against sources",
+  "afirmaciones frecuentes, contrastadas con fuentes"
+ ],
+ "Behauptung suchen": [
+  "Search claims",
+  "Buscar afirmación"
+ ],
+ "Urteil": [
+  "Verdict",
+  "Veredicto"
+ ],
+ "Keine Behauptung passt zu deiner Suche.": [
+  "No claim matches your search.",
+  "Ninguna afirmación coincide con tu búsqueda."
+ ],
+ "Zum Artikel": [
+  "Read the article",
+  "Ver el artículo"
  ]
 }

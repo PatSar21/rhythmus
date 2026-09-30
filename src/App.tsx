@@ -31,6 +31,7 @@ const ImpressumPage = lazy(() => import("./pages/ImpressumPage"));
 // jemand hineinschaut.
 const WissenPage = lazy(() => import("./pages/WissenPage"));
 const WissenArtikelPage = lazy(() => import("./pages/WissenArtikelPage"));
+const MythenPage = lazy(() => import("./pages/MythenPage"));
 
 function Laden() {
   return (
@@ -129,6 +130,7 @@ function Shell() {
         <Route path="/ernaehrung" element={<NutritionPage />} />
         <Route path="/supplemente" element={<SupplementsPage />} />
         <Route path="/themen" element={<WissenPage />} />
+        <Route path="/themen/mythen" element={<MythenPage />} />
         <Route path="/themen/:slug" element={<WissenArtikelPage />} />
         <Route path="/sport" element={<SportPage />} />
         <Route path="/profil" element={<ProfilePage />} />
