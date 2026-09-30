@@ -30,6 +30,7 @@ export default function ProfilePage() {
 
   const links: { to: string; icon: IconName; label: string }[] = [
     { to: "/einstellungen", icon: "gear", label: "Alle Einstellungen" },
+    { to: "/profil/daten", icon: "search", label: "Was Rhythmus über dich weiß" },
     { to: "/ernaehrung?tab=woche", icon: "calendar", label: "Wochenübersicht" },
     { to: "/hilfe", icon: "chat", label: "Hilfe & FAQ" },
     { to: "/datenschutz", icon: "lock", label: "Datenschutzerklärung" },

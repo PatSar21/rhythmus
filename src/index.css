@@ -4969,3 +4969,150 @@ button.setrow2 {
   color: inherit;
   opacity: 0.8;
 }
+
+/* ---------- Was Rhythmus über dich weiß ---------- */
+
+.daten-bilanz p,
+.daten-leer {
+  font-size: 13.5px;
+  line-height: 1.55;
+  color: var(--muted);
+  margin: 10px 0 4px;
+}
+.daten-zahlen {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 8px;
+  margin: 4px 0 8px;
+}
+.daten-zahlen div {
+  background: var(--tint-lilac);
+  border-radius: 14px;
+  padding: 12px 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+.daten-zahlen b {
+  font-size: 20px;
+  font-weight: 700;
+  color: var(--ink);
+}
+.daten-zahlen span {
+  font-size: 11.5px;
+  line-height: 1.35;
+  color: var(--muted-2);
+}
+.daten-zahlen .gut {
+  background: var(--tint-green);
+}
+.daten-zahlen .gut b {
+  color: var(--green);
+}
+.daten-zahlen .warnung {
+  background: var(--tint-coral);
+}
+.daten-zahlen .warnung b {
+  color: var(--coral-deep);
+}
+.daten-zeile {
+  border-bottom: 1px solid var(--line);
+}
+.daten-zeile:last-child {
+  border-bottom: none;
+}
+.daten-kopf {
+  width: 100%;
+  background: none;
+  border: none;
+  border-bottom: none;
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+  min-height: 44px;
+}
+.daten-kopf .chev {
+  color: var(--chev);
+  flex-shrink: 0;
+  transition: transform 0.15s;
+}
+.daten-kopf .chev.auf {
+  transform: rotate(90deg);
+}
+.daten-kopf .meta {
+  font-size: 12.5px;
+  font-weight: 600;
+  color: var(--muted-2);
+}
+.daten-schluessel {
+  font-size: 12px;
+  color: var(--muted-2);
+  margin: 0 0 6px;
+}
+.daten-roh {
+  font-size: 11.5px;
+  line-height: 1.45;
+  background: var(--cream);
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  padding: 10px;
+  max-height: 260px;
+  overflow: auto;
+  white-space: pre-wrap;
+  word-break: break-word;
+  margin: 0 0 12px;
+  color: var(--ink);
+}
+.daten-knoepfe {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 10px;
+}
+.daten-knoepfe .knopf {
+  flex: 1 1 140px;
+  text-align: center;
+  justify-content: center;
+}
+.daten-protokoll {
+  list-style: none;
+  padding: 0;
+  margin: 12px 0 0;
+  max-height: 320px;
+  overflow: auto;
+  font-size: 11.5px;
+}
+.daten-protokoll li {
+  display: flex;
+  gap: 8px;
+  align-items: baseline;
+  padding: 5px 0;
+  border-bottom: 1px solid var(--line);
+  color: var(--muted);
+}
+.daten-protokoll code {
+  flex: 1;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.daten-protokoll em {
+  color: var(--coral-deep);
+  font-style: normal;
+  font-weight: 700;
+}
+.daten-liste {
+  margin: 4px 0 8px;
+  padding-left: 18px;
+  font-size: 13.5px;
+  line-height: 1.55;
+  color: var(--muted);
+}
+.daten-liste li + li {
+  margin-top: 8px;
+}
+.daten-liste b {
+  color: var(--ink);
+}
+.daten-kopf .t b::first-letter {
+  text-transform: uppercase;
+}

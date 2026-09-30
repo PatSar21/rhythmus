@@ -4,6 +4,11 @@ import { Capacitor } from '@capacitor/core'
 import './index.css'
 import { applyPreference, getStoredPreference, watchSystemTheme } from './lib/theme'
 import App from './App.tsx'
+import { starteNetzprotokoll } from './lib/netzprotokoll'
+
+// Vor allem anderen: Die Seite "Was Rhythmus über dich weiß" zeigt jeden
+// Netzwerkzugriff dieser Sitzung, also muss die Aufzeichnung zuerst laufen.
+starteNetzprotokoll()
 
 // In der nativen Huelle Zoom sperren. `touch-action: manipulation` allein reicht
 // hier nicht: WKWebView zoomt trotzdem beim Doppeltipp, und die Ansicht bleibt

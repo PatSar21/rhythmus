@@ -357,11 +357,11 @@
  ],
  "Eintrag": [
   "entry",
-  "anotación"
+  "registro"
  ],
  "Einträge": [
   "entries",
-  "anotaciones"
+  "registros"
  ],
  "Alle aufklappen": [
   "Expand all",
@@ -1078,5 +1078,265 @@
  "Zum Artikel": [
   "Read the article",
   "Ver el artículo"
+ ],
+ "Was Rhythmus über dich weiß": [
+  "What Rhythmus knows about you",
+  "Lo que Rhythmus sabe de ti"
+ ],
+ "Perioden": [
+  "Periods",
+  "Reglas"
+ ],
+ "Energie-Check-ins": [
+  "Energy check-ins",
+  "Registros de energía"
+ ],
+ "Symptom-Tage": [
+  "Symptom days",
+  "Días con síntomas"
+ ],
+ "Protokollierte Übungen": [
+  "Logged exercises",
+  "Ejercicios registrados"
+ ],
+ "Abgeschlossene Einheiten": [
+  "Completed sessions",
+  "Sesiones completadas"
+ ],
+ "Abgehakte Übungen": [
+  "Ticked-off exercises",
+  "Ejercicios marcados"
+ ],
+ "Experimente": [
+  "Experiments",
+  "Experimentos"
+ ],
+ "Experiment-Einträge": [
+  "Experiment entries",
+  "Registros de experimentos"
+ ],
+ "Supplement-Einnahmen": [
+  "Supplement intake",
+  "Tomas de suplementos"
+ ],
+ "Eigene Supplemente": [
+  "Your own supplements",
+  "Suplementos propios"
+ ],
+ "Supplement-Auswahl": [
+  "Supplement selection",
+  "Selección de suplementos"
+ ],
+ "Eigene Rezepte": [
+  "Your own recipes",
+  "Recetas propias"
+ ],
+ "Eigene Einkaufsposten": [
+  "Your own shopping items",
+  "Artículos de compra propios"
+ ],
+ "Abgehakte Einkäufe": [
+  "Ticked-off shopping",
+  "Compras marcadas"
+ ],
+ "Lokale Sitzung": [
+  "Local session",
+  "Sesión local"
+ ],
+ "Zustimmung zur Datenschutzerklärung": [
+  "Privacy policy consent",
+  "Aceptación de la política de privacidad"
+ ],
+ "Umstellung der Supplement-Auswahl": [
+  "Supplement selection migration",
+  "Cambio en la selección de suplementos"
+ ],
+ "Letzte heruntergeladene Sicherung": [
+  "Last downloaded backup",
+  "Última copia descargada"
+ ],
+ "Letzte automatische Sicherung": [
+  "Last automatic backup",
+  "Última copia automática"
+ ],
+ "Einführung gesehen": [
+  "Introduction seen",
+  "Introducción vista"
+ ],
+ "Bewertungsfrage gestellt": [
+  "Rating request shown",
+  "Petición de valoración mostrada"
+ ],
+ "Letzte Update-Abfrage": [
+  "Last update check",
+  "Última comprobación de actualizaciones"
+ ],
+ "Weggewischter Update-Hinweis": [
+  "Dismissed update notice",
+  "Aviso de actualización descartado"
+ ],
+ "Farbschema": [
+  "Colour scheme",
+  "Esquema de color"
+ ],
+ "dieses Gerät": [
+  "this device",
+  "este dispositivo"
+ ],
+ "App-Dateien": [
+  "app files",
+  "archivos de la app"
+ ],
+ "fremde Adresse": [
+  "third-party address",
+  "dirección externa"
+ ],
+ "seit": [
+  "since",
+  "desde"
+ ],
+ "Angaben": [
+  "details",
+  "datos"
+ ],
+ "1 Angabe": [
+  "1 detail",
+  "1 dato"
+ ],
+ "Gespeichert unter": [
+  "Stored under",
+  "Guardado como"
+ ],
+ "Einträge auf diesem Gerät": [
+  "entries on this device",
+  "registros en este dispositivo"
+ ],
+ "Speicherplatz": [
+  "storage used",
+  "espacio usado"
+ ],
+ "davon bei uns": [
+  "of them with us",
+  "de ellos en nuestros servidores"
+ ],
+ "Alles, was Rhythmus über dich weiß, steht unten, vollständig und im Wortlaut. Es liegt nur auf diesem Gerät. Wir betreiben keinen Server, auf dem deine Einträge landen könnten, und sehen sie deshalb nie.": [
+  "Everything Rhythmus knows about you is listed below, complete and word for word. It lives only on this device. We don't run a server your entries could end up on, so we never see them.",
+  "Todo lo que Rhythmus sabe de ti está abajo, completo y tal cual. Solo está en este dispositivo. No tenemos ningún servidor al que puedan llegar tus registros, así que nunca los vemos."
+ ],
+ "Deine Einträge": [
+  "Your entries",
+  "Tus registros"
+ ],
+ "Noch nichts gespeichert.": [
+  "Nothing saved yet.",
+  "Todavía no hay nada guardado."
+ ],
+ "Technische Merkzettel": [
+  "Technical notes",
+  "Notas técnicas"
+ ],
+ "Kleine Vermerke, damit die App weiß, was sie dir schon gezeigt hat. Auch sie bleiben auf dem Gerät.": [
+  "Small notes so the app knows what it has already shown you. They stay on the device too.",
+  "Pequeñas notas para que la app sepa qué te ha mostrado ya. También se quedan en el dispositivo."
+ ],
+ "Netzwerk seit dem Öffnen der App": [
+  "Network since you opened the app",
+  "Red desde que abriste la app"
+ ],
+ "Abrufe": [
+  "requests",
+  "solicitudes"
+ ],
+ "mit Inhalt von dir": [
+  "carrying your data",
+  "con datos tuyos"
+ ],
+ "an fremde Adressen": [
+  "to third parties",
+  "a terceros"
+ ],
+ "In der App aus dem Store liegen alle Programmdateien auf dem Gerät. Die Abrufe oben gehen deshalb nicht ins Internet.": [
+  "In the app from the store, all program files are on the device. The requests above therefore don't go to the internet.",
+  "En la app de la tienda, todos los archivos del programa están en el dispositivo. Por eso las solicitudes de arriba no salen a internet."
+ ],
+ "Im Browser lädt die App ihre Programmdateien von rhythmus.app. Dabei wird nur die Adresse der Datei abgerufen, nichts von dir mitgeschickt.": [
+  "In the browser, the app loads its program files from rhythmus.app. Only the file's address is requested; nothing of yours is sent along.",
+  "En el navegador, la app carga sus archivos desde rhythmus.app. Solo se pide la dirección del archivo; no se envía nada tuyo."
+ ],
+ "Das Protokoll zählt jeden Abruf dieser Seite. Nicht sehen kann es, was das Betriebssystem oder der Store selbst tun; das steht im nächsten Abschnitt.": [
+  "The log counts every request this page makes. It can't see what the operating system or the store do themselves; that's covered in the next section.",
+  "El registro cuenta cada solicitud de esta página. No puede ver lo que hacen el sistema operativo o la tienda por su cuenta; eso está en el siguiente apartado."
+ ],
+ "Aktualisieren": [
+  "Refresh",
+  "Actualizar"
+ ],
+ "Protokoll ausblenden": [
+  "Hide log",
+  "Ocultar registro"
+ ],
+ "Protokoll zeigen": [
+  "Show log",
+  "Ver registro"
+ ],
+ "mit Inhalt": [
+  "with data",
+  "con datos"
+ ],
+ "Wer sonst etwas mitbekommt": [
+  "Who else sees anything",
+  "Quién más se entera de algo"
+ ],
+ "Unser Hoster Netlify": [
+  "Our host, Netlify,",
+  "Nuestro proveedor de alojamiento, Netlify,"
+ ],
+ "sieht beim Laden der Website technisch bedingt IP-Adresse, Zeitpunkt und abgerufene Datei. Deine Einträge sieht Netlify nicht, weil sie nie verschickt werden.": [
+  "sees the IP address, time and requested file when the website loads, for technical reasons. Netlify doesn't see your entries, because they're never sent.",
+  "ve, por motivos técnicos, la dirección IP, la hora y el archivo solicitado al cargar la web. Netlify no ve tus registros, porque nunca se envían."
+ ],
+ "Apple und Google": [
+  "Apple and Google",
+  "Apple y Google"
+ ],
+ "wissen, dass du die App installiert hast. Die App fragt dort gelegentlich, ob es ein Update gibt, und kann um eine Bewertung bitten. Beides enthält keine Einträge von dir.": [
+  "know that you installed the app. The app occasionally asks them whether there's an update and may ask you for a rating. Neither includes any of your entries.",
+  "saben que instalaste la app. La app les pregunta de vez en cuando si hay una actualización y puede pedirte una valoración. Nada de eso incluye tus registros."
+ ],
+ "Erinnerungen": [
+  "Reminders",
+  "Recordatorios"
+ ],
+ "plant dein Gerät selbst. Kein Server schickt sie.": [
+  "are scheduled by your device itself. No server sends them.",
+  "los programa tu propio dispositivo. Ningún servidor los envía."
+ ],
+ "Sicherung und Zyklusbericht": [
+  "Backups and the cycle report",
+  "La copia de seguridad y el informe del ciclo"
+ ],
+ "entstehen auf dem Gerät. Wohin die Datei danach geht, entscheidest du.": [
+  "are created on the device. Where the file goes next is up to you.",
+  "se crean en el dispositivo. Adónde va el archivo después lo decides tú."
+ ],
+ "Zur Datenschutzerklärung": [
+  "Read the privacy policy",
+  "Ver la política de privacidad"
+ ],
+ "Selbst nachprüfen": [
+  "Check for yourself",
+  "Compruébalo tú"
+ ],
+ "Schalte den Flugmodus ein und benutze die App weiter. Alles funktioniert, weil nichts davon ein Netz braucht. Mitnehmen oder löschen kannst du deine Daten jederzeit selbst:": [
+  "Switch on flight mode and keep using the app. Everything works, because none of it needs a connection. You can take your data with you or delete it at any time:",
+  "Activa el modo avión y sigue usando la app. Todo funciona, porque nada de ello necesita conexión. Puedes llevarte tus datos o borrarlos cuando quieras:"
+ ],
+ "Sicherung herunterladen": [
+  "Download backup",
+  "Descargar copia"
+ ],
+ "Alle Daten löschen": [
+  "Delete all data",
+  "Borrar todos los datos"
  ]
 }

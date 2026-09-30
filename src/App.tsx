@@ -32,6 +32,7 @@ const ImpressumPage = lazy(() => import("./pages/ImpressumPage"));
 const WissenPage = lazy(() => import("./pages/WissenPage"));
 const WissenArtikelPage = lazy(() => import("./pages/WissenArtikelPage"));
 const MythenPage = lazy(() => import("./pages/MythenPage"));
+const DatenPage = lazy(() => import("./pages/DatenPage"));
 
 function Laden() {
   return (
@@ -134,6 +135,7 @@ function Shell() {
         <Route path="/themen/:slug" element={<WissenArtikelPage />} />
         <Route path="/sport" element={<SportPage />} />
         <Route path="/profil" element={<ProfilePage />} />
+        <Route path="/profil/daten" element={<DatenPage />} />
         <Route path="/einstellungen" element={<SettingsPage />} />
         {/* Der Kalender ist seit dem Handoff v4 ein Reiter von "Zyklus". */}
         <Route path="/kalender" element={<Navigate to="/zyklus?tab=kalender" replace />} />

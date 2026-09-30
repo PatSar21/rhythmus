@@ -623,6 +623,9 @@ export default function SettingsPage() {
         <section id="daten">
           <div className="slabel">{t("Deine Daten", lang)}</div>
           <div className="acct">{t("Ohne Konto – deine Daten bleiben lokal auf diesem Gerät.", lang)}</div>
+          <Link to="/profil/daten" className="mythos-link">
+            {t("Was Rhythmus über dich weiß", lang)} →
+          </Link>
           {showDeleteConfirm ? (
             <div className="loeschen-bestaetigen">
               <b>{t("Alle Daten wirklich löschen?", lang)}</b>
