@@ -39,8 +39,10 @@ HTML = f"""<!doctype html><meta charset="utf-8"><style>
 {FONT_CSS}
 *{{margin:0;padding:0;box-sizing:border-box}}
 :root{{
-  --logobg:#fdf8f5; --ink:#4a3b5c; --muted:#8a7d97;
-  --coral:#e8768c; --orange:#f5b860; --blue:#6fa8c4; --purple:#8b7ba8;
+  /* Farben aus dem Design-Handoff v4 (29.09.2026), wie in App und Landingpage.
+     Reihenfolge der Striche = Phasen: Menstruation, Follikel, Ovulation, Luteal. */
+  --logobg:#faf3ec; --ink:#3d2b52; --muted:#6a5a7c;
+  --coral:#c8405f; --orange:#ffa43a; --blue:#1a6fc0; --purple:#8646d2;
 }}
 html,body{{width:100%;height:100%;overflow:hidden}}
 body{{font-family:Poppins,-apple-system,sans-serif;color:var(--ink);
@@ -49,9 +51,9 @@ body{{font-family:Poppins,-apple-system,sans-serif;color:var(--ink);
       display:flex;flex-direction:column;justify-content:center;padding:0 96px}}
 /* Deko-Ring rechts, angeschnitten - wie der Phasen-Hero in der App */
 .ring{{position:absolute;right:-150px;top:-150px;width:560px;height:560px;border-radius:50%;
-      border:64px solid rgba(232,118,140,.10)}}
+      border:64px solid rgba(200,64,95,.10)}}
 .ring2{{position:absolute;right:60px;bottom:-260px;width:420px;height:420px;border-radius:50%;
-       border:48px solid rgba(111,168,196,.10)}}
+       border:48px solid rgba(26,111,192,.08)}}
 .brand{{display:flex;align-items:center;gap:26px;margin-bottom:38px}}
 .mark{{width:96px;height:96px;background:url('{MARK}') center/contain no-repeat}}
 .word{{width:300px;height:76px;background:url('{WORD}') center/contain no-repeat}}
@@ -69,8 +71,8 @@ p{{margin-top:24px;font-size:29px;font-weight:400;color:var(--muted);max-width:7
   <div class="phases">
     <div class="dot" style="background:var(--coral)"></div>
     <div class="dot" style="background:var(--orange)"></div>
-    <div class="dot" style="background:var(--blue)"></div>
     <div class="dot" style="background:var(--purple)"></div>
+    <div class="dot" style="background:var(--blue)"></div>
   </div>
   <div class="url">rhythmus.app</div>
 </div>"""

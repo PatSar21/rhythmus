@@ -2371,6 +2371,11 @@ const DE_EN: Record<string, string> = {
   "Essen mit System": "Food with a system",
   "Rezepte und Einkaufsliste für jeden Tag.": "Recipes and a shopping list for every day.",
   "Blutungsstärke": "Bleeding intensity",
+  "Was in jeder Phase passiert": "What happens in each phase",
+  "Zu jeder Phase zeigt Rhythmus, was die Forschung weiß, mit Quelle. Deinen Trainingsplan legst du selbst fest.": "For every phase, Rhythmus shows what research knows, with a source. You set your training plan yourself.",
+  "21 Rezeptideen pro Woche mit Foto und Einkaufsliste, auf dein Kalorienziel skaliert.": "21 recipe ideas a week with photos and a shopping list, scaled to your calorie target.",
+  "Dein Wochenplan zum Abhaken, Übungen frei anpassbar.": "Your weekly plan to tick off, with exercises you can adjust.",
+  "Zykluslängen, Symptome und Blutung als PDF für deinen Arzttermin.": "Cycle lengths, symptoms and bleeding as a PDF for your appointment.",
 };
 
 /** Deutsch → Spanisch. Aufbau wie DE_EN; fehlt ein Eintrag, bleibt der deutsche Text stehen. */
@@ -4848,6 +4853,11 @@ const DE_ES: Record<string, string> = {
   "Essen mit System": "Comer con método",
   "Rezepte und Einkaufsliste für jeden Tag.": "Recetas y lista de la compra para cada día.",
   "Blutungsstärke": "Intensidad del sangrado",
+  "Was in jeder Phase passiert": "Qué pasa en cada fase",
+  "Zu jeder Phase zeigt Rhythmus, was die Forschung weiß, mit Quelle. Deinen Trainingsplan legst du selbst fest.": "Para cada fase, Rhythmus muestra lo que sabe la investigación, con su fuente. Tu plan de entrenamiento lo decides tú.",
+  "21 Rezeptideen pro Woche mit Foto und Einkaufsliste, auf dein Kalorienziel skaliert.": "21 ideas de recetas por semana con foto y lista de la compra, ajustadas a tu objetivo de calorías.",
+  "Dein Wochenplan zum Abhaken, Übungen frei anpassbar.": "Tu plan semanal para marcar, con ejercicios que puedes ajustar.",
+  "Zykluslängen, Symptome und Blutung als PDF für deinen Arzttermin.": "Duración de los ciclos, síntomas y sangrado en PDF para tu cita médica.",
 };
 
 const UNIT_EN: Record<string, string> = {

@@ -6,6 +6,7 @@ import { t } from "../lib/i18n";
 import { externalLinkProps, wissenLinkProps } from "../lib/openExternal";
 import { APP_STORE_URL, PLAY_URL } from "../lib/rate";
 import type { Language } from "../lib/types";
+import { Icon, type IconName } from "../components/icons";
 
 /**
  * Landing Page – Aufbau und Stil 1:1 aus dem Design-Projekt („Landing Page.html").
@@ -36,11 +37,12 @@ export default function Landing({
     window.location.reload();
   }
 
-  const features = [
-    { cls: "f-cycle", icon: "🌙", title: "Zyklus-Tracking", text: "Erkenne Muster, Phasen und Symptome auf einen Blick." },
-    { cls: "f-nutrition", icon: "🥗", title: "Ernährung", text: "Rezeptideen mit Einkaufsliste, auf dein Kalorienziel skaliert." },
-    { cls: "f-sport", icon: "💪", title: "Sport & Training", text: "Trainingspläne, angepasst an dein Energielevel." },
-    { cls: "f-calendar", icon: "📅", title: "Kalender", text: "Alles an einem Ort – Termine, Zyklus, Ziele." },
+  // Linien-Icons wie in der App (Handoff v4) statt Emojis.
+  const features: { cls: string; icon: IconName; title: string; text: string }[] = [
+    { cls: "f-cycle", icon: "calendar", title: "Zyklus-Tracking", text: "Erkenne Muster, Phasen und Symptome auf einen Blick." },
+    { cls: "f-nutrition", icon: "bowl", title: "Ernährung", text: "21 Rezeptideen pro Woche mit Foto und Einkaufsliste, auf dein Kalorienziel skaliert." },
+    { cls: "f-sport", icon: "dumbbell", title: "Sport & Training", text: "Dein Wochenplan zum Abhaken, Übungen frei anpassbar." },
+    { cls: "f-calendar", icon: "doc", title: "Zyklusbericht", text: "Zykluslängen, Symptome und Blutung als PDF für deinen Arzttermin." },
   ];
 
   const phases = [
@@ -50,10 +52,10 @@ export default function Landing({
     { cls: "p-lute", label: "Lutealphase", text: "Progesteron steigt" },
   ];
 
-  const steps = [
-    { icon: "📝", title: "Profil anlegen", text: "Ein paar Angaben zu deinem Zyklus – fertig in 2 Minuten." },
-    { icon: "🔍", title: "Muster entdecken", text: "Nach einigen Zyklen zeigt „Dein Muster“, was bei dir wiederkehrt." },
-    { icon: "✨", title: "Sehen, was bekannt ist", text: "Zu jeder Zyklusphase, was die Forschung weiß – mit Quelle." },
+  const steps: { icon: IconName; title: string; text: string }[] = [
+    { icon: "sparkle", title: "Profil anlegen", text: "Ein paar Angaben zu deinem Zyklus – fertig in 2 Minuten." },
+    { icon: "chart", title: "Muster entdecken", text: "Nach einigen Zyklen zeigt „Dein Muster“, was bei dir wiederkehrt." },
+    { icon: "compass", title: "Sehen, was bekannt ist", text: "Zu jeder Zyklusphase, was die Forschung weiß – mit Quelle." },
   ];
 
   function scrollTo(id: string) {
@@ -110,7 +112,9 @@ export default function Landing({
       </nav>
 
       <section className="hero">
-        <div className="hero-badge">🌸 {t("Dein Zyklus. Dein Rhythmus.", lang)}</div>
+        <div className="hero-badge">
+          <img src="/logo-mark.png" alt="" style={{ width: 20, height: 20 }} /> {t("Dein Zyklus. Dein Rhythmus.", lang)}
+        </div>
         <h1>
           {t("Dein Zyklus.", lang)}
           <br />
@@ -151,7 +155,7 @@ export default function Landing({
 
         <div className="hero-visual">
           <div className="hero-visual-inner">
-            <img src="/hero-dashboard.png" alt={t("Rhythmus Dashboard", lang)} />
+            <img src="/hero-dashboard.png" alt={t("Rhythmus Dashboard", lang)} width={780} height={1560} />
           </div>
         </div>
         <div className="phase-strip" id="phasen">
@@ -179,7 +183,9 @@ export default function Landing({
         <div className="feature-grid">
           {features.map((f) => (
             <div key={f.title} className={`feature ${f.cls}`}>
-              <div className="feature-icon">{f.icon}</div>
+              <div className="feature-icon">
+                <Icon name={f.icon} size={30} />
+              </div>
               <h3>{t(f.title, lang)}</h3>
               <p>{t(f.text, lang)}</p>
             </div>
@@ -195,7 +201,9 @@ export default function Landing({
         <div className="how-grid">
           {steps.map((s, i) => (
             <div key={s.title} className="how-step">
-              <div className="how-visual">{s.icon}</div>
+              <div className="how-visual">
+                <Icon name={s.icon} size={56} strokeWidth={1.6} />
+              </div>
               <div className="how-num">{i + 1}</div>
               <h3>{t(s.title, lang)}</h3>
               <p>{t(s.text, lang)}</p>
@@ -273,10 +281,13 @@ export default function Landing({
       <section className="phases">
         <div className="section-head">
           <div className="tag">{t("Die vier Zyklusphasen", lang)}</div>
-          <h2>{t("Jede Phase braucht etwas anderes", lang)}</h2>
+          {/* Vorher: "Jede Phase braucht etwas anderes – Rhythmus passt Training
+              und Ernaehrung automatisch an." Das widerspricht der App seit 1.6.0
+              (beschreiben statt anweisen). */}
+          <h2>{t("Was in jeder Phase passiert", lang)}</h2>
           <p>
             {t(
-              "Jede Phase bringt andere Bedürfnisse mit – Rhythmus passt Training und Ernährung automatisch an.",
+              "Zu jeder Phase zeigt Rhythmus, was die Forschung weiß, mit Quelle. Deinen Trainingsplan legst du selbst fest.",
               lang,
             )}
           </p>
@@ -306,6 +317,14 @@ export default function Landing({
                   Datenschutzerklärung
                 </Link>{" "}
                 gelesen und willige ausdrücklich in die Verarbeitung meiner Gesundheits- und Zyklusdaten ein.
+              </>
+            ) : lang === "es" ? (
+              <>
+                He leído la{" "}
+                <Link to="/datenschutz" onClick={(e) => e.stopPropagation()}>
+                  política de privacidad
+                </Link>{" "}
+                y consiento expresamente el tratamiento de mis datos de salud y de ciclo.
               </>
             ) : (
               <>
