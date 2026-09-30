@@ -2512,6 +2512,17 @@ const DE_EN: Record<string, string> = {
   "Wechseljahre": "Menopause",
   "Rückmeldung geben": "Give feedback",
   "Hinweis „Neu in Rhythmus“ ausgeblendet": "“New in Rhythmus” notice hidden",
+  "Nachprüfbar": "Verifiable",
+  "Was wir sagen, kannst du prüfen": "What we say, you can check",
+  "Jede Aussage in Rhythmus hat eine Quelle, jede Änderung eine Begründung. Hier kannst du das selbst nachsehen.": "Every statement in Rhythmus has a source and every change a reason. Here's where you can check for yourself.",
+  "31 verbreitete Behauptungen zu Zyklus, Training und Frauengesundheit, jede mit Urteil und Quelle.": "31 common claims about cycles, training and women's health, each with a verdict and a source.",
+  "Jede Änderung, die neue Studien oder eigene Prüfungen ausgelöst haben, mit Vorher, Jetzt und Begründung.": "Every change prompted by new studies or our own checks, with before, now and reasons.",
+  "Fragen für deinen Arzttermin": "Questions for your appointment",
+  "Erreichen deine Einträge eine Schwelle aus unseren Quellen, nennt der Zyklusbericht passende Fragen. Eine Diagnose ist das nicht.": "When your entries reach a threshold from our sources, the cycle report suggests matching questions. It isn't a diagnosis.",
+  "Was die App über dich weiß": "What the app knows about you",
+  "Eine Seite in der App zeigt alles, was gespeichert ist, und jeden Netzwerkzugriff. Auf unseren Servern liegt nichts.": "A page in the app shows everything that's stored and every network request. Nothing sits on our servers.",
+  "Ansehen": "Take a look",
+  "Was wir geändert haben": "What we've changed",
 };
 
 /** Deutsch → Spanisch. Aufbau wie DE_EN; fehlt ein Eintrag, bleibt der deutsche Text stehen. */
@@ -5130,6 +5141,17 @@ const DE_ES: Record<string, string> = {
   "Wechseljahre": "Menopausia",
   "Rückmeldung geben": "Enviar opinión",
   "Hinweis „Neu in Rhythmus“ ausgeblendet": "Aviso «Novedades» ocultado",
+  "Nachprüfbar": "Comprobable",
+  "Was wir sagen, kannst du prüfen": "Lo que decimos, puedes comprobarlo",
+  "Jede Aussage in Rhythmus hat eine Quelle, jede Änderung eine Begründung. Hier kannst du das selbst nachsehen.": "Cada afirmación en Rhythmus tiene una fuente y cada cambio, un motivo. Aquí puedes comprobarlo tú.",
+  "31 verbreitete Behauptungen zu Zyklus, Training und Frauengesundheit, jede mit Urteil und Quelle.": "31 afirmaciones frecuentes sobre el ciclo, el entrenamiento y la salud de la mujer, cada una con veredicto y fuente.",
+  "Jede Änderung, die neue Studien oder eigene Prüfungen ausgelöst haben, mit Vorher, Jetzt und Begründung.": "Cada cambio provocado por nuevos estudios o comprobaciones propias, con antes, ahora y motivo.",
+  "Fragen für deinen Arzttermin": "Preguntas para tu consulta",
+  "Erreichen deine Einträge eine Schwelle aus unseren Quellen, nennt der Zyklusbericht passende Fragen. Eine Diagnose ist das nicht.": "Cuando tus registros alcanzan un umbral de nuestras fuentes, el informe del ciclo propone preguntas. No es un diagnóstico.",
+  "Was die App über dich weiß": "Lo que la app sabe de ti",
+  "Eine Seite in der App zeigt alles, was gespeichert ist, und jeden Netzwerkzugriff. Auf unseren Servern liegt nichts.": "Una página de la app muestra todo lo guardado y cada acceso a la red. En nuestros servidores no hay nada.",
+  "Ansehen": "Ver",
+  "Was wir geändert haben": "Lo que hemos cambiado",
 };
 
 const UNIT_EN: Record<string, string> = {

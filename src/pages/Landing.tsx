@@ -58,6 +58,18 @@ export default function Landing({
     { icon: "compass", title: "Sehen, was bekannt ist", text: "Zu jeder Zyklusphase, was die Forschung weiß – mit Quelle." },
   ];
 
+  // Seit 1.8.0: die Stellen, an denen man unsere Aussagen selbst nachprüfen kann.
+  const WEB = {
+    mythen: { de: "/wissen/mythen-check/", en: "/en/knowledge/myth-check/", es: "/es/conocimiento/mitos/" },
+    aenderungen: { de: "/wissen/aenderungen/", en: "/en/knowledge/changes/", es: "/es/conocimiento/cambios/" },
+  };
+  const pruefbar: { icon: IconName; title: string; text: string; href?: string }[] = [
+    { icon: "check", title: "Mythen-Check", text: "31 verbreitete Behauptungen zu Zyklus, Training und Frauengesundheit, jede mit Urteil und Quelle.", href: WEB.mythen[lang] },
+    { icon: "swap", title: "Was wir geändert haben", text: "Jede Änderung, die neue Studien oder eigene Prüfungen ausgelöst haben, mit Vorher, Jetzt und Begründung.", href: WEB.aenderungen[lang] },
+    { icon: "doc", title: "Fragen für deinen Arzttermin", text: "Erreichen deine Einträge eine Schwelle aus unseren Quellen, nennt der Zyklusbericht passende Fragen. Eine Diagnose ist das nicht." },
+    { icon: "lock", title: "Was die App über dich weiß", text: "Eine Seite in der App zeigt alles, was gespeichert ist, und jeden Netzwerkzugriff. Auf unseren Servern liegt nichts." },
+  ];
+
   function scrollTo(id: string) {
     document.getElementById(id)?.scrollIntoView({ behavior: "smooth", block: "start" });
   }
@@ -190,6 +202,37 @@ export default function Landing({
               <p>{t(f.text, lang)}</p>
             </div>
           ))}
+        </div>
+      </section>
+
+      <section className="pruefbar" id="pruefbar">
+        <div className="section-head">
+          <div className="tag">{t("Nachprüfbar", lang)}</div>
+          <h2>{t("Was wir sagen, kannst du prüfen", lang)}</h2>
+          <p>{t("Jede Aussage in Rhythmus hat eine Quelle, jede Änderung eine Begründung. Hier kannst du das selbst nachsehen.", lang)}</p>
+        </div>
+        <div className="pruef-grid">
+          {pruefbar.map((p) => {
+            const inhalt = (
+              <>
+                <div className="pruef-icon">
+                  <Icon name={p.icon} size={22} />
+                </div>
+                <h3>{t(p.title, lang)}</h3>
+                <p>{t(p.text, lang)}</p>
+                {p.href && <span className="free-more">{t("Ansehen", lang)} →</span>}
+              </>
+            );
+            return p.href ? (
+              <a key={p.title} className="free-card pruef-karte" {...wissenLinkProps(p.href)}>
+                {inhalt}
+              </a>
+            ) : (
+              <div key={p.title} className="free-card pruef-karte">
+                {inhalt}
+              </div>
+            );
+          })}
         </div>
       </section>
 

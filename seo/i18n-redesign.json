@@ -1406,5 +1406,49 @@
  "Hinweis „Neu in Rhythmus“ ausgeblendet": [
   "“New in Rhythmus” notice hidden",
   "Aviso «Novedades» ocultado"
+ ],
+ "Nachprüfbar": [
+  "Verifiable",
+  "Comprobable"
+ ],
+ "Was wir sagen, kannst du prüfen": [
+  "What we say, you can check",
+  "Lo que decimos, puedes comprobarlo"
+ ],
+ "Jede Aussage in Rhythmus hat eine Quelle, jede Änderung eine Begründung. Hier kannst du das selbst nachsehen.": [
+  "Every statement in Rhythmus has a source and every change a reason. Here's where you can check for yourself.",
+  "Cada afirmación en Rhythmus tiene una fuente y cada cambio, un motivo. Aquí puedes comprobarlo tú."
+ ],
+ "31 verbreitete Behauptungen zu Zyklus, Training und Frauengesundheit, jede mit Urteil und Quelle.": [
+  "31 common claims about cycles, training and women's health, each with a verdict and a source.",
+  "31 afirmaciones frecuentes sobre el ciclo, el entrenamiento y la salud de la mujer, cada una con veredicto y fuente."
+ ],
+ "Jede Änderung, die neue Studien oder eigene Prüfungen ausgelöst haben, mit Vorher, Jetzt und Begründung.": [
+  "Every change prompted by new studies or our own checks, with before, now and reasons.",
+  "Cada cambio provocado por nuevos estudios o comprobaciones propias, con antes, ahora y motivo."
+ ],
+ "Fragen für deinen Arzttermin": [
+  "Questions for your appointment",
+  "Preguntas para tu consulta"
+ ],
+ "Erreichen deine Einträge eine Schwelle aus unseren Quellen, nennt der Zyklusbericht passende Fragen. Eine Diagnose ist das nicht.": [
+  "When your entries reach a threshold from our sources, the cycle report suggests matching questions. It isn't a diagnosis.",
+  "Cuando tus registros alcanzan un umbral de nuestras fuentes, el informe del ciclo propone preguntas. No es un diagnóstico."
+ ],
+ "Was die App über dich weiß": [
+  "What the app knows about you",
+  "Lo que la app sabe de ti"
+ ],
+ "Eine Seite in der App zeigt alles, was gespeichert ist, und jeden Netzwerkzugriff. Auf unseren Servern liegt nichts.": [
+  "A page in the app shows everything that's stored and every network request. Nothing sits on our servers.",
+  "Una página de la app muestra todo lo guardado y cada acceso a la red. En nuestros servidores no hay nada."
+ ],
+ "Ansehen": [
+  "Take a look",
+  "Ver"
+ ],
+ "Was wir geändert haben": [
+  "What we've changed",
+  "Lo que hemos cambiado"
  ]
 }

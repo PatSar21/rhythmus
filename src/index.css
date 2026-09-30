@@ -5285,3 +5285,38 @@ button.setrow2 {
   color: var(--ink);
   font-weight: 600;
 }
+
+/* ---------- Landing: Nachprüfbar (seit 1.8.0) ---------- */
+
+.lp .pruefbar {
+  padding: 80px 24px;
+  background: var(--lp-cream);
+}
+.lp .pruef-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 18px;
+  max-width: 900px;
+  margin: 0 auto;
+}
+.lp .pruef-karte {
+  max-width: none;
+  margin: 0;
+  background: #fff;
+}
+.lp .pruef-icon {
+  width: 44px;
+  height: 44px;
+  border-radius: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--tint-coral);
+  color: var(--coral-deep);
+  margin-bottom: 14px;
+}
+@media (max-width: 720px) {
+  .lp .pruef-grid {
+    grid-template-columns: 1fr;
+  }
+}
