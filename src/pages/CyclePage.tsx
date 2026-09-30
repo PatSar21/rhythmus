@@ -4,7 +4,7 @@ import { de, enUS, es } from "date-fns/locale";
 import { useAppState } from "../context/AppState";
 import { getCycleInfo, getEffectiveCycleParams, getOvulationPrediction, getPhaseSegments, toLocalDateKey } from "../lib/cycle";
 import { CYCLE_PHASES, getCyclePhase, translatePhase } from "../lib/content";
-import { SYMPTOM_GRUPPEN, SYMPTOM_OPTIONS } from "../lib/symptoms";
+import { SYMPTOM_OPTIONS, sichtbareGruppen } from "../lib/symptoms";
 import { AppScreen } from "../components/AppScreen";
 import { t, formatRelativeDays, datePattern } from "../lib/i18n";
 import { SourceNote } from "../components/Sources";
@@ -18,6 +18,8 @@ import { spanneDatum, spanneRelativ } from "../lib/prognoseText";
 import { externalLinkProps } from "../lib/openExternal";
 import { kurzbeleg } from "../lib/phaseFakten";
 import { SOURCES } from "../lib/sources";
+import { PERI_ARTIKEL, PERI_TEXTE, istPeri, zyklenUnruhig } from "../lib/perimenopause";
+import { differenceInCalendarDays } from "date-fns";
 
 const PHASE_ORDER = ["menstruation", "follikel", "ovulation", "luteal"] as const;
 type Reiter = "uebersicht" | "kalender" | "symptome" | "verlauf";
@@ -100,7 +102,13 @@ export default function CyclePage() {
   const prediction = getOvulationPrediction(cycleParams.lastPeriodStart, cycleParams.cycleLength, new Date(), cycleParams.menstruationLength);
   const activePeriodLog = periodLogs.find((l) => !l.endDate);
   const prognose = berechnePrognose(periodLogs, cycleParams.lastPeriodStart, cycleParams.cycleLength);
+  const peri = istPeri(profile.lifeStage);
+  const periTx = PERI_TEXTE[lang];
+  // Perimenopause-Modus: Schwanken die Zyklen stark, gibt es kein Eisprung-Datum mehr.
+  const eisprungUnsicher = peri && zyklenUnruhig(prognose);
   const eisprung = prognose.art === "spanne" ? naechsterEisprung(prognose) : null;
+  const letzterBeginn = [...periodLogs].sort((a, b) => b.startDate.localeCompare(a.startDate))[0]?.startDate;
+  const tageSeitPeriode = letzterBeginn ? differenceInCalendarDays(new Date(), new Date(`${letzterBeginn}T12:00`)) : null;
   const kurzDatum = (d: Date) => format(d, datePattern("d. MMM", lang), { locale });
   const todayKey = toLocalDateKey(new Date());
   const todaysSymptoms = symptomLogs.find((l) => l.date === todayKey)?.symptoms ?? [];
@@ -117,6 +125,18 @@ export default function CyclePage() {
 
       {tab === "uebersicht" && (
         <>
+          {peri && (
+            <div className="card peri-karte">
+              <div className="card-h">{periTx.titel}</div>
+              <p>{prognose.art === "spanne" && zyklenUnruhig(prognose) ? periTx.unruhig(prognose.kuerzester, prognose.laengster) : periTx.ruhig}</p>
+              {tageSeitPeriode !== null && tageSeitPeriode >= 0 && <p>{periTx.tageSeit(tageSeitPeriode)}</p>}
+              <p>{periTx.verhuetung}</p>
+              <p>{periTx.symptome}</p>
+              <Link to={`/themen/${PERI_ARTIKEL}?von=/zyklus`} className="mythos-link">
+                {periTx.mehr}
+              </Link>
+            </div>
+          )}
           <div className="card">
             <div className="ringwrap">
               <CycleRing dayOfCycle={dayOfCycle} cycleLength={cycleParams.cycleLength} segments={segments} />
@@ -149,13 +169,15 @@ export default function CyclePage() {
               <div className="t">
                 <b>{t("Errechneter Eisprung", lang)}</b>
                 <span>
-                  {eisprung
-                    ? `${spanneDatum(eisprung, lang)} · ${t("am ehesten", lang)} ${kurzDatum(eisprung.wahrscheinlich)}`
-                    : format(prediction.ovulationDate, datePattern("d. MMMM", lang), { locale })}
+                  {eisprungUnsicher
+                    ? periTx.eisprungUnsicher
+                    : eisprung
+                      ? `${spanneDatum(eisprung, lang)} · ${t("am ehesten", lang)} ${kurzDatum(eisprung.wahrscheinlich)}`
+                      : format(prediction.ovulationDate, datePattern("d. MMMM", lang), { locale })}
                 </span>
               </div>
               <div className="meta" style={{ color: "var(--color-phase-ovulation)", fontWeight: 700 }}>
-                {eisprung ? spanneRelativ(eisprung, lang) : formatRelativeDays(prediction.daysUntilOvulation, lang)}
+                {eisprungUnsicher ? "–" : eisprung ? spanneRelativ(eisprung, lang) : formatRelativeDays(prediction.daysUntilOvulation, lang)}
               </div>
             </div>
             <div className="row">
@@ -297,7 +319,7 @@ export default function CyclePage() {
                 {todaysSymptoms.length} {t(todaysSymptoms.length === 1 ? "Eintrag" : "Einträge", lang)}
               </span>
             </div>
-            {SYMPTOM_GRUPPEN.map((g) => (
+            {sichtbareGruppen(profile.lifeStage, todaysSymptoms).map((g) => (
               <div key={g.id} className="symptomgruppe">
                 <div className="gruppen-titel">{t(g.label, lang)}</div>
                 <div className="chips">

@@ -187,7 +187,15 @@ export type SymptomId =
   | "blutung_schmier"
   | "blutung_leicht"
   | "blutung_mittel"
-  | "blutung_stark";
+  | "blutung_stark"
+  // Seit dem Perimenopause-Modus: Anzeichen, die der NHS für die Wechseljahre
+  // nennt. Sichtbar in den Lebensphasen Perimenopause und Menopause.
+  | "hitzewallung"
+  | "nachtschweiss"
+  | "schlafprobleme"
+  | "herzklopfen"
+  | "gelenkschmerzen"
+  | "konzentration";
 
 /** An einem Tag angekreuzte Symptome/Stimmungen — freiwillig, unabhängig vom Energie-Check-in. */
 export interface SymptomLog {

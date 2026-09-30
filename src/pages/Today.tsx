@@ -30,6 +30,7 @@ import { useToast } from "../components/Toast";
 import { einheitIcon, geschaetzteDauer, phaseStil } from "../lib/phaseStil";
 import { berechnePrognose, naechsterEisprung, tageBis } from "../lib/prognose";
 import { spanneRelativ } from "../lib/prognoseText";
+import { PERI_TEXTE, istPeri, zyklenUnruhig } from "../lib/perimenopause";
 import { laeuftNoch } from "../lib/experimente";
 import { ExperimentHeute } from "../components/ExperimentHeute";
 import { AppScreen } from "../components/AppScreen";
@@ -92,7 +93,11 @@ export default function Today() {
         : spanneRelativ(prognose.periode, lang)
       : formatRelativeDays(daysUntilNextPeriod, lang);
   const eisprungText =
-    prognose.art === "spanne" ? spanneRelativ(naechsterEisprung(prognose), lang) : formatRelativeDays(daysUntilOvulation, lang);
+    istPeri(profile.lifeStage) && zyklenUnruhig(prognose)
+      ? PERI_TEXTE[lang].eisprungUnsicher
+      : prognose.art === "spanne"
+        ? spanneRelativ(naechsterEisprung(prognose), lang)
+        : formatRelativeDays(daysUntilOvulation, lang);
   // Der Knopf ist nur rund um den erwarteten Beginn der auffaellige Hauptknopf.
   // Mitten im Zyklus las sich "Periode beginnt heute" wie eine Aussage der App.
   const periodDue =

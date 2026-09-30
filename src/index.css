@@ -5219,3 +5219,16 @@ button.setrow2 {
     margin-bottom: 8px;
   }
 }
+
+/* ---------- Perimenopause ---------- */
+
+.peri-karte p {
+  font-size: 13.5px;
+  line-height: 1.55;
+  color: var(--muted);
+  margin: 0 0 8px;
+}
+.peri-karte p:first-of-type {
+  color: var(--ink);
+  font-size: 14px;
+}

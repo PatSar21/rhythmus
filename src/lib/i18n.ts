@@ -2503,6 +2503,13 @@ const DE_EN: Record<string, string> = {
   "neu": "new",
   "Änderungen mit Begründung und Quelle": "changes, each with reasons and sources",
   "Zuletzt gesehene Änderungen": "Last changes you've seen",
+  "Hitzewallungen": "Hot flushes",
+  "Nachtschweiß": "Night sweats",
+  "Schlafprobleme": "Sleep problems",
+  "Herzklopfen": "Palpitations",
+  "Gelenkschmerzen": "Joint pain",
+  "Konzentrationsprobleme": "Trouble concentrating",
+  "Wechseljahre": "Menopause",
 };
 
 /** Deutsch → Spanisch. Aufbau wie DE_EN; fehlt ein Eintrag, bleibt der deutsche Text stehen. */
@@ -5112,6 +5119,13 @@ const DE_ES: Record<string, string> = {
   "neu": "nuevo",
   "Änderungen mit Begründung und Quelle": "cambios con motivo y fuente",
   "Zuletzt gesehene Änderungen": "Últimos cambios vistos",
+  "Hitzewallungen": "Sofocos",
+  "Nachtschweiß": "Sudores nocturnos",
+  "Schlafprobleme": "Problemas de sueño",
+  "Herzklopfen": "Palpitaciones",
+  "Gelenkschmerzen": "Dolor articular",
+  "Konzentrationsprobleme": "Problemas de concentración",
+  "Wechseljahre": "Menopausia",
 };
 
 const UNIT_EN: Record<string, string> = {
