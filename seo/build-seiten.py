@@ -214,7 +214,7 @@ RECHNER_CSS = """
 .feld input{width:100%;font:inherit;font-size:16px;padding:11px 13px;border-radius:11px;
             border:1px solid var(--line);background:var(--bg);color:var(--ink)}
 .rechner button{width:100%;font:inherit;font-size:16px;font-weight:500;padding:13px;
-                border:0;border-radius:99px;background:var(--coral);color:#fff;cursor:pointer}
+                border:0;border-radius:99px;background:var(--grad);color:#fff;cursor:pointer}
 .rechner .fine{margin-top:14px;font-size:13px;color:var(--soft);line-height:1.5}
 #ergebnis{margin-top:22px;display:flex;flex-direction:column;gap:14px}
 .erg{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px 20px;

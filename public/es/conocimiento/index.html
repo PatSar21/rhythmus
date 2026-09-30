@@ -23,88 +23,121 @@
 <meta name="twitter:image" content="https://rhythmus.app/og-image.png">
 <style>
 *{margin:0;padding:0;box-sizing:border-box}
+/* Seit dem 30.09.2026 im Stil der Startseite (.lp in src/index.css): gleiche
+   Farben, Poppins 700, Pillen-Knoepfe mit Verlauf, dunkle Fusszeile. Die
+   Variablennamen sind geblieben, damit MYTHEN_CSS & Co. weiter greifen. Die
+   Startseite ist nur hell, deshalb gibt es hier keinen Dunkelmodus mehr. */
 :root{
-  --bg:#faf3ec; --card:#fffdfb; --ink:#4a3b5c; --soft:#8a7d97;
-  --coral:#e8768c; --orange:#f5b860; --blue:#6fa8c4; --purple:#8b7ba8;
-  --line:rgba(74,59,92,.12); --warnbg:rgba(245,184,96,.14);
-}
-@media (prefers-color-scheme: dark){
-  :root{
-    --bg:#14101a; --card:#1e1826; --ink:#f3eef7; --soft:#a99cb6;
-    --line:rgba(243,238,247,.14); --warnbg:rgba(245,184,96,.10);
-  }
+  --bg:#faf3ec; --card:#fff; --ink:#3d2b52; --soft:#6a5a7c;
+  --coral:#c8405f; --orange:#d9603f; --blue:#1a6fc0; --purple:#5e4d72;
+  --line:rgba(61,43,82,.12); --warnbg:rgba(217,96,63,.09);
+  --grad:linear-gradient(135deg,#c8405f,#d9603f);
+  color-scheme:light;
 }
 html{-webkit-text-size-adjust:100%}
 body{background:var(--bg);color:var(--ink);font-family:Poppins,-apple-system,BlinkMacSystemFont,
-     "Segoe UI",sans-serif;line-height:1.65;-webkit-font-smoothing:antialiased}
-.wrap{max-width:720px;margin:0 auto;padding:0 22px}
-header{border-bottom:1px solid var(--line)}
-header .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;
-             padding-top:16px;padding-bottom:16px}
+     "Segoe UI",sans-serif;line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+.wrap{max-width:720px;margin:0 auto;padding:0 24px}
+.wide{max-width:1100px;margin:0 auto;padding:0 24px}
+.topbar{background:var(--ink);color:#fff;text-align:center;font-size:13px;font-weight:600;
+        padding:9px 24px;letter-spacing:.2px}
+header{position:sticky;top:0;z-index:50;background:rgba(250,243,236,.92);
+       -webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);
+       border-bottom:1px solid rgba(61,43,82,.08)}
+header .wide{display:flex;align-items:center;justify-content:space-between;gap:16px;
+             padding-top:14px;padding-bottom:14px}
 .brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink)}
-.brand img{width:34px;height:34px;border-radius:50%}
-.brand span{font-weight:600;font-size:17px;letter-spacing:.2px}
-.cta{display:inline-block;background:var(--coral);color:#fff;text-decoration:none;
-     font-weight:500;font-size:14px;padding:9px 16px;border-radius:99px;white-space:nowrap}
-main{padding:40px 0 8px}
-.kicker{font-size:12.5px;font-weight:600;letter-spacing:.10em;text-transform:uppercase;
-        color:var(--coral);margin-bottom:12px}
-h1{font-size:clamp(27px,5.2vw,38px);line-height:1.22;font-weight:600;letter-spacing:-.4px}
+.brand img{height:40px;width:auto}
+.brand span{font-weight:700;font-size:22px}
+.nav-links{display:flex;gap:26px;list-style:none}
+.nav-links a{color:var(--ink);text-decoration:none;font-weight:600;font-size:14.5px;white-space:nowrap}
+.nav-links a:hover,.nav-links a[aria-current]{color:var(--coral)}
+.cta{display:inline-block;background:var(--grad);color:#fff;text-decoration:none;
+     font-weight:700;font-size:14px;padding:10px 22px;border-radius:100px;white-space:nowrap}
+main{padding:48px 0 8px}
+.kicker{display:inline-block;background:rgba(94,77,114,.12);color:var(--purple);
+        font-size:13px;font-weight:700;letter-spacing:.5px;padding:6px 16px;
+        border-radius:100px;margin-bottom:16px}
+h1,h2,h3,h4{font-weight:700}
+h1{font-size:clamp(28px,5.2vw,42px);line-height:1.15;letter-spacing:-.4px}
 .lead{margin-top:18px;font-size:17.5px;color:var(--soft);line-height:1.6}
 .stand{margin-top:8px;font-size:13px;color:var(--soft)}
-article h2{font-size:21px;font-weight:600;margin-top:38px;letter-spacing:-.2px}
+article h2{font-size:22px;margin-top:40px;letter-spacing:-.2px}
 article p{margin-top:15px;font-size:16.5px}
 article ul{margin-top:15px;padding-left:20px}
 article li{margin-top:9px;font-size:16.5px}
 article strong{font-weight:600}
 .warn{margin-top:22px;background:var(--warnbg);border-left:3px solid var(--orange);
-      border-radius:0 12px 12px 0;padding:15px 18px;font-size:15.5px}
+      border-radius:0 14px 14px 0;padding:15px 18px;font-size:15.5px}
 .sources{margin-top:46px;border-top:1px solid var(--line);padding-top:26px}
-.sources h2{font-size:13px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;
+.sources h2{font-size:13px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;
             color:var(--soft);margin:0}
 .sources ol{margin-top:14px;padding-left:19px}
 .sources li{margin-top:12px;font-size:13.5px;line-height:1.55;color:var(--soft)}
 .sources a{color:var(--purple)}
-.box{margin-top:40px;background:var(--card);border:1px solid var(--line);border-radius:18px;
-     padding:24px}
-.box h2{margin:0;font-size:19px;font-weight:600}
+.box{margin-top:40px;background:#fff;border:1px solid var(--line);border-radius:20px;
+     padding:26px 28px;box-shadow:0 4px 16px rgba(61,43,82,.06)}
+.box h2{margin:0;font-size:20px}
 .box p{margin-top:10px;font-size:15.5px;color:var(--soft)}
 .box .cta{margin-top:18px}
 .cards{margin-top:34px;display:grid;gap:16px}
-.card{display:block;background:var(--card);border:1px solid var(--line);border-radius:18px;
-      padding:22px;text-decoration:none;color:inherit}
-.card h2{font-size:19px;font-weight:600;line-height:1.3}
+.card{display:block;background:#fff;border:1px solid rgba(61,43,82,.1);border-radius:20px;
+      padding:24px 26px;text-decoration:none;color:inherit;
+      transition:transform .15s ease,box-shadow .15s ease}
+.card:hover{transform:translateY(-2px);box-shadow:0 10px 28px rgba(61,43,82,.1)}
+.card h2{font-size:19px;line-height:1.3}
 .card p{margin-top:9px;font-size:15px;color:var(--soft)}
-.card .more{margin-top:14px;font-size:14px;font-weight:500;color:var(--coral)}
-.back{display:inline-block;margin-top:44px;font-size:14.5px;color:var(--purple);
-      text-decoration:none}
-footer{margin-top:56px;border-top:1px solid var(--line);padding:26px 0 44px;
-       font-size:13.5px;color:var(--soft)}
-footer nav{display:flex;flex-wrap:wrap;gap:8px 18px}
-footer a{color:var(--soft)}
-footer .fine{margin-top:14px;line-height:1.55}
-a{color:var(--purple)}
+.card .more{margin-top:14px;font-size:15px;font-weight:600;color:var(--coral)}
+.back{display:inline-block;margin-top:44px;font-size:14.5px;font-weight:600;
+      color:var(--coral);text-decoration:none}
+footer{margin-top:64px;background:var(--ink);color:rgba(255,255,255,.6);padding:48px 0 28px}
+.foot-grid{display:flex;justify-content:space-between;align-items:flex-start;
+           flex-wrap:wrap;gap:24px;margin-bottom:32px}
+.foot-logo{display:flex;align-items:center;gap:10px;color:#fff;font-weight:700;font-size:18px}
+.foot-logo img{height:32px;width:auto}
+.foot-cols{display:flex;gap:40px;flex-wrap:wrap}
+.foot-col h4{color:#fff;font-size:13px;margin-bottom:14px;text-transform:uppercase;
+             letter-spacing:.5px}
+.foot-col a{display:block;color:rgba(255,255,255,.6);text-decoration:none;font-size:14px;
+            margin-bottom:10px}
+.foot-col a:hover{color:#fff}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.1);padding-top:24px;font-size:13px;
+             text-align:center;line-height:1.55}
+.foot-bottom p+p{margin-top:6px}
+a{color:var(--coral)}
+@media (max-width:900px){
+  header .wide{flex-wrap:wrap;row-gap:10px}
+  .nav-links{order:3;width:100%;overflow-x:auto;gap:20px;padding-bottom:2px;scrollbar-width:none}
+  .nav-links::-webkit-scrollbar{display:none}
+}
+@media (max-width:640px){
+  .topbar{font-size:12px;padding:8px 16px}
+  header .wide{padding-left:16px;padding-right:16px;padding-top:12px;padding-bottom:12px}
+  .brand img{height:32px}
+  .brand span{font-size:18px}
+  .cta{padding:9px 18px}
+  main{padding-top:36px}
+  .foot-cols{gap:28px}
+}
 </style>
 
 </head>
 <body>
-<header><div class="wrap">
+<div class="topbar">Este es un proyecto personal, no está a la venta y es completamente gratuito.</div>
+<header><div class="wide">
   <a class="brand" href="/"><img src="/logo-mark.png" alt=""><span>rhythmus</span></a>
+  <ul class="nav-links"><li><a href="/es/conocimiento/">Conocimiento</a></li><li><a href="/eisprung-berechnen/">Calculadora de ovulación</a></li><li><a href="/periode-berechnen/">Calculadora de la regla</a></li><li><a href="/zyklus-app-ohne-konto/">Sin cuenta</a></li><li><a href="/hilfe">Ayuda</a></li></ul>
   <a class="cta" href="/">Abrir la app</a>
 </div></header>
 <main><div class="wrap">
 <div class="kicker">Rhythmus</div><h1>Conocimiento</h1><p class="lead">Artículos sobre la salud de la mujer, también sobre temas de los que se habla poco. Describimos lo que se sabe y citamos una fuente para cada afirmación.</p><div class="cards"><a class="card" href="/es/conocimiento/mitos/"><h2>Mitos a prueba: ciclo, entrenamiento y salud de la mujer</h2><p>31 afirmaciones frecuentes sobre el ciclo, el entrenamiento y la salud de la mujer, cada una con veredicto y fuente.</p><div class="more">Ver los mitos →</div></a><a class="card" href="/es/conocimiento/cambios/"><h2>Lo que hemos cambiado y por qué</h2><p>7 cambios en la app, cada uno con antes, ahora, motivo y fuente.</p><div class="more">Ver los cambios →</div></a><a class="card" href="/es/conocimiento/app-ciclo-gratis-sin-anuncios/"><h2>Lo que de verdad cuesta una app de ciclo «gratis»</h2><p>La mayoría de las apps de ciclo gratuitas ganan dinero con anuncios, suscripciones o datos. Cómo funcionan estos modelos, cómo comprobarlos tú misma y cómo se financia Rhythmus.</p><div class="more">Leer más →</div></a><a class="card" href="/es/conocimiento/flo-premium-clue-plus-que-cuesta-dinero/"><h2>Qué desbloquean Flo Premium y Clue Plus</h2><p>Las dos apps aparecen como «Gratis» en la tienda. Qué incluye la versión gratuita, qué queda tras el muro de pago y qué dice eso de las apps de ciclo.</p><div class="more">Leer más →</div></a><a class="card" href="/es/conocimiento/proteina-mujeres-entrenamiento-fuerza/"><h2>¿Cuánta proteína necesitas si entrenas?</h2><p>¿1,2 g? ¿2 g? Lo que la Sociedad Alemana de Nutrición recomienda para todas, lo que indica la sociedad de nutrición deportiva para quien entrena y con qué calcula Rhythmus.</p><div class="more">Leer más →</div></a><a class="card" href="/es/conocimiento/fase-lutea-que-pasa/"><h2>La fase lútea: las dos semanas antes de la regla</h2><p>Cuándo empieza la fase lútea, cuánto suele durar, qué hace la progesterona y por qué precisamente esta fase sostiene el cálculo del ciclo.</p><div class="more">Leer más →</div></a><a class="card" href="/es/conocimiento/entrenar-con-la-regla/"><h2>Entrenar con la regla: qué se puede hacer y qué puedes ajustar</h2><p>¿Parar o seguir? Lo que dicen los estudios sobre el rendimiento durante la regla, cómo ajustar con sentido y cuándo hay que revisar el dolor.</p><div class="more">Leer más →</div></a><a class="card" href="/es/conocimiento/antojos-antes-de-la-regla/"><h2>Antojos a lo largo del ciclo: antes de la regla, en la ovulación, durante</h2><p>Antojos antes de la regla, alrededor de la ovulación y durante el sangrado: qué forma parte del ciclo, qué se debe a comer poco y qué ayuda de verdad.</p><div class="more">Leer más →</div></a><a class="card" href="/es/conocimiento/entrenamiento-segun-ciclo-evidencia/"><h2>Entrenamiento según el ciclo: qué está demostrado de verdad</h2><p>«En la fase folicular ganas más músculo»: un ensayo aleatorizado de 2026 puso a prueba justo eso. Lo que dicen los estudios sobre el entrenamiento según el ciclo, con fuentes.</p><div class="more">Leer más →</div></a><a class="card" href="/es/conocimiento/retencion-de-liquidos-antes-de-la-regla/"><h2>¿Has ganado peso antes de la regla? Casi siempre es agua</h2><p>En la semana antes de la regla, la báscula marca de repente más aunque tu entrenamiento no haya cambiado. Por qué es normal y cómo medir con sentido.</p><div class="more">Leer más →</div></a><a class="card" href="/es/conocimiento/se-retira-la-regla-deporte/"><h2>Si se te retira la regla, no es un logro</h2><p>En el deporte, que falte la regla se toma a menudo como señal de buena forma. Qué significa la deficiencia relativa de energía, cómo reconocerla y cuándo ir a la médica.</p><div class="more">Leer más →</div></a><a class="card" href="/es/conocimiento/cuanto-dura-un-ciclo-normal/"><h2>¿Cuánto dura un ciclo normal y cuándo es la ovulación?</h2><p>28 días y ovulación el día 14: eso solo vale para muy pocas. Qué se considera una duración normal del ciclo, por qué varía la ovulación y cómo estimarla con sentido.</p><div class="more">Leer más →</div></a><a class="card" href="/es/conocimiento/hierro-regla-deporte/"><h2>Hierro, regla y deporte: primero medir, después tomar</h2><p>Las deportistas que menstrúan tienen más riesgo de falta de hierro. Por qué aun así no conviene tomar hierro por sospecha y qué ayuda en su lugar.</p><div class="more">Leer más →</div></a><a class="card" href="/es/conocimiento/calcular-calorias-mujeres/"><h2>Calcular las calorías que necesitas: lo que la cifra puede y no puede</h2><p>Cómo se calculan las calorías diarias que necesitas, por qué cualquier fórmula es solo una estimación y qué tiene que ver el ciclo.</p><div class="more">Leer más →</div></a><a class="card" href="/es/conocimiento/endometriosis-sintomas-diagnostico/"><h2>Endometriosis: por qué el diagnóstico tarda tanto</h2><p>Alrededor de una de cada diez mujeres tiene endometriosis y el diagnóstico suele tardar años. Cómo reconocerla y qué cambia la nueva guía de 2025.</p><div class="more">Leer más →</div></a><a class="card" href="/es/conocimiento/regla-abundante-cuando-es-demasiado/"><h2>Regla abundante: ¿cuándo es demasiado?</h2><p>Cambiar cada dos horas, coágulos, más de siete días: cómo saber si tu regla es demasiado abundante, qué puede haber detrás y por qué importa el hierro.</p><div class="more">Leer más →</div></a><a class="card" href="/es/conocimiento/tdpm-mas-que-sindrome-premenstrual/"><h2>TDPM: cuando es más que el síndrome premenstrual</h2><p>En un grupo pequeño, el ánimo antes de la regla cambia tanto que la vida diaria se resiente. Qué es el TDPM, cómo se diagnostica y qué dicen los estudios sobre el tratamiento.</p><div class="more">Leer más →</div></a><a class="card" href="/es/conocimiento/perimenopausia-senales/"><h2>Perimenopausia: los años de los que casi nadie habla</h2><p>La menopausia no llega de golpe a los 50. Qué señales se pasan por alto, cuánto duran los síntomas y por qué la anticoncepción sigue siendo un tema.</p><div class="more">Leer más →</div></a><a class="card" href="/es/conocimiento/suelo-pelvico-incontinencia-deporte/"><h2>Suelo pélvico: la incontinencia es frecuente y tiene buen tratamiento</h2><p>Unas gotas al saltar o al levantar peso: casi nadie habla de ello, tampoco muchas deportistas. Qué frecuencia tiene y qué entrenamiento ayuda de forma demostrada.</p><div class="more">Leer más →</div></a><a class="card" href="/es/conocimiento/dolor-relaciones-sexuales/"><h2>Dolor en las relaciones sexuales: frecuente, pero no normal</h2><p>Muchas callan por vergüenza o porque les han dicho que es así. Causas frecuentes, del posparto a la endometriosis, y lo que muestra un estudio sobre fisioterapia.</p><div class="more">Leer más →</div></a><a class="card" href="/es/conocimiento/infarto-mujeres-senales/"><h2>Infarto en mujeres: las señales no son «atípicas»</h2><p>Las mujeres con un infarto llegan al hospital más tarde que los hombres. Qué señales tienen con más frecuencia y cuándo llamar enseguida al número de emergencias.</p><div class="more">Leer más →</div></a><a class="card" href="/es/conocimiento/falta-de-hierro-sin-anemia/"><h2>Falta de hierro sin anemia: cuando el análisis sale normal</h2><p>«Análisis de sangre normal» y, aun así, las reservas de hierro vacías. Por qué pasa tanto en mujeres, qué valor lo muestra y qué dicen los estudios sobre el tratamiento.</p><div class="more">Leer más →</div></a></div><div class="box"><h2>Prueba Rhythmus</h2><p>Ciclo, entrenamiento y alimentación en una app. Gratis, sin publicidad y sin cuenta: tus datos se quedan en tu dispositivo.</p><a class="cta" href="/">Abrir la app</a></div>
 </div></main>
-<footer><div class="wrap">
-  <nav>
-    <a href="/">Inicio</a>
-    <a href="/es/conocimiento/">Conocimiento</a>
-    <a href="/hilfe">Ayuda</a>
-    <a href="/datenschutz">Privacidad (en alemán)</a>
-    <a href="/impressum">Aviso legal (en alemán)</a>
-    <a href="mailto:contact@rhythmus.app">Contacto</a>
-  </nav>
-  <p class="fine">Rhythmus es gratuito y sin publicidad. El contenido de esta página no sustituye el consejo médico.</p>
+<footer><div class="wide">
+  <div class="foot-grid">
+    <div class="foot-logo"><img src="/logo-mark.png" alt=""><span>rhythmus</span></div>
+    <div class="foot-cols"><div class="foot-col"><h4>Producto</h4><a href="/">Inicio</a></div><div class="foot-col"><h4>Ayuda</h4><a href="/es/conocimiento/">Conocimiento</a><a href="/eisprung-berechnen/">Calculadora de ovulación</a><a href="/periode-berechnen/">Calculadora de la regla</a><a href="/zyklus-app-ohne-konto/">Sin cuenta</a><a href="/presse/">Prensa</a><a href="/hilfe">Ayuda</a><a href="mailto:contact@rhythmus.app">Contacto</a></div><div class="foot-col"><h4>Legal</h4><a href="/datenschutz">Política de privacidad (en alemán)</a><a href="/impressum">Aviso legal (en alemán)</a></div></div>
+  </div>
+  <div class="foot-bottom"><p>© 2026 rhythmus. Rhythmus es gratuito y sin publicidad. El contenido de esta página no sustituye el consejo médico.</p></div>
 </div></footer>
 </body>
 </html>

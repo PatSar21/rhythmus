@@ -27,67 +27,102 @@
 <meta name="twitter:image" content="https://rhythmus.app/og-image.png">
 <style>
 *{margin:0;padding:0;box-sizing:border-box}
+/* Seit dem 30.09.2026 im Stil der Startseite (.lp in src/index.css): gleiche
+   Farben, Poppins 700, Pillen-Knoepfe mit Verlauf, dunkle Fusszeile. Die
+   Variablennamen sind geblieben, damit MYTHEN_CSS & Co. weiter greifen. Die
+   Startseite ist nur hell, deshalb gibt es hier keinen Dunkelmodus mehr. */
 :root{
-  --bg:#faf3ec; --card:#fffdfb; --ink:#4a3b5c; --soft:#8a7d97;
-  --coral:#e8768c; --orange:#f5b860; --blue:#6fa8c4; --purple:#8b7ba8;
-  --line:rgba(74,59,92,.12); --warnbg:rgba(245,184,96,.14);
-}
-@media (prefers-color-scheme: dark){
-  :root{
-    --bg:#14101a; --card:#1e1826; --ink:#f3eef7; --soft:#a99cb6;
-    --line:rgba(243,238,247,.14); --warnbg:rgba(245,184,96,.10);
-  }
+  --bg:#faf3ec; --card:#fff; --ink:#3d2b52; --soft:#6a5a7c;
+  --coral:#c8405f; --orange:#d9603f; --blue:#1a6fc0; --purple:#5e4d72;
+  --line:rgba(61,43,82,.12); --warnbg:rgba(217,96,63,.09);
+  --grad:linear-gradient(135deg,#c8405f,#d9603f);
+  color-scheme:light;
 }
 html{-webkit-text-size-adjust:100%}
 body{background:var(--bg);color:var(--ink);font-family:Poppins,-apple-system,BlinkMacSystemFont,
-     "Segoe UI",sans-serif;line-height:1.65;-webkit-font-smoothing:antialiased}
-.wrap{max-width:720px;margin:0 auto;padding:0 22px}
-header{border-bottom:1px solid var(--line)}
-header .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;
-             padding-top:16px;padding-bottom:16px}
+     "Segoe UI",sans-serif;line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+.wrap{max-width:720px;margin:0 auto;padding:0 24px}
+.wide{max-width:1100px;margin:0 auto;padding:0 24px}
+.topbar{background:var(--ink);color:#fff;text-align:center;font-size:13px;font-weight:600;
+        padding:9px 24px;letter-spacing:.2px}
+header{position:sticky;top:0;z-index:50;background:rgba(250,243,236,.92);
+       -webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);
+       border-bottom:1px solid rgba(61,43,82,.08)}
+header .wide{display:flex;align-items:center;justify-content:space-between;gap:16px;
+             padding-top:14px;padding-bottom:14px}
 .brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink)}
-.brand img{width:34px;height:34px;border-radius:50%}
-.brand span{font-weight:600;font-size:17px;letter-spacing:.2px}
-.cta{display:inline-block;background:var(--coral);color:#fff;text-decoration:none;
-     font-weight:500;font-size:14px;padding:9px 16px;border-radius:99px;white-space:nowrap}
-main{padding:40px 0 8px}
-.kicker{font-size:12.5px;font-weight:600;letter-spacing:.10em;text-transform:uppercase;
-        color:var(--coral);margin-bottom:12px}
-h1{font-size:clamp(27px,5.2vw,38px);line-height:1.22;font-weight:600;letter-spacing:-.4px}
+.brand img{height:40px;width:auto}
+.brand span{font-weight:700;font-size:22px}
+.nav-links{display:flex;gap:26px;list-style:none}
+.nav-links a{color:var(--ink);text-decoration:none;font-weight:600;font-size:14.5px;white-space:nowrap}
+.nav-links a:hover,.nav-links a[aria-current]{color:var(--coral)}
+.cta{display:inline-block;background:var(--grad);color:#fff;text-decoration:none;
+     font-weight:700;font-size:14px;padding:10px 22px;border-radius:100px;white-space:nowrap}
+main{padding:48px 0 8px}
+.kicker{display:inline-block;background:rgba(94,77,114,.12);color:var(--purple);
+        font-size:13px;font-weight:700;letter-spacing:.5px;padding:6px 16px;
+        border-radius:100px;margin-bottom:16px}
+h1,h2,h3,h4{font-weight:700}
+h1{font-size:clamp(28px,5.2vw,42px);line-height:1.15;letter-spacing:-.4px}
 .lead{margin-top:18px;font-size:17.5px;color:var(--soft);line-height:1.6}
 .stand{margin-top:8px;font-size:13px;color:var(--soft)}
-article h2{font-size:21px;font-weight:600;margin-top:38px;letter-spacing:-.2px}
+article h2{font-size:22px;margin-top:40px;letter-spacing:-.2px}
 article p{margin-top:15px;font-size:16.5px}
 article ul{margin-top:15px;padding-left:20px}
 article li{margin-top:9px;font-size:16.5px}
 article strong{font-weight:600}
 .warn{margin-top:22px;background:var(--warnbg);border-left:3px solid var(--orange);
-      border-radius:0 12px 12px 0;padding:15px 18px;font-size:15.5px}
+      border-radius:0 14px 14px 0;padding:15px 18px;font-size:15.5px}
 .sources{margin-top:46px;border-top:1px solid var(--line);padding-top:26px}
-.sources h2{font-size:13px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;
+.sources h2{font-size:13px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;
             color:var(--soft);margin:0}
 .sources ol{margin-top:14px;padding-left:19px}
 .sources li{margin-top:12px;font-size:13.5px;line-height:1.55;color:var(--soft)}
 .sources a{color:var(--purple)}
-.box{margin-top:40px;background:var(--card);border:1px solid var(--line);border-radius:18px;
-     padding:24px}
-.box h2{margin:0;font-size:19px;font-weight:600}
+.box{margin-top:40px;background:#fff;border:1px solid var(--line);border-radius:20px;
+     padding:26px 28px;box-shadow:0 4px 16px rgba(61,43,82,.06)}
+.box h2{margin:0;font-size:20px}
 .box p{margin-top:10px;font-size:15.5px;color:var(--soft)}
 .box .cta{margin-top:18px}
 .cards{margin-top:34px;display:grid;gap:16px}
-.card{display:block;background:var(--card);border:1px solid var(--line);border-radius:18px;
-      padding:22px;text-decoration:none;color:inherit}
-.card h2{font-size:19px;font-weight:600;line-height:1.3}
+.card{display:block;background:#fff;border:1px solid rgba(61,43,82,.1);border-radius:20px;
+      padding:24px 26px;text-decoration:none;color:inherit;
+      transition:transform .15s ease,box-shadow .15s ease}
+.card:hover{transform:translateY(-2px);box-shadow:0 10px 28px rgba(61,43,82,.1)}
+.card h2{font-size:19px;line-height:1.3}
 .card p{margin-top:9px;font-size:15px;color:var(--soft)}
-.card .more{margin-top:14px;font-size:14px;font-weight:500;color:var(--coral)}
-.back{display:inline-block;margin-top:44px;font-size:14.5px;color:var(--purple);
-      text-decoration:none}
-footer{margin-top:56px;border-top:1px solid var(--line);padding:26px 0 44px;
-       font-size:13.5px;color:var(--soft)}
-footer nav{display:flex;flex-wrap:wrap;gap:8px 18px}
-footer a{color:var(--soft)}
-footer .fine{margin-top:14px;line-height:1.55}
-a{color:var(--purple)}
+.card .more{margin-top:14px;font-size:15px;font-weight:600;color:var(--coral)}
+.back{display:inline-block;margin-top:44px;font-size:14.5px;font-weight:600;
+      color:var(--coral);text-decoration:none}
+footer{margin-top:64px;background:var(--ink);color:rgba(255,255,255,.6);padding:48px 0 28px}
+.foot-grid{display:flex;justify-content:space-between;align-items:flex-start;
+           flex-wrap:wrap;gap:24px;margin-bottom:32px}
+.foot-logo{display:flex;align-items:center;gap:10px;color:#fff;font-weight:700;font-size:18px}
+.foot-logo img{height:32px;width:auto}
+.foot-cols{display:flex;gap:40px;flex-wrap:wrap}
+.foot-col h4{color:#fff;font-size:13px;margin-bottom:14px;text-transform:uppercase;
+             letter-spacing:.5px}
+.foot-col a{display:block;color:rgba(255,255,255,.6);text-decoration:none;font-size:14px;
+            margin-bottom:10px}
+.foot-col a:hover{color:#fff}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.1);padding-top:24px;font-size:13px;
+             text-align:center;line-height:1.55}
+.foot-bottom p+p{margin-top:6px}
+a{color:var(--coral)}
+@media (max-width:900px){
+  header .wide{flex-wrap:wrap;row-gap:10px}
+  .nav-links{order:3;width:100%;overflow-x:auto;gap:20px;padding-bottom:2px;scrollbar-width:none}
+  .nav-links::-webkit-scrollbar{display:none}
+}
+@media (max-width:640px){
+  .topbar{font-size:12px;padding:8px 16px}
+  header .wide{padding-left:16px;padding-right:16px;padding-top:12px;padding-bottom:12px}
+  .brand img{height:32px}
+  .brand span{font-size:18px}
+  .cta{padding:9px 18px}
+  main{padding-top:36px}
+  .foot-cols{gap:28px}
+}
 
 .urteil{display:inline-block;font-size:11.5px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;
         padding:4px 10px;border-radius:8px}
@@ -95,9 +130,6 @@ a{color:var(--purple)}
 .u-teils{background:rgba(245,184,96,.2);color:#8a520f}
 .u-nicht_belegt{background:rgba(26,111,192,.1);color:#1a6fc0}
 .u-stimmt_nicht{background:rgba(200,64,95,.1);color:#a8324f}
-@media (prefers-color-scheme: dark){
-  .u-stimmt{color:#7cc89a}.u-teils{color:#f5c47a}.u-nicht_belegt{color:#6fb0ee}.u-stimmt_nicht{color:#f39ab0}
-}
 .mythos{margin-top:18px;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px 22px}
 .mythos h2{margin-top:10px;font-size:18px;font-weight:600;line-height:1.4}
 .mythos p{margin-top:8px;font-size:15.5px}
@@ -117,23 +149,21 @@ a{color:var(--purple)}
 
 </head>
 <body>
-<header><div class="wrap">
+<div class="topbar">This is a passion project, not for sale, and completely free.</div>
+<header><div class="wide">
   <a class="brand" href="/"><img src="/logo-mark.png" alt=""><span>rhythmus</span></a>
+  <ul class="nav-links"><li><a href="/en/knowledge/">Knowledge</a></li><li><a href="/eisprung-berechnen/">Ovulation calculator</a></li><li><a href="/periode-berechnen/">Period calculator</a></li><li><a href="/zyklus-app-ohne-konto/">No account</a></li><li><a href="/hilfe">Help &amp; FAQ</a></li></ul>
   <a class="cta" href="/">Open app</a>
 </div></header>
 <main><div class="wrap">
 <div class="kicker">Knowledge</div><h1>What we've changed – and why</h1><p class="lead">When new studies or our own checks show that something in Rhythmus isn't right, we change it and note it here: what it was before, what applies now and why.</p><p class="stand">Also in: <a href="/wissen/aenderungen/" hreflang="de" lang="de">Deutsch</a> · <a href="/es/conocimiento/cambios/" hreflang="es" lang="es">Español</a></p><section class="mythos aend" id="training-phase-anweisungen"><p class="kopf">28 September 2026 · Version 1.6.0</p><h2>No more training instructions by cycle phase</h2><dl><dt>Before</dt><dd>The phase texts recommended what to train in which half of the cycle, for example heavier in the first half.</dd><dt>Now</dt><dd>Each phase now shows what research knows, with a rating and a source. Your weekly plan stays as you set it; your daily check-in does the steering.</dd><dt>Why</dt><dd>A 2026 randomised trial tested phase-based training directly: every variant gained the same. A 2025 review found strength largely unchanged across the cycle, and another 2026 study found motivation on the day mattered more than the phase.</dd></dl><p class="mehr">More on this: <a href="/en/knowledge/cycle-syncing-training-evidence/">Cycle-based training: what is really supported by evidence</a></p><details><summary>Sources (3)</summary><ol><li>D'Souza, A. C., Van Every, D. W., Bhinder, A. et al. (2026): <em>Menstrual Cycle Phase Does Not Influence Training-Induced Muscle Hypertrophy or Strength: A Randomized Controlled Trial</em>. Medicine &amp; Science in Sports &amp; Exercise 58(10), 2255&ndash;2273. <a href="https://pubmed.ncbi.nlm.nih.gov/42160459/" rel="noopener nofollow" target="_blank">View source</a></li><li>Schlie, J., Krassowski, V. &amp; Schmidt, A. (2025): <em>Effects of menstrual cycle phases on athletic performance and related physiological outcomes: a systematic review of studies using high methodological standards</em>. Journal of Applied Physiology 139(3), 650&ndash;667. <a href="https://pubmed.ncbi.nlm.nih.gov/40695607/" rel="noopener nofollow" target="_blank">View source</a></li><li>Munteanu, G., Halson, S. L., Huynh, M. et al. (2026): <em>The Effect of Menstrual Cycle Phase, Symptoms, Motivation, and Readiness to Perform on Resistance Training Performance</em>. Sports Medicine 56(9), 2325&ndash;2339. <a href="https://pubmed.ncbi.nlm.nih.gov/42177355/" rel="noopener nofollow" target="_blank">View source</a></li></ol></details></section><section class="mythos aend" id="protein-dge"><p class="kopf">28 September 2026 · Version 1.6.0</p><h2>Protein target from the DGE instead of 1.7 to 2.0 g for everyone</h2><dl><dt>Before</dt><dd>The app set a protein target of 1.7 to 2.0 g per kilogram of body weight for everyone.</dd><dt>Now</dt><dd>The target follows the German Nutrition Society's reference values: 0.8 g per kilogram, 1.0 g from age 65. The ISSN range of 1.4 to 2.0 g is shown alongside as a note for anyone who strength-trains regularly.</dd><dt>Why</dt><dd>According to the ISSN, the higher range applies to people who train, and its evidence base in women is thin: most of the studies were done with men. So it didn't hold up as a target for everyone.</dd></dl><p class="mehr">More on this: <a href="/en/knowledge/protein-needs-women-strength-training/">How much protein do you need if you train?</a></p><details><summary>Sources (3)</summary><ol><li>German Nutrition Society (DGE) (reference values, 2017): <em>Referenzwerte für die Nährstoffzufuhr: Protein</em>. DGE. <a href="https://www.dge.de/wissenschaft/referenzwerte/protein/" rel="noopener nofollow" target="_blank">View source</a></li><li>Jäger, R. et al. (2017): <em>International Society of Sports Nutrition Position Stand: Protein and Exercise</em>. Journal of the International Society of Sports Nutrition 14, 20. <a href="https://pubmed.ncbi.nlm.nih.gov/28642676/" rel="noopener nofollow" target="_blank">View source</a></li><li>Sims, S. T., Kerksick, C. M., Smith-Ryan, A. E. et al. (2023): <em>International Society of Sports Nutrition Position Stand: Nutritional Concerns of the Female Athlete</em>. Journal of the International Society of Sports Nutrition 20(1). <a href="https://pubmed.ncbi.nlm.nih.gov/37221858/" rel="noopener nofollow" target="_blank">View source</a></li></ol></details></section><section class="mythos aend" id="lebensphasen-sachtexte"><p class="kopf">28 September 2026 · Version 1.6.0</p><h2>Life stages: recommendations brought in line with the sources</h2><dl><dt>Before</dt><dd>Among other things, they said strength training four times a week, 1,200 to 1,500 mg of calcium, and 300 extra kcal in pregnancy from the second trimester.</dd><dt>Now</dt><dd>The texts now reflect what the WHO and the German Nutrition Society say: strength training on two or more days, 1,000 mg of calcium, and in pregnancy about 250 extra kcal in the second and 500 in the third trimester.</dd><dt>Why</dt><dd>The old numbers couldn't be traced to any current recommendation. Going through sentence by sentence, we replaced them with the values these bodies actually give.</dd></dl><details><summary>Sources (3)</summary><ol><li>Bull, F. C., Al-Ansari, S. S., Biddle, S. et al. (2020): <em>World Health Organization 2020 guidelines on physical activity and sedentary behaviour</em>. British Journal of Sports Medicine 54(24), 1451–1462. <a href="https://pubmed.ncbi.nlm.nih.gov/33239350/" rel="noopener nofollow" target="_blank">View source</a></li><li>German Nutrition Society (DGE) (reference values, 2013): <em>Referenzwerte für die Nährstoffzufuhr: Calcium</em>. DGE. <a href="https://www.dge.de/wissenschaft/referenzwerte/calcium/" rel="noopener nofollow" target="_blank">View source</a></li><li>German Nutrition Society (DGE) (reference values, 2015): <em>Referenzwerte für die Nährstoffzufuhr: Energie</em>. DGE. <a href="https://www.dge.de/wissenschaft/referenzwerte/energie/" rel="noopener nofollow" target="_blank">View source</a></li></ol></details></section><section class="mythos aend" id="dein-muster"><p class="kopf">28 September 2026 · Version 1.6.0</p><h2>“Your pattern” replaces “What stands out”</h2><dl><dt>Before</dt><dd>The app reported the phase with the lowest energy and symptoms that clustered in a phase after only a few days.</dd><dt>Now</dt><dd>“Your pattern” only reports what recurs at the same point in your cycle, corrects for weekdays and has to be confirmed twice in a row.</dd><dt>Why</dt><dd>In our own simulation, the old approach invented a pattern for 84 to 91 % of users, even with no real link. The ISSN advises female athletes to watch their own patterns, but then the analysis has to be able to tell chance from signal.</dd></dl><p class="mehr">More on this: <a href="/en/knowledge/cycle-syncing-training-evidence/">Cycle-based training: what is really supported by evidence</a></p><details><summary>Sources (1)</summary><ol><li>Sims, S. T., Kerksick, C. M., Smith-Ryan, A. E. et al. (2023): <em>International Society of Sports Nutrition Position Stand: Nutritional Concerns of the Female Athlete</em>. Journal of the International Society of Sports Nutrition 20(1). <a href="https://pubmed.ncbi.nlm.nih.gov/37221858/" rel="noopener nofollow" target="_blank">View source</a></li></ol></details></section><section class="mythos aend" id="supplemente-keine-automatik"><p class="kopf">24 September 2026 · Version 1.5.5</p><h2>Supplements: nothing pre-filled and nothing by cycle phase</h2><dl><dt>Before</dt><dd>The supplement list came pre-filled, and the app suggested intake by cycle phase.</dd><dt>Now</dt><dd>Your list only contains what you add yourself. Nothing follows the cycle phase, and iron comes with the note to have your ferritin checked first.</dd><dt>Why</dt><dd>We found no evidence for timing supplements by cycle phase. And some things don't belong on a daily list unasked: too much iron isn't harmless, and St John's wort can weaken hormonal contraception.</dd></dl><details><summary>Sources (1)</summary><ol><li>National Institutes of Health, Office of Dietary Supplements: <em>Iron — Fact Sheet for Health Professionals</em>. NIH ODS. <a href="https://ods.od.nih.gov/factsheets/Iron-HealthProfessional/" rel="noopener nofollow" target="_blank">View source</a></li></ol></details></section><section class="mythos aend" id="eisen-ferritin"><p class="kopf">22 September 2026 · Version 1.5.2</p><h2>Iron: ferritin, not just a blood count</h2><dl><dt>Before</dt><dd>On iron, the app pointed to a blood count.</dd><dt>Now</dt><dd>The app now names the ferritin value explicitly, in all three languages.</dd><dt>Why</dt><dd>Normal haemoglobin doesn't rule out empty iron stores; it only drops late. In female athletes, endurance performance was already worse at low ferritin.</dd></dl><p class="mehr">More on this: <a href="/en/knowledge/iron-periods-exercise/">Iron, periods and exercise: test first, then supplement</a></p><details><summary>Sources (2)</summary><ol><li>Pasricha, S.-R., Tye-Din, J., Muckenthaler, M. U. &amp; Swinkels, D. W. (2021): <em>Iron deficiency</em>. The Lancet 397(10270), 233&ndash;248. <a href="https://pubmed.ncbi.nlm.nih.gov/33285139/" rel="noopener nofollow" target="_blank">View source</a></li><li>Pengelly, M., Pumpa, K., Pyne, D. B. &amp; Etxebarria, N. (2025): <em>Iron deficiency, supplementation, and sports performance in female athletes: A systematic review</em>. Journal of Sport and Health Science 14, 101009. <a href="https://pubmed.ncbi.nlm.nih.gov/39536912/" rel="noopener nofollow" target="_blank">View source</a></li></ol></details></section><section class="mythos aend" id="training-phase-auswertung"><p class="kopf">8 September 2026 · never released</p><h2>“Training by cycle phase” analysis built and removed again</h2><dl><dt>Before</dt><dd>The plan was an analysis of the phase in which you train most often.</dd><dt>Now</dt><dd>It doesn't exist. We took it out again the same day.</dd><dt>Why</dt><dd>Our check showed that with a cycle of exactly 28 days, each phase always falls on the same weekdays. With a fixed weekly plan, the analysis would have reported a pattern that is purely the calendar, and more data would only have entrenched the error.</dd></dl><p class="mehr">The reason was our own check.</p></section><div class="box"><h2>Try Rhythmus</h2><p>Cycle, training and nutrition in one app. Free, ad-free, no account – your data stays on your device.</p><a class="cta" href="/">Open now</a></div><a class="back" href="/en/knowledge/">← All articles</a>
 </div></main>
-<footer><div class="wrap">
-  <nav>
-    <a href="/">Home</a>
-    <a href="/en/knowledge/">Knowledge</a>
-    <a href="/hilfe">Help &amp; FAQ</a>
-    <a href="/datenschutz">Privacy (German)</a>
-    <a href="/impressum">Legal notice (German)</a>
-    <a href="mailto:contact@rhythmus.app">Contact</a>
-  </nav>
-  <p class="fine">Rhythmus is free and ad-free. The content on this page does not replace medical advice.</p>
+<footer><div class="wide">
+  <div class="foot-grid">
+    <div class="foot-logo"><img src="/logo-mark.png" alt=""><span>rhythmus</span></div>
+    <div class="foot-cols"><div class="foot-col"><h4>Product</h4><a href="/">Home</a></div><div class="foot-col"><h4>Help</h4><a href="/en/knowledge/">Knowledge</a><a href="/eisprung-berechnen/">Ovulation calculator</a><a href="/periode-berechnen/">Period calculator</a><a href="/zyklus-app-ohne-konto/">No account</a><a href="/presse/">Press</a><a href="/hilfe">Help &amp; FAQ</a><a href="mailto:contact@rhythmus.app">Contact</a></div><div class="foot-col"><h4>Legal</h4><a href="/datenschutz">Privacy policy (German)</a><a href="/impressum">Legal notice (German)</a></div></div>
+  </div>
+  <div class="foot-bottom"><p>© 2026 rhythmus. Rhythmus is free and ad-free. The content on this page does not replace medical advice.</p></div>
 </div></footer>
 </body>
 </html>

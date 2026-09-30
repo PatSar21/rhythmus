@@ -61,6 +61,7 @@ export default function Landing({
 
   // Seit 1.8.0: die Stellen, an denen man unsere Aussagen selbst nachprüfen kann.
   const WEB = {
+    wissen: { de: "/wissen/", en: "/en/knowledge/", es: "/es/conocimiento/" },
     mythen: { de: "/wissen/mythen-check/", en: "/en/knowledge/myth-check/", es: "/es/conocimiento/mitos/" },
     aenderungen: { de: "/wissen/aenderungen/", en: "/en/knowledge/changes/", es: "/es/conocimiento/cambios/" },
   };
@@ -99,9 +100,19 @@ export default function Landing({
               </a>
             </li>
             <li>
-              <a href="#phasen" onClick={(e) => { e.preventDefault(); scrollTo("phasen"); }}>
-                {t("Zyklus", lang)}
-              </a>
+              <a {...wissenLinkProps(WEB.wissen[lang])}>{t("Wissen", lang)}</a>
+            </li>
+            <li>
+              <a {...wissenLinkProps("/eisprung-berechnen/")}>{t("Eisprung-Rechner", lang)}</a>
+            </li>
+            <li>
+              <a {...wissenLinkProps("/periode-berechnen/")}>{t("Perioden-Rechner", lang)}</a>
+            </li>
+            <li>
+              <a {...wissenLinkProps("/zyklus-app-ohne-konto/")}>{t("Ohne Konto", lang)}</a>
+            </li>
+            <li>
+              <Link to="/hilfe">{t("Hilfe & FAQ", lang)}</Link>
             </li>
           </ul>
           <div className="nav-right">
@@ -445,7 +456,7 @@ export default function Landing({
               <h4>{t("Hilfe", lang)}</h4>
               {/* Bewusst ein <a>: /wissen sind statische Seiten ausserhalb
                   der App. Ein <Link> wuerde den Router davorschalten. */}
-              <a {...wissenLinkProps("/wissen/")}>{t("Wissen", lang)}</a>
+              <a {...wissenLinkProps(WEB.wissen[lang])}>{t("Wissen", lang)}</a>
               <a {...wissenLinkProps("/eisprung-berechnen/")}>{t("Eisprung-Rechner", lang)}</a>
               <a {...wissenLinkProps("/periode-berechnen/")}>{t("Perioden-Rechner", lang)}</a>
               <a {...wissenLinkProps("/zyklus-app-ohne-konto/")}>{t("Ohne Konto", lang)}</a>
