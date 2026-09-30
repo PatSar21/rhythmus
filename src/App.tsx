@@ -23,6 +23,7 @@ const PhaseDetailPage = lazy(() => import("./pages/PhaseDetailPage"));
 const SettingsPage = lazy(() => import("./pages/SettingsPage"));
 const RecipePage = lazy(() => import("./pages/RecipePage"));
 const BerichtPage = lazy(() => import("./pages/BerichtPage"));
+const ExperimentePage = lazy(() => import("./pages/ExperimentePage"));
 const PrivacyPage = lazy(() => import("./pages/PrivacyPage"));
 const HelpPage = lazy(() => import("./pages/HelpPage"));
 const ImpressumPage = lazy(() => import("./pages/ImpressumPage"));
@@ -41,7 +42,7 @@ function Laden() {
 import { sichereStillWennFaellig } from "./lib/autoBackup";
 
 /** Unterseiten ohne Tabbar — sie tragen eine eigene Zurück-Leiste. */
-const FULLSCREEN_PATHS = ["/einstellungen", "/hilfe", "/datenschutz", "/impressum"];
+const FULLSCREEN_PATHS = ["/einstellungen", "/hilfe", "/datenschutz", "/impressum", "/experimente"];
 
 function Shell() {
   const { profile, loading, periodLogs, completedWorkouts } = useAppState();
@@ -123,6 +124,7 @@ function Shell() {
         <Route path="/" element={<Today />} />
         <Route path="/zyklus" element={<CyclePage />} />
         <Route path="/zyklus/bericht" element={<BerichtPage />} />
+        <Route path="/experimente" element={<ExperimentePage />} />
         <Route path="/zyklus/:phaseId" element={<PhaseDetailPage />} />
         <Route path="/ernaehrung" element={<NutritionPage />} />
         <Route path="/supplemente" element={<SupplementsPage />} />

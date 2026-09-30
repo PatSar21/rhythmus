@@ -842,5 +842,209 @@
  "Warum eine Spanne?": [
   "Why a range?",
   "¿Por qué un rango?"
+ ],
+ "28 Tage, Zufallsplan": [
+  "28 days, random plan",
+  "28 días, plan aleatorio"
+ ],
+ "3 Zyklen": [
+  "3 cycles",
+  "3 ciclos"
+ ],
+ "5 Tage vor der Periode": [
+  "5 days before period",
+  "5 días antes de la regla"
+ ],
+ "Abbrechen und löschen": [
+  "Cancel and delete",
+  "Cancelar y eliminar"
+ ],
+ "Ausgewertet wird erst am Ende: nach 3 Zyklen oder 28 Tagen. Wer zwischendurch nachschaut, findet sonst Zufall.": [
+  "The analysis only runs at the end: after 3 cycles or 28 days. Checking in between would otherwise turn up chance.",
+  "El análisis solo se hace al final: tras 3 ciclos o 28 días. Si miras antes, acabarías encontrando casualidades."
+ ],
+ "Bei Gewohnheiten legt die App per Zufall fest, an welchen Tagen mit und an welchen ohne. So verteilen sich Wochentage und Launen auf beide Seiten.": [
+  "For habits, the app decides at random which days are with and which are without. That way weekdays and moods spread across both sides.",
+  "Con los hábitos, la app decide al azar qué días son con y cuáles sin. Así los días de la semana y los estados de ánimo se reparten entre ambos lados."
+ ],
+ "Bitte Frage, Messgröße und Gewohnheit ausfüllen.": [
+  "Please fill in the question, what you rate and the habit.",
+  "Rellena la pregunta, lo que valoras y el hábito."
+ ],
+ "Dein Experiment": [
+  "Your experiment",
+  "Tu experimento"
+ ],
+ "Deine Frage": [
+  "Your question",
+  "Tu pregunta"
+ ],
+ "Details": [
+  "Details",
+  "Detalles"
+ ],
+ "Du bewertest jeden Tag eine Sache auf einer Skala von 1 bis 5. Tage ohne Eintrag sind kein Problem.": [
+  "Each day you rate one thing on a scale from 1 to 5. Days without an entry are fine.",
+  "Cada día valoras una cosa en una escala del 1 al 5. No pasa nada si algún día no anotas."
+ ],
+ "Eigene Experimente": [
+  "Your own experiments",
+  "Tus propios experimentos"
+ ],
+ "Eigene Frage": [
+  "Your own question",
+  "Pregunta propia"
+ ],
+ "Ein Ergebnis braucht mindestens einen halben Punkt Abstand und muss stärker sein als 95 % der Zufallsvergleiche. In unseren Simulationen lag die Fehlalarmquote bei 3 bis 4 %.": [
+  "A result needs a difference of at least half a point and must be stronger than 95% of random comparisons. In our simulations the false alarm rate was 3 to 4%.",
+  "Un resultado necesita una diferencia de al menos medio punto y debe ser más fuerte que el 95 % de las comparaciones al azar. En nuestras simulaciones, la tasa de falsas alarmas fue del 3 al 4 %."
+ ],
+ "Einträge bisher": [
+  "entries so far",
+  "anotaciones hasta ahora"
+ ],
+ "Ergebnis löschen": [
+  "Delete result",
+  "Eliminar resultado"
+ ],
+ "Ergebnisse": [
+  "Results",
+  "Resultados"
+ ],
+ "Erste 3 Periodentage": [
+  "First 3 period days",
+  "Primeros 3 días de regla"
+ ],
+ "Experiment gestartet": [
+  "Experiment started",
+  "Experimento iniciado"
+ ],
+ "Experiment löschen": [
+  "Delete experiment",
+  "Eliminar experimento"
+ ],
+ "Experiment starten": [
+  "Start experiment",
+  "Iniciar experimento"
+ ],
+ "Finde selbst heraus, was bei dir so ist – etwa, ob du vor der Periode schlechter schläfst.": [
+  "Find out for yourself what is true for you – for example, whether you sleep worse before your period.",
+  "Descubre por ti misma qué te pasa a ti, por ejemplo, si duermes peor antes de la regla."
+ ],
+ "Finde selbst heraus, was bei dir so ist – mit einer Auswertung, die auch ehrlich sagt, wenn nichts herauskommt.": [
+  "Find out for yourself what is true for you – with an analysis that also tells you honestly when nothing shows up.",
+  "Descubre por ti misma qué te pasa a ti, con un análisis que también te dice con honestidad cuando no sale nada."
+ ],
+ "Formuliere selbst, was du prüfen willst.": [
+  "Phrase what you want to test yourself.",
+  "Formula tú misma lo que quieres comprobar."
+ ],
+ "Gestern anders gemacht als geplant": [
+  "Did it differently yesterday than planned",
+  "Ayer lo hice distinto a lo planeado"
+ ],
+ "Gewohnheit": [
+  "Habit",
+  "Hábito"
+ ],
+ "Heute anders gemacht als geplant": [
+  "Did it differently today than planned",
+  "Hoy lo hice distinto a lo planeado"
+ ],
+ "Höchstens zwei Experimente gleichzeitig.": [
+  "At most two experiments at a time.",
+  "Como máximo dos experimentos a la vez."
+ ],
+ "Ich bewerte morgens die letzte Nacht (z. B. Schlaf)": [
+  "I rate the previous night in the morning (e.g. sleep)",
+  "Por la mañana valoro la noche anterior (p. ej., el sueño)"
+ ],
+ "Läuft gerade": [
+  "Running",
+  "En curso"
+ ],
+ "Neues Experiment": [
+  "New experiment",
+  "Nuevo experimento"
+ ],
+ "Plan für heute": [
+  "Plan for today",
+  "Plan para hoy"
+ ],
+ "So funktioniert es": [
+  "How it works",
+  "Cómo funciona"
+ ],
+ "Verglichen wird": [
+  "Compared:",
+  "Se compara:"
+ ],
+ "Was bewertest du jeden Tag (1–5)?": [
+  "What do you rate each day (1–5)?",
+  "¿Qué valoras cada día (1–5)?"
+ ],
+ "Welche Gewohnheit?": [
+  "Which habit?",
+  "¿Qué hábito?"
+ ],
+ "Welches Zeitfenster?": [
+  "Which time window?",
+  "¿Qué periodo?"
+ ],
+ "Zu wenig Einträge für eine Auswertung": [
+  "Too few entries for an analysis",
+  "Pocas anotaciones para un análisis"
+ ],
+ "Zyklus-Frage": [
+  "Cycle question",
+  "Pregunta del ciclo"
+ ],
+ "mit den übrigen Tagen.": [
+  "with the other days.",
+  "con el resto de días."
+ ],
+ "mit": [
+  "with",
+  "con"
+ ],
+ "ohne": [
+  "without",
+  "sin"
+ ],
+ "schlecht": [
+  "poor",
+  "mal"
+ ],
+ "sehr gut": [
+  "very good",
+  "muy bien"
+ ],
+ "geplant: mit": [
+  "planned: with",
+  "previsto: con"
+ ],
+ "geplant: ohne": [
+  "planned: without",
+  "previsto: sin"
+ ],
+ "z. B. Bin ich konzentrierter an Tagen mit Mittagspause draußen?": [
+  "e.g. Am I more focused on days with a lunch break outdoors?",
+  "p. ej., ¿Me concentro mejor los días que salgo a comer fuera?"
+ ],
+ "z. B. Konzentration": [
+  "e.g. Focus",
+  "p. ej., Concentración"
+ ],
+ "z. B. Mittagspause draußen": [
+  "e.g. Lunch break outdoors",
+  "p. ej., Salir a comer fuera"
+ ],
+ "In mindestens einem Zyklus fehlen Einträge im Zeitfenster oder außerhalb.": [
+  "In at least one cycle there are no entries inside or outside the time window.",
+  "En al menos un ciclo faltan anotaciones dentro o fuera del periodo."
+ ],
+ "Es braucht mindestens 8 bewertete Tage mit und 8 ohne.": [
+  "It needs at least 8 rated days with and 8 without.",
+  "Hacen falta al menos 8 días valorados con y 8 sin."
  ]
 }

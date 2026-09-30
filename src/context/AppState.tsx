@@ -1,4 +1,5 @@
 import { istBlutung } from "../lib/symptoms";
+import type { Experiment, ExperimentEintrag } from "../lib/experimente";
 import { createContext, useContext, useState, type ReactNode } from "react";
 import { addDays } from "date-fns";
 import { toLocalDateKey } from "../lib/cycle";
@@ -85,6 +86,12 @@ interface AppStateValue {
   /** Abgehakte Uebungen je Tag (Handoff v4: Uebungsliste zum Abhaken). */
   doneExercises: Record<string, string[]>;
   toggleExerciseDone: (date: string, exerciseName: string) => void;
+  /** Eigene Experimente (1.8.0), siehe lib/experimente. */
+  experimente: Experiment[];
+  experimentEintraege: ExperimentEintrag[];
+  speichereExperiment: (e: Experiment) => void;
+  loescheExperiment: (id: string) => void;
+  setzeExperimentWert: (eintrag: ExperimentEintrag) => void;
   resetExercisesDone: (date: string) => void;
   customSupplements: CustomSupplement[];
   updateCustomSupplement: (id: string, patch: Partial<Omit<CustomSupplement, "id">>) => Promise<void>;
@@ -117,6 +124,8 @@ const KEYS = {
   supplementAuswahl: `${PREFIX}supplementAuswahl`,
   completedWorkouts: `${PREFIX}completedWorkouts`,
   doneExercises: `${PREFIX}doneExercises`,
+  experimente: `${PREFIX}experimente`,
+  experimentEintraege: `${PREFIX}experimentEintraege`,
 } as const;
 
 function readStored<T>(key: string, fallback: T): T {
@@ -193,6 +202,37 @@ export function AppStateProvider({ children }: { children: ReactNode }) {
   );
   const [completedWorkouts, setCompletedWorkouts] = useState<string[]>(() => readStored(KEYS.completedWorkouts, []));
   const [doneExercises, setDoneExercises] = useState<Record<string, string[]>>(() => readStored(KEYS.doneExercises, {}));
+  const [experimente, setExperimente] = useState<Experiment[]>(() => readStored(KEYS.experimente, []));
+  const [experimentEintraege, setExperimentEintraege] = useState<ExperimentEintrag[]>(() => readStored(KEYS.experimentEintraege, []));
+
+  function speichereExperiment(e: Experiment) {
+    setExperimente((prev) => {
+      const next = [...prev.filter((x) => x.id !== e.id), e];
+      writeStored(KEYS.experimente, next);
+      return next;
+    });
+  }
+
+  function loescheExperiment(id: string) {
+    setExperimente((prev) => {
+      const next = prev.filter((x) => x.id !== id);
+      writeStored(KEYS.experimente, next);
+      return next;
+    });
+    setExperimentEintraege((prev) => {
+      const next = prev.filter((x) => x.experimentId !== id);
+      writeStored(KEYS.experimentEintraege, next);
+      return next;
+    });
+  }
+
+  function setzeExperimentWert(eintrag: ExperimentEintrag) {
+    setExperimentEintraege((prev) => {
+      const next = [...prev.filter((x) => !(x.experimentId === eintrag.experimentId && x.date === eintrag.date)), eintrag];
+      writeStored(KEYS.experimentEintraege, next);
+      return next;
+    });
+  }
 
   async function saveProfile(next: UserProfile) {
     setProfileState(next);
@@ -460,6 +500,8 @@ export function AppStateProvider({ children }: { children: ReactNode }) {
     setSupplementOverrides(readSupplementOverrides());
     setCompletedWorkouts(readStored(KEYS.completedWorkouts, []));
     setDoneExercises(readStored(KEYS.doneExercises, {}));
+    setExperimente(readStored(KEYS.experimente, []));
+    setExperimentEintraege(readStored(KEYS.experimentEintraege, []));
   }
 
   async function signOut() {
@@ -487,6 +529,8 @@ export function AppStateProvider({ children }: { children: ReactNode }) {
     setSupplementOverrides([]);
     setCompletedWorkouts([]);
     setDoneExercises({});
+    setExperimente([]);
+    setExperimentEintraege([]);
     return { error: null };
   }
 
@@ -528,6 +572,11 @@ export function AppStateProvider({ children }: { children: ReactNode }) {
         doneExercises,
         toggleExerciseDone,
         resetExercisesDone,
+        experimente,
+        experimentEintraege,
+        speichereExperiment,
+        loescheExperiment,
+        setzeExperimentWert,
         customSupplements,
         updateCustomSupplement,
         supplementOverrides,

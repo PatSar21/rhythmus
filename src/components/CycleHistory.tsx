@@ -219,6 +219,17 @@ export function CycleHistory({
         </div>
       </div>
 
+      <Link to="/experimente" className="card supp-karte">
+        <div className="dot ic-blue">
+          <Icon name="sparkle" />
+        </div>
+        <div className="t">
+          <b>{t("Eigene Experimente", lang)}</b>
+          <span>{t("Finde selbst heraus, was bei dir so ist – etwa, ob du vor der Periode schlechter schläfst.", lang)}</span>
+        </div>
+        <Icon name="chevron" size={18} className="chev" />
+      </Link>
+
       <div className="card bericht-karte">
         <div>
           <b>{t("Zyklusbericht für deinen Termin", lang)}</b>

@@ -30,6 +30,8 @@ import { useToast } from "../components/Toast";
 import { einheitIcon, geschaetzteDauer, phaseStil } from "../lib/phaseStil";
 import { berechnePrognose, naechsterEisprung, tageBis } from "../lib/prognose";
 import { spanneRelativ } from "../lib/prognoseText";
+import { laeuftNoch } from "../lib/experimente";
+import { ExperimentHeute } from "../components/ExperimentHeute";
 import { AppScreen } from "../components/AppScreen";
 import type { EnergyCheckIn } from "../lib/types";
 import { SourceNote } from "../components/Sources";
@@ -61,6 +63,7 @@ export default function Today() {
     supplementOverrides,
     customSupplements,
     symptomLogs,
+    experimente,
   } = useAppState();
   const lang = profile.language;
   const cycleParams = getEffectiveCycleParams(profile.lastPeriodStart, profile.cycleLength, periodLogs, profile.periodLength);
@@ -284,6 +287,22 @@ export default function Today() {
           </div>
         )}
       </div>
+
+      {/* Laufende eigene Experimente: die Frage des Tages */}
+      {experimente
+        .filter((e) => laeuftNoch(e, buildCycleHistory(periodLogs).cycles))
+        .map((e) => (
+          <div key={e.id} className="card">
+            <div className="card-h">
+              {t("Dein Experiment", lang)}
+              <Link to="/experimente" className="edit">
+                {t("Details", lang)}
+              </Link>
+            </div>
+            <b className="exp-titel">{e.frage}</b>
+            <ExperimentHeute e={e} />
+          </div>
+        ))}
 
       {/* Erst NACH dem eigenen Check-in: Stuende der Hinweis "oefter Niedrig"
           ueber der Frage nach der Energie, faerbte er genau die Einschaetzung,
