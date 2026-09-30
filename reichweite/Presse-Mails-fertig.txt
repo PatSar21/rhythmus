@@ -1,0 +1,138 @@
+PRESSE-MAILS · fertig zum Kopieren
+Stand 30.09.2026 · Absender: contact@rhythmus.app
+
+Alle Adressen stammen aus dem Impressum oder der Kontaktseite der jeweiligen
+Redaktion (am 30.09.2026 abgerufen). Keine persönlichen Adressen.
+Jede Mail einzeln schicken, nicht als Sammelmail mit mehreren Empfängern.
+Wer nicht antwortet, bekommt keine zweite Mail.
+
+Bewusst NICHT auf der Liste:
+- Kuketz-Blog: nimmt laut Kontaktseite keine Pressemitteilungen an.
+- mobilsicher.de: Projekt eingestellt.
+
+================================================================================
+1 · netzpolitik.org
+================================================================================
+AN:      kontakt@netzpolitik.org
+BETREFF: Zyklus-App ohne Tracker: Rhythmus legt offen, was sie speichert
+
+Guten Tag,
+
+über Zyklus-Apps und das, was sie mit den Daten ihrer Nutzerinnen machen, haben Sie wiederholt berichtet. Wir haben mit Rhythmus eine kostenlose Zyklus-App gebaut, die es bewusst anders macht, und möchten sie Ihnen zeigen.
+
+Was sich nachprüfen lässt:
+- Kein Konto und kein Server für Nutzerdaten. Alle Einträge bleiben auf dem Gerät.
+- Exodus Privacy hat in der Android-App 0 Tracker gefunden: https://reports.exodus-privacy.eu.org/de/reports/de.arhythmus.app/latest/
+- Eine Seite in der App zeigt alles, was gespeichert ist, im Wortlaut, und protokolliert jeden Netzwerkzugriff seit dem Start.
+- Keine Werbung, kein Abo, keine In-App-Käufe. Rhythmus nimmt nichts ein.
+
+Fakten und Bildmaterial: https://rhythmus.app/presse/
+
+Viele Grüße
+das Team von Rhythmus
+contact@rhythmus.app
+
+================================================================================
+2 · c't
+================================================================================
+AN:      ct@ct.de
+BETREFF: Für Ihre App-Tests: Zyklus-App mit 0 Trackern und offengelegtem Netzwerkprotokoll
+
+Guten Tag,
+
+falls Sie wieder einmal Zyklus-Apps auf Datenschutz prüfen: Rhythmus ist eine kostenlose Zyklus-App ohne Konto, ohne Werbung und ohne Tracker. Wir würden uns freuen, wenn Sie sie mit Ihren Werkzeugen untersuchen.
+
+- Keine Nutzerdaten auf Servern. Alle Einträge bleiben lokal, die App funktioniert im Flugmodus vollständig.
+- Exodus Privacy: 0 Tracker in der Android-App.
+- Die App protokolliert selbst jeden Netzwerkzugriff seit dem Start und zeigt, welche Abrufe sie nicht sehen kann (etwa Update-Abfragen des Stores).
+- Web-App unter rhythmus.app, dazu im App Store und bei Google Play.
+
+Pressemappe mit Fakten und Screenshots: https://rhythmus.app/presse/
+
+Viele Grüße
+das Team von Rhythmus
+contact@rhythmus.app
+
+================================================================================
+3 · Golem.de
+================================================================================
+AN:      redaktion@golem.de
+BETREFF: Zyklus-App, die ihre eigenen Netzwerkzugriffe protokolliert
+
+Guten Tag,
+
+wir haben Rhythmus gebaut, eine kostenlose Zyklus-App ohne Konto und ohne Tracker, und dabei versucht, Datenschutz nachprüfbar zu machen statt ihn nur zu behaupten:
+
+- Eine Seite in der App zeigt jeden gespeicherten Eintrag im Wortlaut und jeden Netzwerkzugriff seit dem Start.
+- Exodus Privacy hat in der Android-App 0 Tracker gefunden.
+- Es gibt keinen Server für Nutzerdaten; die Web-App lädt nur ihre eigenen Programmdateien.
+- Inhaltlich hat jede Aussage eine Quelle, und was wir nach neuen Studien geändert haben, steht öffentlich mit Begründung auf rhythmus.app/wissen/aenderungen/.
+
+Pressemappe: https://rhythmus.app/presse/
+
+Viele Grüße
+das Team von Rhythmus
+contact@rhythmus.app
+
+================================================================================
+4 · Digitalcourage (Verein, keine Redaktion; optional)
+================================================================================
+AN:      mail@digitalcourage.de
+BETREFF: Hinweis: Zyklus-App ohne Tracker und ohne Konto
+
+Guten Tag,
+
+vielleicht ist das für Ihre Arbeit rund um digitale Selbstverteidigung interessant: Rhythmus ist eine kostenlose Zyklus-App, die ohne Konto, ohne Werbung und ohne Tracker auskommt. Alle Einträge bleiben auf dem Gerät; Exodus Privacy hat in der Android-App 0 Tracker gefunden. Eine Seite in der App zeigt alles Gespeicherte und jeden Netzwerkzugriff.
+
+Mehr dazu: https://rhythmus.app/zyklus-app-ohne-konto/
+
+Viele Grüße
+das Team von Rhythmus
+contact@rhythmus.app
+
+================================================================================
+5 · Women's Health Deutschland
+================================================================================
+AN:      usermail@womenshealth.de
+BETREFF: Zyklus-Mythen im Faktencheck: 31 Behauptungen, jede mit Quelle
+
+Guten Tag,
+
+„Der Eisprung ist an Tag 14“, „Während der Periode kein Sport“, „Training nach Zyklusphase baut mehr Muskeln auf“: Wir haben 31 solcher Sätze an Studien und Leitlinien geprüft und das Ergebnis öffentlich gemacht:
+https://rhythmus.app/wissen/mythen-check/
+
+Drei Ergebnisse, die Ihre Leserinnen interessieren könnten:
+- Eine randomisierte Studie von 2026 hat Training nach Zyklusphase direkt getestet. Alle Varianten legten gleich stark an Muskeln und Kraft zu.
+- Ein normales Blutbild schließt Eisenmangel nicht aus. Den Füllstand der Speicher zeigt das Ferritin.
+- Vor der Periode isst man tatsächlich mehr: im Mittel 168 kcal am Tag, laut einer Meta-Analyse mit 330 Teilnehmerinnen.
+
+Der Mythen-Check gehört zu Rhythmus, einer kostenlosen Zyklus-App ohne Konto, ohne Werbung und ohne Tracker.
+
+Fakten und Bildmaterial: https://rhythmus.app/presse/
+
+Viele Grüße
+das Team von Rhythmus
+contact@rhythmus.app
+
+================================================================================
+6 · Runner's World Deutschland
+================================================================================
+AN:      leserservice@runnersworld.de
+BETREFF: Themenvorschlag: Laufen und Periode, was die Studien wirklich sagen
+
+Guten Tag,
+
+wir würden Ihrer Redaktion gern ein Thema vorschlagen: Laufen und der Zyklus, jenseits der üblichen Faustregeln.
+
+- Während der Periode spricht nach den Studien nichts gegen Training. Beim maximalen Sauerstoffverbrauch fand eine Meta-Analyse von 2026 keinen signifikanten Unterschied.
+- Bleibt die Periode bei viel Training aus, ist das kein Zeichen guter Form, sondern oft ein Hinweis auf zu wenig verfügbare Energie (RED-S).
+- Menstruierende Läuferinnen haben ein erhöhtes Risiko für Eisenmangel. Aussagekräftig ist das Ferritin, nicht das normale Blutbild.
+
+Alle Punkte mit Quellen stehen in unserem Mythen-Check: https://rhythmus.app/wissen/mythen-check/
+Er gehört zu Rhythmus, einer kostenlosen Zyklus-App für Training und Ernährung, ohne Konto und ohne Werbung.
+
+Pressemappe: https://rhythmus.app/presse/
+
+Viele Grüße
+das Team von Rhythmus
+contact@rhythmus.app
