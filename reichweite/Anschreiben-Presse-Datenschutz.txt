@@ -1,0 +1,29 @@
+FÜR WEN
+Redaktionen und Blogs, die Apps auf Datenschutz prüfen oder darüber berichten
+(Technik-Ressorts, Datenschutz-Blogs, Verbraucher-Portale).
+Immer an die Redaktionsadresse oder das Kontaktformular, nicht an private Adressen.
+
+BETREFF
+Zyklus-App mit 0 Trackern: Rhythmus legt offen, was sie speichert
+
+--------------------------------------------------------------------------------
+
+Guten Tag,
+
+Zyklus-Apps stehen regelmäßig in der Kritik, weil sie sehr persönliche Daten sammeln und weitergeben. Wir haben mit Rhythmus eine kostenlose Zyklus-App gebaut, die das bewusst anders macht, und würden uns freuen, wenn Sie sie sich ansehen.
+
+Was Sie selbst prüfen können:
+- Es gibt kein Konto und keinen Server für Nutzerdaten. Alle Einträge bleiben auf dem Gerät.
+- Exodus Privacy hat in der Android-App 0 Tracker gefunden:
+  https://reports.exodus-privacy.eu.org/de/reports/de.arhythmus.app/latest/
+- Eine Seite in der App zeigt alles, was gespeichert ist, im Wortlaut, und protokolliert jeden Netzwerkzugriff seit dem Start.
+- Keine Werbung, kein Abo, keine In-App-Käufe. Rhythmus nimmt nichts ein.
+
+Fakten, Bildmaterial und Kontakt stehen in unserer Pressemappe:
+https://rhythmus.app/presse/
+
+Wenn Sie Fragen haben oder die App mit bestimmten Werkzeugen prüfen möchten, helfen wir gern weiter.
+
+Viele Grüße
+das Team von Rhythmus
+contact@rhythmus.app
