@@ -4,6 +4,7 @@ import { applyBackup } from "../lib/backup";
 import { useAppState } from "../context/AppState";
 import { t } from "../lib/i18n";
 import { externalLinkProps, wissenLinkProps } from "../lib/openExternal";
+import { exodusUrl } from "../lib/exodus";
 import { APP_STORE_URL, PLAY_URL } from "../lib/rate";
 import type { Language } from "../lib/types";
 import { Icon, type IconName } from "../components/icons";
@@ -211,6 +212,11 @@ export default function Landing({
           <h2>{t("Was wir sagen, kannst du prüfen", lang)}</h2>
           <p>{t("Jede Aussage in Rhythmus hat eine Quelle, jede Änderung eine Begründung. Hier kannst du das selbst nachsehen.", lang)}</p>
         </div>
+        <a className="exodus-zeile" {...externalLinkProps(exodusUrl(lang))}>
+          <Icon name="check" size={18} />
+          <span>{t("Unabhängig geprüft: 0 Tracker laut Exodus Privacy", lang)}</span>
+          <span className="free-more">{t("Bericht ansehen", lang)} →</span>
+        </a>
         <div className="pruef-grid">
           {pruefbar.map((p) => {
             const inhalt = (

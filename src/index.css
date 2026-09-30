@@ -5328,3 +5328,25 @@ button.setrow2 {
   cursor: pointer;
   margin-bottom: 12px;
 }
+.lp .exodus-zeile {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 12px;
+  max-width: 900px;
+  margin: 0 auto 18px;
+  padding: 14px 20px;
+  border-radius: 16px;
+  background: var(--tint-green);
+  color: var(--green);
+  font-weight: 700;
+  text-decoration: none;
+}
+.lp .exodus-zeile span:first-of-type {
+  flex: 1;
+  min-width: 200px;
+  color: var(--lp-dark);
+}
+.lp .exodus-zeile .free-more {
+  margin-top: 0;
+}

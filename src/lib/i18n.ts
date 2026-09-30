@@ -2529,6 +2529,10 @@ const DE_EN: Record<string, string> = {
   "Teilen": "Share",
   "Link kopiert": "Link copied",
   "Artikel teilen": "Share article",
+  "Unabhängig geprüft: 0 Tracker laut Exodus Privacy": "Independently checked: 0 trackers according to Exodus Privacy",
+  "Bericht ansehen": "View report",
+  "Unabhängig geprüft": "Independently checked",
+  "Exodus Privacy hat die Android-App untersucht und keinen einzigen Tracker gefunden.": "Exodus Privacy analysed the Android app and found not a single tracker.",
 };
 
 /** Deutsch → Spanisch. Aufbau wie DE_EN; fehlt ein Eintrag, bleibt der deutsche Text stehen. */
@@ -5164,6 +5168,10 @@ const DE_ES: Record<string, string> = {
   "Teilen": "Compartir",
   "Link kopiert": "Enlace copiado",
   "Artikel teilen": "Compartir artículo",
+  "Unabhängig geprüft: 0 Tracker laut Exodus Privacy": "Comprobado de forma independiente: 0 rastreadores según Exodus Privacy",
+  "Bericht ansehen": "Ver informe",
+  "Unabhängig geprüft": "Comprobado de forma independiente",
+  "Exodus Privacy hat die Android-App untersucht und keinen einzigen Tracker gefunden.": "Exodus Privacy analizó la app de Android y no encontró ni un solo rastreador.",
 };
 
 const UNIT_EN: Record<string, string> = {

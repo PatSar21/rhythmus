@@ -1,0 +1,133 @@
+================================================================================
+STORE-BESCHREIBUNG mit Exodus-Beleg                     Stand: 30.09.2026
+================================================================================
+Gegenüber play-eintrag-1.7.0.txt nur ein neuer Absatz je Sprache (nach „Ohne
+Konto, ohne Tracking“): 0 Tracker laut Exodus Privacy, bestätigt am 30.09.2026.
+
+  Google Play: Beschreibung jederzeit änderbar, ohne neue Version.
+  Apple:       Beschreibung lässt sich nur mit einer neuen Version ändern,
+               also zusammen mit 1.8.1 eintragen. Apple prüft iOS; Exodus
+               prüft die Android-App. Im Apple-Text deshalb „die Android-App“
+               sagen oder den Satz weglassen.
+
+================================================================================
+PLAY STORE — Store-Eintrag ab 1.7.0 (de-DE, en-US, es-ES)     Stand: 29.09.2026
+================================================================================
+
+Ersetzt die bisherige deutsche Beschreibung im Play Store (925 Zeichen, noch mit
+„Empfehlungen passend zur Phase“ – das widerspricht 1.6.0).
+
+==================== de-DE ====================
+
+--- Kurzbeschreibung (69/80) ---
+
+Zyklustracker mit Periodenkalender, Ernährungsplan und Trainingsplan.
+
+--- Vollständige Beschreibung (2466/4000) ---
+
+Rhythmus ist dein Zyklustracker mit Periodenkalender, dazu Ernährungs- und Trainingsplan. Zu jeder Zyklusphase steht in der App, was die Forschung weiß, mit Quelle und ehrlicher Einstufung.
+
+WAS RHYTHMUS KANN
+
+• Zykluskalender & Periodenkalender: Periode eintragen, Zyklustag und Phase immer im Blick, Eisprung und fruchtbares Fenster berechnet. Errechnete Tage sind als Prognose gekennzeichnet
+• Was bekannt ist: Menstruation, Follikelphase, Ovulation und Lutealphase mit Studienlage bis 2026, jede Aussage mit Quelle – auch dort, wo verbreitete Regeln nicht belegt sind
+• Dein Muster: Nach einigen Zyklen zeigt Rhythmus, ob deine Energie oder ein Symptom an derselben Stelle im Zyklus wiederkehrt. Gemeldet wird nur, was sich wiederholt bestätigt
+• Zyklusbericht: Zykluslängen, Symptome und Blutungsstärke auf einer Seite als PDF, zum Mitnehmen in die gynäkologische Praxis. Er wird auf deinem Gerät erstellt
+• Ernährungsplan: 21 verschiedene Rezeptideen pro Woche mit Foto, auf dein Kalorienziel skaliert, mit Einkaufsliste nach Supermarkt-Bereichen – omnivor, vegetarisch, vegan
+• Trainingsplan: dein Wochenplan zum Abhaken. Übungen tauschen, umbenennen und Satz für Satz protokollieren. Fühlst du dich schwach, schlägt die App eine sanftere Einheit vor
+• Wissen: 20 Artikel rund um die Frau, auch zu Themen, über die wenig gesprochen wird – Endometriose, PMDS, Perimenopause, Beckenboden, Herzinfarkt bei Frauen und mehr. Jede Aussage mit Quelle
+• Supplemente: deine eigene Liste, ohne Marken und ohne Vorbelegung
+• Symptomtagebuch mit Blutungsstärke, Zyklusstatistik aus deiner eigenen Historie
+
+FÜR WEN
+
+Für Frauen, die Sport machen und wissen wollen, was über ihren Zyklus tatsächlich bekannt ist – und was ihre eigenen Einträge zeigen. Rhythmus schreibt dir nicht vor, wie du in welcher Phase trainieren sollst: Eine randomisierte Studie von 2026 fand dafür keinen Vorteil.
+
+OHNE KONTO, OHNE TRACKING
+
+Keine Anmeldung, keine Registrierung, keine Werbung, keine Abos, keine In-App-Käufe. Alle Eingaben bleiben lokal auf deinem Gerät und werden nirgendwohin übertragen. Die App funktioniert vollständig offline. Über die Einstellungen exportierst du jederzeit eine Sicherung und liest sie auf einem anderen Gerät wieder ein.
+
+Unabhängig geprüft: Exodus Privacy hat die App untersucht und 0 Tracker gefunden. In der App zeigt die Seite „Was Rhythmus über dich weiß“ alles, was gespeichert ist, und jeden Netzwerkzugriff.
+
+Deutsch, Englisch und Spanisch.
+
+Rhythmus ist ein kostenfreies Liebhaberprojekt.
+
+Hinweis: Rhythmus ist kein Medizinprodukt, keine Verhütungsmethode und ersetzt keine ärztliche Beratung. Der Eisprung ist eine Rechnung, keine Messung.
+
+==================== en-US ====================
+
+--- Kurzbeschreibung (69/80) ---
+
+Cycle tracker with period calendar, nutrition plan and training plan.
+
+--- Vollständige Beschreibung (2288/4000) ---
+
+Rhythmus is your cycle tracker with a period calendar, plus a nutrition and training plan. For every cycle phase, the app shows what research knows, with a source and an honest rating.
+
+WHAT RHYTHMUS DOES
+
+• Cycle calendar & period calendar: log your period, always see your cycle day and phase, with calculated ovulation and fertile window. Calculated days are marked as a forecast
+• What is known: menstruation, follicular phase, ovulation and luteal phase with studies up to 2026, every statement sourced – including where popular rules are not supported
+• Your pattern: after a few cycles, Rhythmus shows whether your energy or a symptom recurs at the same point in your cycle. It only reports what is confirmed repeatedly
+• Cycle report: cycle lengths, symptoms and bleeding intensity on one page as a PDF, to take to your gynaecologist. It is created on your device
+• Nutrition plan: 21 different recipe ideas a week with photos, scaled to your calorie target, with a shopping list sorted by supermarket section – omnivore, vegetarian, vegan
+• Training plan: your weekly plan to tick off. Swap and rename exercises and log every set. If you feel low, the app suggests a gentler session
+• Knowledge: 20 articles on women's health, including topics that rarely get talked about – endometriosis, PMDD, perimenopause, pelvic floor, heart attacks in women and more. Every statement sourced
+• Supplements: your own list, no brands and nothing pre-filled
+• Symptom diary with bleeding intensity, cycle statistics from your own history
+
+WHO IT IS FOR
+
+For women who exercise and want to know what is actually known about their cycle – and what their own entries show. Rhythmus does not tell you how to train in each phase: a randomised trial from 2026 found no benefit in doing so.
+
+NO ACCOUNT, NO TRACKING
+
+No sign-in, no registration, no ads, no subscriptions, no in-app purchases. Everything you enter stays on your device and is never sent anywhere. The app works fully offline. In the settings you can export a backup at any time and import it on another device.
+
+Independently checked: Exodus Privacy analysed the app and found 0 trackers. In the app, the page “What Rhythmus knows about you” shows everything that's stored and every network request.
+
+In German, English and Spanish.
+
+Rhythmus is a free passion project.
+
+Note: Rhythmus is not a medical device or a method of contraception and does not replace medical advice. Ovulation is a calculation, not a measurement.
+
+==================== es-ES ====================
+
+--- Kurzbeschreibung (68/80) ---
+
+Rastreador de ciclo con calendario menstrual, dieta y entrenamiento.
+
+--- Vollständige Beschreibung (2565/4000) ---
+
+Rhythmus es tu rastreador de ciclo con calendario menstrual, plan de alimentación y plan de entrenamiento. Para cada fase del ciclo, la app muestra lo que sabe la investigación, con su fuente y una valoración honesta.
+
+QUÉ HACE RHYTHMUS
+
+• Calendario del ciclo y calendario menstrual: anota tu regla, ten siempre a la vista el día y la fase del ciclo, con ovulación y ventana fértil calculadas. Los días calculados aparecen como previsión
+• Lo que se sabe: menstruación, fase folicular, ovulación y fase lútea con los estudios hasta 2026, cada afirmación con su fuente, también allí donde las reglas más extendidas no están demostradas
+• Tu patrón: tras algunos ciclos, Rhythmus muestra si tu energía o algún síntoma se repite en el mismo momento del ciclo. Solo se señala lo que se confirma varias veces
+• Informe del ciclo: duración de los ciclos, síntomas e intensidad del sangrado en una página en PDF, para llevar a tu consulta de ginecología. Se crea en tu dispositivo
+• Plan de alimentación: 21 ideas de recetas distintas por semana con foto, ajustadas a tu objetivo de calorías, con lista de la compra por secciones del súper; omnívora, vegetariana o vegana
+• Plan de entrenamiento: tu plan semanal para marcar como hecho. Cambia y renombra ejercicios y anota cada serie. Si te sientes floja, la app propone una sesión más suave
+• Conocimiento: 20 artículos sobre la salud de la mujer, también sobre temas de los que se habla poco: endometriosis, TDPM, perimenopausia, suelo pélvico, infarto en mujeres y más. Cada afirmación con su fuente
+• Suplementos: tu propia lista, sin marcas y sin nada rellenado de antemano
+• Diario de síntomas con intensidad del sangrado y estadísticas del ciclo a partir de tu propio historial
+
+PARA QUIÉN
+
+Para mujeres que hacen deporte y quieren saber qué se sabe de verdad sobre su ciclo, y qué muestran sus propias anotaciones. Rhythmus no te dice cómo entrenar en cada fase: un ensayo aleatorizado de 2026 no encontró ninguna ventaja en hacerlo.
+
+SIN CUENTA, SIN SEGUIMIENTO
+
+Sin inicio de sesión, sin registro, sin anuncios, sin suscripciones, sin compras dentro de la app. Todo lo que anotas se queda en tu dispositivo y no se envía a ningún sitio. La app funciona por completo sin conexión. En los ajustes puedes exportar una copia de seguridad cuando quieras e importarla en otro dispositivo.
+
+Comprobado de forma independiente: Exodus Privacy analizó la app y encontró 0 rastreadores. En la app, la página «Lo que Rhythmus sabe de ti» muestra todo lo que está guardado y cada acceso a la red.
+
+En alemán, inglés y español.
+
+Rhythmus es un proyecto personal y gratuito.
+
+Aviso: Rhythmus no es un producto sanitario ni un método anticonceptivo y no sustituye el consejo médico. La ovulación es un cálculo, no una medición.
+

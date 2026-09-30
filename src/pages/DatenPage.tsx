@@ -9,6 +9,8 @@ import { Icon } from "../components/icons";
 import { datePattern, t } from "../lib/i18n";
 import { inventar, lokaleDaten, type InventarZeile } from "../lib/datenInventar";
 import { netzEintraege, zusammenfassen, type NetzArt } from "../lib/netzprotokoll";
+import { exodusUrl } from "../lib/exodus";
+import { externalLinkProps } from "../lib/openExternal";
 
 const LOCALES = { de, en: enUS, es };
 
@@ -201,6 +203,13 @@ export default function DatenPage() {
             {t("entstehen auf dem Gerät. Wohin die Datei danach geht, entscheidest du.", lang)}
           </li>
         </ul>
+        <p className="daten-leer">
+          <b>{t("Unabhängig geprüft", lang)}:</b>{" "}
+          {t("Exodus Privacy hat die Android-App untersucht und keinen einzigen Tracker gefunden.", lang)}{" "}
+          <a className="mythos-link" {...externalLinkProps(exodusUrl(lang))}>
+            {t("Bericht ansehen", lang)} →
+          </a>
+        </p>
         <Link to={`/datenschutz`} className="mythos-link">
           {t("Zur Datenschutzerklärung", lang)}
         </Link>

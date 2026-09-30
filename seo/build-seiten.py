@@ -58,6 +58,9 @@ OHNE_KONTO_BODY = [
           "nichts von fremden Servern nach – selbst die Schriften liefern wir mit, statt sie "
           "von Google Fonts zu holen. Das ist nachprüfbar: Schalte das Gerät in den Flugmodus. "
           "Rhythmus läuft weiter."),
+    ("p", 'Unabhängig bestätigt: Exodus Privacy hat die Android-App untersucht und '
+          '<a href="https://reports.exodus-privacy.eu.org/de/reports/de.arhythmus.app/latest/" '
+          'rel="noopener">0 Tracker</a> gefunden.'),
     ("h2", "Ohne Datenweitergabe"),
     ("p", "Deine Einträge liegen im lokalen Speicher deines Browsers beziehungsweise deines "
           "Geräts. Sie werden nicht an einen Server übertragen, weil es keinen gibt: Wir "

@@ -1478,5 +1478,21 @@
  "Rhythmus weiterempfehlen": [
   "Recommend Rhythmus",
   "Recomendar Rhythmus"
+ ],
+ "Unabhängig geprüft: 0 Tracker laut Exodus Privacy": [
+  "Independently checked: 0 trackers according to Exodus Privacy",
+  "Comprobado de forma independiente: 0 rastreadores según Exodus Privacy"
+ ],
+ "Bericht ansehen": [
+  "View report",
+  "Ver informe"
+ ],
+ "Unabhängig geprüft": [
+  "Independently checked",
+  "Comprobado de forma independiente"
+ ],
+ "Exodus Privacy hat die Android-App untersucht und keinen einzigen Tracker gefunden.": [
+  "Exodus Privacy analysed the Android app and found not a single tracker.",
+  "Exodus Privacy analizó la app de Android y no encontró ni un solo rastreador."
  ]
 }
