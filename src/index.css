@@ -4719,3 +4719,20 @@ button.setrow2 {
   color: var(--coral);
   font-weight: 600;
 }
+
+/* Prognose mit Spanne (1.8.0) */
+.spanne-warum {
+  padding: 4px 0 8px;
+  border-bottom: 1px solid var(--line);
+}
+.spanne-warum p {
+  font-size: 13.5px;
+  line-height: 1.55;
+  color: var(--ink);
+  margin: 4px 0 0;
+}
+.spanne-warum .fakt-quellen {
+  font-size: 12.5px;
+  color: var(--muted-2);
+  margin-top: 6px;
+}

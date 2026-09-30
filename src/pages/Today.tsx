@@ -28,6 +28,8 @@ import { UebungsListe } from "../components/UebungsListe";
 import { Icon, type IconName } from "../components/icons";
 import { useToast } from "../components/Toast";
 import { einheitIcon, geschaetzteDauer, phaseStil } from "../lib/phaseStil";
+import { berechnePrognose, naechsterEisprung, tageBis } from "../lib/prognose";
+import { spanneRelativ } from "../lib/prognoseText";
 import { AppScreen } from "../components/AppScreen";
 import type { EnergyCheckIn } from "../lib/types";
 import { SourceNote } from "../components/Sources";
@@ -78,9 +80,20 @@ export default function Today() {
     cycleParams.menstruationLength,
   );
   const activePeriodLog = periodLogs.find((l) => !l.endDate);
+  // Seit 1.8.0: Spanne aus den eigenen Zyklen statt eines festen Datums.
+  const prognose = berechnePrognose(periodLogs, cycleParams.lastPeriodStart, cycleParams.cycleLength);
+  const periodeText =
+    prognose.art === "spanne"
+      ? prognose.spaeterAlsSonst
+        ? t("später als in deinen letzten Zyklen", lang)
+        : spanneRelativ(prognose.periode, lang)
+      : formatRelativeDays(daysUntilNextPeriod, lang);
+  const eisprungText =
+    prognose.art === "spanne" ? spanneRelativ(naechsterEisprung(prognose), lang) : formatRelativeDays(daysUntilOvulation, lang);
   // Der Knopf ist nur rund um den erwarteten Beginn der auffaellige Hauptknopf.
   // Mitten im Zyklus las sich "Periode beginnt heute" wie eine Aussage der App.
-  const periodDue = daysUntilNextPeriod <= 3 || dayOfCycle <= 5;
+  const periodDue =
+    (prognose.art === "spanne" ? tageBis(prognose.periode.frueh) <= 3 : daysUntilNextPeriod <= 3) || dayOfCycle <= 5;
 
   // "Dein Muster" als Vorschau: nur eine bestaetigte Energie-Stelle VOR der
   // Periode, nur bei gleichmaessigem Zyklus (sonst ist "in etwa N Tagen" geraten)
@@ -187,7 +200,7 @@ export default function Today() {
     {
       icon: "ovu",
       klasse: "ic-purple",
-      wert: formatRelativeDays(daysUntilOvulation, lang),
+      wert: eisprungText,
       label: t("Eisprung (errechnet)", lang),
       to: "/zyklus",
     },
@@ -231,7 +244,7 @@ export default function Today() {
             {activePeriodLog
               ? `${t("Periode läuft seit", lang)} ${format(parseLocalDateKey(activePeriodLog.startDate), datePattern("d. MMMM", lang), { locale })}`
               : periodDue
-                ? `${t("Nächste Periode", lang)}: ${formatRelativeDays(daysUntilNextPeriod, lang)}`
+                ? `${t("Nächste Periode", lang)}: ${periodeText}`
                 : t("Hat sie früher begonnen? Einfach eintragen.", lang)}
           </span>
           {activePeriodLog ? (

@@ -13,6 +13,11 @@ import { Kalender } from "../components/Kalender";
 import { Icon } from "../components/icons";
 import { useToast } from "../components/Toast";
 import { phaseStil } from "../lib/phaseStil";
+import { MIN_ZYKLEN_FUER_SPANNE, berechnePrognose, naechsterEisprung } from "../lib/prognose";
+import { spanneDatum, spanneRelativ } from "../lib/prognoseText";
+import { externalLinkProps } from "../lib/openExternal";
+import { kurzbeleg } from "../lib/phaseFakten";
+import { SOURCES } from "../lib/sources";
 
 const PHASE_ORDER = ["menstruation", "follikel", "ovulation", "luteal"] as const;
 type Reiter = "uebersicht" | "kalender" | "symptome" | "verlauf";
@@ -94,6 +99,9 @@ export default function CyclePage() {
   const segments = getPhaseSegments(cycleParams.cycleLength, cycleParams.menstruationLength);
   const prediction = getOvulationPrediction(cycleParams.lastPeriodStart, cycleParams.cycleLength, new Date(), cycleParams.menstruationLength);
   const activePeriodLog = periodLogs.find((l) => !l.endDate);
+  const prognose = berechnePrognose(periodLogs, cycleParams.lastPeriodStart, cycleParams.cycleLength);
+  const eisprung = prognose.art === "spanne" ? naechsterEisprung(prognose) : null;
+  const kurzDatum = (d: Date) => format(d, datePattern("d. MMM", lang), { locale });
   const todayKey = toLocalDateKey(new Date());
   const todaysSymptoms = symptomLogs.find((l) => l.date === todayKey)?.symptoms ?? [];
 
@@ -140,21 +148,59 @@ export default function CyclePage() {
             <div className="row">
               <div className="t">
                 <b>{t("Errechneter Eisprung", lang)}</b>
-                <span>{format(prediction.ovulationDate, datePattern("d. MMMM", lang), { locale })}</span>
+                <span>
+                  {eisprung
+                    ? `${spanneDatum(eisprung, lang)} · ${t("am ehesten", lang)} ${kurzDatum(eisprung.wahrscheinlich)}`
+                    : format(prediction.ovulationDate, datePattern("d. MMMM", lang), { locale })}
+                </span>
               </div>
               <div className="meta" style={{ color: "var(--color-phase-ovulation)", fontWeight: 700 }}>
-                {formatRelativeDays(prediction.daysUntilOvulation, lang)}
+                {eisprung ? spanneRelativ(eisprung, lang) : formatRelativeDays(prediction.daysUntilOvulation, lang)}
               </div>
             </div>
             <div className="row">
               <div className="t">
                 <b>{t("Nächste Periode", lang)}</b>
-                <span>{format(prediction.nextPeriodDate, datePattern("d. MMMM", lang), { locale })}</span>
+                <span>
+                  {prognose.art === "spanne"
+                    ? `${spanneDatum(prognose.periode, lang)} · ${t("am ehesten", lang)} ${kurzDatum(prognose.periode.wahrscheinlich)}`
+                    : format(prediction.nextPeriodDate, datePattern("d. MMMM", lang), { locale })}
+                </span>
               </div>
               <div className="meta" style={{ color: "var(--coral)", fontWeight: 700 }}>
-                {formatRelativeDays(prediction.daysUntilNextPeriod, lang)}
+                {prognose.art === "spanne"
+                  ? prognose.spaeterAlsSonst
+                    ? t("später als sonst", lang)
+                    : spanneRelativ(prognose.periode, lang)
+                  : formatRelativeDays(prediction.daysUntilNextPeriod, lang)}
               </div>
             </div>
+            <details className="why spanne-warum">
+              <summary>{t("Warum eine Spanne?", lang)}</summary>
+              <p>
+                {prognose.art === "spanne"
+                  ? lang === "en"
+                    ? `Your last ${prognose.zyklen} cycles were ${prognose.kuerzester} to ${prognose.laengster} days long. So your next period will probably start between the earliest and the latest of these. Ovulation usually happens 11 to 17 days before the period, which makes its range wider.`
+                    : lang === "es"
+                      ? `Tus últimos ${prognose.zyklen} ciclos duraron entre ${prognose.kuerzester} y ${prognose.laengster} días. Por eso tu próxima regla empezará probablemente entre el más corto y el más largo. La ovulación suele ocurrir entre 11 y 17 días antes de la regla, por eso su rango es más amplio.`
+                      : `Deine letzten ${prognose.zyklen} Zyklen waren ${prognose.kuerzester} bis ${prognose.laengster} Tage lang. Deine nächste Periode beginnt deshalb wahrscheinlich zwischen dem kürzesten und dem längsten davon. Der Eisprung liegt meist 11 bis 17 Tage vor der Periode, deshalb ist seine Spanne breiter.`
+                  : lang === "en"
+                    ? `For a range, Rhythmus needs ${MIN_ZYKLEN_FUER_SPANNE} completed cycles; so far you have ${prognose.zyklen}. Until then the date is a rough calculation from the cycle length you set.`
+                    : lang === "es"
+                      ? `Para un rango, Rhythmus necesita ${MIN_ZYKLEN_FUER_SPANNE} ciclos completos; por ahora tienes ${prognose.zyklen}. Hasta entonces, la fecha es un cálculo aproximado a partir de la duración que has indicado.`
+                      : `Für eine Spanne braucht Rhythmus ${MIN_ZYKLEN_FUER_SPANNE} abgeschlossene Zyklen, bisher sind es ${prognose.zyklen}. Bis dahin ist das Datum eine grobe Rechnung aus der eingestellten Zykluslänge.`}
+              </p>
+              <p className="fakt-quellen">
+                {(["mallioubecher2026", "clevelandLuteal"] as const).map((id, i) => (
+                  <span key={id}>
+                    {i > 0 && " · "}
+                    <a {...externalLinkProps(SOURCES[id].url)} className="quellen-link">
+                      {kurzbeleg(id, lang)}
+                    </a>
+                  </span>
+                ))}
+              </p>
+            </details>
             <div className="row">
               <div className="t">
                 <b>{t("Zykluslänge", lang)}</b>

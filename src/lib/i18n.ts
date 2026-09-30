@@ -2376,6 +2376,11 @@ const DE_EN: Record<string, string> = {
   "21 Rezeptideen pro Woche mit Foto und Einkaufsliste, auf dein Kalorienziel skaliert.": "21 recipe ideas a week with photos and a shopping list, scaled to your calorie target.",
   "Dein Wochenplan zum Abhaken, Übungen frei anpassbar.": "Your weekly plan to tick off, with exercises you can adjust.",
   "Zykluslängen, Symptome und Blutung als PDF für deinen Arzttermin.": "Cycle lengths, symptoms and bleeding as a PDF for your appointment.",
+  "später als sonst": "later than usual",
+  "heute möglich": "possible today",
+  "später als in deinen letzten Zyklen": "later than in your recent cycles",
+  "am ehesten": "most likely",
+  "Warum eine Spanne?": "Why a range?",
 };
 
 /** Deutsch → Spanisch. Aufbau wie DE_EN; fehlt ein Eintrag, bleibt der deutsche Text stehen. */
@@ -4858,6 +4863,11 @@ const DE_ES: Record<string, string> = {
   "21 Rezeptideen pro Woche mit Foto und Einkaufsliste, auf dein Kalorienziel skaliert.": "21 ideas de recetas por semana con foto y lista de la compra, ajustadas a tu objetivo de calorías.",
   "Dein Wochenplan zum Abhaken, Übungen frei anpassbar.": "Tu plan semanal para marcar, con ejercicios que puedes ajustar.",
   "Zykluslängen, Symptome und Blutung als PDF für deinen Arzttermin.": "Duración de los ciclos, síntomas y sangrado en PDF para tu cita médica.",
+  "später als sonst": "más tarde de lo habitual",
+  "heute möglich": "posible hoy",
+  "später als in deinen letzten Zyklen": "más tarde que en tus últimos ciclos",
+  "am ehesten": "lo más probable",
+  "Warum eine Spanne?": "¿Por qué un rango?",
 };
 
 const UNIT_EN: Record<string, string> = {
