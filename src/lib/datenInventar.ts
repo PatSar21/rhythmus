@@ -43,6 +43,7 @@ const BEREICHE: Record<string, Bereich> = {
   "rhythmus:updateGeprueft": { label: "Letzte Update-Abfrage", gruppe: "technik" },
   "rhythmus:updateWeggewischt": { label: "Weggewischter Update-Hinweis", gruppe: "technik" },
   "rhythmus:evidenzGesehen": { label: "Zuletzt gesehene Änderungen", gruppe: "technik" },
+  "rhythmus:neuGesehen": { label: "Hinweis „Neu in Rhythmus“ ausgeblendet", gruppe: "technik" },
   "rhythmus-theme": { label: "Farbschema", gruppe: "technik" },
 };
 

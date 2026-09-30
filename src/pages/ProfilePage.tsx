@@ -1,3 +1,5 @@
+import { rueckmeldungLink } from "../lib/rueckmeldung";
+import { Capacitor } from "@capacitor/core";
 import { Link } from "react-router-dom";
 import { format } from "date-fns";
 import { de, enUS, es } from "date-fns/locale";
@@ -9,6 +11,8 @@ import { AppScreen } from "../components/AppScreen";
 import { Icon, type IconName } from "../components/icons";
 import { t, datePattern } from "../lib/i18n";
 import { letzteManuelleSicherung, sicherungsHinweis } from "../lib/backup";
+
+declare const __APP_VERSION__: string;
 
 /**
  * Profil (Handoff v4): Kopfkarte mit Chips, Sicherungszeile, Zyklus- und
@@ -175,6 +179,14 @@ export default function ProfilePage() {
           </Link>
         ))}
       </div>
+
+      <a className="card setrow2 rueckmeldung-zeile" href={rueckmeldungLink(lang, __APP_VERSION__, Capacitor.getPlatform())}>
+        <div className="si ic-lila">
+          <Icon name="chat" size={18} />
+        </div>
+        {t("Rückmeldung geben", lang)}
+        <Icon name="chevron" size={16} className="chev" />
+      </a>
 
       <p className="hint">{t("Rhythmus ist kein Medizinprodukt und stellt keine Diagnosen.", lang)}</p>
       <button type="button" className="text-knopf" onClick={() => signOut()}>

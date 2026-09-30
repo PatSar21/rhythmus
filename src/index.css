@@ -5232,3 +5232,56 @@ button.setrow2 {
   color: var(--ink);
   font-size: 14px;
 }
+
+/* ---------- Neu in Rhythmus ---------- */
+
+.neu-karte .card-h {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.neu-weg {
+  font: inherit;
+  font-size: 12.5px;
+  font-weight: 600;
+  text-transform: none;
+  letter-spacing: 0;
+  color: var(--muted-2);
+  background: none;
+  border: none;
+  padding: 0 0 0 12px;
+  min-height: 44px;
+  cursor: pointer;
+}
+.neu-zeile {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 0;
+  border-bottom: 1px solid var(--line);
+  text-decoration: none;
+  color: var(--ink);
+}
+.neu-zeile > span {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+.neu-zeile b {
+  font-size: 14.5px;
+}
+.neu-zeile span span {
+  font-size: 13px;
+  line-height: 1.45;
+  color: var(--muted);
+}
+.neu-zeile .chev {
+  color: var(--chev);
+  flex-shrink: 0;
+}
+.rueckmeldung-zeile {
+  text-decoration: none;
+  color: var(--ink);
+  font-weight: 600;
+}

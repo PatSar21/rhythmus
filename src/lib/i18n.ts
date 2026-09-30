@@ -2510,6 +2510,8 @@ const DE_EN: Record<string, string> = {
   "Gelenkschmerzen": "Joint pain",
   "Konzentrationsprobleme": "Trouble concentrating",
   "Wechseljahre": "Menopause",
+  "Rückmeldung geben": "Give feedback",
+  "Hinweis „Neu in Rhythmus“ ausgeblendet": "“New in Rhythmus” notice hidden",
 };
 
 /** Deutsch → Spanisch. Aufbau wie DE_EN; fehlt ein Eintrag, bleibt der deutsche Text stehen. */
@@ -5126,6 +5128,8 @@ const DE_ES: Record<string, string> = {
   "Gelenkschmerzen": "Dolor articular",
   "Konzentrationsprobleme": "Problemas de concentración",
   "Wechseljahre": "Menopausia",
+  "Rückmeldung geben": "Enviar opinión",
+  "Hinweis „Neu in Rhythmus“ ausgeblendet": "Aviso «Novedades» ocultado",
 };
 
 const UNIT_EN: Record<string, string> = {

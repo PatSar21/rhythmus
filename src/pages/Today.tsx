@@ -31,6 +31,12 @@ import { einheitIcon, geschaetzteDauer, phaseStil } from "../lib/phaseStil";
 import { berechnePrognose, naechsterEisprung, tageBis } from "../lib/prognose";
 import { spanneRelativ } from "../lib/prognoseText";
 import { PERI_TEXTE, istPeri, zyklenUnruhig } from "../lib/perimenopause";
+import { NEUIGKEITEN, NEU_UI, neuWeg, neuZeigen } from "../lib/neuigkeiten";
+import { rueckmeldungLink } from "../lib/rueckmeldung";
+import { mitHerkunft } from "../lib/herkunft";
+import { Capacitor } from "@capacitor/core";
+
+declare const __APP_VERSION__: string;
 import { laeuftNoch } from "../lib/experimente";
 import { ExperimentHeute } from "../components/ExperimentHeute";
 import { AppScreen } from "../components/AppScreen";
@@ -65,6 +71,7 @@ export default function Today() {
     customSupplements,
     symptomLogs,
     experimente,
+    session,
   } = useAppState();
   const lang = profile.language;
   const cycleParams = getEffectiveCycleParams(profile.lastPeriodStart, profile.cycleLength, periodLogs, profile.periodLength);
@@ -129,6 +136,7 @@ export default function Today() {
   const feelsLow = todaysCheckIn?.level === "niedrig";
   const isAlreadyGentle = scheduledWorkout.title === "Ruhetag" || scheduledWorkout.title === gentleWorkout.title;
   const [showScheduledAnyway, setShowScheduledAnyway] = useState(false);
+  const [zeigeNeu, setZeigeNeu] = useState(() => neuZeigen(session?.user.created_at));
   const usingGentleWorkout = feelsLow && !isAlreadyGentle && !showScheduledAnyway;
   const rawWorkout = usingGentleWorkout ? gentleWorkout : scheduledWorkout;
   const workout = translateWorkout(rawWorkout, lang);
@@ -266,6 +274,29 @@ export default function Today() {
           )}
         </div>
       </section>
+
+      {zeigeNeu && (
+        <div className="card neu-karte">
+          <div className="card-h">
+            {NEU_UI[lang].titel}
+            <button type="button" className="neu-weg" onClick={() => { neuWeg(); setZeigeNeu(false); }}>
+              {NEU_UI[lang].weg}
+            </button>
+          </div>
+          {NEUIGKEITEN.filter((n) => !n.nurPeri || istPeri(profile.lifeStage)).map((n) => (
+            <Link key={n.id} to={mitHerkunft(n.ziel, "/")} className="neu-zeile">
+              <span>
+                <b>{n.text[lang][0]}</b>
+                <span>{n.text[lang][1]}</span>
+              </span>
+              <Icon name="chevron" size={16} className="chev" />
+            </Link>
+          ))}
+          <a className="mythos-link" href={rueckmeldungLink(lang, __APP_VERSION__, Capacitor.getPlatform())}>
+            {NEU_UI[lang].rueck} →
+          </a>
+        </div>
+      )}
 
       {/* Energie-Check-in */}
       <div className="card">
