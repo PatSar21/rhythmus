@@ -167,10 +167,11 @@ TILES = [
       <div class="tile">{wave_svg(1080, 1350, 7, ".16", y=1205, amp=46)}
         <div class="pad">{HEAD}
           <div class="body">
-            <div class="eyebrow">Neu</div>
-            <h1>Training,<br>das deinem<br>Zyklus <span class="soft">folgt.</span></h1>
-            <p>Rhythmus plant Sport, Essen und Erholung entlang deiner Zyklusphase –
-               statt jede Woche gleich zu behandeln.</p>
+            <div class="eyebrow">Was ist Rhythmus</div>
+            <h1>Zyklus, Training,<br>Essen. <span class="soft">Mit Belegen.</span></h1>
+            <p>Dein Zyklus, dein Trainingsplan und Rezepte an einem Ort. Zu jeder Phase
+               steht, was die Forschung weiß, mit Quelle. Gesteuert wird nach deinem
+               Befinden, nicht nach dem Kalender.</p>
           </div>
           <div class="foot">rhythmus – dein zyklus. dein rhythmus.</div>
         </div>
@@ -180,16 +181,16 @@ TILES = [
       <div class="tile" style="background:var(--sand)">
         <div class="pad">{HEAD}
           <div class="body">
-            <h1>Vier Phasen.<br>Vier <span class="soft">Rhythmen.</span></h1>
+            <h1>Vier Phasen.<br><span class="soft">Was bekannt ist.</span></h1>
             <div class="phases">
               <div class="phase"><div class="swatch" style="background:var(--coral)"></div>
-                <div class="l">Menstruation</div><div class="r">sanft &amp; kurz</div></div>
+                <div class="l">Menstruation</div><div class="r">Hormone niedrig</div></div>
               <div class="phase"><div class="swatch" style="background:var(--orange)"></div>
-                <div class="l">Follikelphase</div><div class="r">Aufbau</div></div>
+                <div class="l">Follikelphase</div><div class="r">Östrogen steigt</div></div>
               <div class="phase"><div class="swatch" style="background:var(--blue)"></div>
-                <div class="l">Eisprung</div><div class="r">Spitzenlast</div></div>
+                <div class="l">Eisprung</div><div class="r">LH-Spitze</div></div>
               <div class="phase"><div class="swatch" style="background:var(--purple)"></div>
-                <div class="l">Lutealphase</div><div class="r">Volumen halten</div></div>
+                <div class="l">Lutealphase</div><div class="r">Progesteron steigt</div></div>
             </div>
           </div>
         </div>
@@ -787,6 +788,199 @@ CAROUSELS = [
                    oder rhythmus.app.</div>
                 <div class="flagbox">Android ist in Vorbereitung. Im Browser läuft
                    Rhythmus schon jetzt auf jedem Gerät.</div>
+              </div>
+              <div class="foot" style="font-size:34px;letter-spacing:.04em;text-transform:none">
+                rhythmus.app</div>
+            </div>
+          </div>"""),
+    ]),
+
+    # ---- K7: „Dein Muster" -------------------------------------------------
+    # Traegt die Haltung als Werkstattgeschichte: Die eigene alte Auswertung
+    # meldete fast immer ein Muster, auch wenn keines da war. Alle Zahlen sind
+    # aus src/lib/muster.ts und der Simulation vom 27.09.2026 belegt.
+    #
+    # WICHTIG: 1.6.0 ist am 29.09.2026 nur im Web live. Play und Apple stehen
+    # auf 1.5.6. Der Abbinder sagt deshalb „im Browser", nicht „in der App".
+    ("k7-muster", [
+
+        ("k7-01-hook", f"""
+          <div class="tile">{wave_svg(1080, 1350, 7, ".16", y=1210, amp=46)}
+            <div class="pad">{HEAD}
+              <div class="body">
+                <div class="eyebrow">Aus der Werkstatt</div>
+                <h1>Unsere Auswertung<br>fand fast immer<br><span class="soft">ein Muster.</span></h1>
+                <p>Auch dann, wenn es gar keines gab.</p>
+              </div>
+              <div class="foot">6 slides · wisch weiter →</div>
+            </div>
+          </div>"""),
+
+        ("k7-02-messung", f"""
+          <div class="tile" style="background:var(--sand)">
+            <div class="count">2/6</div>
+            <div class="pad">{HEAD}
+              <div class="body">
+                <div class="eyebrow">Was wir gemessen haben</div>
+                <div class="h2">84 bis 91 Prozent<br>Fehlalarm.</div>
+                <div class="lead">Wir haben 300 erfundene Nutzerinnen ohne jedes
+                   Muster durch unsere alte Auswertung geschickt. Bei fast allen
+                   meldete sie eins. Zufall, Wochentage und Lücken in den
+                   Einträgen reichen dafür schon aus.</div>
+              </div>
+              <div class="foot">simulation, 27.09.2026</div>
+            </div>
+          </div>"""),
+
+        ("k7-03-warum", f"""
+          <div class="tile dark">
+            <div class="count">3/6</div>
+            <div class="pad">{HEAD}
+              <div class="body">
+                <div class="eyebrow">Woran es lag</div>
+                <div class="h2">Wer 48 Stellen absucht,<br>findet immer eine.</div>
+                <div class="lead">Dazu kommt eine Falle im Kalender: 28 ist 4 mal 7.
+                   Bei gleichmäßigen Zyklen fällt derselbe Zyklustag immer auf
+                   denselben Wochentag. Aus einem Montagstief wird so ein
+                   „Zyklusmuster“.</div>
+              </div>
+            </div>
+          </div>"""),
+
+        ("k7-04-sicherungen", f"""
+          <div class="tile">
+            <div class="count">4/6</div>
+            <div class="pad">{HEAD}
+              <div class="body">
+                <div class="eyebrow">Was jetzt dagegen steht</div>
+                <div class="h2">Vier Sicherungen.</div>
+                <div class="list">
+                  <div class="li"><div class="d" style="background:var(--coral)"></div>
+                    Nur drei Stellen im Zyklus, vorher festgelegt.</div>
+                  <div class="li"><div class="d" style="background:var(--orange)"></div>
+                    Dein eigener Wochentagsschnitt wird herausgerechnet.</div>
+                  <div class="li"><div class="d" style="background:var(--blue)"></div>
+                    Gemeldet wird nur, was stärker ist als 98 von 100 zufällig
+                    verschobenen Fassungen deiner Daten.</div>
+                  <div class="li"><div class="d" style="background:var(--purple)"></div>
+                    Und erst, wenn es zweimal in Folge trägt.</div>
+                </div>
+              </div>
+            </div>
+          </div>"""),
+
+        ("k7-05-preis", f"""
+          <div class="tile" style="background:var(--sand)">
+            {wave_svg(1080, 1350, 7, ".18", y=1225, amp=44)}
+            <div class="count">5/6</div>
+            <div class="pad">{HEAD}
+              <div class="body">
+                <div class="eyebrow">Der Preis</div>
+                <div class="h2">Jetzt schweigt sie oft.</div>
+                <div class="lead">Frühestens nach vier Zyklen sagt sie überhaupt
+                   etwas. Ein starkes Tief findet sie in 95 von 100 Fällen, ein
+                   mittleres nur in gut der Hälfte.</div>
+                <div class="flagbox"><b>⚠ Das ist gewollt.</b> Lieber ein echtes
+                   Muster verpassen als eines erfinden.</div>
+              </div>
+            </div>
+          </div>"""),
+
+        ("k7-06-abbinder", f"""
+          <div class="tile grad">{wave_svg(1080, 1350, 8, ".34", y=1175, amp=50)}
+            <div class="count">6/6</div>
+            <div class="pad">{HEAD}
+              <div class="body">
+                <h1>Lieber nichts sagen<br>als etwas erfinden.</h1>
+                <div class="lead">„Dein Muster“ läuft im Browser und seit
+                   heute auch in der Android-App. Für iPhone kommt es mit
+                   dem nächsten Update.</div>
+              </div>
+              <div class="foot" style="font-size:34px;letter-spacing:.04em;text-transform:none">
+                rhythmus.app</div>
+            </div>
+          </div>"""),
+    ]),
+
+    # ---- K8: „Gute Nachrichten" --------------------------------------------
+    # Der freundliche Gegenpol zu K7. Gleiches Thema (was neu ist), anderer Ton.
+    # Am 30.09.2026 an beiden Stores nachgemessen: Apple 1.6.0 (freigegeben
+    # 29.09.), Play 1.6.0 (code 36), 20 Artikel in der Sitemap. Nichts hier
+    # steht auf Verdacht.
+    ("k8-gute-nachrichten", [
+
+        ("k8-01-hook", f"""
+          <div class="tile grad">{wave_svg(1080, 1350, 8, ".34", y=1180, amp=50)}
+            <div class="pad">{HEAD}
+              <div class="body">
+                <h1>Gute Nachrichten.<br><span class="soft">Gleich mehrere.</span></h1>
+                <p>Der September war ein guter Monat für Rhythmus.</p>
+              </div>
+              <div class="foot">5 slides · wisch weiter →</div>
+            </div>
+          </div>"""),
+
+        ("k8-02-ueberall", f"""
+          <div class="tile">
+            <div class="count">2/5</div>
+            <div class="pad">{HEAD}
+              <div class="body">
+                <div class="eyebrow">Endlich überall</div>
+                <div class="h2">iPhone, Android,<br>Browser.</div>
+                <div class="lead">Rhythmus ist jetzt in beiden Stores. Nicht mehr
+                   nur im Testkanal, nicht mehr nur auf einem Gerät. Wer im Browser
+                   angefangen hat, kann seine Daten mitnehmen.</div>
+              </div>
+              <div class="foot">kostenlos · ohne konto · ohne werbung</div>
+            </div>
+          </div>"""),
+
+        ("k8-03-wissen", f"""
+          <div class="tile" style="background:var(--sand)">
+            <div class="count">3/5</div>
+            <div class="pad">{HEAD}
+              <div class="body">
+                <div class="eyebrow">Neu in der App</div>
+                <div class="h2">20 Artikel. Auch über<br>das Unausgesprochene.</div>
+                <div class="list">
+                  <div class="li"><div class="d" style="background:var(--coral)"></div>
+                    Endometriose · PMDS · Perimenopause</div>
+                  <div class="li"><div class="d" style="background:var(--orange)"></div>
+                    Starke Regelblutung · Schmerzen beim Sex</div>
+                  <div class="li"><div class="d" style="background:var(--blue)"></div>
+                    Beckenboden · Herzinfarkt bei Frauen</div>
+                  <div class="li"><div class="d" style="background:var(--purple)"></div>
+                    Auf Deutsch, Englisch und Spanisch</div>
+                </div>
+              </div>
+              <div class="foot">jede aussage mit quelle</div>
+            </div>
+          </div>"""),
+
+        ("k8-04-muster", f"""
+          <div class="tile">
+            <div class="count">4/5</div>
+            <div class="pad">{HEAD}
+              <div class="body">
+                <div class="eyebrow">Und „Dein Muster“</div>
+                <div class="h2">Deine Daten,<br>ehrlich gelesen.</div>
+                <div class="lead">Die App schaut, ob in deinen eigenen Einträgen
+                   etwas an denselben Stellen im Zyklus wiederkehrt. Und sie sagt
+                   nichts, solange sie sich nicht sicher ist.</div>
+                <div class="flagbox">Wie wir dafür sorgen, dass da kein Zufall als
+                   Muster durchgeht, steht im Beitrag davor.</div>
+              </div>
+            </div>
+          </div>"""),
+
+        ("k8-05-abbinder", f"""
+          <div class="tile grad">{wave_svg(1080, 1350, 8, ".34", y=1175, amp=50)}
+            <div class="count">5/5</div>
+            <div class="pad">{HEAD}
+              <div class="body">
+                <h1>Und der Rest<br>bleibt, wie er war.</h1>
+                <div class="lead">Kostenlos. Werbefrei. Kein Konto. Deine Einträge
+                   bleiben auf deinem Gerät. Daran ändert sich nichts.</div>
               </div>
               <div class="foot" style="font-size:34px;letter-spacing:.04em;text-transform:none">
                 rhythmus.app</div>

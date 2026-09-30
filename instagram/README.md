@@ -56,22 +56,22 @@ die Zeile eine Weile halb da.
 
 **02 – Logo**
 > Hallo. Wir sind Rhythmus.
-> Eine kostenlose App, die Training, Ernährung und Erholung an deinen Zyklus anpasst.
+> Eine kostenlose App für Zyklus, Training und Ernährung. Mit Quellen statt Versprechen.
 > Kein Konto, keine Werbung, keine Daten auf fremden Servern.
 > Link in Bio.
 
 **03 – Dein Rhythmus.**
-> Nicht härter. Passender.
+> Dein Zyklus. Deine Daten bleiben bei dir.
 
 **04 – Was ist Rhythmus?**
-> Die meisten Trainingspläne behandeln jede Woche gleich. Dein Körper nicht.
-> Rhythmus plant Sport, Mahlzeiten und Erholung entlang deiner Zyklusphase – und passt
-> sich an, wenn dein Energie-Check-in etwas anderes sagt als der Plan.
+> Zyklus, Trainingsplan und Rezepte an einem Ort. Zu jeder Phase steht, was die
+> Forschung weiß, mit Quelle. Wie hart du trainierst, richtet sich nach deinem
+> Energie-Check-in, nicht nach dem Kalender.
 
 **05 – Vier Phasen**
 > Menstruation, Follikelphase, Eisprung, Lutealphase.
-> Vier Phasen, vier Belastungsempfehlungen – jeweils als Vorschlag, nie als Vorschrift.
-> Wie fühlt sich deine Woche gerade an?
+> Was in jeder Phase im Körper passiert, steht in der App, mit Quelle.
+> Trainieren darfst du in jeder, so wie es dir an dem Tag geht.
 
 **06 – Kein Konto**
 > Du tippst auf „Los geht's" und bist drin. Keine E-Mail, kein Passwort.
@@ -85,8 +85,8 @@ die Zeile eine Weile halb da.
 **08 – Ehrlich statt Hype**
 > Kurz und ehrlich: Die Studienlage zu zyklusgesteuertem Training ist dünn und
 > uneinheitlich. Wir versprechen dir deshalb keine Hormonwunder.
-> Was Rhythmus kann: Belastung nach deinem tatsächlichen Befinden steuern, sauber
-> periodisieren und dir helfen dranzubleiben. Das reicht schon weit.
+> Was Rhythmus kann: Belastung nach deinem tatsächlichen Befinden steuern und dir
+> helfen dranzubleiben. Das reicht schon weit.
 > Kein Ersatz für ärztlichen Rat.
 
 **09 – Fang heute an**
