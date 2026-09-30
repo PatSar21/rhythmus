@@ -1,0 +1,29 @@
+BETREFF
+Bitte um fachliche Durchsicht: Zyklus-App Rhythmus (etwa 30 Minuten)
+
+ANHANG
+Rhythmus-Fachpruefung-1.8.0.pdf
+
+--------------------------------------------------------------------------------
+
+Guten Tag Frau [Name],
+
+wir entwickeln Rhythmus, eine kostenlose Zyklus-App ohne Werbung, ohne Abo und ohne Konto. Alle Daten bleiben auf dem Gerät der Nutzerin.
+
+Die neue Version enthält einen Mythen-Check: verbreitete Behauptungen mit Urteil und Quelle. Einige davon betreffen Ihr Fachgebiet, etwa Beckenbodentraining nach der Geburt, Schmerzen beim Sex im ersten Jahr danach oder Präeklampsie. Bevor Nutzerinnen das sehen, möchten wir es von einer Hebamme prüfen lassen.
+
+Hätten Sie Zeit, sich die Punkte M21 bis M25 und M28 in der Unterlage im Anhang anzusehen? Das dauert etwa 30 Minuten. Eine kurze Antwort wie „M23: passt“ oder „M25: so nicht, weil …“ reicht völlig. Wenn Ihnen beim Rest etwas auffällt, freuen wir uns natürlich auch darüber.
+
+[HONORAR – vor dem Versand eine Zeile wählen:]
+[a] Ein Honorar können wir leider nicht zahlen, weil Rhythmus nichts einnimmt.
+[b] Für Ihre Zeit bieten wir ein Honorar von [Betrag] an.
+
+Wenn Sie möchten, nennen wir Sie in der App als fachliche Durchsicht, aber nur mit Ihrer ausdrücklichen Zustimmung.
+
+Passt es gerade nicht, ist eine kurze Absage völlig in Ordnung. Wir schreiben Ihnen dann nicht noch einmal.
+
+Viele Grüße
+das Team von Rhythmus
+
+contact@rhythmus.app
+https://rhythmus.app
