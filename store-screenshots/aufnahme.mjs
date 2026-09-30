@@ -38,7 +38,9 @@ const SCREENS = [
   { pfad: "/themen", name: { de: "05-wissen", en: "05-knowledge", es: "05-conocimiento" } },
   // Seit 1.7.0 ist der Kalender ein Reiter von Zyklus; /kalender leitet nur um.
   { pfad: "/zyklus?tab=kalender", name: { de: "06-kalender", en: "06-calendar", es: "06-calendario" } },
-  { pfad: "/zyklus/bericht", name: { de: "07-bericht", en: "07-report", es: "07-informe" } },
+  // Seit 1.8.0 bis zum Abschnitt "Für dein Gespräch" gescrollt, dazu die Datenseite.
+  { pfad: "/zyklus/bericht", name: { de: "07-bericht", en: "07-report", es: "07-informe" }, scroll: ".termin" },
+  { pfad: "/profil/daten", name: { de: "08-daten", en: "08-data", es: "08-datos" } },
 ];
 
 // ---------- Demo-Daten: "Lena", Periode seit gestern ----------
@@ -75,6 +77,16 @@ function demoDaten(lang) {
   }
   checkIns.push({ date: key(heute), level: "gut" });
 
+  // Symptome: Müdigkeit an drei Tagen vor jeder Periode, damit der
+  // Zyklusbericht (seit 1.8.0) einen – bewusst unaufgeregten – Anlass zeigt.
+  const symptome = [];
+  for (const p of perioden) {
+    const s0 = new Date(p.startDate + "T12:00:00");
+    symptome.push({ date: key(s0), symptoms: ["blutung_mittel"] });
+    if (p.id === "p5") continue; // der älteste Zyklus hat kein "davor"
+    for (const t of [-3, -2, -1]) symptome.push({ date: key(plus(s0, t)), symptoms: ["muedigkeit"] });
+  }
+
   // Wochenplan: Montag der laufenden Woche abgehakt, falls schon vorbei.
   const montag = plus(heute, -((heute.getDay() + 6) % 7));
   const erledigt = montag < heute ? [key(montag)] : [];
@@ -104,6 +116,8 @@ function demoDaten(lang) {
       onboardingComplete: true,
     }),
     "rhythmus:walkthroughSeen": "1",
+    "rhythmus:neuGesehen": "1.8.0",
+    "rhythmus:symptomLogs": JSON.stringify(symptome),
     "rhythmus:periodLogs": JSON.stringify(perioden),
     "rhythmus:checkIns": JSON.stringify(checkIns),
     "rhythmus:completedWorkouts": JSON.stringify(erledigt),
@@ -116,7 +130,7 @@ function demoDaten(lang) {
 // ---------- iPhone-Hülle nachbilden ----------
 
 const STATUSLEISTE = `
-<div id="__sb" style="position:fixed;top:0;left:0;right:0;height:59px;z-index:9999;pointer-events:none;
+<div id="__sb" style="position:fixed;top:0;left:0;right:0;height:59px;z-index:9999;pointer-events:none;background:#faf3ec;
   font:600 17px -apple-system,'SF Pro Text',system-ui;color:#1c1c1e">
   <span style="position:absolute;left:52px;top:19px">9:41</span>
   <span style="position:absolute;left:50%;top:11px;width:125px;height:37px;margin-left:-62px;background:#000;border-radius:20px"></span>
@@ -191,7 +205,7 @@ async function auswerten(c, ausdruck) {
   return r.result?.value;
 }
 
-async function aufnehmen(c, hoehe, mitHuelle, ziel) {
+async function aufnehmen(c, hoehe, mitHuelle, ziel, scroll) {
   await c.senden("Emulation.setDeviceMetricsOverride", { width: 440, height: hoehe, deviceScaleFactor: 3, mobile: true });
   await warte(400);
   if (mitHuelle) {
@@ -201,7 +215,12 @@ async function aufnehmen(c, hoehe, mitHuelle, ziel) {
         document.body.insertAdjacentHTML('beforeend',${JSON.stringify(STATUSLEISTE)});})()`,
     );
   }
-  await auswerten(c, "window.scrollTo(0,0)");
+  await auswerten(
+    c,
+    scroll
+      ? `(()=>{const e=document.querySelector(${JSON.stringify(scroll)});window.scrollTo(0,e?e.getBoundingClientRect().top+scrollY-${mitHuelle ? 150 : 90}:0)})()`
+      : "window.scrollTo(0,0)",
+  );
   await warte(700);
   const bild = await c.senden("Page.captureScreenshot", { format: "png", captureBeyondViewport: false });
   mkdirSync(dirname(ziel), { recursive: true });
@@ -226,9 +245,9 @@ try {
       await c.senden("Page.navigate", { url: BASIS + s.pfad });
       await warte(2200);
       const name = s.name[lang] + ".png";
-      await aufnehmen(c, 956, true, join(HIER, `${lang}-raw`, name));
+      await aufnehmen(c, 956, true, join(HIER, `${lang}-raw`, name), s.scroll);
       const play = lang === "de" ? "screenshots" : `screenshots-${lang}`;
-      await aufnehmen(c, 880, false, join(REPO, "play-assets", play, s.name[lang] + ".png"));
+      await aufnehmen(c, 880, false, join(REPO, "play-assets", play, s.name[lang] + ".png"), s.scroll);
     }
   }
 } finally {
