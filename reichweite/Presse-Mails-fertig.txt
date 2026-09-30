@@ -18,7 +18,7 @@ BETREFF: Zyklus-App ohne Tracker: Rhythmus legt offen, was sie speichert
 
 Guten Tag,
 
-über Zyklus-Apps und das, was sie mit den Daten ihrer Nutzerinnen machen, haben Sie wiederholt berichtet. Wir haben mit Rhythmus eine kostenlose Zyklus-App gebaut, die es bewusst anders macht, und möchten sie Ihnen zeigen.
+Zyklus-Apps stehen immer wieder in der Kritik, weil sie sehr persönliche Daten sammeln. Wir haben mit Rhythmus eine kostenlose Zyklus-App gebaut, die es bewusst anders macht, und möchten sie Ihnen zeigen.
 
 Was sich nachprüfen lässt:
 - Kein Konto und kein Server für Nutzerdaten. Alle Einträge bleiben auf dem Gerät.
