@@ -5320,3 +5320,11 @@ button.setrow2 {
     grid-template-columns: 1fr;
   }
 }
+.empfehlen-zeile {
+  width: 100%;
+  border: none;
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+  margin-bottom: 12px;
+}

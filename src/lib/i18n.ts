@@ -2526,6 +2526,9 @@ const DE_EN: Record<string, string> = {
   "Hintergrund im Wissensbereich": "Background in the knowledge section",
   "Themen für deinen Arzttermin": "Topics for your appointment",
   "Der Zyklusbericht schlägt Themen und Fragen vor, die du ansprechen kannst. Rhythmus bewertet deine Gesundheit nicht und stellt keine Diagnose.": "The cycle report suggests topics and questions you can raise. Rhythmus doesn't assess your health and doesn't diagnose.",
+  "Teilen": "Share",
+  "Link kopiert": "Link copied",
+  "Artikel teilen": "Share article",
 };
 
 /** Deutsch → Spanisch. Aufbau wie DE_EN; fehlt ein Eintrag, bleibt der deutsche Text stehen. */
@@ -5158,6 +5161,9 @@ const DE_ES: Record<string, string> = {
   "Hintergrund im Wissensbereich": "Más información en Saber",
   "Themen für deinen Arzttermin": "Temas para tu consulta",
   "Der Zyklusbericht schlägt Themen und Fragen vor, die du ansprechen kannst. Rhythmus bewertet deine Gesundheit nicht und stellt keine Diagnose.": "El informe del ciclo propone temas y preguntas que puedes plantear. Rhythmus no valora tu salud ni hace diagnósticos.",
+  "Teilen": "Compartir",
+  "Link kopiert": "Enlace copiado",
+  "Artikel teilen": "Compartir artículo",
 };
 
 const UNIT_EN: Record<string, string> = {

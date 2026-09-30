@@ -8,6 +8,8 @@ import { mitHerkunft } from "../lib/herkunft";
 import { openExternal } from "../lib/openExternal";
 import { MYTHEN, URTEILE, URTEIL_ERKLAERUNG, URTEIL_KLASSE, URTEIL_LABEL, mythosText, type Urteil } from "../lib/mythen";
 import { QUELLEN, ansicht, artikel, quelleLokal } from "../lib/wissen";
+import { mythosUrl, teile } from "../lib/teilen";
+import { useToast } from "../components/Toast";
 
 const ANF = { de: ["„", "“"], en: ["“", "”"], es: ["«", "»"] } as const;
 
@@ -21,6 +23,7 @@ export default function MythenPage() {
   const [suche, setSuche] = useState("");
   const [filter, setFilter] = useState<Urteil | "alle">("alle");
   const [offen, setOffen] = useState<string | null>(null);
+  const toast = useToast();
 
   const q = suche.trim().toLowerCase();
   const treffer = MYTHEN.filter((m) => {
@@ -81,6 +84,16 @@ export default function MythenPage() {
               )}
               <button type="button" className="mythos-quellen-knopf" aria-expanded={quellenOffen} onClick={() => setOffen(quellenOffen ? null : m.id)}>
                 {t("Quellen", lang)} ({m.quellen.length})
+              </button>
+              <button
+                type="button"
+                className="mythos-quellen-knopf"
+                onClick={async () => {
+                  const r = await teile({ titel: t("Mythen-Check", lang), text: `${ANF[lang][0]}${tx.behauptung}${ANF[lang][1]} – ${URTEIL_LABEL[lang][m.urteil]}.`, url: mythosUrl(m.id, lang) });
+                  if (r === "kopiert") toast(t("Link kopiert", lang));
+                }}
+              >
+                {t("Teilen", lang)}
               </button>
             </div>
             {quellenOffen && (

@@ -2,11 +2,14 @@ import { useEffect, type MouseEvent } from "react";
 import { useNavigate, useParams, useSearchParams } from "react-router-dom";
 import { useAppState } from "../context/AppState";
 import { SubPage } from "../components/AppScreen";
+import { Icon } from "../components/icons";
 import { t } from "../lib/i18n";
 import { leseHerkunft } from "../lib/herkunft";
 import { openExternal } from "../lib/openExternal";
 import { NUR_DEUTSCH, QUELLEN, THEMA_LABEL, ansicht, appZiel, artikel, lesezeit, quelleLokal } from "../lib/wissen";
 import { Link } from "react-router-dom";
+import { artikelUrl, teile } from "../lib/teilen";
+import { useToast } from "../components/Toast";
 
 /** Innerhalb der App vorhandene Seiten, auf die Artikel verlinken dürfen. */
 const APP_SEITEN = new Set(["/", "/hilfe", "/datenschutz", "/impressum"]);
@@ -24,6 +27,7 @@ export default function WissenArtikelPage() {
   const navigate = useNavigate();
   const { profile } = useAppState();
   const lang = profile.language;
+  const toast = useToast();
   const roh = artikel(slug ?? "");
   const a = roh ? ansicht(roh, lang) : undefined;
   const herkunft = leseHerkunft(params.get("von"), { backTo: "/themen", backLabel: "← Wissen" });
@@ -105,6 +109,16 @@ export default function WissenArtikelPage() {
           </ol>
         </div>
       )}
+      <button
+        type="button"
+        className="pbtn ghost knopf-link"
+        onClick={async () => {
+          const r = await teile({ titel: a.title, text: a.title, url: artikelUrl(roh!, lang) });
+          if (r === "kopiert") toast(t("Link kopiert", lang));
+        }}
+      >
+        <Icon name="share" size={18} /> {t("Artikel teilen", lang)}
+      </button>
       <div className="hint" style={{ textAlign: "left", paddingLeft: 2 }}>
         {t("Rhythmus ist kein Medizinprodukt und ersetzt keine ärztliche Beratung.", lang)}
       </div>

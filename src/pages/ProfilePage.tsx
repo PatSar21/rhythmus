@@ -1,4 +1,6 @@
 import { rueckmeldungLink } from "../lib/rueckmeldung";
+import { EMPFEHLUNG, SITE, teile } from "../lib/teilen";
+import { useToast } from "../components/Toast";
 import { Capacitor } from "@capacitor/core";
 import { Link } from "react-router-dom";
 import { format } from "date-fns";
@@ -24,6 +26,7 @@ export default function ProfilePage() {
   const hinweis = sicherungsHinweis(letzteManuelleSicherung(), new Date(), periodLogs.length + checkIns.length + trainingLogs.length);
   const letzte = letzteManuelleSicherung();
   const lang = profile.language;
+  const toast = useToast();
   const locale = lang === "en" ? enUS : lang === "es" ? es : de;
   const cycleParams = getEffectiveCycleParams(profile.lastPeriodStart, profile.cycleLength, periodLogs, profile.periodLength);
   const lifeStage = translateLifeStage(getLifeStage(profile.lifeStage), lang);
@@ -179,6 +182,21 @@ export default function ProfilePage() {
           </Link>
         ))}
       </div>
+
+      <button
+        type="button"
+        className="card setrow2 rueckmeldung-zeile empfehlen-zeile"
+        onClick={async () => {
+          const r = await teile({ titel: EMPFEHLUNG[lang].titel, text: EMPFEHLUNG[lang].text, url: SITE });
+          if (r === "kopiert") toast(t("Link kopiert", lang));
+        }}
+      >
+        <div className="si ic-lila">
+          <Icon name="share" size={18} />
+        </div>
+        {t("Rhythmus weiterempfehlen", lang)}
+        <Icon name="chevron" size={16} className="chev" />
+      </button>
 
       <a className="card setrow2 rueckmeldung-zeile" href={rueckmeldungLink(lang, __APP_VERSION__, Capacitor.getPlatform())}>
         <div className="si ic-lila">
