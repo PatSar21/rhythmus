@@ -2497,6 +2497,8 @@ const DE_EN: Record<string, string> = {
   "Zur Datenschutzerklärung": "Read the privacy policy",
   "Selbst nachprüfen": "Check for yourself",
   "Schalte den Flugmodus ein und benutze die App weiter. Alles funktioniert, weil nichts davon ein Netz braucht. Mitnehmen oder löschen kannst du deine Daten jederzeit selbst:": "Switch on flight mode and keep using the app. Everything works, because none of it needs a connection. You can take your data with you or delete it at any time:",
+  "Fragen für das Gespräch": "Questions for your appointment",
+  "← Zyklusbericht": "← Cycle report",
 };
 
 /** Deutsch → Spanisch. Aufbau wie DE_EN; fehlt ein Eintrag, bleibt der deutsche Text stehen. */
@@ -5100,6 +5102,8 @@ const DE_ES: Record<string, string> = {
   "Zur Datenschutzerklärung": "Ver la política de privacidad",
   "Selbst nachprüfen": "Compruébalo tú",
   "Schalte den Flugmodus ein und benutze die App weiter. Alles funktioniert, weil nichts davon ein Netz braucht. Mitnehmen oder löschen kannst du deine Daten jederzeit selbst:": "Activa el modo avión y sigue usando la app. Todo funciona, porque nada de ello necesita conexión. Puedes llevarte tus datos o borrarlos cuando quieras:",
+  "Fragen für das Gespräch": "Preguntas para la consulta",
+  "← Zyklusbericht": "← Informe del ciclo",
 };
 
 const UNIT_EN: Record<string, string> = {

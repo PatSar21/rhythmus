@@ -1338,5 +1338,13 @@
  "Alle Daten löschen": [
   "Delete all data",
   "Borrar todos los datos"
+ ],
+ "Fragen für das Gespräch": [
+  "Questions for your appointment",
+  "Preguntas para la consulta"
+ ],
+ "← Zyklusbericht": [
+  "← Cycle report",
+  "← Informe del ciclo"
  ]
 }

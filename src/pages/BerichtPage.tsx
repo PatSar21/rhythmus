@@ -8,6 +8,10 @@ import { t } from "../lib/i18n";
 import { baueZyklusbericht, type Zeitraum } from "../lib/zyklusbericht";
 import type { BerichtOptionen } from "../lib/zyklusberichtPdf";
 import { teileBinaerdatei } from "../lib/download";
+import { Link } from "react-router-dom";
+import { mitHerkunft } from "../lib/herkunft";
+import { TERMIN_UI, terminAnlaesse } from "../lib/terminFragen";
+import { ansicht, artikel } from "../lib/wissen";
 
 type Zustand = "bereit" | "erstellt_wird" | "fertig";
 
@@ -20,11 +24,15 @@ export default function BerichtPage() {
   const lang = profile.language;
   const toast = useToast();
   const [zeitraum, setZeitraum] = useState<Zeitraum>(6);
-  const [opt, setOpt] = useState<BerichtOptionen>({ zyklen: true, symptome: true, blutung: true, name: false });
+  const [opt, setOpt] = useState<BerichtOptionen>({ zyklen: true, symptome: true, blutung: true, fragen: true, name: false });
   const [zustand, setZustand] = useState<Zustand>("bereit");
   const [pdf, setPdf] = useState<Uint8Array | null>(null);
 
   const bericht = useMemo(() => baueZyklusbericht(periodLogs, symptomLogs, zeitraum), [periodLogs, symptomLogs, zeitraum]);
+  const anlaesse = useMemo(() => terminAnlaesse(bericht, periodLogs, symptomLogs, lang), [bericht, periodLogs, symptomLogs, lang]);
+  const ui = TERMIN_UI[lang];
+  const pmds = artikel("pmds-mehr-als-pms");
+  const krise = pmds ? ansicht(pmds, lang).body[0][1] : null;
   const cycleParams = getEffectiveCycleParams(profile.lastPeriodStart, profile.cycleLength, periodLogs, profile.periodLength);
   const jetzt = new Date();
   const dateiname = `Zyklusbericht_${opt.name && profile.name ? profile.name.replace(/[^\p{L}\p{N}-]+/gu, "_") + "_" : ""}${jetzt.getFullYear()}-${String(jetzt.getMonth() + 1).padStart(2, "0")}.pdf`;
@@ -57,7 +65,7 @@ export default function BerichtPage() {
         lang,
         zyklusLaenge: cycleParams.cycleLength,
         periodenLaenge: cycleParams.menstruationLength,
-      });
+      }, anlaesse);
       setPdf(bytes);
       setZustand("fertig");
     } catch {
@@ -76,6 +84,7 @@ export default function BerichtPage() {
     { key: "zyklen", label: "Zykluslängen und Periode" },
     { key: "symptome", label: "Symptome nach Zyklustag" },
     { key: "blutung", label: "Blutungsstärke" },
+    { key: "fragen", label: "Fragen für das Gespräch" },
     { key: "name", label: "Name auf dem Bericht" },
   ];
 
@@ -95,7 +104,7 @@ export default function BerichtPage() {
           {opt.blutung && <i className="mb" />}
         </div>
         <div className="bericht-info">
-          <b>{t("1 Seite · A4", lang)}</b>
+          <b>{opt.fragen && anlaesse.length ? "A4" : t("1 Seite · A4", lang)}</b>
           <span>
             {bericht.zyklen.length} {t(bericht.zyklen.length === 1 ? "Zyklus" : "Zyklen", lang)} · {zeitraumText}
           </span>
@@ -103,6 +112,35 @@ export default function BerichtPage() {
             <Icon name="lock" size={14} /> {t("Wird auf deinem Gerät erstellt. Nichts wird hochgeladen.", lang)}
           </span>
         </div>
+      </div>
+
+      <div className="slabel">{ui.titel}</div>
+      <div className="card termin">
+        <p className="termin-einleitung">{ui.einleitung}</p>
+        {bericht.zyklen.length < 2 && anlaesse.length === 0 && <p className="termin-leer">{ui.kein}</p>}
+        {bericht.zyklen.length >= 2 && anlaesse.length === 0 && <p className="termin-leer">{ui.leer}</p>}
+        {anlaesse.map((a) => {
+          const art = artikel(a.artikel);
+          return (
+            <section key={a.id} className="termin-anlass">
+              <b className="termin-titel">{a.titel}</b>
+              <p className="termin-beob">{a.beobachtung}</p>
+              <p className="termin-hinweis">{a.hinweis}</p>
+              {a.id === "stimmung" && krise && <div className="infobox warn" style={{ margin: "8px 0" }}>{krise}</div>}
+              <div className="termin-fragen-h">{ui.fragen}</div>
+              <ul className="termin-fragen">
+                {a.fragen.map((f) => (
+                  <li key={f}>{f}</li>
+                ))}
+              </ul>
+              {art && (
+                <Link to={mitHerkunft(`/themen/${a.artikel}`, "/zyklus/bericht")} className="mythos-link">
+                  {t("Zum Artikel", lang)}: {ansicht(art, lang).title}
+                </Link>
+              )}
+            </section>
+          );
+        })}
       </div>
 
       <div className="slabel">{t("Zeitraum", lang)}</div>

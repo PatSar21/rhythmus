@@ -7,6 +7,7 @@ import { t } from "./i18n";
 import { symptomLabel } from "./symptoms";
 import { blutungsStufe, type Zyklusbericht } from "./zyklusbericht";
 import type { Language } from "./types";
+import { TERMIN_UI, type Anlass } from "./terminFragen";
 
 /**
  * Zeichnet den Zyklusbericht als A4-PDF (Handoff v4, Screen 10), ganz auf dem
@@ -21,6 +22,8 @@ export interface BerichtOptionen {
   zyklen: boolean;
   symptome: boolean;
   blutung: boolean;
+  /** Abschnitt "Für dein Gespräch" (terminFragen.ts). */
+  fragen: boolean;
   name: boolean;
 }
 
@@ -71,6 +74,7 @@ export async function erstelleZyklusberichtPdf(
   b: Zyklusbericht,
   opt: BerichtOptionen,
   meta: { name: string; alter: number | null; lang: Language; zyklusLaenge: number; periodenLaenge: number },
+  anlaesse: Anlass[] = [],
 ): Promise<Uint8Array> {
   const { lang } = meta;
   const doc = new jsPDF({ unit: "pt", format: "a4", compress: true });
@@ -333,6 +337,32 @@ export async function erstelleZyklusberichtPdf(
       { maxWidth: INHALT },
     );
     y += 24;
+  }
+
+  // ---------- Für dein Gespräch ----------
+  if (opt.fragen && b.zyklen.length >= 2) {
+    const ui = TERMIN_UI[lang];
+    /** Schreibt einen umbrechenden Absatz und rückt y weiter; bricht bei Bedarf die Seite um. */
+    const absatz = (s: string, px: number, farbe: string, gewicht: 400 | 600 | 700 = 400, einzug = 0, nach = 6) => {
+      schrift(gewicht, px, farbe);
+      const zeilen = doc.splitTextToSize(s, p(INHALT - einzug)) as string[];
+      const zh = px * 1.45;
+      platz(zeilen.length * zh);
+      zeilen.forEach((z, i) => text(RAND_X + einzug, y + i * zh, z));
+      y += zeilen.length * zh + nach;
+    };
+    platz(90);
+    eyebrow(ui.titel);
+    absatz(ui.einleitung, 9.5, GEDAEMPFT, 400, 0, 10);
+    if (anlaesse.length === 0) absatz(ui.leer, 10.5, TINTE);
+    for (const a of anlaesse) {
+      platz(80);
+      absatz(a.titel, 12.5, TINTE, 600, 0, 3);
+      absatz(a.beobachtung, 10.5, TINTE, 400, 0, 3);
+      absatz(a.hinweis, 9.5, GEDAEMPFT, 400, 0, 5);
+      absatz(ui.fragen, 9.5, GEDAEMPFT, 700, 0, 3);
+      a.fragen.forEach((f, i) => absatz(`•  ${f}`, 10.5, TINTE, 400, 8, i === a.fragen.length - 1 ? 14 : 2));
+    }
   }
 
   fuss();
