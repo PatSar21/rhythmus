@@ -4,6 +4,7 @@
 Aufruf:  python3 seo/build-seiten.py
 Ergebnis: public/zyklus-app-ohne-konto/index.html
           public/eisprung-berechnen/index.html
+          public/periode-berechnen/index.html
 
 Warum diese beiden und warum nicht unter /wissen: Sie bedienen eine andere
 Absicht als ein Artikel.
@@ -248,7 +249,8 @@ RECHNER_BODY = [
           "wenig."),
     ("p", "Mehr dazu, was als normal gilt und wann eine Abklärung sinnvoll ist, steht in "
           "<a href=\"/wissen/wie-lang-ist-ein-normaler-zyklus/\">Wie lang ist ein normaler "
-          "Zyklus?</a>"),
+          "Zyklus?</a>"),    ("p", "Wann die nächste Periode aus deinen eigenen Zyklen wahrscheinlich kommt, zeigt der "
+          "<a href=\"/periode-berechnen/\">Perioden-Rechner</a> als Spanne."),
 ]
 
 RECHNER = {
@@ -265,6 +267,170 @@ RECHNER = {
     "extra_css": RECHNER_CSS,
     "vor_body": RECHNER_FORM,
     "js": RECHNER_JS,
+}
+
+
+# ------------------------------------------ Seite 3: Periode berechnen ----
+# Seit 30.09.2026. Dieselbe Logik wie "Prognose mit Spanne" in der App
+# (src/lib/prognose.ts): Aus mehreren eigenen Periodenbeginnen ergibt sich eine
+# Spanne vom kuerzesten bis zum laengsten Zyklus, "am ehesten" ist der Median.
+# Mit nur einem Datum bleibt es eine grobe Rechnung aus der angegebenen Laenge,
+# und das sagt die Seite auch.
+
+PERIODE_JS = """
+(function () {
+  var f = document.getElementById('periodenrechner');
+  if (!f) return;
+  var out = document.getElementById('ergebnis');
+  var TAG = 86400000;
+  var fmt = function (d) {
+    return d.toLocaleDateString('de-DE', { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' });
+  };
+  var kurz = function (d) { return d.toLocaleDateString('de-DE', { day: 'numeric', month: 'long' }); };
+  var datum = function (v) { var t = v.split('-'); return new Date(+t[0], +t[1] - 1, +t[2], 12, 0, 0); };
+  var plus = function (d, n) { return new Date(d.getTime() + n * TAG); };
+  // "17. bis 22. Oktober 2026" oder "28. Oktober bis 3. November 2026"
+  var spanne = function (a, b) {
+    var jahr = ' ' + b.getFullYear();
+    if (a.getMonth() === b.getMonth()) return a.getDate() + '. bis ' + kurz(b) + jahr;
+    return kurz(a) + ' bis ' + kurz(b) + jahr;
+  };
+  var median = function (xs) {
+    var s = xs.slice().sort(function (a, b) { return a - b; }); var m = Math.floor(s.length / 2);
+    return s.length % 2 ? s[m] : Math.round((s[m - 1] + s[m]) / 2);
+  };
+
+  function rechne(e) {
+    e.preventDefault();
+    var werte = [];
+    for (var i = 1; i <= 4; i++) { var v = document.getElementById('p' + i).value; if (v) werte.push(datum(v)); }
+    werte.sort(function (a, b) { return a - b; });
+    var heute = new Date(); heute.setHours(12, 0, 0, 0);
+    if (!werte.length) {
+      out.innerHTML = '<p class="hinweis">Bitte mindestens den Beginn deiner letzten Periode eintragen.</p>';
+      out.hidden = false; return;
+    }
+    var letzte = werte[werte.length - 1];
+    if (letzte > heute) {
+      out.innerHTML = '<p class="hinweis">Der letzte Periodenbeginn liegt in der Zukunft. Bitte das Datum prüfen.</p>';
+      out.hidden = false; return;
+    }
+    var laengen = [];
+    for (var j = 1; j < werte.length; j++) {
+      var l = Math.round((werte[j] - werte[j - 1]) / TAG);
+      if (l >= 15 && l <= 60) laengen.push(l);
+    }
+    var html = '';
+    if (laengen.length >= 2) {
+      var k = Math.min.apply(null, laengen), g = Math.max.apply(null, laengen), m = median(laengen);
+      var frueh = plus(letzte, k), spaet = plus(letzte, g), eher = plus(letzte, m);
+      html += '<div class="erg"><span class="lbl">Nächste Periode</span>' +
+        '<span class="val">' + spanne(frueh, spaet) + '</span>' +
+        '<span class="sub">Am ehesten um den ' + kurz(eher) + '</span></div>' +
+        '<div class="erg"><span class="lbl">So ist gerechnet</span>' +
+        '<span class="sub">Deine letzten ' + laengen.length + ' Zyklen dauerten ' + (laengen.length > 1 ? laengen.slice(0, -1).join(', ') + ' und ' + laengen[laengen.length - 1] : laengen[0]) +
+        ' Tage. Kürzester Zyklus: ' + k + ' Tage, längster: ' + g + ' Tage, Mitte: ' + m + ' Tage. ' +
+        'Die Spanne reicht vom kürzesten bis zum längsten.</span></div>';
+      if (heute > spaet) html += spaeter();
+    } else {
+      var n = laengen.length === 1 ? laengen[0] : parseInt(document.getElementById('laenge').value, 10);
+      if (!n || n < 21 || n > 45) {
+        out.innerHTML = '<p class="hinweis">Bitte eine übliche Zykluslänge zwischen 21 und 45 Tagen angeben, ' +
+          'oder zwei, drei weitere Periodenbeginne eintragen.</p>';
+        out.hidden = false; return;
+      }
+      var naechste = plus(letzte, n);
+      while (naechste < heute && laengen.length === 0) naechste = plus(naechste, n);
+      html += '<div class="erg"><span class="lbl">Nächste Periode, grob gerechnet</span>' +
+        '<span class="val">' + fmt(naechste) + '</span>' +
+        '<span class="sub">' + (laengen.length === 1 ? 'Aus einem einzigen Zyklus von ' + n + ' Tagen.' : 'Aus der angegebenen Zykluslänge von ' + n + ' Tagen.') +
+        ' Trag drei Periodenbeginne ein, dann zeigt der Rechner eine Spanne aus deinen eigenen Zyklen.</span></div>';
+      if (laengen.length === 1 && heute > plus(naechste, 7)) html += spaeter();
+    }
+    out.innerHTML = html; out.hidden = false;
+  }
+
+  function spaeter() {
+    return '<div class="erg"><span class="lbl">Später als sonst</span><span class="sub">Heute liegt schon nach dem ' +
+      'spätesten erwarteten Beginn. Das kommt vor, etwa bei Stress oder Krankheit. Bleibt die Periode drei ' +
+      'Monate oder länger aus, gehört das in die gynäkologische Praxis. Mehr dazu in ' +
+      '<a href="/wissen/periode-bleibt-aus-sport/">Wenn die Periode ausbleibt</a>.</span></div>';
+  }
+
+  f.addEventListener('submit', rechne);
+})();
+"""
+
+PERIODE_FORM = """
+<form id="periodenrechner" class="rechner" novalidate>
+  <div class="feld">
+    <label for="p1">Beginn deiner letzten Periode</label>
+    <input type="date" id="p1" name="p1" required>
+  </div>
+  <div class="feld">
+    <label for="p2">Beginn der Periode davor <span class="opt">(empfohlen)</span></label>
+    <input type="date" id="p2" name="p2">
+  </div>
+  <div class="feld">
+    <label for="p3">Und die davor <span class="opt">(empfohlen)</span></label>
+    <input type="date" id="p3" name="p3">
+  </div>
+  <div class="feld">
+    <label for="p4">Noch eine <span class="opt">(optional)</span></label>
+    <input type="date" id="p4" name="p4">
+  </div>
+  <div class="feld">
+    <label for="laenge">Übliche Zykluslänge in Tagen <span class="opt">(nur nötig, wenn du ein einziges Datum einträgst)</span></label>
+    <input type="number" id="laenge" name="laenge" value="28" min="21" max="45">
+  </div>
+  <button type="submit">Berechnen</button>
+  <p class="fine">Die Eingaben bleiben in deinem Browser. Sie werden nirgendwohin
+     gesendet und nirgends gespeichert.</p>
+</form>
+<div id="ergebnis" hidden></div>
+"""
+
+PERIODE_BODY = [
+    ("h2", "Warum eine Spanne statt eines Datums"),
+    ("p", "Die meisten Rechner zählen vom letzten Periodenbeginn 28 Tage weiter und nennen einen "
+          "Tag. Nur ist kaum ein Zyklus genau 28 Tage lang, und auch bei derselben Person schwankt "
+          "die Länge von Monat zu Monat. In einer Langzeitstudie verschob sich der Eisprung bei mehr "
+          "als der Hälfte der Frauen innerhalb eines Jahres um eine Woche oder mehr "
+          "(<a href=\"https://pubmed.ncbi.nlm.nih.gov/41968388/\" rel=\"noopener\">Malliou-Becher "
+          "et al. 2026</a>)."),
+    ("p", "Dieser Rechner nimmt deshalb deine eigenen letzten Zyklen. Die nächste Periode beginnt "
+          "wahrscheinlich zwischen deinem kürzesten und deinem längsten Zyklus, am ehesten um die "
+          "Mitte. Je mehr Periodenbeginne du einträgst, desto besser passt die Spanne zu dir."),
+    ("h2", "Was als normal gilt"),
+    ("p", "Zyklen zwischen etwa 21 und 35 Tagen gelten als unauffällig. Wenn dein Zyklus mal 26 "
+          "und mal 31 Tage dauert, ist das kein Befund. Mehr dazu in "
+          "<a href=\"/wissen/wie-lang-ist-ein-normaler-zyklus/\">Wie lang ist ein normaler Zyklus?</a>"),
+    ("h2", "Wann du nachfragen solltest"),
+    ("ul", ["Deine Zyklen sind über mehrere Monate kürzer als 21 oder länger als 35 Tage.",
+            "Die Periode bleibt drei Monate oder länger aus.",
+            "Du hast Blutungen zwischen den Perioden oder ungewöhnlich starke Blutungen."]),
+    ("warn", "<strong>Nicht zur Verhütung und nicht als Schwangerschaftstest geeignet.</strong> "
+             "Das gilt für diesen Rechner und für jede Kalenderrechnung. Wer schwanger sein könnte, "
+             "macht einen Test."),
+    ("p", "Den Eisprung dazu rechnet der <a href=\"/eisprung-berechnen/\">Eisprung-Rechner</a>. "
+          "In der App Rhythmus läuft dieselbe Rechnung automatisch mit, sobald du deine Perioden "
+          "einträgst."),
+]
+
+PERIODE = {
+    "slug": "periode-berechnen",
+    "kicker": "Rechner",
+    "title": "Nächste Periode berechnen",
+    "meta_title": "Periode berechnen: Wann kommt meine nächste Periode? – Rhythmus",
+    "description": "Nächste Periode berechnen aus deinen eigenen Zyklen: mit Spanne statt "
+    "Stichtag, die Rechnung offen erklärt. Kostenlos, ohne Konto, Eingaben bleiben im Browser.",
+    "lead": "Trag die Beginne deiner letzten Perioden ein. Der Rechner zeigt dir, in welchem "
+    "Zeitraum die nächste wahrscheinlich beginnt, gerechnet aus deinen eigenen Zyklen statt "
+    "aus einem Durchschnitt von 28 Tagen.",
+    "body": PERIODE_BODY,
+    "extra_css": RECHNER_CSS + ".opt{font-weight:400;color:var(--soft);font-size:13px}",
+    "vor_body": PERIODE_FORM,
+    "js": PERIODE_JS,
 }
 
 
@@ -305,7 +471,7 @@ def baue(seite: dict) -> pathlib.Path:
 
 
 def main() -> None:
-    for seite in (OHNE_KONTO, RECHNER):
+    for seite in (OHNE_KONTO, RECHNER, PERIODE):
         print(baue(seite))
 
 

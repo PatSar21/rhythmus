@@ -153,6 +153,7 @@ SHELL = """<!doctype html>
     <a href="/">Startseite</a>
     <a href="/wissen/">Wissen</a>
     <a href="/eisprung-berechnen/">Eisprung-Rechner</a>
+    <a href="/periode-berechnen/">Perioden-Rechner</a>
     <a href="/zyklus-app-ohne-konto/">Ohne Konto</a>
     <a href="/hilfe">Hilfe &amp; FAQ</a>
     <a href="/datenschutz">Datenschutz</a>
@@ -293,6 +294,9 @@ def build_overview() -> None:
         '<a class="card" href="/eisprung-berechnen/"><h2>Eisprung berechnen</h2>'
         '<p>Rechner für Eisprung, fruchtbares Fenster und die nächste Periode – '
         'rückwärts von der nächsten Periode statt starr ab Tag 14.</p>'
+        '<div class="more">Zum Rechner →</div></a>'
+        '<a class="card" href="/periode-berechnen/"><h2>Nächste Periode berechnen</h2>'
+        '<p>Aus deinen eigenen letzten Zyklen, als Spanne statt Stichtag, mit offen erklärter Rechnung.</p>'
         '<div class="more">Zum Rechner →</div></a>'
         '<a class="card" href="/zyklus-app-ohne-konto/"><h2>Ohne Konto, ohne Abo, ohne Werbung</h2>'
         '<p>Was das genau heißt, wo die Grenzen liegen und wie du beides bei jeder '

@@ -447,6 +447,7 @@ export default function Landing({
                   der App. Ein <Link> wuerde den Router davorschalten. */}
               <a {...wissenLinkProps("/wissen/")}>{t("Wissen", lang)}</a>
               <a {...wissenLinkProps("/eisprung-berechnen/")}>{t("Eisprung-Rechner", lang)}</a>
+              <a {...wissenLinkProps("/periode-berechnen/")}>{t("Perioden-Rechner", lang)}</a>
               <a {...wissenLinkProps("/zyklus-app-ohne-konto/")}>{t("Ohne Konto", lang)}</a>
               <Link to="/hilfe">{t("Hilfe & FAQ", lang)}</Link>
               <a href="mailto:contact@rhythmus.app">{t("Kontakt", lang)}</a>

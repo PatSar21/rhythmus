@@ -2533,6 +2533,7 @@ const DE_EN: Record<string, string> = {
   "Bericht ansehen": "View report",
   "Unabhängig geprüft": "Independently checked",
   "Exodus Privacy hat die Android-App untersucht und keinen einzigen Tracker gefunden.": "Exodus Privacy analysed the Android app and found not a single tracker.",
+  "Perioden-Rechner": "Period calculator",
 };
 
 /** Deutsch → Spanisch. Aufbau wie DE_EN; fehlt ein Eintrag, bleibt der deutsche Text stehen. */
@@ -5172,6 +5173,7 @@ const DE_ES: Record<string, string> = {
   "Bericht ansehen": "Ver informe",
   "Unabhängig geprüft": "Comprobado de forma independiente",
   "Exodus Privacy hat die Android-App untersucht und keinen einzigen Tracker gefunden.": "Exodus Privacy analizó la app de Android y no encontró ni un solo rastreador.",
+  "Perioden-Rechner": "Calculadora de la regla",
 };
 
 const UNIT_EN: Record<string, string> = {
