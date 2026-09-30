@@ -1,0 +1,101 @@
+FLYER IN PRAXEN UND STUDIOS · Leitfaden
+Stand 30.09.2026
+
+--------------------------------------------------------------------------------
+1 · DIE DATEIEN
+--------------------------------------------------------------------------------
+
+Rhythmus-Flyer-A6-mit-2mm-Beschnitt.pdf
+  Für die Online-Druckerei. Format A6 (105 × 148 mm), beidseitig, farbig.
+  Empfehlung: 300 g Bilderdruck matt. 100 bis 250 Stück reichen für den Anfang.
+
+Rhythmus-Flyer-4-auf-A4-selbst-drucken.pdf
+  Zum Ausdrucken zu Hause: Seite 1 = vier Vorderseiten, Seite 2 = vier
+  Rückseiten. Beidseitig über die lange Kante drucken, an den gestrichelten
+  Linien schneiden. Dickeres Papier (160 g+) wirkt deutlich besser.
+
+Rhythmus-Flyer-A6-Endformat.pdf
+  Zum Ansehen und Verschicken, wenn jemand den Flyer digital möchte.
+
+Der QR-Code führt auf https://rhythmus.app, ohne Tracking-Parameter.
+Vor dem Drucken einmal mit dem Handy scannen.
+
+--------------------------------------------------------------------------------
+2 · WO: GUT BEWERTETE ORTE SELBST AUSWÄHLEN
+--------------------------------------------------------------------------------
+
+Passende Orte in eurer Umgebung, jeweils in Google Maps suchen:
+  - Hebammenpraxen und Geburtshäuser (Rückbildungskurse)
+  - Physiotherapie mit Schwerpunkt Beckenboden oder Frauengesundheit
+  - Frauenarztpraxen (am besten mit Wartezimmer-Auslage)
+  - Fitness- und Kraftstudios mit Frauenkursen, Yoga- und Pilates-Studios
+  - Laufgruppen, Unisport, Sportvereine mit Frauenteams
+  - Unverpackt- und Bioläden mit Schwarzem Brett
+
+Auswahl nach Bewertung:
+  - mindestens 4,5 Sterne bei mindestens 20 Bewertungen
+  - in den Bewertungen tauchen Frauen, Beckenboden, Zyklus oder Rückbildung auf
+  - lieber fünf passende Orte gut besucht als zwanzig nebenbei
+
+--------------------------------------------------------------------------------
+3 · WIE: PERSÖNLICH VORBEIGEHEN
+--------------------------------------------------------------------------------
+
+Werbe-Mails ohne vorherige Zustimmung sind in Deutschland auch an Firmen
+unzulässig (§ 7 UWG). Persönlich fragen ist erlaubt und wirkt ohnehin besser.
+
+Zu ruhigen Zeiten kommen (nicht Montagmorgen, nicht kurz vor Kursbeginn).
+
+In 30 Sekunden:
+  „Hallo, wir haben eine kostenlose Zyklus-App gebaut, Rhythmus. Ohne Konto,
+   ohne Werbung, und jede Aussage darin hat eine Quelle, auch ein Mythen-Check
+   zu Themen wie Sport während der Periode oder Beckenboden. Dürften wir ein
+   paar Flyer bei Ihnen auslegen?“
+
+Wenn gefragt wird:
+  - Was kostet das?        Nichts, für niemanden. Kein Abo, keine Werbung.
+  - Was passiert mit Daten? Sie bleiben auf dem Handy. Exodus Privacy hat
+                            0 Tracker gefunden.
+  - Ist das medizinisch?    Nein, kein Medizinprodukt. Die App beschreibt,
+                            was die Forschung weiß, und nennt die Quelle.
+
+Regeln:
+  - Nur mit Zustimmung auslegen. Ein Nein ist ein Nein.
+  - 10 bis 20 Flyer pro Ort reichen, lieber später nachlegen.
+  - Wer Interesse hat: fragen, ob wir per Mail Infos schicken dürfen.
+    Nur dann die Mail aus Abschnitt 5 verwenden.
+
+--------------------------------------------------------------------------------
+4 · MITSCHREIBEN
+--------------------------------------------------------------------------------
+
+Pro Ort eine Zeile: Datum · Ort · Art · Anzahl Flyer · Reaktion · Mail erlaubt?
+Nach vier Wochen nachsehen, ob Flyer weg sind, und nachlegen.
+In der Search Console sieht man mehr Aufrufe der Startseite, wenn es wirkt.
+
+--------------------------------------------------------------------------------
+5 · MAIL, WENN JEMAND AUSDRÜCKLICH INFOS MÖCHTE
+--------------------------------------------------------------------------------
+
+BETREFF
+Rhythmus: die Infos und der Flyer, wie besprochen
+
+Guten Tag [Name],
+
+danke für das nette Gespräch und dass wir Flyer bei Ihnen auslegen durften.
+Wie besprochen hier die Infos:
+
+- Die App: https://rhythmus.app, kostenlos, im App Store und bei Google Play
+- Der Mythen-Check mit Quellen: https://rhythmus.app/wissen/mythen-check/
+- Fakten und Bildmaterial: https://rhythmus.app/presse/
+- Den Flyer als PDF finden Sie im Anhang.
+
+Wenn Sie einen unserer Artikel für Ihre Patientinnen oder Kundinnen hilfreich
+finden, freuen wir uns über einen Link von Ihrer Website. Und wenn Ihnen beim
+Lesen etwas auffällt, das nicht stimmt, sagen Sie es uns bitte.
+
+Viele Grüße
+das Team von Rhythmus
+contact@rhythmus.app
+
+ANHANG: Rhythmus-Flyer-A6-Endformat.pdf
