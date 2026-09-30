@@ -157,6 +157,7 @@ SHELL = """<!doctype html>
     <a href="/zyklus-app-ohne-konto/">Ohne Konto</a>
     <a href="/hilfe">Hilfe &amp; FAQ</a>
     <a href="/datenschutz">Datenschutz</a>
+    <a href="/presse/">Presse</a>
     <a href="/impressum">Impressum</a>
     <a href="mailto:contact@rhythmus.app">Kontakt</a>
   </nav>

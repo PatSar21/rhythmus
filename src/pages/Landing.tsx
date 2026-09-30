@@ -449,6 +449,7 @@ export default function Landing({
               <a {...wissenLinkProps("/eisprung-berechnen/")}>{t("Eisprung-Rechner", lang)}</a>
               <a {...wissenLinkProps("/periode-berechnen/")}>{t("Perioden-Rechner", lang)}</a>
               <a {...wissenLinkProps("/zyklus-app-ohne-konto/")}>{t("Ohne Konto", lang)}</a>
+              <a {...wissenLinkProps("/presse/")}>{t("Presse", lang)}</a>
               <Link to="/hilfe">{t("Hilfe & FAQ", lang)}</Link>
               <a href="mailto:contact@rhythmus.app">{t("Kontakt", lang)}</a>
             </div>

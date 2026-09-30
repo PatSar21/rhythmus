@@ -57,11 +57,11 @@ export default defineConfig({
         globPatterns: ['**/*.{js,css,html,svg,png,woff2}'],
         // Die Google-Bestaetigungsdatei gehoert nicht in den Offline-Cache:
         // Googlebot ruft sie direkt vom Server ab, ein Service Worker laeuft dort nie.
-        globIgnores: ['**/google*.html', 'wissen/**', 'en/**', 'es/**', 'zyklus-app-ohne-konto/**', 'eisprung-berechnen/**', 'periode-berechnen/**'],
+        globIgnores: ['**/google*.html', 'wissen/**', 'en/**', 'es/**', 'zyklus-app-ohne-konto/**', 'eisprung-berechnen/**', 'periode-berechnen/**', 'presse/**'],
         // /wissen sind echte statische Seiten. Ohne diese Ausnahme legt der
         // Service Worker zurueckkehrenden Besucherinnen die App-Huelle darueber,
         // und der Artikel waere weg.
-        navigateFallbackDenylist: [/^\/wissen/, /^\/en\//, /^\/es\//, /^\/zyklus-app-ohne-konto/, /^\/eisprung-berechnen/, /^\/periode-berechnen/],
+        navigateFallbackDenylist: [/^\/wissen/, /^\/en\//, /^\/es\//, /^\/zyklus-app-ohne-konto/, /^\/eisprung-berechnen/, /^\/periode-berechnen/, /^\/presse/],
         navigateFallback: '/index.html',
         // Rezeptfotos (5 MB) und die Schriften des Zyklusberichts gehoeren nicht
         // in den Vorab-Cache; sie werden beim ersten Ansehen gespeichert und

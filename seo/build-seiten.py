@@ -434,6 +434,114 @@ PERIODE = {
 }
 
 
+# ------------------------------------------------- Seite 4: Presse --------
+# Seit 30.09.2026. Nur Aussagen, die sich belegen lassen: Zahlen aus dem Code,
+# Exodus-Bericht vom Team bestätigt, App Store seit 05.09.2026. Keine Namen,
+# kein Foto – wie auf der Startseite.
+
+PRESSE_BILDER = [
+    ("rhythmus-logo.png", "Logo"),
+    ("rhythmus-app-symbol-512.png", "App-Symbol"),
+    ("rhythmus-heute.png", "Startbildschirm „Heute“"),
+    ("screenshot-zyklus.png", "Zyklus mit Prognose"),
+    ("screenshot-wissen.png", "Wissen und Mythen-Check"),
+    ("screenshot-arzttermin.png", "Themen für den Arzttermin"),
+    ("screenshot-datenseite.png", "Was die App über dich weiß"),
+]
+
+PRESSE_VOR = """
+<div class="fakten">
+  <div><b>kostenlos</b><span>keine Werbung, kein Abo, keine In-App-Käufe</span></div>
+  <div><b>0 Tracker</b><span>laut <a href="https://reports.exodus-privacy.eu.org/de/reports/de.arhythmus.app/latest/" rel="noopener">Exodus Privacy</a></span></div>
+  <div><b>kein Konto</b><span>alle Einträge bleiben auf dem Gerät</span></div>
+  <div><b>20 Artikel, 31 Mythen</b><span>jede Aussage mit Quelle, DE / EN / ES</span></div>
+</div>
+"""
+
+PRESSE_BODY = [
+    ("h2", "Rhythmus in zwei Sätzen"),
+    ("p", "Rhythmus ist eine kostenlose App für Zyklus, Training und Ernährung, ohne Konto, ohne "
+          "Werbung und ohne Tracker. Sie beschreibt, was die Forschung zu jeder Zyklusphase weiß, "
+          "jeweils mit Quelle, und verspricht nichts, was sich nicht belegen lässt."),
+    ("h2", "Was Rhythmus anders macht"),
+    ("ul", ["<strong>Daten bleiben auf dem Gerät.</strong> Es gibt keinen Server für Nutzerdaten. "
+            "Eine Seite in der App zeigt alles, was gespeichert ist, und jeden Netzwerkzugriff. "
+            "Exodus Privacy hat in der Android-App 0 Tracker gefunden.",
+            "<strong>Belege statt Versprechen.</strong> 20 Artikel und ein "
+            "<a href=\"/wissen/mythen-check/\">Mythen-Check</a> mit 31 verbreiteten Behauptungen, jede "
+            "mit Urteil und Quelle, in Deutsch, Englisch und Spanisch.",
+            "<strong>Fehler werden öffentlich.</strong> Unter <a href=\"/wissen/aenderungen/\">Was wir "
+            "geändert haben</a> steht jede inhaltliche Änderung mit Begründung, auch Funktionen, die "
+            "nach eigener Prüfung wieder entfernt wurden.",
+            "<strong>Ehrliche Vorhersagen.</strong> Die nächste Periode erscheint als Spanne aus den "
+            "eigenen Zyklen statt als Stichtag. In der Perimenopause nennt die App keinen Eisprung "
+            "mehr, wenn die Zyklen stark schwanken.",
+            "<strong>Eigene Experimente.</strong> Nutzerinnen können an sich selbst prüfen, ob etwa "
+            "weniger Koffein ihren Schlaf verändert, mit zufälliger Zuteilung der Tage und einem "
+            "statistischen Test am Ende.",
+            "<strong>Vorbereitung auf den Arzttermin.</strong> Ein Zyklusbericht als PDF, erstellt auf "
+            "dem Gerät, mit Themen und Fragen für das Gespräch. Eine Diagnose stellt die App nicht."]),
+    ("h2", "Fakten"),
+    ("ul", ["Web-App unter <a href=\"/\">rhythmus.app</a>, dazu im App Store (seit 5. September 2026) "
+            "und bei Google Play",
+            "Sprachen: Deutsch, Englisch, Spanisch",
+            "Finanzierung: keine. Rhythmus ist ein unentgeltliches Projekt ohne Werbung, Abo oder "
+            "Datenverkauf.",
+            "Kein Medizinprodukt, keine Verhütungsmethode, ersetzt keine ärztliche Beratung"]),
+    ("h2", "Mögliche Themen"),
+    ("ul", ["Was Zyklus-Apps mit den Daten ihrer Nutzerinnen machen, und wie man es selbst prüft",
+            "Training nach Zyklusphase: was eine randomisierte Studie von 2026 dazu zeigt",
+            "Perimenopause: was eine Zyklus-App ehrlicherweise noch vorhersagen kann",
+            "Verbreitete Zyklus-Mythen im Faktencheck"]),
+    ("h2", "Kontakt"),
+    ("p", "Anfragen an <strong>contact@rhythmus.app</strong>. Angaben zum Anbieter stehen im "
+          "<a href=\"/impressum\">Impressum</a>."),
+]
+
+PRESSE_CSS = """
+.fakten{margin-top:28px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.fakten div{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px 18px;
+            display:flex;flex-direction:column;gap:4px}
+.fakten b{font-size:19px;font-weight:600}
+.fakten span{font-size:14px;color:var(--soft);line-height:1.45}
+.bilder{margin-top:18px;display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:14px}
+.bilder a{display:flex;flex-direction:column;gap:6px;text-decoration:none;color:var(--ink);font-size:13.5px}
+.bilder img{width:100%;aspect-ratio:1/1;object-fit:contain;background:var(--card);border:1px solid var(--line);
+            border-radius:12px;padding:8px}
+.zip{display:inline-block;margin-top:18px;font-weight:500}
+@media (max-width:520px){.fakten{grid-template-columns:1fr}}
+"""
+
+
+def presse_bilder() -> str:
+    kacheln = "".join(
+        f'<a href="/presse/{d}" download><img src="/presse/{d}" alt="{t}" loading="lazy">{t}</a>'
+        for d, t in PRESSE_BILDER
+    )
+    return (
+        '<h2 style="margin-top:38px;font-size:21px;font-weight:600">Bildmaterial</h2>'
+        '<p style="margin-top:12px;font-size:15.5px">Frei verwendbar für Berichte über Rhythmus. '
+        'Die Screenshots zeigen Beispieldaten.</p>'
+        f'<div class="bilder">{kacheln}</div>'
+        '<a class="zip" href="/presse/rhythmus-pressematerial.zip" download>Alles als ZIP herunterladen →</a>'
+    )
+
+
+PRESSE = {
+    "slug": "presse",
+    "kicker": "Presse",
+    "title": "Rhythmus für die Presse",
+    "meta_title": "Presse: Rhythmus, die Zyklus-App mit Belegen und 0 Trackern",
+    "description": "Pressemappe zu Rhythmus: kostenlose Zyklus-App ohne Konto und ohne Tracker, "
+    "jede Aussage mit Quelle. Fakten, Themen, Bildmaterial und Kontakt.",
+    "lead": "Hier steht alles, was ihr für einen Bericht über Rhythmus braucht: was die App anders "
+    "macht, die wichtigsten Fakten, Bildmaterial zum Herunterladen und wie ihr uns erreicht.",
+    "body": PRESSE_BODY,
+    "extra_css": PRESSE_CSS,
+    "vor_body": PRESSE_VOR,
+}
+
+
 def baue(seite: dict) -> pathlib.Path:
     canonical = f"{SITE}/{seite['slug']}/"
     inhalt = (
@@ -442,6 +550,8 @@ def baue(seite: dict) -> pathlib.Path:
         f'<p class="lead">{seite["lead"]}</p>'
         f'{seite.get("vor_body", "")}'
         f'<article>{W.render_body(seite["body"])}</article>'
+        + (presse_bilder() if seite["slug"] == "presse" else "")
+        +
         '<div class="box"><h2>Rhythmus öffnen</h2>'
         "<p>Zyklus, Training und Ernährung in einer App. Kostenlos, werbefrei, ohne Konto – "
         "deine Daten bleiben auf deinem Gerät.</p>"
@@ -471,7 +581,7 @@ def baue(seite: dict) -> pathlib.Path:
 
 
 def main() -> None:
-    for seite in (OHNE_KONTO, RECHNER, PERIODE):
+    for seite in (OHNE_KONTO, RECHNER, PERIODE, PRESSE):
         print(baue(seite))
 
 
