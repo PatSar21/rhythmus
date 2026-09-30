@@ -257,7 +257,7 @@ RECHNER = {
     "slug": "eisprung-berechnen",
     "kicker": "Rechner",
     "title": "Eisprung berechnen",
-    "meta_title": "Eisprung berechnen: Rückwärtsrechnung statt Tag 14 – Rhythmus",
+    "meta_title": "Eisprungrechner: Eisprung berechnen, rückwärts statt Tag 14",
     "description": "Eisprung und fruchtbares Fenster berechnen – vom Beginn der nächsten "
     "Periode rückwärts statt starr ab Tag 14. Kostenlos, ohne Konto, Eingaben bleiben im Browser.",
     "lead": "Trag deinen letzten Periodenbeginn und deine durchschnittliche Zykluslänge ein. "
@@ -420,9 +420,9 @@ PERIODE_BODY = [
 PERIODE = {
     "slug": "periode-berechnen",
     "kicker": "Rechner",
-    "title": "Nächste Periode berechnen",
-    "meta_title": "Periode berechnen: Wann kommt meine nächste Periode? – Rhythmus",
-    "description": "Nächste Periode berechnen aus deinen eigenen Zyklen: mit Spanne statt "
+    "title": "Zyklusrechner: nächste Periode berechnen",
+    "meta_title": "Zyklusrechner: Wann kommt meine nächste Periode?",
+    "description": "Zyklusrechner für die nächste Periode, aus deinen eigenen Zyklen: mit Spanne statt "
     "Stichtag, die Rechnung offen erklärt. Kostenlos, ohne Konto, Eingaben bleiben im Browser.",
     "lead": "Trag die Beginne deiner letzten Perioden ein. Der Rechner zeigt dir, in welchem "
     "Zeitraum die nächste wahrscheinlich beginnt, gerechnet aus deinen eigenen Zyklen statt "
