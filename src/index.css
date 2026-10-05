@@ -5170,6 +5170,13 @@ button.setrow2 {
   color: var(--muted);
   margin: 6px 0 0;
 }
+.termin-schwelle {
+  font-size: 12px;
+  line-height: 1.5;
+  color: var(--muted);
+  font-style: italic;
+  margin: 4px 0 0;
+}
 .termin-fragen-h {
   font-size: 11.5px;
   font-weight: 700;

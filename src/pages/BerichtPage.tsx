@@ -10,7 +10,7 @@ import type { BerichtOptionen } from "../lib/zyklusberichtPdf";
 import { teileBinaerdatei } from "../lib/download";
 import { Link } from "react-router-dom";
 import { mitHerkunft } from "../lib/herkunft";
-import { TERMIN_UI, terminAnlaesse } from "../lib/terminFragen";
+import { SCHWELLE_ART, SCHWELLE_TEXT, TERMIN_UI, terminAnlaesse } from "../lib/terminFragen";
 import { ansicht, artikel } from "../lib/wissen";
 
 type Zustand = "bereit" | "erstellt_wird" | "fertig";
@@ -118,6 +118,7 @@ export default function BerichtPage() {
       <div className="slabel">{ui.titel}</div>
       <div className="card termin">
         <p className="termin-einleitung">{ui.einleitung}</p>
+        <p className="termin-schwelle">{SCHWELLE_TEXT[lang].pruefung}</p>
         {bericht.zyklen.length < 2 && anlaesse.length === 0 && <p className="termin-leer">{ui.kein}</p>}
         {bericht.zyklen.length >= 2 && anlaesse.length === 0 && <p className="termin-leer">{ui.leer}</p>}
         {anlaesse.map((a) => {
@@ -127,6 +128,7 @@ export default function BerichtPage() {
               <b className="termin-titel">{a.titel}</b>
               <p className="termin-beob">{a.beobachtung}</p>
               <p className="termin-hinweis">{a.hinweis}</p>
+              <p className="termin-schwelle">{SCHWELLE_TEXT[lang][SCHWELLE_ART[a.id]]}</p>
               {a.id === "stimmung" && krise && <div className="infobox warn" style={{ margin: "8px 0" }}>{krise}</div>}
               <div className="termin-fragen-h">{ui.fragen}</div>
               <ul className="termin-fragen">

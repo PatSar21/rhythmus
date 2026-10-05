@@ -7,7 +7,7 @@ import { t } from "./i18n";
 import { symptomLabel } from "./symptoms";
 import { blutungsStufe, type Zyklusbericht } from "./zyklusbericht";
 import type { Language } from "./types";
-import { TERMIN_UI, type Anlass } from "./terminFragen";
+import { SCHWELLE_ART, SCHWELLE_TEXT, TERMIN_UI, type Anlass } from "./terminFragen";
 
 /**
  * Zeichnet den Zyklusbericht als A4-PDF (Handoff v4, Screen 10), ganz auf dem
@@ -353,13 +353,15 @@ export async function erstelleZyklusberichtPdf(
     };
     platz(90);
     eyebrow(ui.titel);
-    absatz(ui.einleitung, 9.5, GEDAEMPFT, 400, 0, 10);
+    absatz(ui.einleitung, 9.5, GEDAEMPFT, 400, 0, 3);
+    absatz(SCHWELLE_TEXT[lang].pruefung, 9, GEDAEMPFT, 400, 0, 10);
     if (anlaesse.length === 0) absatz(ui.leer, 10.5, TINTE);
     for (const a of anlaesse) {
       platz(80);
       absatz(a.titel, 12.5, TINTE, 600, 0, 3);
       absatz(a.beobachtung, 10.5, TINTE, 400, 0, 3);
-      absatz(a.hinweis, 9.5, GEDAEMPFT, 400, 0, 5);
+      absatz(a.hinweis, 9.5, GEDAEMPFT, 400, 0, 3);
+      absatz(SCHWELLE_TEXT[lang][SCHWELLE_ART[a.id]], 9, GEDAEMPFT, 400, 0, 5);
       absatz(ui.fragen, 9.5, GEDAEMPFT, 700, 0, 3);
       a.fragen.forEach((f, i) => absatz(`•  ${f}`, 10.5, TINTE, 400, 8, i === a.fragen.length - 1 ? 14 : 2));
     }

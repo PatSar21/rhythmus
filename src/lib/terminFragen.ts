@@ -371,6 +371,48 @@ const ES: Texte = {
 const TEXTE: Record<Language, Texte> = { de: DE, en: EN, es: ES };
 
 /** Überschrift und Leerfall, damit Seite und PDF dasselbe sagen. */
+/**
+ * Woher die Auslöseschwelle eines Anlasses stammt. Die Quelle belegt das
+ * Thema, aber nicht immer die Zahl, ab der es hier erscheint: "mindestens
+ * zwei Zyklen" oder "an sechs Tagen" sind unsere Wahl. Das sagt die App dazu,
+ * damit eine Quellenangabe nicht mehr Gewicht bekommt, als sie trägt.
+ */
+export type SchwelleArt = "quelle" | "gemischt" | "eigen";
+
+export const SCHWELLE_ART: Record<AnlassId, SchwelleArt> = {
+  zykluslaenge: "quelle",
+  periode_aus: "quelle",
+  blutung: "gemischt",
+  kraempfe: "eigen",
+  muedigkeit: "eigen",
+  stimmung: "eigen",
+  peri_beschwerden: "eigen",
+  peri_blutung_staerker: "eigen",
+  peri_blutung_nach_pause: "quelle",
+  peri_frueh: "quelle",
+};
+
+export const SCHWELLE_TEXT: Record<Language, { quelle: string; gemischt: string; eigen: string; pruefung: string }> = {
+  de: {
+    quelle: "Schwelle: aus der Quelle übernommen.",
+    gemischt: "Schwelle: Die Dauer stammt aus der Quelle, die Häufigkeit haben wir selbst festgelegt.",
+    eigen: "Schwelle: von uns festgelegt, keine Leitlinie. Die Quelle belegt das Thema, nicht diese Zahl.",
+    pruefung: "Stand der Prüfung: Die Regeln und Texte dieses Abschnitts sind noch nicht von Fachleuten durchgesehen. Die Durchsicht läuft.",
+  },
+  en: {
+    quelle: "Threshold: taken from the source.",
+    gemischt: "Threshold: the duration comes from the source, we set the frequency ourselves.",
+    eigen: "Threshold: set by us, not a guideline. The source supports the topic, not this number.",
+    pruefung: "Review status: the rules and texts in this section have not yet been reviewed by professionals. The review is under way.",
+  },
+  es: {
+    quelle: "Umbral: tomado de la fuente.",
+    gemischt: "Umbral: la duración procede de la fuente, la frecuencia la hemos fijado nosotros.",
+    eigen: "Umbral: fijado por nosotros, no es una guía clínica. La fuente respalda el tema, no esta cifra.",
+    pruefung: "Estado de la revisión: las reglas y textos de este apartado aún no han sido revisados por profesionales. La revisión está en curso.",
+  },
+};
+
 export const TERMIN_UI: Record<Language, { titel: string; einleitung: string; fragen: string; leer: string; kein: string }> = {
   de: {
     titel: "Themen für deinen Termin",

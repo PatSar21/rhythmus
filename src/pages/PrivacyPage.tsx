@@ -19,7 +19,7 @@ function P({ children }: { children: ReactNode }) {
 
 export default function PrivacyPage() {
   return (
-    <SubPage backTo="/" backLabel="← Zurück" title="Datenschutzerklärung" subtitle="Stand: 24.09.2026">
+    <SubPage backTo="/" backLabel="← Zurück" title="Datenschutzerklärung" subtitle="Stand: 01.10.2026">
       <Abschnitt titel="1. Verantwortlicher">
         <P>
           Patrick Sarpen
@@ -125,6 +125,14 @@ export default function PrivacyPage() {
           lit. c DSGVO). Wie lange Netlify die Logdaten aufbewahrt, legt Netlify nicht als feste Frist offen. Der
           Anbieter von Rhythmus wertet sie nicht aus und speichert sie nicht gesondert.
         </P>
+        <P>
+          <strong className="text-ink">Kurz gesagt, was unter diesen Abschnitt fällt:</strong> Jeder Abruf von
+          rhythmus.app, also die Web-App, die Website und die Wissensartikel, auch wenn du sie aus der iOS- oder
+          Android-App heraus im Browser öffnest. Netlify sieht dabei technisch bedingt deine IP-Adresse, Zeitpunkt,
+          aufgerufene Datei, Browser, Betriebssystem und Referrer. Das gilt nicht für Eingaben in der App, die
+          bleiben auf deinem Gerät. Nicht darunter fällt die native App im normalen Gebrauch ohne Aufruf eines
+          Wissensartikels; dort gibt es keinen Abruf bei Netlify.
+        </P>
       </Abschnitt>
 
       <Abschnitt titel="5. Apps für iOS und Android">
@@ -138,6 +146,11 @@ export default function PrivacyPage() {
         <P>
           Die Programmdateien sind in der App enthalten; beim normalen Gebrauch baut die App keine Verbindung zu
           Servern des Anbieters auf. Links auf externe Seiten öffnen sich erst, wenn du sie antippst.
+        </P>
+        <P>
+          Ausnahme: Die Wissensartikel öffnen sich aus der App heraus im Browser auf rhythmus.app. Damit ruft dein
+          Gerät die Seite bei Netlify ab, und es gilt Abschnitt 4. Die Artikel werden dort immer in der aktuellen
+          Fassung gelesen.
         </P>
       </Abschnitt>
 
