@@ -477,6 +477,10 @@ _NACH_SLUG = {a["slug"]: a for a in ARTICLES}
 
 
 def url_fuer(de_slug: str, lang: str) -> str:
+    # Mythen-Check und Änderungen sind keine Artikel, haben aber je Sprache eine eigene Adresse.
+    sonder = {"mythen-check": MYTHEN_SEITE, "aenderungen": AENDERUNGEN_SEITE}.get(de_slug)
+    if sonder:
+        return sonder[lang]["pfad"]
     art = _NACH_SLUG.get(de_slug)
     fassung = (art or {}).get("i18n", {}).get(lang)
     return f"{SPRACHEN[lang]['base']}{fassung['slug']}/" if fassung else f"/wissen/{de_slug}/"

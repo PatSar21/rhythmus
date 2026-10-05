@@ -33,6 +33,8 @@ describe("Wissensbereich", () => {
   it("führt Webadressen in die App", () => {
     expect(appZiel("/wissen/pmds-mehr-als-pms/")).toBe("/themen/pmds-mehr-als-pms");
     expect(appZiel("/wissen/gibt-es-nicht/")).toBeNull();
+    expect(appZiel("/wissen/mythen-check/")).toBe("/themen/mythen");
+    expect(appZiel("/wissen/aenderungen/")).toBe("/themen/aenderungen");
     expect(artikel("endometriose-symptome-diagnose")?.thema).toBe("koerper");
   });
 

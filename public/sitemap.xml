@@ -184,6 +184,12 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://rhythmus.app/wissen/wie-wir-studien-bewerten/</loc>
+    <lastmod>2026-10-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://rhythmus.app/en/knowledge/</loc>
     <lastmod>2026-09-28</lastmod>
     <changefreq>monthly</changefreq>
@@ -286,8 +292,20 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://rhythmus.app/en/knowledge/how-we-rate-studies/</loc>
+    <lastmod>2026-10-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://rhythmus.app/es/conocimiento/falta-de-hierro-sin-anemia/</loc>
     <lastmod>2026-09-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://rhythmus.app/es/conocimiento/como-valoramos-los-estudios/</loc>
+    <lastmod>2026-10-05</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>

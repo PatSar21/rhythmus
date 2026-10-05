@@ -5,6 +5,8 @@ import { getCyclePhase, translatePhase } from "../lib/content";
 import { SYMPTOM_OPTIONS } from "../lib/symptoms";
 import { ENERGY_LABEL_DE } from "../lib/energy";
 import { Link } from "react-router-dom";
+import { mitHerkunft } from "../lib/herkunft";
+import { METHODIK_PFAD } from "../lib/wissen";
 import { Icon } from "./icons";
 import { istBlutung } from "../lib/symptoms";
 import { phaseStil } from "../lib/phaseStil";
@@ -146,6 +148,9 @@ export function CycleHistory({
         <details className="why">
           <summary>{WIE_GEPRUEFT[lang].titel}</summary>
           <p style={{ fontSize: 12.5, lineHeight: 1.6, color: "var(--ink)", marginTop: 8 }}>{WIE_GEPRUEFT[lang].text}</p>
+          <Link to={mitHerkunft(METHODIK_PFAD, "/zyklus?tab=verlauf")} className="quellen-link" style={{ fontSize: 12.5 }}>
+            {t("Wie wir Studien bewerten", lang)}
+          </Link>
         </details>
         <div className="hint" style={{ textAlign: "left", paddingLeft: 2 }}>
           {KEINE_DIAGNOSE[lang]}

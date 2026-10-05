@@ -146,7 +146,18 @@ export const TEILS_DEUTSCH: Record<Language, string | null> = {
  * Links zwischen Artikeln zeigen auf die Webadresse `/wissen/<slug>/`. In der
  * App führen sie auf die Artikelseite; alles andere öffnet extern.
  */
+/** Der Artikel, der Stufen, Urteile und „Dein Muster“ erklärt; die App verlinkt ihn an allen drei Stellen. */
+export const METHODIK_PFAD = "/themen/wie-wir-studien-bewerten";
+
 export function appZiel(href: string): string | null {
   const m = href.match(/^\/wissen\/([a-z0-9-]+)\/?$/);
-  return m && artikel(m[1]) ? `/themen/${m[1]}` : null;
+  if (!m) return null;
+  if (SONDERSEITEN[m[1]]) return SONDERSEITEN[m[1]];
+  return artikel(m[1]) ? `/themen/${m[1]}` : null;
 }
+
+/** Wissen-Seiten, die keine Artikel sind; im Web baut sie `seo/build-wissen.py` eigens. */
+const SONDERSEITEN: Record<string, string> = {
+  "mythen-check": "/themen/mythen",
+  aenderungen: "/themen/aenderungen",
+};

@@ -7,7 +7,7 @@ import { t } from "../lib/i18n";
 import { mitHerkunft } from "../lib/herkunft";
 import { openExternal } from "../lib/openExternal";
 import { MYTHEN, URTEILE, URTEIL_ERKLAERUNG, URTEIL_KLASSE, URTEIL_LABEL, mythosText, type Urteil } from "../lib/mythen";
-import { QUELLEN, ansicht, artikel, quelleLokal } from "../lib/wissen";
+import { METHODIK_PFAD, QUELLEN, ansicht, artikel, quelleLokal } from "../lib/wissen";
 import { mythosUrl, teile } from "../lib/teilen";
 import { useToast } from "../components/Toast";
 
@@ -58,7 +58,12 @@ export default function MythenPage() {
         ))}
       </div>
 
-      <div className="infobox" style={{ marginTop: 0, marginBottom: 12 }}>{URTEIL_ERKLAERUNG[lang]}</div>
+      <div className="infobox" style={{ marginTop: 0, marginBottom: 12 }}>
+        {URTEIL_ERKLAERUNG[lang]}{" "}
+        <Link to={mitHerkunft(METHODIK_PFAD, "/themen/mythen")} className="quellen-link">
+          {t("Wie wir Studien bewerten", lang)}
+        </Link>
+      </div>
 
       {treffer.length === 0 && (
         <div className="card">

@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wie Rhythmus Studien bewertet: Stufen, Urteile und Quellen</title>
+<meta name="description" content="Was „belegt“, „kleiner Effekt“ und „nicht belegt“ in Rhythmus bedeuten, worauf wir bei einer Studie achten, warum wir keine Impact-Faktoren nutzen und wo unsere Regeln an Grenzen stoßen.">
+<link rel="canonical" href="https://rhythmus.app/wissen/wie-wir-studien-bewerten/">
+<link rel="alternate" hreflang="de" href="https://rhythmus.app/wissen/wie-wir-studien-bewerten/">
+<link rel="alternate" hreflang="en" href="https://rhythmus.app/en/knowledge/how-we-rate-studies/">
+<link rel="alternate" hreflang="es" href="https://rhythmus.app/es/conocimiento/como-valoramos-los-estudios/">
+<link rel="alternate" hreflang="x-default" href="https://rhythmus.app/wissen/wie-wir-studien-bewerten/">
+<meta name="theme-color" content="#faf3ec">
+<link rel="icon" type="image/png" href="/favicon.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="stylesheet" href="/fonts/fonts.css">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Rhythmus">
+<meta property="og:locale" content="de_DE">
+<meta property="og:url" content="https://rhythmus.app/wissen/wie-wir-studien-bewerten/">
+<meta property="og:title" content="Wie wir Studien bewerten">
+<meta property="og:description" content="Was „belegt“, „kleiner Effekt“ und „nicht belegt“ in Rhythmus bedeuten, worauf wir bei einer Studie achten, warum wir keine Impact-Faktoren nutzen und wo unsere Regeln an Grenzen stoßen.">
+<meta property="og:image" content="https://rhythmus.app/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Wie wir Studien bewerten">
+<meta name="twitter:description" content="Was „belegt“, „kleiner Effekt“ und „nicht belegt“ in Rhythmus bedeuten, worauf wir bei einer Studie achten, warum wir keine Impact-Faktoren nutzen und wo unsere Regeln an Grenzen stoßen.">
+<meta name="twitter:image" content="https://rhythmus.app/og-image.png">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+/* Seit dem 30.09.2026 im Stil der Startseite (.lp in src/index.css): gleiche
+   Farben, Poppins 700, Pillen-Knoepfe mit Verlauf, dunkle Fusszeile. Die
+   Variablennamen sind geblieben, damit MYTHEN_CSS & Co. weiter greifen. Die
+   Startseite ist nur hell, deshalb gibt es hier keinen Dunkelmodus mehr. */
+:root{
+  --bg:#faf3ec; --card:#fff; --ink:#3d2b52; --soft:#6a5a7c;
+  --coral:#c8405f; --orange:#d9603f; --blue:#1a6fc0; --purple:#5e4d72;
+  --line:rgba(61,43,82,.12); --warnbg:rgba(217,96,63,.09);
+  --grad:linear-gradient(135deg,#c8405f,#d9603f);
+  color-scheme:light;
+}
+html{-webkit-text-size-adjust:100%}
+body{background:var(--bg);color:var(--ink);font-family:Poppins,-apple-system,BlinkMacSystemFont,
+     "Segoe UI",sans-serif;line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+.wrap{max-width:720px;margin:0 auto;padding:0 24px}
+.wide{max-width:1100px;margin:0 auto;padding:0 24px}
+.topbar{background:var(--ink);color:#fff;text-align:center;font-size:13px;font-weight:600;
+        padding:9px 24px;letter-spacing:.2px}
+header{position:sticky;top:0;z-index:50;background:rgba(250,243,236,.92);
+       -webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);
+       border-bottom:1px solid rgba(61,43,82,.08)}
+header .wide{display:flex;align-items:center;justify-content:space-between;gap:16px;
+             padding-top:14px;padding-bottom:14px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink)}
+.brand img{height:40px;width:auto}
+.brand span{font-weight:700;font-size:22px}
+.nav-links{display:flex;gap:26px;list-style:none}
+.nav-links a{color:var(--ink);text-decoration:none;font-weight:600;font-size:14.5px;white-space:nowrap}
+.nav-links a:hover,.nav-links a[aria-current]{color:var(--coral)}
+.cta{display:inline-block;background:var(--grad);color:#fff;text-decoration:none;
+     font-weight:700;font-size:14px;padding:10px 22px;border-radius:100px;white-space:nowrap}
+main{padding:48px 0 8px}
+.kicker{display:inline-block;background:rgba(94,77,114,.12);color:var(--purple);
+        font-size:13px;font-weight:700;letter-spacing:.5px;padding:6px 16px;
+        border-radius:100px;margin-bottom:16px}
+h1,h2,h3,h4{font-weight:700}
+h1{font-size:clamp(28px,5.2vw,42px);line-height:1.15;letter-spacing:-.4px}
+.lead{margin-top:18px;font-size:17.5px;color:var(--soft);line-height:1.6}
+.stand{margin-top:8px;font-size:13px;color:var(--soft)}
+article h2{font-size:22px;margin-top:40px;letter-spacing:-.2px}
+article p{margin-top:15px;font-size:16.5px}
+article ul{margin-top:15px;padding-left:20px}
+article li{margin-top:9px;font-size:16.5px}
+article strong{font-weight:600}
+.warn{margin-top:22px;background:var(--warnbg);border-left:3px solid var(--orange);
+      border-radius:0 14px 14px 0;padding:15px 18px;font-size:15.5px}
+.sources{margin-top:46px;border-top:1px solid var(--line);padding-top:26px}
+.sources h2{font-size:13px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;
+            color:var(--soft);margin:0}
+.sources ol{margin-top:14px;padding-left:19px}
+.sources li{margin-top:12px;font-size:13.5px;line-height:1.55;color:var(--soft)}
+.sources a{color:var(--purple)}
+.box{margin-top:40px;background:#fff;border:1px solid var(--line);border-radius:20px;
+     padding:26px 28px;box-shadow:0 4px 16px rgba(61,43,82,.06)}
+.box h2{margin:0;font-size:20px}
+.box p{margin-top:10px;font-size:15.5px;color:var(--soft)}
+.box .cta{margin-top:18px}
+.cards{margin-top:34px;display:grid;gap:16px}
+.card{display:block;background:#fff;border:1px solid rgba(61,43,82,.1);border-radius:20px;
+      padding:24px 26px;text-decoration:none;color:inherit;
+      transition:transform .15s ease,box-shadow .15s ease}
+.card:hover{transform:translateY(-2px);box-shadow:0 10px 28px rgba(61,43,82,.1)}
+.card h2{font-size:19px;line-height:1.3}
+.card p{margin-top:9px;font-size:15px;color:var(--soft)}
+.card .more{margin-top:14px;font-size:15px;font-weight:600;color:var(--coral)}
+.back{display:inline-block;margin-top:44px;font-size:14.5px;font-weight:600;
+      color:var(--coral);text-decoration:none}
+footer{margin-top:64px;background:var(--ink);color:rgba(255,255,255,.6);padding:48px 0 28px}
+.foot-grid{display:flex;justify-content:space-between;align-items:flex-start;
+           flex-wrap:wrap;gap:24px;margin-bottom:32px}
+.foot-logo{display:flex;align-items:center;gap:10px;color:#fff;font-weight:700;font-size:18px}
+.foot-logo img{height:32px;width:auto}
+.foot-cols{display:flex;gap:40px;flex-wrap:wrap}
+.foot-col h4{color:#fff;font-size:13px;margin-bottom:14px;text-transform:uppercase;
+             letter-spacing:.5px}
+.foot-col a{display:block;color:rgba(255,255,255,.6);text-decoration:none;font-size:14px;
+            margin-bottom:10px}
+.foot-col a:hover{color:#fff}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.1);padding-top:24px;font-size:13px;
+             text-align:center;line-height:1.55}
+.foot-bottom p+p{margin-top:6px}
+a{color:var(--coral)}
+@media (max-width:900px){
+  header .wide{flex-wrap:wrap;row-gap:10px}
+  .nav-links{order:3;width:100%;overflow-x:auto;gap:20px;padding-bottom:2px;scrollbar-width:none}
+  .nav-links::-webkit-scrollbar{display:none}
+}
+@media (max-width:640px){
+  .topbar{font-size:12px;padding:8px 16px}
+  header .wide{padding-left:16px;padding-right:16px;padding-top:12px;padding-bottom:12px}
+  .brand img{height:32px}
+  .brand span{font-size:18px}
+  .cta{padding:9px 18px}
+  main{padding-top:36px}
+  .foot-cols{gap:28px}
+}
+</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Wie wir Studien bewerten","description":"Was „belegt“, „kleiner Effekt“ und „nicht belegt“ in Rhythmus bedeuten, worauf wir bei einer Studie achten, warum wir keine Impact-Faktoren nutzen und wo unsere Regeln an Grenzen stoßen.","inLanguage":"de-DE","mainEntityOfPage":"https://rhythmus.app/wissen/wie-wir-studien-bewerten/","image":"https://rhythmus.app/og-image.png","dateModified":"2026-10-05","publisher":{"@type":"Organization","name":"Rhythmus","url":"https://rhythmus.app"}}</script>
+</head>
+<body>
+<div class="topbar">Dies ist ein unverkäufliches Liebhaberprojekt und komplett kostenfrei.</div>
+<header><div class="wide">
+  <a class="brand" href="/"><img src="/logo-mark.png" alt=""><span>rhythmus</span></a>
+  <ul class="nav-links"><li><a href="/wissen/">Wissen</a></li><li><a href="/eisprung-berechnen/">Eisprung-Rechner</a></li><li><a href="/periode-berechnen/">Perioden-Rechner</a></li><li><a href="/zyklus-app-ohne-konto/">Ohne Konto</a></li><li><a href="/hilfe">Hilfe &amp; FAQ</a></li></ul>
+  <a class="cta" href="/">App öffnen</a>
+</div></header>
+<main><div class="wrap">
+<div class="kicker">Wissen</div><h1>Wie wir Studien bewerten</h1><p class="lead">In Rhythmus steht über vielen Absätzen ein kleines Etikett. Hier erklären wir, was es bedeutet, nach welchen Regeln wir Quellen auswählen und was diese Regeln nicht leisten.</p><p class="stand">Aktualisiert: Oktober 2026</p><p class="stand">Auch auf: <a href="/en/knowledge/how-we-rate-studies/" hreflang="en" lang="en">English</a> · <a href="/es/conocimiento/como-valoramos-los-estudios/" hreflang="es" lang="es">Español</a></p><article><h2>Woher unsere Quellen kommen</h2>
+<p>Wir suchen zuerst nach Übersichtsarbeiten und Meta-Analysen, nach Leitlinien von Fachgesellschaften und nach randomisierten Studien der letzten Jahre. Ältere Arbeiten nehmen wir nur, wenn nichts Neueres die Frage beantwortet. Das Jahr steht deshalb in jeder Quellenangabe. Jede Aussage prüfen wir an der Zusammenfassung der Studie oder am Wortlaut der Leitlinie, nicht an Berichten darüber.</p>
+<p>Rhythmus ist kostenlos, zeigt keine Werbung und verlinkt keine Produkte. Kein Hersteller bezahlt uns dafür, dass eine Aussage so oder anders ausfällt.</p>
+<h2>Die drei Stufen in der App</h2>
+<p>Zu jeder Zyklus- und Lebensphase steht in Rhythmus, was bekannt ist. Über jedem Absatz steht eine von drei Stufen:</p>
+<ul><li><strong>belegt:</strong> Leitlinien oder mehrere Studien kommen übereinstimmend zum selben Ergebnis. Beispiel: Mit der Menstruation geht Eisen verloren, deshalb liegt die empfohlene Zufuhr für Frauen höher.</li><li><strong>kleiner Effekt:</strong> Es gibt einen Unterschied, aber er ist klein, zeigt sich nicht in allen Studien oder lässt sich kaum von normalen Schwankungen trennen. Beispiel: der etwas höhere Ruheumsatz in der Lutealphase.</li><li><strong>nicht belegt:</strong> Eine verbreitete Regel hält der Forschung nicht stand. Beispiel: „In der Follikelphase schwer trainieren“.</li></ul>
+<p>Absätze ohne Etikett enthalten nichts, was sich einstufen ließe, etwa „Für diese Phase sind keine besonderen Ernährungsregeln belegt“. Die Stufe bewertet nur die Studienlage, nie dich oder deinen Körper.</p>
+<h2>Die vier Urteile im Mythen-Check</h2>
+<p>Im <a href="/wissen/mythen-check/">Mythen-Check</a> prüfen wir verbreitete Behauptungen. „Stimmt“ und „Stimmt nicht“ heißt: Die Quellen sprechen klar dafür oder dagegen. „Teilweise“: Ein Kern ist richtig, die Behauptung geht darüber hinaus. „Nicht belegt“: Die Studien zeigen den behaupteten Nutzen nicht. Jedes Urteil stützt sich auf einen Artikel hier im Wissensbereich mit derselben Quelle.</p>
+<h2>Worauf wir bei einer Studie achten</h2>
+<ul><li><strong>Studientyp.</strong> Eine randomisierte Studie kann Ursache und Wirkung trennen, eine Beobachtungsstudie zeigt nur Zusammenhänge. Übersichtsarbeiten fassen viele Studien zusammen und wiegen deshalb meist schwerer als eine einzelne.</li><li><strong>Zahl der Teilnehmerinnen.</strong> Kleine Studien übersehen echte Effekte leichter. Finden sie doch einen, fällt er oft zu groß aus, und andere Gruppen können das Ergebnis seltener wiederholen.</li><li><strong>Wie die Zyklusphase bestimmt wurde.</strong> Wer die Phase aus dem Kalender schätzt, statt Hormone zu messen, ordnet einen Teil der Messungen der falschen Phase zu. Eine Übersicht von 2025 hat deshalb nur Studien mit gemessenen Hormonwerten ausgewertet: 19 Studien mit zusammen 279 Frauen.</li><li><strong>Übereinstimmung.</strong> Eine einzelne Studie reicht nicht für „belegt“. Wir schauen, ob andere Arbeiten in dieselbe Richtung zeigen.</li></ul>
+<h2>Warum kleine Studien nicht automatisch wertlos sind</h2>
+<p>Viele Studien zum Zyklus haben nur zwei Dutzend Teilnehmerinnen. Das allein macht sie nicht unbrauchbar, es kommt auf den Aufbau an. In der randomisierten Studie von 2026 zum Krafttraining waren es 24 Frauen, und jedes Bein bekam per Los eine eigene Trainingsvariante. Jede Frau war damit ihre eigene Vergleichsgruppe, und Unterschiede zwischen Personen fallen heraus.</p>
+<p>Trotzdem stützen wir keine Kernaussage auf eine einzelne kleine Studie. Die Aussage zum <a href="/wissen/zyklusbasiertes-training-evidenz/">zyklusbasierten Training</a> beruht zusätzlich auf Übersichtsarbeiten, die in dieselbe Richtung zeigen.</p>
+<h2>Warum wir keine Impact-Faktoren angeben</h2>
+<p>Der Impact-Faktor misst, wie oft Artikel einer Zeitschrift im Durchschnitt zitiert werden. Über einen einzelnen Artikel sagt er wenig: Auch angesehene Zeitschriften drucken Meinungsbeiträge ohne eigene Daten. Die internationale Erklärung DORA rät ausdrücklich davon ab, ihn als Maß für die Qualität einzelner Artikel zu nutzen. Wir nennen stattdessen Zeitschrift und Jahr und verlinken jede Quelle, damit du selbst nachlesen kannst.</p>
+<h2>Deine eigenen Daten: Dein Muster</h2>
+<p>Studien beschreiben, was im Durchschnitt vieler Frauen gilt. Was für dich gilt, zeigt sich in deinen Einträgen. „Dein Muster“ geht dabei vor wie eine kleine Studie mit dir als einziger Teilnehmerin: Es vergleicht dich mit dir selbst, schaut nur auf zwei vorab festgelegte Stellen im Zyklus und rechnet Wochentage heraus. Gemeldet wird erst, was zwei Auswertungen hintereinander standhält. Deshalb braucht es mehrere Zyklen, und manches echte Muster bleibt lange unentdeckt.</p>
+<h2>Wenn sich die Studienlage ändert</h2>
+<p>Erscheint eine Studie, die eine Aussage stützt oder widerlegt, passen wir Text und Stufe an. Jede inhaltliche Änderung steht mit Datum, Version und Begründung unter <a href="/wissen/aenderungen/">Was wir geändert haben</a>. Wenn dir ein Fehler auffällt, schreib uns an contact@rhythmus.app.</p>
+<h2>Wo unsere Regeln an Grenzen stoßen</h2>
+<ul><li>Wir gehen nach festen Fragen vor, aber nicht nach einem formalen Bewertungsverfahren, wie es Leitliniengruppen nutzen.</li><li>Interessenkonflikte der Autorinnen und Autoren prüfen wir nicht bei jeder Studie einzeln.</li><li>Eine unabhängige fachliche Durchsicht unserer Texte steht noch aus.</li></ul>
+<div class="warn">⚠️ Rhythmus beschreibt die Studienlage und stellt keine Diagnose. Bei Beschwerden gehört die Frage in eine ärztliche Praxis.</div></article><div class="sources"><h2>Quellen</h2><ol><li>Button, K. S., Ioannidis, J. P. A., Mokrysz, C. et al. (2013): <em>Power failure: why small sample size undermines the reliability of neuroscience</em>. Nature Reviews Neuroscience 14(5), 365&ndash;376. <a href="https://pubmed.ncbi.nlm.nih.gov/23571845/" rel="noopener nofollow" target="_blank">Zur Quelle</a></li><li>San Francisco Declaration on Research Assessment (2012): <em>San Francisco Declaration on Research Assessment</em>. DORA. <a href="https://sfdora.org/read/" rel="noopener nofollow" target="_blank">Zur Quelle</a></li><li>D'Souza, A. C., Van Every, D. W., Bhinder, A. et al. (2026): <em>Menstrual Cycle Phase Does Not Influence Training-Induced Muscle Hypertrophy or Strength: A Randomized Controlled Trial</em>. Medicine &amp; Science in Sports &amp; Exercise 58(10), 2255&ndash;2273. <a href="https://pubmed.ncbi.nlm.nih.gov/42160459/" rel="noopener nofollow" target="_blank">Zur Quelle</a></li><li>Schlie, J., Krassowski, V. &amp; Schmidt, A. (2025): <em>Effects of menstrual cycle phases on athletic performance and related physiological outcomes: a systematic review of studies using high methodological standards</em>. Journal of Applied Physiology 139(3), 650&ndash;667. <a href="https://pubmed.ncbi.nlm.nih.gov/40695607/" rel="noopener nofollow" target="_blank">Zur Quelle</a></li></ol><p style="margin-top:16px;font-size:13px;color:var(--soft)">Dieselbe, vollständige Belegliste steht in der App unter <a href="/hilfe">Hilfe &amp; FAQ</a>.</p></div><div class="box"><h2>Rhythmus ausprobieren</h2><p>Zyklus, Training und Ernährung in einer App. Kostenlos, werbefrei, ohne Konto – deine Daten bleiben auf deinem Gerät.</p><a class="cta" href="/">Jetzt öffnen</a></div><a class="back" href="/wissen/">← Alle Beiträge</a>
+</div></main>
+<footer><div class="wide">
+  <div class="foot-grid">
+    <div class="foot-logo"><img src="/logo-mark.png" alt=""><span>rhythmus</span></div>
+    <div class="foot-cols"><div class="foot-col"><h4>Produkt</h4><a href="/">Startseite</a></div><div class="foot-col"><h4>Hilfe</h4><a href="/wissen/">Wissen</a><a href="/eisprung-berechnen/">Eisprung-Rechner</a><a href="/periode-berechnen/">Perioden-Rechner</a><a href="/zyklus-app-ohne-konto/">Ohne Konto</a><a href="/presse/">Presse</a><a href="/hilfe">Hilfe &amp; FAQ</a><a href="mailto:contact@rhythmus.app">Kontakt</a></div><div class="foot-col"><h4>Rechtliches</h4><a href="/datenschutz">Datenschutzerklärung</a><a href="/impressum">Impressum</a></div></div>
+  </div>
+  <div class="foot-bottom"><p>© 2026 rhythmus. Rhythmus ist kostenlos und werbefrei. Die Inhalte auf dieser Seite ersetzen keine ärztliche Beratung.</p></div>
+</div></footer>
+</body>
+</html>

@@ -1,4 +1,7 @@
 import { useState } from "react";
+import { Link, useLocation } from "react-router-dom";
+import { mitHerkunft } from "../lib/herkunft";
+import { METHODIK_PFAD } from "../lib/wissen";
 import { externalLinkProps } from "../lib/openExternal";
 import { t } from "../lib/i18n";
 import { STUFE_LABEL, kurzbeleg, type Stufe } from "../lib/phaseFakten";
@@ -36,6 +39,7 @@ export function FaktenKarte({
   aufklappbar?: boolean;
 }) {
   const [offen, setOffen] = useState(!aufklappbar);
+  const { pathname } = useLocation();
   const kurz = (text: string) => {
     const m = /^.+?[.!?](\s|$)/.exec(text);
     return m && m[0].length < text.length ? m[0].trim() : text;
@@ -68,6 +72,11 @@ export function FaktenKarte({
         <button type="button" className="edit mehr" onClick={() => setOffen((o) => !o)} aria-expanded={offen}>
           {offen ? t("Weniger anzeigen", lang) : t("Ganze Studienlage lesen", lang)}
         </button>
+      )}
+      {offen && bloecke.some((b) => b.stufe) && (
+        <Link to={mitHerkunft(METHODIK_PFAD, pathname)} className="quellen-link methodik-link">
+          {t("Wie wir Studien bewerten", lang)}
+        </Link>
       )}
       {kinder}
       {(offen || !aufklappbar) && fuss && (
