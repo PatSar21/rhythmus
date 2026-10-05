@@ -58,14 +58,14 @@ La página «Lo que Rhythmus sabe de ti» cita ahora una prueba independiente: E
 
 ================================================================================
 WERBETEXT — max. 170 Zeichen, ohne neue Prüfung änderbar
-Gezählt: de 129, en 124, es 129 Zeichen.
+Gezählt: de 128, en 121, es 120 Zeichen.
 ================================================================================
 
 --- Deutsch ---
-Neu: Themen für deinen Arzttermin, Teilen mit einem Tipp und ein unabhängiger Beleg für 0 Tracker. Alles bleibt auf deinem Gerät.
+Neu: Themen für deinen Arzttermin und Teilen mit einem Tipp. Weiter ohne Konto, ohne Werbung, und alles bleibt auf deinem Gerät.
 
 --- Englisch ---
-New: topics for your appointment, sharing with one tap and independent proof of 0 trackers. Everything stays on your device.
+New: topics for your appointment and sharing with one tap. Still no account, no ads, and everything stays on your device.
 
 --- Spanisch ---
-Nuevo: temas para tu consulta, compartir con un toque y una prueba independiente de 0 rastreadores. Todo queda en tu dispositivo.
+Nuevo: temas para tu consulta y compartir con un toque. Sigue sin cuenta, sin publicidad y todo queda en tu dispositivo.
