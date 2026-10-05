@@ -1,5 +1,6 @@
 import { LEBENSPHASEN_FAKTEN, LP_THEMA_LABEL, type LpThema } from "../lib/lebensphasenFakten";
 import type { Language, LifeStageId } from "../lib/types";
+import { warum } from "../lib/stufenBegruendung";
 import { FaktenKarte } from "./FaktenKarte";
 
 /**
@@ -19,7 +20,9 @@ export function LebensphaseFakten({
   titel: string;
   kinder?: React.ReactNode;
 }) {
-  const bloecke = LEBENSPHASEN_FAKTEN[lang][stage].filter((b) => themen.includes(b.thema));
+  const bloecke = LEBENSPHASEN_FAKTEN[lang][stage]
+    .filter((b) => themen.includes(b.thema))
+    .map((b) => ({ ...b, warum: warum(stage, b.thema, lang) }));
   if (bloecke.length === 0) return null;
   return (
     <FaktenKarte

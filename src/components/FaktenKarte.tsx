@@ -2,6 +2,7 @@ import { useState } from "react";
 import { Link, useLocation } from "react-router-dom";
 import { mitHerkunft } from "../lib/herkunft";
 import { METHODIK_PFAD } from "../lib/wissen";
+import { WARUM_TITEL, belegZusatz } from "../lib/stufenBegruendung";
 import { externalLinkProps } from "../lib/openExternal";
 import { t } from "../lib/i18n";
 import { STUFE_LABEL, kurzbeleg, type Stufe } from "../lib/phaseFakten";
@@ -13,6 +14,8 @@ export interface FaktenBlock {
   stufe?: Stufe;
   text: string;
   quellen: SourceId[];
+  /** Ein Satz, warum der Absatz seine Stufe hat (`stufenBegruendung.ts`). */
+  warum?: string;
 }
 
 /**
@@ -40,6 +43,11 @@ export function FaktenKarte({
 }) {
   const [offen, setOffen] = useState(!aufklappbar);
   const { pathname } = useLocation();
+  /** Typ und Umfang hinter dem Kurzbeleg – entfällt, wo der Kurzbeleg den Typ schon nennt ("WHO-Leitlinie 2020"). */
+  const zusatz = (id: SourceId) => {
+    const z = belegZusatz(id, lang);
+    return z && !kurzbeleg(id, lang).toLowerCase().includes(z.toLowerCase()) ? z : null;
+  };
   const kurz = (text: string) => {
     const m = /^.+?[.!?](\s|$)/.exec(text);
     return m && m[0].length < text.length ? m[0].trim() : text;
@@ -54,6 +62,12 @@ export function FaktenKarte({
             {b.stufe && <span className={`stufe stufe-${b.stufe}`}>{STUFE_LABEL[lang][b.stufe]}</span>}
           </div>
           <p>{offen ? b.text : kurz(b.text)}</p>
+          {offen && b.stufe && b.warum && (
+            <details className="fakt-warum">
+              <summary>{WARUM_TITEL[lang](STUFE_LABEL[lang][b.stufe])}</summary>
+              <p>{b.warum}</p>
+            </details>
+          )}
           {offen && b.quellen.length > 0 && (
             <div className="fakt-quellen">
               {b.quellen.map((id, i) => (
@@ -62,6 +76,7 @@ export function FaktenKarte({
                   <a {...externalLinkProps(SOURCES[id].url)} className="quellen-link">
                     {kurzbeleg(id, lang)}
                   </a>
+                  {zusatz(id) && <> ({zusatz(id)})</>}
                 </span>
               ))}
             </div>
