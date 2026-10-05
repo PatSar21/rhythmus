@@ -142,6 +142,12 @@ fi
 # ---------- 4. In die nativen Projekte uebertragen ----------
 echo "--- Uebertragen (cap sync) ------------------"
 npx cap sync
+# Pressematerial (Bilder und ZIP, rund 5 MB) gehoert nur auf die Website. Die
+# App oeffnet /presse/ ohnehin im Browser (wissenLinkProps); in den Huellen
+# vergroessert es nur den Download. Seit 1.8.1 (05.10.2026).
+for ZIEL in ios/App/App/public android/app/src/main/assets/public; do
+  rm -rf "$ZIEL/presse"
+done
 echo
 
 # ---------- 4b. Uebertragung nachpruefen ----------

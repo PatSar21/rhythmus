@@ -1,0 +1,71 @@
+================================================================================
+APP STORE — Version 1.8.1 (Build 39)                   Stand: 05.10.2026
+================================================================================
+
+BUILD
+  IPA:     ~/Desktop/Rhythmus-1.8.1-build39.ipa   (15.410.110 Bytes)
+  Archiv:  Xcode → Window → Organizer → „Rhythmus 1.8.1 (39)“
+           → Distribute App → App Store Connect → Upload
+           (oder die IPA mit Transporter hochladen)
+  Signatur: Apple Distribution: Patrick Sarpen (QGN239VM76)
+
+LAGE BEI APPLE
+  live        1.8.0 (seit 30.09.2026, App-Store-Abfrage am 05.10.2026)
+  neu         1.8.1 – der Text beschreibt nur, was nach 1.8.0 kam
+
+  Neue Version 1.8.1 anlegen, Build 39 zuweisen UND „Zur Prüfung einreichen“.
+
+BESCHREIBUNG  Wer den Exodus-Satz auch bei Apple möchte: Er gilt für die
+              Android-App, also so formulieren (siehe play-eintrag-exodus.txt).
+              Die Beschreibung lässt sich nur zusammen mit dieser Version ändern.
+SCREENSHOTS   store-screenshots/6.9-zoll{,-en,-es}/ und 6.5-zoll…, 8 je Sprache.
+
+================================================================================
+NEUERUNGEN — Feld „Neuerungen in dieser Version“
+================================================================================
+
+--- Deutsch ---
+
+Neu auf „Heute“: eine Übersicht, was in Rhythmus dazugekommen ist.
+
+Im Zyklusbericht heißen die Arztfragen jetzt „Themen für deinen Termin“. Zu jedem Thema steht, ob die Schwelle aus einer Quelle stammt oder von uns festgelegt ist.
+
+Mythen, Artikel und die App selbst lassen sich mit einem Tipp teilen. Unter Profil kannst du uns Rückmeldung geben.
+
+Die Seite „Was Rhythmus über dich weiß“ nennt jetzt einen unabhängigen Beleg: Exodus Privacy fand in der Android-App 0 Tracker.
+
+
+--- Englisch (UK/US) ---
+
+New on “Today”: an overview of what's been added to Rhythmus.
+
+In the cycle report, the questions for your doctor are now “Topics for your appointment”. Each topic says whether its threshold comes from a source or was set by us.
+
+Myths, articles and the app itself can be shared with one tap. Under Profile you can send us feedback.
+
+The page “What Rhythmus knows about you” now cites independent proof: Exodus Privacy found 0 trackers in the Android app.
+
+
+--- Spanisch ---
+
+Nuevo en «Hoy»: un resumen de lo que se ha añadido a Rhythmus.
+
+En el informe del ciclo, las preguntas para la consulta ahora son «Temas para tu consulta». Cada tema indica si su umbral viene de una fuente o lo hemos fijado nosotros.
+
+Los mitos, los artículos y la propia app se pueden compartir con un toque. En Perfil puedes enviarnos tu opinión.
+
+La página «Lo que Rhythmus sabe de ti» cita ahora una prueba independiente: Exodus Privacy no encontró ningún rastreador en la app de Android.
+
+================================================================================
+WERBETEXT — max. 170 Zeichen, ohne neue Prüfung änderbar
+Gezählt: de 129, en 124, es 129 Zeichen.
+================================================================================
+
+--- Deutsch ---
+Neu: Themen für deinen Arzttermin, Teilen mit einem Tipp und ein unabhängiger Beleg für 0 Tracker. Alles bleibt auf deinem Gerät.
+
+--- Englisch ---
+New: topics for your appointment, sharing with one tap and independent proof of 0 trackers. Everything stays on your device.
+
+--- Spanisch ---
+Nuevo: temas para tu consulta, compartir con un toque y una prueba independiente de 0 rastreadores. Todo queda en tu dispositivo.

@@ -1,0 +1,61 @@
+================================================================================
+PLAY STORE — Version 1.8.1 (versionCode 51)            Stand: 05.10.2026
+================================================================================
+
+BUNDLE
+  Datei:       ~/Desktop/Rhythmus-1.8.1-code51.aab   (16.304.265 Bytes)
+  Version:     versionName 1.8.1, versionCode 51
+  Signatur:    mit android/rhythmus-upload.jks, jarsigner bestätigt
+  Ohne public/presse (Pressebilder nur auf der Website), daher wieder ~16 MB.
+
+LAGE BEI PLAY (App-Bundle-Explorer am 05.10.2026)
+  aktiv       1.8.0 (code 50)
+  höchster vergebener Code: 50 → 51 ist frei
+  Der Text beschreibt nur, was nach 1.8.0 kam.
+
+SCREENSHOTS  play-assets/screenshots-annotated{,-en,-es}/ (8 je Sprache).
+             Falls noch die alten Bilder hängen: Bild 7 „Themen für deinen
+             Arzttermin“ ersetzen.
+STORE-BESCHREIBUNG  Exodus-Absatz: store-texte/play-eintrag-exodus.txt
+                    (jederzeit änderbar, unabhängig von der Version).
+
+RELEASENAME  (max. 50 Zeichen, 44 gezählt)
+
+  1.8.1 (51) Arzttermin-Themen, Teilen, Exodus
+
+================================================================================
+VERSIONSHINWEISE — max. 500 Zeichen je Sprache
+Gezählt am 05.10.2026: de-DE 477, en-US 455, es-ES 492 Zeichen.
+================================================================================
+
+--- de-DE ---
+
+Neu auf „Heute“: eine Übersicht, was in Rhythmus dazugekommen ist.
+
+Im Zyklusbericht heißen die Arztfragen jetzt „Themen für deinen Termin“. Zu jedem Thema steht, ob die Schwelle aus einer Quelle stammt oder von uns festgelegt ist.
+
+Mythen, Artikel und die App selbst lassen sich mit einem Tipp teilen. Unter Profil kannst du uns Rückmeldung geben.
+
+Die Seite „Was Rhythmus über dich weiß“ nennt jetzt einen unabhängigen Beleg: Exodus Privacy fand in der Android-App 0 Tracker.
+
+
+--- en-US ---
+
+New on “Today”: an overview of what's been added to Rhythmus.
+
+In the cycle report, the questions for your doctor are now “Topics for your appointment”. Each topic says whether its threshold comes from a source or was set by us.
+
+Myths, articles and the app itself can be shared with one tap. Under Profile you can send us feedback.
+
+The page “What Rhythmus knows about you” now cites independent proof: Exodus Privacy found 0 trackers in the Android app.
+
+
+--- es-ES ---
+
+Nuevo en «Hoy»: un resumen de lo que se ha añadido a Rhythmus.
+
+En el informe del ciclo, las preguntas para la consulta ahora son «Temas para tu consulta». Cada tema indica si su umbral viene de una fuente o lo hemos fijado nosotros.
+
+Los mitos, los artículos y la propia app se pueden compartir con un toque. En Perfil puedes enviarnos tu opinión.
+
+La página «Lo que Rhythmus sabe de ti» cita ahora una prueba independiente: Exodus Privacy no encontró ningún rastreador en la app de Android.
