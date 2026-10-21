@@ -92,6 +92,14 @@ export interface UserProfile {
   cycleLength: number;
   /** Periodendauer in Tagen (2–10), Startwert bis zur eigenen Historie. Aeltere Profile haben ihn nicht: dann 5. */
   periodLength?: number;
+  /**
+   * Gesetzt, wenn sie angibt, keine Periode (mehr) zu haben: nach der
+   * Menopause, nach einer Gebaermutterentfernung, unter Verhuetung ohne
+   * Blutung. Der Wert ist das Datum der Angabe, damit sich spaeter eintragene
+   * Blutungen davon unterscheiden lassen (siehe `lib/ohnePeriode.ts`).
+   * Fehlt er, gilt die Zyklusrechnung wie bisher.
+   */
+  ohnePeriodeSeit?: string;
   dietType: DietType;
   weightKg: number;
   heightCm: number;

@@ -3,6 +3,7 @@ import { parseLocalDateKey } from "./cycle";
 import type { Zyklusbericht } from "./zyklusbericht";
 import type { Language, PeriodLog, SymptomId, SymptomLog } from "./types";
 import { WECHSELJAHRE_IDS } from "./symptoms";
+import { blutungenSeit } from "./ohnePeriode";
 
 /**
  * "Termin vorbereiten" (USP-Plan, Punkt 5): Fragen für das Arztgespräch.
@@ -33,7 +34,9 @@ export type AnlassId =
   | "peri_beschwerden"
   | "peri_blutung_staerker"
   | "peri_blutung_nach_pause"
-  | "peri_frueh";
+  | "peri_frueh"
+  // Modus ohne Periode (`lib/ohnePeriode.ts`)
+  | "blutung_ohne_periode";
 
 export interface Anlass {
   id: AnlassId;
@@ -59,6 +62,7 @@ export const ANLASS_QUELLEN: Record<AnlassId, { artikel: string; quellen: string
   peri_blutung_staerker: { artikel: "perimenopause-anzeichen", quellen: ["nhsMenopause"] },
   peri_blutung_nach_pause: { artikel: "perimenopause-anzeichen", quellen: ["nhsMenopause"] },
   peri_frueh: { artikel: "perimenopause-anzeichen", quellen: ["nhsEarlyMenopause"] },
+  blutung_ohne_periode: { artikel: "nach-der-menopause", quellen: ["nhsPostmenopausalBleeding", "clarke2018"] },
 };
 
 /** Tage ohne Periode, nach denen eine neue Blutung abgeklärt gehört (zwölf Monate). */
@@ -165,6 +169,12 @@ const DE: Texte = {
       "Ich hatte über ein Jahr keine Periode und habe wieder geblutet. Was sollten wir untersuchen?",
     ],
   },
+  blutung_ohne_periode: {
+    titel: "Blutung, obwohl du keine Periode mehr hast",
+    beobachtung: (w) => `Du hast angegeben, keine Periode mehr zu haben, und danach eine Blutung eingetragen, zuletzt ${w.tage === 0 ? "heute" : `vor ${w.tage} ${w.tage === 1 ? "Tag" : "Tagen"}`}.`,
+    hinweis: "Nach der Menopause soll jede Blutung ärztlich abgeklärt werden, auch wenn es wenig war oder nur einmal (NHS). Meist ist es harmlos. Hast du aus einem anderen Grund keine Periode, etwa wegen Verhütung, sprich die Blutung trotzdem an.",
+    fragen: () => ["Ich habe keine Periode mehr und hatte eine Blutung. Was sollten wir untersuchen?"],
+  },
   peri_frueh: {
     titel: "Wechseljahre vor 45",
     beobachtung: (w) => `Du bist ${w.alter} und hast als Lebensphase Perimenopause oder Menopause eingestellt.`,
@@ -260,6 +270,12 @@ const EN: Texte = {
     fragen: () => [
       "I had no period for over a year and then bled again. What should we check?",
     ],
+  },
+  blutung_ohne_periode: {
+    titel: "Bleeding although you no longer have periods",
+    beobachtung: (w) => `You said you no longer have periods and then logged bleeding, most recently ${w.tage === 0 ? "today" : `${w.tage} ${w.tage === 1 ? "day" : "days"} ago`}.`,
+    hinweis: "After menopause, any bleeding should be checked by a doctor, even if it was only a little or only once (NHS). It's usually harmless. If you have no periods for another reason, such as contraception, still mention the bleeding.",
+    fragen: () => ["I no longer have periods and had some bleeding. What should we check?"],
   },
   peri_frueh: {
     titel: "Menopause before 45",
@@ -357,6 +373,12 @@ const ES: Texte = {
       "Estuve más de un año sin regla y he vuelto a sangrar. ¿Qué deberíamos revisar?",
     ],
   },
+  blutung_ohne_periode: {
+    titel: "Sangrado aunque ya no tienes la regla",
+    beobachtung: (w) => `Indicaste que ya no tienes la regla y después anotaste un sangrado, el último ${w.tage === 0 ? "hoy" : `hace ${w.tage} ${w.tage === 1 ? "día" : "días"}`}.`,
+    hinweis: "Después de la menopausia, cualquier sangrado debe revisarlo un médico, aunque haya sido poco o una sola vez (NHS). Casi siempre es inofensivo. Si no tienes la regla por otro motivo, por ejemplo por un anticonceptivo, coméntalo igualmente.",
+    fragen: () => ["Ya no tengo la regla y he tenido un sangrado. ¿Qué deberíamos revisar?"],
+  },
   peri_frueh: {
     titel: "Menopausia antes de los 45",
     beobachtung: (w) => `Tienes ${w.alter} años y has elegido perimenopausia o menopausia como etapa vital.`,
@@ -390,6 +412,7 @@ export const SCHWELLE_ART: Record<AnlassId, SchwelleArt> = {
   peri_blutung_staerker: "eigen",
   peri_blutung_nach_pause: "quelle",
   peri_frueh: "quelle",
+  blutung_ohne_periode: "quelle",
 };
 
 export const SCHWELLE_TEXT: Record<Language, { quelle: string; gemischt: string; eigen: string; pruefung: string }> = {
@@ -444,7 +467,7 @@ export function terminAnlaesse(
   symptomLogs: SymptomLog[],
   lang: Language,
   heute: Date = new Date(),
-  kontext: { lifeStage?: string; alter?: number | null } = {},
+  kontext: { lifeStage?: string; alter?: number | null; ohnePeriodeSeit?: string } = {},
 ): Anlass[] {
   const T = TEXTE[lang];
   const n = b.zyklen.length;
@@ -464,7 +487,8 @@ export function terminAnlaesse(
 
   // 2 · Ausgeblieben – unabhängig vom Zeitraum, gemessen ab der jüngsten Periode.
   const juengste = [...periodLogs].sort((x, y) => y.startDate.localeCompare(x.startDate))[0];
-  if (juengste && !wechseljahre) {
+  // Ohne Periode ist das Ausbleiben gerade der Normalfall.
+  if (juengste && !wechseljahre && !kontext.ohnePeriodeSeit) {
     const tage = differenceInCalendarDays(heute, parseLocalDateKey(juengste.startDate));
     if (tage >= TAGE_AUSGEBLIEBEN) gefunden.push(["periode_aus", { tage }]);
   }
@@ -533,6 +557,11 @@ export function terminAnlaesse(
 
     if (kontext.alter && kontext.alter < 45) gefunden.push(["peri_frueh", { alter: kontext.alter }]);
   }
+
+  // 8 · Modus ohne Periode – jede danach eingetragene Blutung (NHS: nach der Menopause immer abklären).
+  const blutungen = blutungenSeit(periodLogs, kontext.ohnePeriodeSeit);
+  if (blutungen.length > 0)
+    gefunden.push(["blutung_ohne_periode", { tage: differenceInCalendarDays(heute, parseLocalDateKey(blutungen[0].startDate)) }]);
 
   return gefunden.map(([id, w]) => ({
     id,

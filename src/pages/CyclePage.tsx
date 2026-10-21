@@ -20,6 +20,8 @@ import { kurzbeleg } from "../lib/phaseFakten";
 import { SOURCES } from "../lib/sources";
 import { PERI_ARTIKEL, PERI_TEXTE, istPeri, zyklenUnruhig } from "../lib/perimenopause";
 import { differenceInCalendarDays } from "date-fns";
+import { OHNE_PERIODE_ARTIKEL, OHNE_TEXTE, blutungenSeit, ohnePeriode } from "../lib/ohnePeriode";
+import { RueckblickOhnePeriode } from "../components/RueckblickOhnePeriode";
 
 const PHASE_ORDER = ["menstruation", "follikel", "ovulation", "luteal"] as const;
 type Reiter = "uebersicht" | "kalender" | "symptome" | "verlauf";
@@ -112,9 +114,16 @@ export default function CyclePage() {
   const kurzDatum = (d: Date) => format(d, datePattern("d. MMM", lang), { locale });
   const todayKey = toLocalDateKey(new Date());
   const todaysSymptoms = symptomLogs.find((l) => l.date === todayKey)?.symptoms ?? [];
+  // Ohne Periode: keine Phasen, kein Ring, keine Vorhersage – nur Kalender, Symptome und Verlauf.
+  const ohne = ohnePeriode(profile);
+  const ohneTx = OHNE_TEXTE[lang];
+  const juengsteBlutung = blutungenSeit(periodLogs, profile.ohnePeriodeSeit)[0];
 
   return (
-    <AppScreen title={t("Dein Zyklus", lang)} greeting={`${t("Zyklustag", lang)} ${dayOfCycle} ${t("von", lang)} ${cycleParams.cycleLength}`}>
+    <AppScreen
+      title={ohne ? ohneTx.seitenTitel : t("Dein Zyklus", lang)}
+      greeting={ohne ? ohneTx.seitenUnter : `${t("Zyklustag", lang)} ${dayOfCycle} ${t("von", lang)} ${cycleParams.cycleLength}`}
+    >
       <div className="seg" role="tablist">
         {REITER.map((r) => (
           <button key={r.id} role="tab" aria-selected={tab === r.id} className={tab === r.id ? "on" : ""} onClick={() => setTab(r.id)}>
@@ -123,7 +132,37 @@ export default function CyclePage() {
         ))}
       </div>
 
-      {tab === "uebersicht" && (
+      {tab === "uebersicht" && ohne && (
+        <>
+          <div className="card peri-karte">
+            <div className="card-h">{ohneTx.karteTitel}</div>
+            <p>{ohneTx.karteText}</p>
+            <Link to={`/themen/${OHNE_PERIODE_ARTIKEL}?von=/zyklus`} className="mythos-link">
+              {ohneTx.mehr}
+            </Link>
+          </div>
+          <div className="card">
+            <div className="card-h">{ohneTx.blutungTitel}</div>
+            <p style={{ fontSize: 14, lineHeight: 1.55, color: "var(--ink)", marginTop: 0 }}>{ohneTx.blutungText}</p>
+            {juengsteBlutung && (
+              <div className="infobox">
+                {ohneTx.blutungEingetragen(format(new Date(`${juengsteBlutung.startDate}T12:00`), datePattern("d. MMMM yyyy", lang), { locale }))}
+              </div>
+            )}
+            <button className="pbtn ghost" onClick={() => setTab("kalender")}>
+              {ohneTx.blutungKnopf}
+            </button>
+            <Link to="/zyklus/bericht" className="edit" style={{ display: "inline-block", marginTop: 10 }}>
+              {ohneTx.berichtLink} →
+            </Link>
+          </div>
+          <div className="hint" style={{ textAlign: "left", padding: "0 2px 8px" }}>
+            {ohneTx.zurueck}
+          </div>
+        </>
+      )}
+
+      {tab === "uebersicht" && !ohne && (
         <>
           {peri && (
             <div className="card peri-karte">
@@ -337,7 +376,7 @@ export default function CyclePage() {
               </div>
             ))}
             <div className="hint" style={{ textAlign: "left", paddingLeft: 2 }}>
-              {t("Wird sofort gespeichert. Was du hier ankreuzt, wertet der Reiter „Verlauf“ nach Zyklusphase aus.", lang)}
+              {ohne ? ohneTx.symptomeHilfe : t("Wird sofort gespeichert. Was du hier ankreuzt, wertet der Reiter „Verlauf“ nach Zyklusphase aus.", lang)}
             </div>
           </div>
           <Link to="/zyklus/bericht" className="pbtn ghost knopf-link">
@@ -346,11 +385,13 @@ export default function CyclePage() {
         </>
       )}
 
-      {tab === "verlauf" && (
+      {tab === "verlauf" && ohne && <RueckblickOhnePeriode checkIns={checkIns} symptomLogs={symptomLogs} lang={lang} />}
+
+      {tab === "verlauf" && !ohne && (
         <CycleHistory periodLogs={periodLogs} symptomLogs={symptomLogs} checkIns={checkIns} lang={lang} onLogPeriod={() => setTab("kalender")} />
       )}
 
-      {tab !== "verlauf" && <SourceNote topic="zyklus" />}
+      {tab !== "verlauf" && !ohne && <SourceNote topic="zyklus" />}
     </AppScreen>
   );
 }

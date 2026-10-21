@@ -2,12 +2,14 @@ import { addDays } from "date-fns";
 import { useAppState } from "../context/AppState";
 import { getCycleInfo, getEffectiveCycleParams, toLocalDateKey } from "../lib/cycle";
 import { getCyclePhase, getMenues } from "../lib/content";
+import { ohnePeriode } from "../lib/ohnePeriode";
 import type { CyclePhase, Recipe } from "../lib/types";
 
 export interface Wochentag {
   datum: Date;
   datumKey: string;
-  phaseId: string;
+  /** `null` im Modus ohne Periode. */
+  phaseId: string | null;
   rawRecipes: Recipe[];
 }
 
@@ -24,9 +26,11 @@ export interface Wochentag {
  * eingetragenen Perioden. Das Menue eines Tages haengt auch an den Tagen davor
  * (siehe `getMenues`), deshalb braucht es die Phase fuer mehr als nur heute.
  */
-export function usePhaseAm(): (datum: Date) => CyclePhase {
+export function usePhaseAm(): (datum: Date) => CyclePhase | null {
   const { profile, periodLogs } = useAppState();
   const cycleParams = getEffectiveCycleParams(profile.lastPeriodStart, profile.cycleLength, periodLogs, profile.periodLength);
+  // Ohne Periode gibt es keine Phase: Rezepte nur nach Jahreszeit.
+  if (ohnePeriode(profile)) return () => null;
   return (datum: Date) =>
     getCyclePhase(
       getCycleInfo(cycleParams.lastPeriodStart, cycleParams.cycleLength, datum, cycleParams.menstruationLength, periodLogs)
@@ -44,7 +48,7 @@ export function useWoche(): Wochentag[] {
     return {
       datum,
       datumKey: toLocalDateKey(datum),
-      phaseId: phaseAm(datum).id,
+      phaseId: phaseAm(datum)?.id ?? null,
       rawRecipes,
     };
   });

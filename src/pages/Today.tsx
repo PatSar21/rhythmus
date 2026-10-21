@@ -17,6 +17,7 @@ import {
   getGentleAlternativeWorkout,
   getLifeStage,
   getWeeklyWorkout,
+  translateLifeStage,
   isPlainRestDay,
   translatePhase,
   translateWorkout,
@@ -27,7 +28,8 @@ import { ENERGY_LEVELS, ENERGY_LABEL_DE, isLowEnergyStreak } from "../lib/energy
 import { UebungsListe } from "../components/UebungsListe";
 import { Icon, type IconName } from "../components/icons";
 import { useToast } from "../components/Toast";
-import { einheitIcon, geschaetzteDauer, phaseStil } from "../lib/phaseStil";
+import { OHNE_PERIODE_STIL, einheitIcon, geschaetzteDauer, phaseStil } from "../lib/phaseStil";
+import { OHNE_PERIODE_ARTIKEL, OHNE_TEXTE, ohnePeriode } from "../lib/ohnePeriode";
 import { berechnePrognose, naechsterEisprung, tageBis } from "../lib/prognose";
 import { spanneRelativ } from "../lib/prognoseText";
 import { PERI_TEXTE, istPeri, zyklenUnruhig } from "../lib/perimenopause";
@@ -121,7 +123,11 @@ export default function Today() {
     if (m.stand !== "befund") return null;
     return m.befunde.find((b) => b.reihe.art === "energie" && b.fenster.art === "vor") ?? null;
   }, [periodLogs, checkIns, symptomLogs]);
+  // Ohne Periode gibt es keinen Zyklus, keinen Eisprung und keine Vorschau "vor der Periode".
+  const ohne = ohnePeriode(profile);
+  const ohneTx = OHNE_TEXTE[lang];
   const zeigeVorschau =
+    !ohne &&
     musterVorschau !== null && !activePeriodLog && daysUntilNextPeriod <= musterVorschau.fenster.breite + 2;
   const nutritionTargets = getNutritionTargets(profile, getLifeStage(profile.lifeStage));
   const now = new Date();
@@ -175,7 +181,8 @@ export default function Today() {
   }
 
   const toast = useToast();
-  const stil = phaseStil(phaseId);
+  const stil = ohne ? OHNE_PERIODE_STIL : phaseStil(phaseId);
+  const symptomeHeute = (symptomLogs.find((l) => l.date === todayKey)?.symptoms ?? []).length;
   const locale = lang === "en" ? enUS : lang === "es" ? es : de;
 
   // Uebungsliste zum Abhaken. Sind alle abgehakt, gilt die Einheit als erledigt –
@@ -213,13 +220,21 @@ export default function Today() {
       label: t("Energielevel", lang),
       to: "/zyklus?tab=verlauf",
     },
-    {
-      icon: "ovu",
-      klasse: "ic-purple",
-      wert: eisprungText,
-      label: t("Eisprung (errechnet)", lang),
-      to: "/zyklus",
-    },
+    ohne
+      ? {
+          icon: "doc",
+          klasse: "ic-purple",
+          wert: String(symptomeHeute),
+          label: ohneTx.kachelSymptome,
+          to: "/zyklus?tab=symptome",
+        }
+      : {
+          icon: "ovu",
+          klasse: "ic-purple",
+          wert: eisprungText,
+          label: t("Eisprung (errechnet)", lang),
+          to: "/zyklus",
+        },
     {
       icon: "dumbbell",
       klasse: "ic-blue",
@@ -246,7 +261,24 @@ export default function Today() {
           nicht als Dialog. */}
       <UpdateHinweis lang={lang} />
 
-      {/* Phasen-Hero mit Periodenstatus (Handoff v4: die Periodenkarte ist hier hineingewandert) */}
+      {/* Ohne Periode: derselbe Platz, aber ohne Zyklustag, Phase und Periodenknopf. */}
+      {ohne ? (
+        <section className="phasehero" style={{ background: stil.hero, color: stil.schrift }} aria-label={ohneTx.heroTag}>
+          <div className="ring" />
+          <div className="ring2" />
+          <div className="day">{ohneTx.heroTag}</div>
+          <div className="phase">
+            {profile.lifeStage === "menopause" ? translateLifeStage(getLifeStage(profile.lifeStage), lang).label : ohneTx.heroTitel}
+          </div>
+          <div className="desc">{ohneTx.heroText}</div>
+          <div className="hero-fuss">
+            <Link to={mitHerkunft(`/themen/${OHNE_PERIODE_ARTIKEL}`, "/")} className="hero-btn" style={{ color: stil.farbe, textDecoration: "none" }}>
+              {ohneTx.heroLink} →
+            </Link>
+          </div>
+        </section>
+      ) : (
+      /* Phasen-Hero mit Periodenstatus (Handoff v4: die Periodenkarte ist hier hineingewandert) */
       <section className="phasehero" style={{ background: stil.hero, color: stil.schrift }} aria-label={t("Heute im Zyklus", lang)}>
         <div className="ring" />
         <div className="ring2" />
@@ -274,6 +306,7 @@ export default function Today() {
           )}
         </div>
       </section>
+      )}
 
       {zeigeNeu && (
         <div className="card neu-karte">

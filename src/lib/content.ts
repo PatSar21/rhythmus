@@ -242,10 +242,13 @@ export const MEAL_ORDER: MealType[] = ["fruehstueck", "mittag", "abendessen"];
 
 const PHASE_ORDER: CyclePhaseId[] = ["menstruation", "follikel", "ovulation", "luteal"];
 
-/** Alle Gerichte, die zu dieser Phase, dieser Jahreszeit und dieser Mahlzeit passen. */
-export function getRecipePool(phaseId: CyclePhaseId, season: Season, mealType: MealType): Recipe[] {
+/**
+ * Alle Gerichte, die zu dieser Phase, dieser Jahreszeit und dieser Mahlzeit passen.
+ * Ohne Phase (`null`, Modus ohne Periode) zaehlt nur die Jahreszeit.
+ */
+export function getRecipePool(phaseId: CyclePhaseId | null, season: Season, mealType: MealType): Recipe[] {
   return RECIPES.filter(
-    (r) => r.mealType === mealType && r.phases.includes(phaseId) && r.seasons.includes(season),
+    (r) => r.mealType === mealType && (phaseId === null || r.phases.includes(phaseId)) && r.seasons.includes(season),
   );
 }
 
@@ -285,7 +288,7 @@ const MENUE_FENSTER = 7;
 const ANKER_ABSTAND = 28;
 const VORLAUF = 14;
 
-export function getMenues(start: Date, tage: number, phaseAm: (datum: Date) => CyclePhase): Recipe[][] {
+export function getMenues(start: Date, tage: number, phaseAm: (datum: Date) => CyclePhase | null): Recipe[][] {
   const startNr = tagesnummer(start);
   const ankerNr = Math.floor(startNr / ANKER_ABSTAND) * ANKER_ABSTAND - VORLAUF;
   const ergebnis: Recipe[][] = [];
@@ -294,11 +297,11 @@ export function getMenues(start: Date, tage: number, phaseAm: (datum: Date) => C
     const datum = new Date(start.getFullYear(), start.getMonth(), start.getDate() + (nr - startNr));
     const phase = phaseAm(datum);
     const season = getSeason(datum);
-    const phasenSalz = Math.max(0, PHASE_ORDER.indexOf(phase.id));
+    const phasenSalz = phase ? Math.max(0, PHASE_ORDER.indexOf(phase.id)) : PHASE_ORDER.length;
     const zuletzt = new Set(verlauf.slice(-(MENUE_FENSTER - 1)).flat());
     const vortag = new Set(verlauf.at(-1) ?? []);
     const menue = MEAL_ORDER.flatMap((mealType, mealIndex) => {
-      const kandidaten = poolAbTag(getRecipePool(phase.id, season, mealType), nr, phasenSalz * MEAL_ORDER.length + mealIndex);
+      const kandidaten = poolAbTag(getRecipePool(phase?.id ?? null, season, mealType), nr, phasenSalz * MEAL_ORDER.length + mealIndex);
       const gericht =
         kandidaten.find((r) => !zuletzt.has(r)) ?? kandidaten.find((r) => !vortag.has(r)) ?? kandidaten[0];
       return gericht ? [gericht] : [];
@@ -310,7 +313,7 @@ export function getMenues(start: Date, tage: number, phaseAm: (datum: Date) => C
 }
 
 /** Das Menue eines einzelnen Tages, im Zusammenhang der Tage davor (siehe `getMenues`). */
-export function getTagesMenue(datum: Date, phaseAm: (datum: Date) => CyclePhase): Recipe[] {
+export function getTagesMenue(datum: Date, phaseAm: (datum: Date) => CyclePhase | null): Recipe[] {
   return getMenues(datum, 1, phaseAm)[0];
 }
 

@@ -9,6 +9,7 @@ import { buildCycleHistory } from "../lib/history";
 import { VORLAGEN, auswerten, type Bezug, type Experiment, type ExperimentArt, type ZyklusFenster } from "../lib/experimente";
 import { ergebnisText, fensterText } from "../lib/experimenteText";
 import { t } from "../lib/i18n";
+import { OHNE_TEXTE, ohnePeriode } from "../lib/ohnePeriode";
 
 /** Mehr als zwei gleichzeitig macht die taegliche Abfrage zur Pflicht. */
 const MAX_AKTIV = 2;
@@ -37,6 +38,8 @@ export default function ExperimentePage() {
   const fertig = mitErgebnis.filter((x) => x.r.stand !== "laeuft" || x.e.beendet);
   const voll = aktiv.length >= MAX_AKTIV;
   const heute = toLocalDateKey(new Date());
+  // Ohne Periode gibt es keinen Zyklus, gegen den eine Zyklus-Frage pruefen koennte – nur Gewohnheiten.
+  const ohne = ohnePeriode(profile);
 
   function starte(e: Omit<Experiment, "id" | "start">) {
     if (voll) {
@@ -79,7 +82,7 @@ export default function ExperimentePage() {
           : `Tag ${erreicht + 1} von ${dauer}`;
 
   return (
-    <SubPage backTo="/zyklus?tab=verlauf" backLabel={t("← Zyklus", lang)} title={t("Eigene Experimente", lang)}>
+    <SubPage backTo="/zyklus?tab=verlauf" backLabel={ohne ? `← ${OHNE_TEXTE[lang].navLabel}` : t("← Zyklus", lang)} title={t("Eigene Experimente", lang)}>
       <p className="bericht-zweck">{t("Finde selbst heraus, was bei dir so ist – mit einer Auswertung, die auch ehrlich sagt, wenn nichts herauskommt.", lang)}</p>
 
       <details className="card why exp-regeln">
@@ -163,7 +166,7 @@ export default function ExperimentePage() {
       <div className="slabel">{t("Neues Experiment", lang)}</div>
       {voll && <div className="infobox" style={{ marginTop: 0, marginBottom: 10 }}>{t("Höchstens zwei Experimente gleichzeitig.", lang)}</div>}
       <div className="card" style={{ paddingTop: 4, paddingBottom: 4 }}>
-        {VORLAGEN.filter((v) => !experimente.some((e) => e.vorlage === v.id && !e.beendet)).map((v) => (
+        {VORLAGEN.filter((v) => !(ohne && v.art === "zyklus") && !experimente.some((e) => e.vorlage === v.id && !e.beendet)).map((v) => (
           <button
             key={v.id}
             type="button"
@@ -206,14 +209,16 @@ export default function ExperimentePage() {
 
       {eigene && !voll && (
         <div className="card exp-form">
-          <div className="seg">
-            <button className={art === "gewohnheit" ? "on" : ""} onClick={() => setArt("gewohnheit")}>
-              {t("Gewohnheit", lang)}
-            </button>
-            <button className={art === "zyklus" ? "on" : ""} onClick={() => setArt("zyklus")}>
-              {t("Zyklus-Frage", lang)}
-            </button>
-          </div>
+          {!ohne && (
+            <div className="seg">
+              <button className={art === "gewohnheit" ? "on" : ""} onClick={() => setArt("gewohnheit")}>
+                {t("Gewohnheit", lang)}
+              </button>
+              <button className={art === "zyklus" ? "on" : ""} onClick={() => setArt("zyklus")}>
+                {t("Zyklus-Frage", lang)}
+              </button>
+            </div>
+          )}
           <div className="field">
             <label htmlFor="exp-frage">{t("Deine Frage", lang)}</label>
             <input id="exp-frage" type="text" value={frage} onChange={(e) => setFrage(e.target.value)} placeholder={t("z. B. Bin ich konzentrierter an Tagen mit Mittagspause draußen?", lang)} />

@@ -179,7 +179,8 @@ export function formatWeeklyExport(
   lines.push("=".repeat(40));
   lines.push("");
   for (const day of days) {
-    lines.push(`${day.label} – ${day.phaseLabel}`);
+    // Ohne Periode (Modus ohne Zyklusrechnung) steht nur das Datum da.
+    lines.push(day.phaseLabel ? `${day.label} – ${day.phaseLabel}` : day.label);
     lines.push(`${t("Training:", lang)} ${day.workout.title}`);
     for (const ex of day.workout.exercises) lines.push(`  - ${ex.name}: ${ex.sets} × ${ex.reps}`);
     for (const recipe of day.recipes) {

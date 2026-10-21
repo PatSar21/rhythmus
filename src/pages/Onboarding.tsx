@@ -23,6 +23,7 @@ import {
   type BodyValue,
 } from "../lib/bodyData";
 import type { DietType, LifeStageId, TrainingIntensity } from "../lib/types";
+import { OHNE_TEXTE } from "../lib/ohnePeriode";
 
 const STEPS = ["welcome", "name", "lifestage", "cycle", "body", "diet", "done"] as const;
 /** Schritte mit Eingabe – Willkommen und Abschluss zaehlen nicht mit. */
@@ -62,6 +63,9 @@ export default function Onboarding() {
   const [lastPeriodStart, setLastPeriodStart] = useState("");
   const [cycleLength, setCycleLength] = useState(profile.cycleLength);
   const [periodLength, setPeriodLength] = useState(profile.periodLength ?? 5);
+  /** "Ich habe keine Periode (mehr)" – mit "Menopause & danach" gleich angehakt (siehe `lib/ohnePeriode.ts`). */
+  const [ohne, setOhne] = useState(Boolean(profile.ohnePeriodeSeit));
+  const ohneTx = OHNE_TEXTE[profile.language];
   /**
    * Auch hier bewusst LEER statt vorbelegt – dieselbe Ueberlegung wie beim
    * Periodendatum. Vorbelegt standen 65 kg, 168 cm und 30 Jahre da; wer
@@ -104,6 +108,7 @@ export default function Onboarding() {
       // Kann nach dem Pflichtfeld eigentlich nicht leer sein – aber ein leerer
       // Datumsschluessel wuerde jede Phasenrechnung sprengen.
       lastPeriodStart: lastPeriodStart || toLocalDateKey(new Date()),
+      ohnePeriodeSeit: ohne ? toLocalDateKey(new Date()) : undefined,
       cycleLength,
       periodLength,
       // Leeres Zielgewicht heisst "Gewicht halten", nicht "keine Angabe".
@@ -121,7 +126,8 @@ export default function Onboarding() {
     });
     // Aus der Angabe wird gleich ein Eintrag. Ohne das ueberschreibt der erste
     // Druck auf "Periode beginnt heute" die Angabe still mit dem heutigen Datum.
-    const ersterEintrag = initialPeriodLog(lastPeriodStart || toLocalDateKey(new Date()), new Date(), periodLength);
+    // Ohne Periode gibt es nichts einzutragen.
+    const ersterEintrag = ohne ? null : initialPeriodLog(lastPeriodStart || toLocalDateKey(new Date()), new Date(), periodLength);
     if (ersterEintrag) await addPeriodLog(ersterEintrag.startDate, ersterEintrag.endDate);
 
     navigate("/");
@@ -154,11 +160,11 @@ export default function Onboarding() {
     },
     cycle: {
       index: 3,
-      titel: t("Wann hat deine letzte Periode begonnen?", lang),
-      unter: t("Damit Rhythmus weiß, in welcher Zyklusphase du heute bist.", lang),
+      titel: ohne ? ohneTx.onboardingTitel : t("Wann hat deine letzte Periode begonnen?", lang),
+      unter: ohne ? ohneTx.onboardingUnter : t("Damit Rhythmus weiß, in welcher Zyklusphase du heute bist.", lang),
       zurueck: "lifestage",
       weiter: () => goTo("body"),
-      gesperrt: lastPeriodStart ? undefined : t("Bitte wähle den ersten Tag deiner letzten Periode – ungefähr genügt.", lang),
+      gesperrt: ohne || lastPeriodStart ? undefined : t("Bitte wähle den ersten Tag deiner letzten Periode – ungefähr genügt.", lang),
     },
     body: {
       index: 4,
@@ -246,7 +252,10 @@ export default function Onboarding() {
         {step === "lifestage" && (
           <div className="ob-karten" role="radiogroup">
             {LIFE_STAGES.map((st) => (
-              <button key={st.id} type="button" role="radio" aria-checked={lifeStage === st.id} onClick={() => setLifeStage(st.id)} className={`ob-karte ${lifeStage === st.id ? "an" : ""}`}>
+              <button key={st.id} type="button" role="radio" aria-checked={lifeStage === st.id} onClick={() => {
+                  setLifeStage(st.id);
+                  if (st.id === "menopause") setOhne(true);
+                }} className={`ob-karte ${lifeStage === st.id ? "an" : ""}`}>
                 <span className="rz-text">
                   <b>
                     {t(st.label, lang)} <em>{t(st.ageRange, lang)}</em>
@@ -260,6 +269,23 @@ export default function Onboarding() {
         )}
 
         {step === "cycle" && (
+          <>
+            <div className="card" style={{ paddingTop: 4, paddingBottom: 4 }}>
+              <button className="switchrow" role="switch" aria-checked={ohne} onClick={() => setOhne(!ohne)}>
+                <span className="tx">
+                  <b>{ohneTx.schalter}</b>
+                  <span>{ohneTx.schalterHilfe}</span>
+                </span>
+                <span className={`sw ${ohne ? "on" : ""}`}>
+                  <i />
+                </span>
+              </button>
+            </div>
+            {ohne && <div className="infobox">{ohneTx.onboardingAn}</div>}
+          </>
+        )}
+
+        {step === "cycle" && !ohne && (
           <>
             <div className="card">
               <div className="field" style={{ marginBottom: 14 }}>
@@ -357,7 +383,7 @@ export default function Onboarding() {
             <div className="card ob-summe">
               {[
                 [t("Lebensphase", lang), translateLifeStage(getLifeStage(lifeStage), lang).label],
-                [t("Heute", lang), vorschau && vorschauPhase ? `${t("Zyklustag", lang)} ${vorschau.dayOfCycle} · ${vorschauPhase.label}` : "–"],
+                [t("Heute", lang), ohne ? ohneTx.heroTag : vorschau && vorschauPhase ? `${t("Zyklustag", lang)} ${vorschau.dayOfCycle} · ${vorschauPhase.label}` : "–"],
                 [t("Kalorienziel", lang), kcal ? `${kcal} kcal` : "–"],
                 [t("Training", lang), `${trainingDaysPerWeek}× ${t("pro Woche", lang)} · ${t(INTENSITY_LABEL_DE[trainingIntensity], lang)}`],
                 [t("Ernährung", lang), dietLabel(dietType, lang)],

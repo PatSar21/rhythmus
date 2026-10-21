@@ -51,6 +51,19 @@ export const PHASE_STIL: Record<CyclePhaseId, PhaseStil> = {
   },
 };
 
+/**
+ * Fuer den Modus ohne Periode (`lib/ohnePeriode.ts`): keine Phasenfarbe,
+ * sondern die Markenfarben Tinte und Lila – weisse Schrift haelt darauf 4,5 : 1.
+ */
+export const OHNE_PERIODE_STIL: PhaseStil = {
+  kuerzel: "",
+  flaeche: "linear-gradient(135deg, #4a3b5c, #6a5a85)",
+  hero: "linear-gradient(120deg, #4a3b5c, #6f5f8c)",
+  schrift: "#ffffff",
+  toenung: "var(--tint-purple)",
+  farbe: "#4a3b5c",
+};
+
 export function phaseStil(id: string): PhaseStil {
   return PHASE_STIL[id as CyclePhaseId] ?? PHASE_STIL.menstruation;
 }

@@ -28,6 +28,8 @@ import { phaseStil } from "../lib/phaseStil";
 import { saetzeText } from "./UebungsListe";
 import { Icon, type IconName } from "./icons";
 import { usePhaseAm } from "./useWoche";
+import { OHNE_PERIODE_STIL } from "../lib/phaseStil";
+import { OHNE_TEXTE, ohnePeriode } from "../lib/ohnePeriode";
 import type { Language, MealType, PeriodLog } from "../lib/types";
 
 const WEEKDAYS: Record<Language, string[]> = {
@@ -74,9 +76,18 @@ export function Kalender() {
   const infoAm = (d: Date) =>
     getCycleInfo(cycleParams.lastPeriodStart, cycleParams.cycleLength, d, cycleParams.menstruationLength, periodLogs);
 
+  // Ohne Periode: keine errechneten Phasen und kein fruchtbares Fenster, nur eingetragene Blutungen.
+  const ohne = ohnePeriode(profile);
+  const ohneTx = OHNE_TEXTE[lang];
+  const heuteKey = toLocalDateKey(new Date());
+  const blutetAm = (d: Date) => {
+    const k = toLocalDateKey(d);
+    return periodLogs.some((l) => k >= l.startDate && k <= (l.endDate ?? heuteKey));
+  };
+
   const selectedInfo = infoAm(selected);
   const selectedPhase = translatePhase(getCyclePhase(selectedInfo.phase), lang);
-  const stil = phaseStil(selectedInfo.phase);
+  const stil = ohne ? OHNE_PERIODE_STIL : phaseStil(selectedInfo.phase);
   const selectedCheckIn = findCheckIn(checkIns, selected);
   const rawWorkout = getWeeklyWorkout(
     getWeekdayIndex(selected),
@@ -102,9 +113,11 @@ export function Kalender() {
               ›
             </button>
           </div>
-          <span className="kal-schnitt">
-            Ø {cycleParams.cycleLength} {t("Tage", lang)}
-          </span>
+          {!ohne && (
+            <span className="kal-schnitt">
+              Ø {cycleParams.cycleLength} {t("Tage", lang)}
+            </span>
+          )}
         </div>
 
         <div className="cal">
@@ -118,20 +131,22 @@ export function Kalender() {
           ))}
           {days.map((day) => {
             const info = infoAm(day);
-            const fertile = isInFertileWindow(cycleParams.lastPeriodStart, cycleParams.cycleLength, day, cycleParams.menstruationLength);
+            const fertile = !ohne && isInFertileWindow(cycleParams.lastPeriodStart, cycleParams.cycleLength, day, cycleParams.menstruationLength);
+            const blutung = ohne && blutetAm(day);
             const isSelected = isSameDay(day, selected);
             const isToday = isSameDay(day, heute);
-            const prognose = day > heute;
+            const prognose = !ohne && day > heute;
+            const klasse = ohne ? (blutung ? "mens" : "") : PHASE_CLASS[info.phase];
             return (
               <button
                 key={day.toISOString()}
                 type="button"
                 onClick={() => setSelected(day)}
-                className={`d ${PHASE_CLASS[info.phase]} ${prognose ? "prognose" : ""} ${isSelected ? "today" : ""} ${isToday ? "heute" : ""} ${fertile ? "fert" : ""}`}
-                data-ph={phaseStil(info.phase).kuerzel}
+                className={`d ${klasse} ${prognose ? "prognose" : ""} ${isSelected ? "today" : ""} ${isToday ? "heute" : ""} ${fertile ? "fert" : ""}`}
+                data-ph={ohne ? (blutung ? "•" : "") : phaseStil(info.phase).kuerzel}
                 aria-label={[
                   format(day, datePattern("EEEE, d. MMMM", lang), { locale }),
-                  t(PHASE_LEGEND.find((p) => p.id === info.phase)?.label ?? "", lang),
+                  ohne ? (blutung ? t("Blutung", lang) : "") : t(PHASE_LEGEND.find((p) => p.id === info.phase)?.label ?? "", lang),
                   prognose ? t("Prognose", lang) : "",
                   fertile ? t("Fruchtbares Fenster", lang) : "",
                   isToday ? t("heute", lang) : "",
@@ -146,6 +161,14 @@ export function Kalender() {
           })}
         </div>
 
+        {ohne ? (
+          <div className="legend callegend" style={{ marginTop: 14, justifyContent: "flex-start" }}>
+            <span>
+              <b className="sw mens">•</b>
+              {t("Blutung", lang)}
+            </span>
+          </div>
+        ) : (
         <div className="legend callegend" style={{ marginTop: 14, justifyContent: "flex-start" }}>
           {PHASE_LEGEND.map((p) => (
             <span key={p.id}>
@@ -162,16 +185,19 @@ export function Kalender() {
             {t("Fruchtbares Fenster", lang)}
           </span>
         </div>
+        )}
       </div>
 
       <div className="card" style={{ background: stil.toenung }}>
         <div className="tag-kopf">
           <b>{format(selected, datePattern("EEEE, d. MMMM", lang), { locale })}</b>
-          <span className="badge" style={{ background: stil.farbe, color: stil.schrift }}>
-            {selectedPhase.label}
-          </span>
+          {!ohne && (
+            <span className="badge" style={{ background: stil.farbe, color: stil.schrift }}>
+              {selectedPhase.label}
+            </span>
+          )}
         </div>
-        <p className="tag-satz">{selectedPhase.ernaehrungKurz}.</p>
+        {!ohne && <p className="tag-satz">{selectedPhase.ernaehrungKurz}.</p>}
         {selectedCheckIn && (
           <div className="tag-energie">
             <Icon name={ENERGIE_ICON[selectedCheckIn.level]} size={18} /> {t("Energie", lang)}:{" "}
@@ -197,7 +223,7 @@ export function Kalender() {
           {rezepte.map((recipe) => (
             <Link
               key={recipe.title}
-              to={mitHerkunft(`/rezept/${selectedInfo.phase}/${recipe.mealType}`, "/zyklus?tab=kalender", { date: datumKey })}
+              to={mitHerkunft(`/rezept/${ohne ? "jahreszeit" : selectedInfo.phase}/${recipe.mealType}`, "/zyklus?tab=kalender", { date: datumKey })}
               className="tag-zeile tag-rezept"
             >
               <span style={{ color: MEAL_FARBE[recipe.mealType], display: "inline-flex" }}>
@@ -211,14 +237,16 @@ export function Kalender() {
             </Link>
           ))}
         </div>
-        <Link to={mitHerkunft(`/zyklus/${selectedPhase.id}`, "/zyklus?tab=kalender", { date: datumKey })} className="edit" style={{ display: "inline-block", marginTop: 10 }}>
-          {t("Rezepte & Einkaufsliste für diesen Tag ansehen →", lang)}
-        </Link>
+        {!ohne && (
+          <Link to={mitHerkunft(`/zyklus/${selectedPhase.id}`, "/zyklus?tab=kalender", { date: datumKey })} className="edit" style={{ display: "inline-block", marginTop: 10 }}>
+            {t("Rezepte & Einkaufsliste für diesen Tag ansehen →", lang)}
+          </Link>
+        )}
       </div>
 
       <div className="card">
         <div className="card-h">
-          {t("Periode bearbeiten", lang)}
+          {ohne ? ohneTx.kalenderTitel : t("Periode bearbeiten", lang)}
           {!showAddForm && (
             <button
               type="button"
@@ -234,7 +262,7 @@ export function Kalender() {
           )}
         </div>
         <div className="shelp" style={{ marginTop: -4 }}>
-          {t("Vergangene oder laufende Periodentage nachtragen oder korrigieren.", lang)}
+          {ohne ? ohneTx.kalenderHilfe : t("Vergangene oder laufende Periodentage nachtragen oder korrigieren.", lang)}
         </div>
 
         {showAddForm && (
@@ -268,7 +296,7 @@ export function Kalender() {
         )}
 
         {periodLogs.length === 0 && !showAddForm && (
-          <p style={{ fontSize: 14, color: "var(--muted-2)" }}>{t("Noch keine Periode eingetragen.", lang)}</p>
+          <p style={{ fontSize: 14, color: "var(--muted-2)" }}>{ohne ? ohneTx.keineBlutung : t("Noch keine Periode eingetragen.", lang)}</p>
         )}
         {[...periodLogs]
           .sort((a, b) => b.startDate.localeCompare(a.startDate))

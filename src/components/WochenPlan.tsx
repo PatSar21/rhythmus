@@ -38,8 +38,8 @@ export function WochenPlan({ tage }: { tage: Wochentag[] }) {
         </button>
       </div>
       {tage.map(({ datum, datumKey, phaseId, rawRecipes }) => {
-        const phase = translatePhase(getCyclePhase(phaseId), lang);
-        const stil = phaseStil(phaseId);
+        const phase = phaseId ? translatePhase(getCyclePhase(phaseId), lang) : null;
+        const stil = phaseStil(phaseId ?? "");
         const istOffen = offen.has(datumKey);
         const heute = isToday(datum);
         const kcal = rawRecipes.reduce((s, r) => s + getMealCalories(calorieTarget, r), 0);
@@ -63,8 +63,12 @@ export function WochenPlan({ tage }: { tage: Wochentag[] }) {
                   {format(datum, "EEEE", { locale })} <em>{format(datum, datePattern("d. MMM", lang), { locale })}</em>
                 </b>
                 <span className="tk-phase">
-                  <i style={{ background: stil.farbe }} />
-                  <span style={{ color: phaseId === "follikel" ? "#a0600f" : undefined }}>{phase.label}</span>
+                  {phase && (
+                    <>
+                      <i style={{ background: stil.farbe }} />
+                      <span style={{ color: phaseId === "follikel" ? "#a0600f" : undefined }}>{phase.label}</span>
+                    </>
+                  )}
                   {heute && <span className="badge klein">{t("Heute", lang)}</span>}
                 </span>
               </span>
@@ -84,7 +88,7 @@ export function WochenPlan({ tage }: { tage: Wochentag[] }) {
                 return (
                   <Link
                     key={raw.title}
-                    to={mitHerkunft(`/rezept/${phaseId}/${raw.mealType}`, "/ernaehrung?tab=woche", { date: datumKey })}
+                    to={mitHerkunft(`/rezept/${phaseId ?? "jahreszeit"}/${raw.mealType}`, "/ernaehrung?tab=woche", { date: datumKey })}
                     className="mahlzeit"
                   >
                     <RezeptBild recipe={raw} diet={profile.dietType} groesse={64} />

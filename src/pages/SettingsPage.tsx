@@ -19,6 +19,7 @@ import { applyBackup, backupFilename, buildBackup, merkeManuelleSicherung } from
 import { downloadTextFile } from "../lib/download";
 import type { DietType, Language, ReminderKey, TrainingIntensity, UserProfile } from "../lib/types";
 import { reminderTime } from "../lib/reminderPlan";
+import { OHNE_TEXTE, ohnePeriode, ohnePeriodeNachLebensphase } from "../lib/ohnePeriode";
 import {
   BODY_LIMITS,
   outOfRangeFields,
@@ -325,7 +326,11 @@ export default function SettingsPage() {
                 role="radio"
                 aria-checked={profile.lifeStage === st.id}
                 className={`radiozeile ${profile.lifeStage === st.id ? "an" : ""}`}
-                onClick={() => speichere({ lifeStage: st.id })}
+                onClick={() => {
+                  const seit = ohnePeriodeNachLebensphase(st.id, profile.ohnePeriodeSeit, toLocalDateKey(new Date()));
+                  speichere({ lifeStage: st.id, ohnePeriodeSeit: seit });
+                  if (seit && !profile.ohnePeriodeSeit) toast(OHNE_TEXTE[lang].menopauseHinweis);
+                }}
               >
                 <span className="rz-text">
                   <b>
@@ -342,49 +347,67 @@ export default function SettingsPage() {
         {/* 2 · Zyklus */}
         <section id="zyklus">
           <div className="slabel">{t("Zyklus", lang)}</div>
-          <div className="card">
-            <div className="field" style={{ marginBottom: 14 }}>
-              <label htmlFor="s-periode">{t("Letzter Periodenbeginn", lang)}</label>
-              <input
-                id="s-periode"
-                type="date"
-                value={profile.lastPeriodStart}
-                max={toLocalDateKey(new Date())}
-                onChange={(e) => e.target.value && speichere({ lastPeriodStart: e.target.value })}
+          <div className="card" style={{ paddingTop: 4, paddingBottom: 4 }}>
+            <button
+              className="switchrow"
+              role="switch"
+              aria-checked={ohnePeriode(profile)}
+              onClick={() => speichere({ ohnePeriodeSeit: ohnePeriode(profile) ? undefined : toLocalDateKey(new Date()) })}
+            >
+              <span className="tx">
+                <b>{OHNE_TEXTE[lang].schalter}</b>
+                <span>{OHNE_TEXTE[lang].schalterHilfe}</span>
+              </span>
+              <span className={`sw ${ohnePeriode(profile) ? "on" : ""}`}>
+                <i />
+              </span>
+            </button>
+          </div>
+          {!ohnePeriode(profile) && (
+            <div className="card">
+              <div className="field" style={{ marginBottom: 14 }}>
+                <label htmlFor="s-periode">{t("Letzter Periodenbeginn", lang)}</label>
+                <input
+                  id="s-periode"
+                  type="date"
+                  value={profile.lastPeriodStart}
+                  max={toLocalDateKey(new Date())}
+                  onChange={(e) => e.target.value && speichere({ lastPeriodStart: e.target.value })}
+                />
+              </div>
+              <StepperSlider
+                wert={profile.cycleLength}
+                min={CYCLE_MIN}
+                max={CYCLE_MAX}
+                label={t("Zykluslänge", lang)}
+                einheit={t("Tage", lang)}
+                onChange={(n) => speichere({ cycleLength: n })}
               />
-            </div>
-            <StepperSlider
-              wert={profile.cycleLength}
-              min={CYCLE_MIN}
-              max={CYCLE_MAX}
-              label={t("Zykluslänge", lang)}
-              einheit={t("Tage", lang)}
-              onChange={(n) => speichere({ cycleLength: n })}
-            />
-            <StepperSlider
-              wert={profile.periodLength ?? 5}
-              min={PERIOD_MIN}
-              max={PERIOD_MAX}
-              label={t("Periodendauer", lang)}
-              einheit={t("Tage", lang)}
-              onChange={(n) => speichere({ periodLength: n })}
-            />
-            <div className="shelp" style={{ marginTop: 10 }}>
-              {t(
-                "Startwert, bis du deine Periode über „Periode eintragen\" einträgst – danach berechnet Rhythmus Zykluslänge und Periodendauer automatisch aus deiner Historie.",
-                lang,
+              <StepperSlider
+                wert={profile.periodLength ?? 5}
+                min={PERIOD_MIN}
+                max={PERIOD_MAX}
+                label={t("Periodendauer", lang)}
+                einheit={t("Tage", lang)}
+                onChange={(n) => speichere({ periodLength: n })}
+              />
+              <div className="shelp" style={{ marginTop: 10 }}>
+                {t(
+                  "Startwert, bis du deine Periode über „Periode eintragen\" einträgst – danach berechnet Rhythmus Zykluslänge und Periodendauer automatisch aus deiner Historie.",
+                  lang,
+                )}
+              </div>
+              {hasHistory && (
+                <div className="infobox">
+                  {t("Aus deiner Historie berechnet:", lang)}{" "}
+                  <b>
+                    {effective.cycleLength} {t("Tage Zyklus,", lang)} {effective.menstruationLength} {t("Tage Periode", lang)}
+                  </b>{" "}
+                  – {t("überschreibt die Werte oben automatisch.", lang)}
+                </div>
               )}
             </div>
-            {hasHistory && (
-              <div className="infobox">
-                {t("Aus deiner Historie berechnet:", lang)}{" "}
-                <b>
-                  {effective.cycleLength} {t("Tage Zyklus,", lang)} {effective.menstruationLength} {t("Tage Periode", lang)}
-                </b>{" "}
-                – {t("überschreibt die Werte oben automatisch.", lang)}
-              </div>
-            )}
-          </div>
+          )}
         </section>
 
         {/* 3 · Körperdaten */}

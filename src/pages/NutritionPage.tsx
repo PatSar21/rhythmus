@@ -40,6 +40,7 @@ import { mitHerkunft } from "../lib/herkunft";
 import { format } from "date-fns";
 import { de as deLocale, enUS, es as esLocale } from "date-fns/locale";
 import { datePattern } from "../lib/i18n";
+import { OHNE_TEXTE, ohnePeriode } from "../lib/ohnePeriode";
 
 const MEAL_TYPES: MealType[] = ["fruehstueck", "mittag", "abendessen"];
 const MEAL_TINT: Record<MealType, string> = { fruehstueck: "ic-orange", mittag: "ic-blue", abendessen: "ic-coral" };
@@ -101,6 +102,10 @@ export default function NutritionPage() {
   );
   const rawPhase = getCyclePhase(phaseId);
   const phase = translatePhase(rawPhase, lang);
+  // Ohne Periode: keine Phase im Kopf, keine Phasenkarte, Rezepte nur nach Jahreszeit (siehe useWoche).
+  const ohne = ohnePeriode(profile);
+  const ohneTx = OHNE_TEXTE[lang];
+  const rezeptPfad = ohne ? "jahreszeit" : rawPhase.id;
   const targets = getNutritionTargets(profile, getLifeStage(profile.lifeStage));
   const woche = useWoche();
   const rawRecipes = woche[0].rawRecipes;
@@ -116,7 +121,7 @@ export default function NutritionPage() {
     const locale = lang === "en" ? enUS : lang === "es" ? esLocale : deLocale;
     const tage = woche.map(({ datum, rawRecipes: rezepte, phaseId: id }) => ({
       label: format(datum, datePattern("EEEE, d. MMM", lang), { locale }),
-      phaseLabel: translatePhase(phaseAusId(id), lang).label,
+      phaseLabel: id ? translatePhase(phaseAusId(id), lang).label : "",
       workout: translateWorkout(
         getWeeklyWorkout(
           getWeekdayIndex(datum),
@@ -135,7 +140,7 @@ export default function NutritionPage() {
   return (
     <AppScreen
       title={t("Ernährung", lang)}
-      greeting={`${phase.label} · ${targets.calorieTarget} ${t("kcal", lang)}`}
+      greeting={`${ohne ? lifeStage.label : phase.label} · ${targets.calorieTarget} ${t("kcal", lang)}`}
     >
       <div className="seg">
         <button className={tab === "heute" ? "on" : ""} onClick={() => setTab("heute")}>
@@ -166,7 +171,7 @@ export default function NutritionPage() {
             {recipes.map((recipe) => (
               <Link
                 key={recipe.title}
-                to={mitHerkunft(`/rezept/${rawPhase.id}/${recipe.mealType}`, "/ernaehrung")}
+                to={mitHerkunft(`/rezept/${rezeptPfad}/${recipe.mealType}`, "/ernaehrung")}
                 className="row"
                 style={{ textDecoration: "none" }}
               >
@@ -183,27 +188,34 @@ export default function NutritionPage() {
             ))}
           </div>
 
-          <div className="card" style={{ background: phaseStil(rawPhase.id).toenung }}>
-            <span className="badge" style={{ background: phaseStil(rawPhase.id).farbe, color: phaseStil(rawPhase.id).schrift }}>
-              {t("Heute ·", lang)} {phase.label}
-            </span>
-            <h2 className="sec" style={{ fontSize: 15.5, fontWeight: 700, marginTop: 10 }}>{phase.ernaehrungKurz}</h2>
-            {phaseLebensmittel(rawPhase, profile.dietType).map((item) => (
-              <div key={item} style={{ fontSize: 14, color: "var(--ink)", lineHeight: 1.8 }}>
-                · {t(item, lang)}
-              </div>
-            ))}
-            <div className="hint" style={{ textAlign: "left", marginTop: 10 }}>
-              {rezeptHinweis(rawPhase.id, lang)}
+          {ohne ? (
+            <div className="card">
+              <div className="card-h">{ohneTx.ernaehrungTitel}</div>
+              <p style={{ fontSize: 14, lineHeight: 1.55, color: "var(--ink)", margin: 0 }}>{ohneTx.ernaehrungText}</p>
             </div>
-            <Link
-              to={mitHerkunft(`/zyklus/${phase.id}`, "/ernaehrung")}
-              className="edit"
-              style={{ display: "inline-block", marginTop: 12, color: "var(--coral-deep)" }}
-            >
-              {t("Was über diese Phase bekannt ist →", lang)}
-            </Link>
-          </div>
+          ) : (
+            <div className="card" style={{ background: phaseStil(rawPhase.id).toenung }}>
+              <span className="badge" style={{ background: phaseStil(rawPhase.id).farbe, color: phaseStil(rawPhase.id).schrift }}>
+                {t("Heute ·", lang)} {phase.label}
+              </span>
+              <h2 className="sec" style={{ fontSize: 15.5, fontWeight: 700, marginTop: 10 }}>{phase.ernaehrungKurz}</h2>
+              {phaseLebensmittel(rawPhase, profile.dietType).map((item) => (
+                <div key={item} style={{ fontSize: 14, color: "var(--ink)", lineHeight: 1.8 }}>
+                  · {t(item, lang)}
+                </div>
+              ))}
+              <div className="hint" style={{ textAlign: "left", marginTop: 10 }}>
+                {rezeptHinweis(rawPhase.id, lang)}
+              </div>
+              <Link
+                to={mitHerkunft(`/zyklus/${phase.id}`, "/ernaehrung")}
+                className="edit"
+                style={{ display: "inline-block", marginTop: 12, color: "var(--coral-deep)" }}
+              >
+                {t("Was über diese Phase bekannt ist →", lang)}
+              </Link>
+            </div>
+          )}
 
           <div className="card">
             <div className="card-h">{t("Deine Tagesziele", lang)}</div>

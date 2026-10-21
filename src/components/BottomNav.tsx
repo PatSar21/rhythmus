@@ -4,6 +4,7 @@ import { IconToday, IconCycle, IconNutrition, IconWissen, IconSport, IconProfile
 import { useAppState } from "../context/AppState";
 import { NAV_REIHENFOLGE } from "../lib/navigation";
 import { t } from "../lib/i18n";
+import { OHNE_TEXTE, ohnePeriode } from "../lib/ohnePeriode";
 
 /**
  * Beschriftung und Zeichen je Seite. Die *Reihenfolge* steht bewusst nicht
@@ -36,10 +37,15 @@ export function BottomNav() {
     <nav className="tabbar">
       {NAV_REIHENFOLGE.map((to) => {
         const { label, Icon } = SEITEN[to];
+        // Ohne Periode heisst der Bereich "Koerper": Dort stehen Kalender, Symptome und Verlauf, aber kein Zyklus.
+        const text =
+          to === "/zyklus" && ohnePeriode(profile)
+            ? OHNE_TEXTE[profile.language].navLabel
+            : (KURZ[profile.language]?.[label] ?? t(label, profile.language));
         return (
           <NavLink key={to} to={to} end={to === "/"} className={({ isActive }) => `tab ${isActive || (imWissen && to === "/themen") ? "on" : ""}`}>
             <Icon />
-            <span>{KURZ[profile.language]?.[label] ?? t(label, profile.language)}</span>
+            <span>{text}</span>
           </NavLink>
         );
       })}

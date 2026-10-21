@@ -51,9 +51,11 @@ export default function RecipePage() {
   const lifeStage = getLifeStage(profile.lifeStage);
   const { scaleFactor, calorieTarget } = getNutritionTargets(profile, lifeStage);
   const phaseAm = usePhaseAm();
+  // Im Modus ohne Periode gibt es keine Phase, die Rezepte richten sich nur nach der Jahreszeit.
   const rawPhase = phaseAm(datum);
-  const phase = translatePhase(rawPhase, lang);
-  const stil = phaseStil(rawPhase.id);
+  const phase = rawPhase ? translatePhase(rawPhase, lang) : null;
+  const stil = phaseStil(rawPhase?.id ?? "");
+  const phasenPfad = rawPhase?.id ?? "jahreszeit";
   const tagesRezepte = getTagesMenue(datum, phaseAm);
   const rawRecipe = tagesRezepte.find((r) => r.mealType === mealType);
 
@@ -124,12 +126,14 @@ export default function RecipePage() {
           </div>
         </div>
 
-        <div className="card" style={{ background: stil.toenung }}>
-          <span className="badge" style={{ background: stil.farbe, color: stil.schrift }}>
-            {phase.label}
-          </span>
-          <p style={{ fontSize: 14, lineHeight: 1.55, color: "var(--ink)", margin: "10px 0 0" }}>{rezeptHinweis(rawPhase.id, lang)}</p>
-        </div>
+        {rawPhase && phase && (
+          <div className="card" style={{ background: stil.toenung }}>
+            <span className="badge" style={{ background: stil.farbe, color: stil.schrift }}>
+              {phase.label}
+            </span>
+            <p style={{ fontSize: 14, lineHeight: 1.55, color: "var(--ink)", margin: "10px 0 0" }}>{rezeptHinweis(rawPhase.id, lang)}</p>
+          </div>
+        )}
 
         <div className="card">
           <div className="zutaten-kopf">
@@ -188,7 +192,7 @@ export default function RecipePage() {
               return (
                 <Link
                   key={r.title}
-                  to={mitHerkunft(`/rezept/${rawPhase.id}/${r.mealType}`, herkunft.backTo, { date: datumKey })}
+                  to={mitHerkunft(`/rezept/${phasenPfad}/${r.mealType}`, herkunft.backTo, { date: datumKey })}
                   className="row"
                   style={{ textDecoration: "none" }}
                 >

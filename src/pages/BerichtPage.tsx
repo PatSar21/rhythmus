@@ -29,8 +29,8 @@ export default function BerichtPage() {
   const [pdf, setPdf] = useState<Uint8Array | null>(null);
 
   const bericht = useMemo(() => baueZyklusbericht(periodLogs, symptomLogs, zeitraum), [periodLogs, symptomLogs, zeitraum]);
-  const anlaesse = useMemo(() => terminAnlaesse(bericht, periodLogs, symptomLogs, lang, new Date(), { lifeStage: profile.lifeStage, alter: profile.age || null }),
-    [bericht, periodLogs, symptomLogs, lang, profile.lifeStage, profile.age]);
+  const anlaesse = useMemo(() => terminAnlaesse(bericht, periodLogs, symptomLogs, lang, new Date(), { lifeStage: profile.lifeStage, alter: profile.age || null, ohnePeriodeSeit: profile.ohnePeriodeSeit }),
+    [bericht, periodLogs, symptomLogs, lang, profile.lifeStage, profile.age, profile.ohnePeriodeSeit]);
   const ui = TERMIN_UI[lang];
   const pmds = artikel("pmds-mehr-als-pms");
   const krise = pmds ? ansicht(pmds, lang).body[0][1] : null;
