@@ -5401,3 +5401,34 @@ button.setrow2 {
 .lp .exodus-zeile .free-more {
   margin-top: 0;
 }
+
+/* ---------- Leseseite für den Partner (/partner#…) ---------- */
+.partner-seite {
+  max-width: 480px;
+  margin: 0 auto;
+  padding: calc(12px + env(safe-area-inset-top)) 20px 40px;
+  min-height: 100vh;
+  background: var(--cream);
+}
+.partner-kopf {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-height: 44px;
+  margin-bottom: 8px;
+}
+.partner-logo {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: 700;
+  font-size: 16px;
+  color: var(--ink);
+  text-decoration: none;
+}
+.partner-titel {
+  font-size: 24px;
+  font-weight: 700;
+  color: var(--ink);
+  margin: 12px 0 14px;
+}

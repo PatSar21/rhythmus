@@ -19,7 +19,7 @@ function P({ children }: { children: ReactNode }) {
 
 export default function PrivacyPage() {
   return (
-    <SubPage backTo="/" backLabel="← Zurück" title="Datenschutzerklärung" subtitle="Stand: 01.10.2026">
+    <SubPage backTo="/" backLabel="← Zurück" title="Datenschutzerklärung" subtitle="Stand: 21.10.2026">
       <Abschnitt titel="1. Verantwortlicher">
         <P>
           Patrick Sarpen
@@ -47,7 +47,7 @@ export default function PrivacyPage() {
           Rhythmus ist ein kostenloses, privates Angebot zur Zyklus-, Ernährungs- und Trainingsbegleitung. Diese
           Erklärung gilt für die Web-App unter rhythmus.app sowie für die Apps für iOS und Android. Rhythmus
           funktioniert ohne Registrierung und ohne Nutzerkonto. Alles, was du in der App eingibst, bleibt auf deinem
-          Gerät. Diese Erklärung beschreibt, welche personenbezogenen Daten trotzdem anfallen und wie damit umgegangen
+          Gerät, solange du es nicht selbst über einen Link teilst (Abschnitt 3). Diese Erklärung beschreibt, welche personenbezogenen Daten trotzdem anfallen und wie damit umgegangen
           wird.
         </P>
       </Abschnitt>
@@ -92,6 +92,16 @@ export default function PrivacyPage() {
           die Sicherungsdatei darin von Apple bzw. Google gespeichert – auf Grundlage deiner Vereinbarung mit diesen
           Anbietern, ohne Beteiligung des Anbieters von Rhythmus. Erinnerungen werden als lokale Benachrichtigungen
           auf deinem Gerät geplant, ohne Server.
+        </P>
+        <P>
+          <strong className="text-ink">Teilen mit einer anderen Person:</strong> Unter „Zyklus“ kannst du einen Link
+          erstellen, der ausgewählte Angaben enthält (Zyklustag, Phase und erwartete Periode, auf Wunsch Energie,
+          Symptome und Vorname eines Tages). Die Angaben stehen im Link selbst, im Teil hinter dem Zeichen „#“. Dieser
+          Teil wird beim Aufruf nicht an einen Server übertragen und taucht deshalb auch in den Server-Logdaten
+          (Abschnitt 4) nicht auf; dort erscheint nur der Aufruf der Seite „/partner“. Der Anbieter speichert die
+          geteilten Angaben nicht. Wem du den Link schickst und über welchen Dienst, entscheidest du; der Dienst und
+          die Empfängerin bzw. der Empfänger können die Angaben im Link sehen. Ein verschickter Link lässt sich nicht
+          zurückholen. Nach dem gewählten Ablaufdatum zeigt die Seite die Angaben nicht mehr an.
         </P>
         <P>
           <strong className="text-ink">Rechtsgrundlage:</strong> Das Speichern auf deinem Gerät ist technisch

@@ -22,6 +22,7 @@ import { PERI_ARTIKEL, PERI_TEXTE, istPeri, zyklenUnruhig } from "../lib/perimen
 import { differenceInCalendarDays } from "date-fns";
 import { OHNE_PERIODE_ARTIKEL, OHNE_TEXTE, blutungenSeit, ohnePeriode } from "../lib/ohnePeriode";
 import { RueckblickOhnePeriode } from "../components/RueckblickOhnePeriode";
+import { PARTNER_TEXTE } from "../lib/partnerLink";
 
 const PHASE_ORDER = ["menstruation", "follikel", "ovulation", "luteal"] as const;
 type Reiter = "uebersicht" | "kalender" | "symptome" | "verlauf";
@@ -156,6 +157,9 @@ export default function CyclePage() {
               {ohneTx.berichtLink} →
             </Link>
           </div>
+          <Link to="/zyklus/teilen" className="pbtn ghost knopf-link">
+            <Icon name="share" size={18} /> {PARTNER_TEXTE[lang].titel}
+          </Link>
           <div className="hint" style={{ textAlign: "left", padding: "0 2px 8px" }}>
             {ohneTx.zurueck}
           </div>
@@ -344,6 +348,9 @@ export default function CyclePage() {
               lang,
             )}
           </div>
+          <Link to="/zyklus/teilen" className="pbtn ghost knopf-link">
+            <Icon name="share" size={18} /> {PARTNER_TEXTE[lang].titel}
+          </Link>
         </>
       )}
 

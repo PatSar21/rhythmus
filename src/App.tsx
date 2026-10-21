@@ -20,6 +20,8 @@ import SupplementsPage from "./pages/SupplementsPage";
 // Landingpage und Onboarding lesen wiederkehrende Nutzerinnen nie wieder.
 const Onboarding = lazy(() => import("./pages/Onboarding"));
 const PhaseDetailPage = lazy(() => import("./pages/PhaseDetailPage"));
+const PartnerPage = lazy(() => import("./pages/PartnerPage"));
+const PartnerTeilenPage = lazy(() => import("./pages/PartnerTeilenPage"));
 const SettingsPage = lazy(() => import("./pages/SettingsPage"));
 const RecipePage = lazy(() => import("./pages/RecipePage"));
 const BerichtPage = lazy(() => import("./pages/BerichtPage"));
@@ -89,6 +91,16 @@ function Shell() {
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [profile.onboardingComplete]);
 
+  // Die Leseseite fuer den Partner braucht kein Profil und keine App-Huelle:
+  // Wer sie oeffnet, hat Rhythmus meist gar nicht (siehe lib/partnerLink.ts).
+  if (location.pathname === "/partner") {
+    return (
+      <Suspense fallback={<Laden />}>
+        <PartnerPage />
+      </Suspense>
+    );
+  }
+
   if (loading) {
     return (
       <div className="flex min-h-full items-center justify-center">
@@ -128,6 +140,7 @@ function Shell() {
         <Route path="/zyklus" element={<CyclePage />} />
         <Route path="/zyklus/bericht" element={<BerichtPage />} />
         <Route path="/experimente" element={<ExperimentePage />} />
+        <Route path="/zyklus/teilen" element={<PartnerTeilenPage />} />
         <Route path="/zyklus/:phaseId" element={<PhaseDetailPage />} />
         <Route path="/ernaehrung" element={<NutritionPage />} />
         <Route path="/supplemente" element={<SupplementsPage />} />

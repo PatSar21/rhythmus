@@ -1,5 +1,6 @@
 import type { Language } from "./types";
 import { t } from "./i18n";
+import { PARTNER_PFAD, PARTNER_TEXTE } from "./partnerLink";
 
 /**
  * Titel und Beschreibung je Route.
@@ -78,6 +79,10 @@ function appPageTitle(pathname: string, lang: Language): string | null {
 export function metaForPath(pathname: string, lang: Language): PageMeta {
   const publicPage = PUBLIC_PAGES[pathname];
   if (publicPage) return publicPage;
+
+  // Geteilte Links sind privat: nicht in Suchmaschinen, kein verräterischer Titel im Verlauf.
+  if (pathname === PARTNER_PFAD) return { title: "Rhythmus", description: DEFAULT_DESCRIPTION, noindex: true };
+  if (pathname === "/zyklus/teilen") return { title: `${PARTNER_TEXTE[lang].titel} – Rhythmus`, description: DEFAULT_DESCRIPTION };
 
   const appTitle = appPageTitle(pathname, lang);
   if (appTitle) return { title: appTitle, description: DEFAULT_DESCRIPTION };
