@@ -1,0 +1,54 @@
+================================================================================
+APP STORE — Version 1.8.2 (Build 40)                   Stand: 21.10.2026
+================================================================================
+
+BUILD
+  IPA:     ~/Desktop/Rhythmus-1.8.2-build40.ipa   (15.570.106 Bytes)
+  Archiv:  Xcode → Window → Organizer → „Rhythmus 1.8.2 (40)“
+           → Distribute App → App Store Connect → Upload
+           (oder die IPA mit Transporter hochladen)
+  Signatur: Apple Distribution: Patrick Sarpen (QGN239VM76)
+
+LAGE BEI APPLE
+  live        1.8.1 (seit 05.10.2026, App-Store-Abfrage am 21.10.2026)
+  neu         1.8.2 – der Text beschreibt nur, was nach 1.8.1 kam
+
+  Neue Version 1.8.2 anlegen, Build 40 zuweisen UND „Zur Prüfung einreichen“.
+
+================================================================================
+NEUERUNGEN — Feld „Neuerungen in dieser Version“
+================================================================================
+
+--- Deutsch ---
+
+Rhythmus geht jetzt auch ohne Periode. Wer „Menopause & danach“ wählt oder unter Einstellungen → Zyklus „Ich habe keine Periode (mehr)“ einschaltet, sieht keine Zyklusphasen und keinen Eisprung mehr. Energie, Symptome, Training und Ernährung bleiben.
+
+Neu unter „Wissen“: sechs Artikel zur Menopause, von Hormontherapie bis Knochen, und ein Artikel dazu, wie wir Studien bewerten. Bei jeder Einstufung steht jetzt, warum.
+
+
+--- Englisch (UK/US) ---
+
+Rhythmus now works without periods too. If you choose “Menopause & Beyond” or turn on “I don't have periods (any more)” under Settings → Cycle, you won't see cycle phases or ovulation any more. Energy, symptoms, training and nutrition stay.
+
+New under “Knowledge”: six articles on menopause, from hormone therapy to bones, and an article on how we rate studies. Every rating now says why.
+
+
+--- Spanisch ---
+
+Rhythmus ahora funciona también sin regla. Si eliges «Menopausia y después» o activas «No tengo la regla (o ya no)» en Ajustes → Ciclo, dejarás de ver fases del ciclo y ovulación. La energía, los síntomas, el entrenamiento y la alimentación se quedan.
+
+Nuevo en «Conocimiento»: seis artículos sobre la menopausia, de la terapia hormonal a los huesos, y uno sobre cómo valoramos los estudios. Cada valoración dice ahora por qué.
+
+================================================================================
+WERBETEXT — max. 170 Zeichen, ohne neue Prüfung änderbar
+Gezählt: de 139, en 135, es 146 Zeichen.
+================================================================================
+
+--- Deutsch ---
+Neu: Rhythmus geht auch ohne Periode, dazu sechs Artikel zur Menopause. Weiter ohne Konto, ohne Werbung, und alles bleibt auf deinem Gerät.
+
+--- Englisch ---
+New: Rhythmus works without periods too, plus six articles on menopause. Still no account, no ads, and everything stays on your device.
+
+--- Spanisch ---
+Nuevo: Rhythmus funciona también sin regla, y seis artículos sobre la menopausia. Sigue sin cuenta, sin publicidad y todo queda en tu dispositivo.

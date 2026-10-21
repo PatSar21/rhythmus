@@ -1,0 +1,43 @@
+================================================================================
+PLAY STORE — Version 1.8.2 (versionCode 52)            Stand: 21.10.2026
+================================================================================
+
+BUNDLE
+  Datei:       ~/Desktop/Rhythmus-1.8.2-code52.aab   (16.459.260 Bytes)
+  Version:     versionName 1.8.2, versionCode 52
+  Signatur:    mit android/rhythmus-upload.jks, jarsigner bestätigt
+  Web-Bundle:  index-DAAb06Uf.js, identisch mit iOS und Web
+
+LAGE BEI PLAY (öffentliche Store-Seite am 21.10.2026)
+  live        1.8.1 (code 51)
+  Vor dem Hochladen im App-Bundle-Explorer prüfen, dass 52 noch frei ist.
+  Der Text beschreibt nur, was nach 1.8.1 kam.
+
+RELEASENAME  (max. 50 Zeichen, 42 gezählt)
+
+  1.8.2 (52) Ohne Periode, Menopause-Artikel
+
+================================================================================
+VERSIONSHINWEISE — max. 500 Zeichen je Sprache
+Gezählt am 21.10.2026: de-DE 421, en-US 388, es-ES 427 Zeichen.
+================================================================================
+
+--- de-DE ---
+
+Rhythmus geht jetzt auch ohne Periode. Wer „Menopause & danach“ wählt oder unter Einstellungen → Zyklus „Ich habe keine Periode (mehr)“ einschaltet, sieht keine Zyklusphasen und keinen Eisprung mehr. Energie, Symptome, Training und Ernährung bleiben.
+
+Neu unter „Wissen“: sechs Artikel zur Menopause, von Hormontherapie bis Knochen, und ein Artikel dazu, wie wir Studien bewerten. Bei jeder Einstufung steht jetzt, warum.
+
+
+--- en-US ---
+
+Rhythmus now works without periods too. If you choose “Menopause & Beyond” or turn on “I don't have periods (any more)” under Settings → Cycle, you won't see cycle phases or ovulation any more. Energy, symptoms, training and nutrition stay.
+
+New under “Knowledge”: six articles on menopause, from hormone therapy to bones, and an article on how we rate studies. Every rating now says why.
+
+
+--- es-ES ---
+
+Rhythmus ahora funciona también sin regla. Si eliges «Menopausia y después» o activas «No tengo la regla (o ya no)» en Ajustes → Ciclo, dejarás de ver fases del ciclo y ovulación. La energía, los síntomas, el entrenamiento y la alimentación se quedan.
+
+Nuevo en «Conocimiento»: seis artículos sobre la menopausia, de la terapia hormonal a los huesos, y uno sobre cómo valoramos los estudios. Cada valoración dice ahora por qué.
