@@ -10,8 +10,8 @@ import { MIN_TAGE_JE_SEITE, VORLAGEN, auswerten, type Bezug, type Experiment, ty
 import { ergebnisText, fensterText } from "../lib/experimenteText";
 import { t } from "../lib/i18n";
 import { OHNE_TEXTE, ohnePeriode } from "../lib/ohnePeriode";
-import { MONATS_EXPERIMENTE, aktuellesMonatsExperiment } from "../lib/monatsExperiment";
-import { BeitragenKarte, MONAT_TEXTE, MonatsWissen } from "../components/MonatsExperiment";
+import { MONATS_EXPERIMENTE, abgeschlossen, aktuellesMonatsExperiment } from "../lib/monatsExperiment";
+import { AbschlussKarte, BeitragenKarte, MONAT_TEXTE, MonatsWissen } from "../components/MonatsExperiment";
 
 /** Mehr als zwei gleichzeitig macht die taegliche Abfrage zur Pflicht. */
 const MAX_AKTIV = 2;
@@ -217,6 +217,11 @@ export default function ExperimentePage() {
           </div>
         );
       })}
+
+      {abgeschlossen().length > 0 && <div className="slabel">{mtx.abgeschlossenTitel}</div>}
+      {abgeschlossen().map((m) => (
+        <AbschlussKarte key={m.id} m={m} frage={VORLAGEN.find((v) => v.id === m.vorlage)?.frage[lang] ?? m.id} lang={lang} />
+      ))}
 
       <div className="slabel">{t("Neues Experiment", lang)}</div>
       {voll && <div className="infobox" style={{ marginTop: 0, marginBottom: 10 }}>{t("Höchstens zwei Experimente gleichzeitig.", lang)}</div>}

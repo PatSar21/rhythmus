@@ -10,7 +10,9 @@ import {
   pruefeAbgabe,
   zaehle,
   zuLoeschen,
+  ZUFALL_JA,
 } from "./monatsExperiment";
+import { MONAT_TEXTE } from "../components/MonatsExperiment";
 import { frageLink } from "./rueckmeldung";
 import { SOURCES } from "./sources";
 
@@ -65,6 +67,31 @@ describe("Monats-Experiment", () => {
   it("löscht Abgaben zwei Jahre nach Annahmeschluss", () => {
     expect(zuLoeschen(new Date(2028, 11, 31))).toEqual([]);
     expect(zuLoeschen(new Date(2029, 0, 1))).toEqual(["2026-10-koffein"]);
+  });
+});
+
+describe("Ergebnisse einbauen", () => {
+  it("ein Endstand steht nur mit genug Abgaben, stimmigen Zahlen und nach Annahmeschluss da", () => {
+    for (const m of MONATS_EXPERIMENTE) {
+      if (!m.abschluss) continue;
+      const a = m.abschluss;
+      expect(a.n, m.id).toBeGreaterThanOrEqual(MINDESTZAHL);
+      expect(a.ja + a.nein + a.unklar, m.id).toBe(a.n);
+      expect(a.stand > m.annahmeBis, m.id).toBe(true);
+    }
+  });
+
+  it("nennt immer den Zufallswert und „keine Studie“, und rät zu nichts", () => {
+    expect(ZUFALL_JA.von).toBeLessThan(ZUFALL_JA.bis);
+    for (const l of ["de", "en", "es"] as const) {
+      const satz = MONAT_TEXTE[l].abschluss(100, 30, 60, 10, ZUFALL_JA.von, ZUFALL_JA.bis, ZUFALL_JA.deutlich);
+      expect(satz, l).toContain(`${ZUFALL_JA.von}`);
+      expect(satz, l).toContain(`${ZUFALL_JA.deutlich}`);
+      expect(MONAT_TEXTE[l].eureErgebnisse.length, l).toBeGreaterThan(5);
+    }
+    const rat = /solltest|empfehlen|lass (den|das|die)|verzichte|you should|we recommend|deberías|recomendamos/i;
+    expect(JSON.stringify(MONAT_TEXTE)).not.toMatch(rat);
+    for (const m of MONATS_EXPERIMENTE) expect(JSON.stringify(m.wissen), m.id).not.toMatch(rat);
   });
 });
 

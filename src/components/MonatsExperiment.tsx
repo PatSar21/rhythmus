@@ -1,7 +1,7 @@
 import { useState } from "react";
 import { externalLinkProps } from "../lib/openExternal";
 import { holeGesamtbild, schickeErgebnis } from "../lib/monatsApi";
-import { MINDESTZAHL, abgabeAus, nimmtAn, type Gesamtbild, type MonatsExperiment } from "../lib/monatsExperiment";
+import { MINDESTZAHL, ZUFALL_JA, abgabeAus, nimmtAn, type Gesamtbild, type MonatsExperiment } from "../lib/monatsExperiment";
 import { kurzbeleg } from "../lib/phaseFakten";
 import { SOURCES } from "../lib/sources";
 import type { Language } from "../lib/types";
@@ -22,6 +22,9 @@ interface Texte {
   zuWenige: (mindest: number) => string;
   zahlen: (n: number, ja: number, nein: number, unklar: number) => string;
   keineStudie: string;
+  abgeschlossenTitel: string;
+  eureErgebnisse: string;
+  abschluss: (n: number, ja: number, nein: number, unklar: number, von: number, bis: number, deutlich: number) => string;
   ergebnisWort: Record<"ja" | "nein" | "unklar", string>;
 }
 
@@ -44,6 +47,10 @@ export const MONAT_TEXTE: Record<Language, Texte> = {
     zahlen: (n, ja, nein, unklar) =>
       `${n} Ergebnisse: Bei ${Math.round((ja / n) * 100)} % zeigte sich ein Unterschied, bei ${Math.round((nein / n) * 100)} % keiner, ${Math.round((unklar / n) * 100)} % hatten zu wenige Einträge.`,
     keineStudie: "Das ist keine Studie: Wer mitmacht, ist nicht zufällig ausgewählt, und jede wertet nur sich selbst aus.",
+    abgeschlossenTitel: "Abgeschlossene Experimente",
+    eureErgebnisse: "Eure Ergebnisse, keine Studie",
+    abschluss: (n, ja, nein, unklar, von, bis, deutlich) =>
+      `${n} von euch haben ein Ergebnis beigetragen. Bei ${Math.round((ja / n) * 100)} % zeigte sich ein Unterschied, bei ${Math.round((nein / n) * 100)} % keiner, ${Math.round((unklar / n) * 100)} % hatten zu wenige Einträge. Zum Vergleich: Auch ohne jeden Effekt meldet die Auswertung bei ${von} bis ${bis} % einen Unterschied, bei einem deutlichen Effekt bei etwa ${deutlich} %.`,
     ergebnisWort: { ja: "Unterschied", nein: "kein Unterschied", unklar: "zu wenige Einträge" },
   },
   en: {
@@ -64,6 +71,10 @@ export const MONAT_TEXTE: Record<Language, Texte> = {
     zahlen: (n, ja, nein, unklar) =>
       `${n} results: ${Math.round((ja / n) * 100)} % saw a difference, ${Math.round((nein / n) * 100)} % didn't, ${Math.round((unklar / n) * 100)} % had too few entries.`,
     keineStudie: "This isn't a study: participants aren't randomly selected, and everyone only analyses themselves.",
+    abgeschlossenTitel: "Completed experiments",
+    eureErgebnisse: "Your results, not a study",
+    abschluss: (n, ja, nein, unklar, von, bis, deutlich) =>
+      `${n} of you added a result. ${Math.round((ja / n) * 100)} % saw a difference, ${Math.round((nein / n) * 100)} % didn't, ${Math.round((unklar / n) * 100)} % had too few entries. For comparison: even with no effect at all, the analysis reports a difference for ${von} to ${bis} %; with a clear effect, for about ${deutlich} %.`,
     ergebnisWort: { ja: "difference", nein: "no difference", unklar: "too few entries" },
   },
   es: {
@@ -84,6 +95,10 @@ export const MONAT_TEXTE: Record<Language, Texte> = {
     zahlen: (n, ja, nein, unklar) =>
       `${n} resultados: en el ${Math.round((ja / n) * 100)} % hubo diferencia, en el ${Math.round((nein / n) * 100)} % no, y el ${Math.round((unklar / n) * 100)} % tenía pocos registros.`,
     keineStudie: "Esto no es un estudio: quienes participan no se eligen al azar y cada una solo se analiza a sí misma.",
+    abgeschlossenTitel: "Experimentos terminados",
+    eureErgebnisse: "Vuestros resultados, no un estudio",
+    abschluss: (n, ja, nein, unklar, von, bis, deutlich) =>
+      `${n} de vosotras aportasteis un resultado. En el ${Math.round((ja / n) * 100)} % hubo diferencia, en el ${Math.round((nein / n) * 100)} % no, y el ${Math.round((unklar / n) * 100)} % tenía pocos registros. Para comparar: incluso sin ningún efecto, el análisis indica una diferencia en el ${von} al ${bis} %; con un efecto claro, en torno al ${deutlich} %.`,
     ergebnisWort: { ja: "diferencia", nein: "sin diferencia", unklar: "pocos registros" },
   },
 };
@@ -178,6 +193,27 @@ export function BeitragenKarte({
       )}
       {meldung && <p className="hint" style={{ textAlign: "left" }}>{meldung}</p>}
       <GesamtbildKnopf id={monatsId} lang={lang} />
+    </div>
+  );
+}
+
+/**
+ * Ein abgeschlossenes Monats-Experiment. Studien und eigene Ergebnisse stehen
+ * getrennt, der Zufallswert immer daneben, und es folgt keine Empfehlung.
+ */
+export function AbschlussKarte({ m, frage, lang }: { m: MonatsExperiment; frage: string; lang: Language }) {
+  const tx = MONAT_TEXTE[lang];
+  const a = m.abschluss;
+  if (!a || a.n < MINDESTZAHL) return null;
+  return (
+    <div className="card exp-karte">
+      <b className="exp-titel">{frage}</b>
+      <MonatsWissen m={m} lang={lang} />
+      <div className="monat-beitrag">
+        <b>{tx.eureErgebnisse}</b>
+        <p className="exp-text">{tx.abschluss(a.n, a.ja, a.nein, a.unklar, ZUFALL_JA.von, ZUFALL_JA.bis, ZUFALL_JA.deutlich)}</p>
+        <p className="hint" style={{ textAlign: "left" }}>{tx.keineStudie}</p>
+      </div>
     </div>
   );
 }

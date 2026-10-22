@@ -13,6 +13,12 @@ import { gesamtbild, monatsExperiment, pruefeAbgabe, zaehle } from "../../src/li
  * Speicherort: Frankfurt (eu-central-1). Die Region muss bei JEDEM Aufruf
  * stehen, sonst landet man still im US-Standardspeicher.
  *
+ * Interner Zugang (seit 22.10.2026): Mit `&intern=1` und dem Kopf `x-rhythmus-schluessel`,
+ * der der Umgebungsvariable MONATS_INTERN_SCHLUESSEL entspricht, liefert GET
+ * die Zählung auch unter der Mindestzahl. Es sind dieselben gezählten Wörter,
+ * keine weiteren Daten (Datenschutzerklärung Abschnitt 4a). Ohne gesetzte
+ * Variable gibt es diesen Zugang nicht.
+ *
  * Die App ruft von capacitor://localhost (iOS) und https://localhost (Android)
  * aus auf. Für diese beiden und die eigene Website erlauben wir das Lesen der
  * Antwort; andere Seiten bekommen keine Freigabe.
@@ -20,6 +26,21 @@ import { gesamtbild, monatsExperiment, pruefeAbgabe, zaehle } from "../../src/li
 
 const speicher = () => getStore({ name: "monats-experiment", region: "eu-central-1" });
 const HERKUNFT = ["https://rhythmus.app", "capacitor://localhost", "https://localhost"];
+
+/** Vergleich in konstanter Zeit, damit die Antwortdauer den Schlüssel nicht verrät. */
+function gleich(a: string, b: string): boolean {
+  const x = new TextEncoder().encode(a);
+  const y = new TextEncoder().encode(b);
+  let unterschied = x.length ^ y.length;
+  for (let i = 0; i < Math.max(x.length, y.length); i++) unterschied |= (x[i] ?? 0) ^ (y[i] ?? 0);
+  return unterschied === 0;
+}
+
+function intern(req: Request): boolean {
+  const soll = Netlify.env.get("MONATS_INTERN_SCHLUESSEL") ?? "";
+  const ist = req.headers.get("x-rhythmus-schluessel") ?? "";
+  return soll.length >= 32 && gleich(ist, soll);
+}
 
 function antwort(status: number, body: unknown, req: Request, extra: Record<string, string> = {}) {
   const herkunft = req.headers.get("origin") ?? "";
@@ -37,10 +58,18 @@ export default async (req: Request) => {
   }
 
   if (req.method === "GET") {
-    const id = new URL(req.url).searchParams.get("id") ?? "";
+    const url = new URL(req.url);
+    const id = url.searchParams.get("id") ?? "";
     if (!monatsExperiment(id)) return antwort(404, { fehler: "unbekannt" }, req);
     const { blobs } = await speicher().list({ prefix: `${id}/` });
-    return antwort(200, gesamtbild(zaehle(blobs.map((b) => b.key), id)), req, { "cache-control": "public, max-age=300" });
+    const zaehlung = zaehle(blobs.map((b) => b.key), id);
+    // "intern=1" in der Adresse, damit der CDN-Cache die öffentliche Antwort nicht für den internen Abruf hält.
+    if (url.searchParams.get("intern") === "1") {
+      return intern(req)
+        ? antwort(200, { intern: true, zaehlung }, req, { "cache-control": "no-store" })
+        : antwort(403, { fehler: "schluessel" }, req, { "cache-control": "no-store" });
+    }
+    return antwort(200, gesamtbild(zaehlung), req, { "cache-control": "public, max-age=300" });
   }
 
   if (req.method === "POST") {

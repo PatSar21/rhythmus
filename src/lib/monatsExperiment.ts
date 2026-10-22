@@ -42,6 +42,12 @@ export interface MonatsExperiment {
   belege: SourceId[];
   /** Was Studien dazu sagen, in einem Absatz. Beschreibend, ohne Empfehlung. */
   wissen: Record<Language, string>;
+  /**
+   * Endstand nach `annahmeBis`, von Hand eingetragen (scripts/monats-zahlen.mjs).
+   * Nur ab `MINDESTZAHL`. Die App zeigt ihn getrennt von `wissen`, immer mit
+   * dem Zufallswert daneben und ohne Empfehlung (Test in monatsExperiment.test.ts).
+   */
+  abschluss?: { stand: string; n: number; ja: number; nein: number; unklar: number };
 }
 
 export const MONATS_EXPERIMENTE: MonatsExperiment[] = [
@@ -145,6 +151,17 @@ export function pruefeAbgabe(roh: unknown, heute: Date = new Date()): { id: stri
   if (typeof id !== "string" || typeof ergebnis !== "string") return null;
   if (!ERGEBNISSE.includes(ergebnis as MonatsErgebnis) || !nimmtAn(id, heute)) return null;
   return { id, ergebnis: ergebnis as MonatsErgebnis };
+}
+
+/**
+ * Anteil „ja“, den die Auswertung auch ohne jeden Effekt liefert (Fehlalarme in
+ * den Simulationen von experimente.test.ts: 3 bis 4 %), und bei deutlichem
+ * Effekt (rund 79 %). Gehört zu jedem veröffentlichten Ergebnis.
+ */
+export const ZUFALL_JA = { von: 3, bis: 4, deutlich: 79 } as const;
+
+export function abgeschlossen(): MonatsExperiment[] {
+  return MONATS_EXPERIMENTE.filter((m) => m.abschluss && m.abschluss.n >= MINDESTZAHL);
 }
 
 /** Wie lange Abgaben nach `annahmeBis` aufbewahrt werden (Datenschutzerklärung, Abschnitt 4a). */
