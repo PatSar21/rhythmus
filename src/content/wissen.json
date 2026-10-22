@@ -129,7 +129,7 @@
   "munro2023": [
    "Munro, M. G., Mast, A. E., Powers, J. M. et al. (2023)",
    "The relationship between heavy menstrual bleeding, iron deficiency, and iron deficiency anemia",
-   "American Journal of Obstetrics &amp; Gynecology 229(1), 1&ndash;9",
+   "American Journal of Obstetrics and Gynecology 229(1), 1&ndash;9",
    "https://pubmed.ncbi.nlm.nih.gov/36706856/"
   ],
   "comishen2025": [
@@ -479,6 +479,12 @@
    "Doing a pregnancy test",
    "NHS, 9. Februar 2022",
    "https://www.nhs.uk/pregnancy/trying-for-a-baby/doing-a-pregnancy-test/"
+  ],
+  "mountjoy2023": [
+   "Mountjoy, M., Ackerman, K. E., Bailey, D. M. et al. (2023)",
+   "2023 International Olympic Committee's (IOC) consensus statement on Relative Energy Deficiency in Sport (REDs)",
+   "British Journal of Sports Medicine 57(17), 1073&ndash;1097",
+   "https://pubmed.ncbi.nlm.nih.gov/37752011/"
   ]
  },
  "articles": [
@@ -3362,14 +3368,17 @@
   {
    "slug": "eisen-periode-sport",
    "title": "Eisen, Periode und Sport: erst messen, dann schlucken",
-   "meta_title": "Eisenmangel durch die Periode: erst Ferritin messen",
-   "description": "Eisenmangel durch die Menstruation, Eisen beim Sport und die Frage, ob die Periode wegen Eisenmangel ausbleibt: was belegt ist und warum man Eisen nicht auf Verdacht nimmt.",
-   "lead": "Müdigkeit, schlechtere Leistung, blasse Haut – bei diesen Zeichen landet man schnell beim Eisenpräparat aus der Drogerie. Der erhöhte Bedarf ist real, der Griff zur Dose auf Verdacht trotzdem die falsche Reihenfolge.",
+   "meta_title": "Eisenmangel und Periode: Bleibt sie davon aus? Ferritin erklärt",
+   "description": "Bleibt die Periode wegen Eisenmangel aus? Was der NHS als Ursachen nennt, warum es meist andersherum ist, welcher Blutwert zählt und warum Eisen nicht auf Verdacht.",
+   "lead": "Müdigkeit, schlechtere Leistung, blasse Haut: Bei diesen Zeichen landet man schnell beim Eisenpräparat aus der Drogerie. Der erhöhte Bedarf ist real. Der Griff zur Dose auf Verdacht ist trotzdem die falsche Reihenfolge.",
    "sources": [
     "odsIron",
     "pasricha2021",
     "pengelly2025",
-    "sims2023"
+    "sims2023",
+    "nhsMissedPeriods",
+    "munro2023",
+    "mountjoy2023"
    ],
    "body": [
     [
@@ -3390,15 +3399,19 @@
     ],
     [
      "p",
-     "Das wird oft vermutet, und die Reihenfolge stimmt meist andersherum. Eine starke Blutung kostet Eisen – ein Eisenmangel bringt aber nicht die Blutung zum Verschwinden. Wenn die Periode ausbleibt, steckt deutlich häufiger etwas anderes dahinter: zu wenig verfügbare Energie über längere Zeit. Der Körper fährt dann herunter, was gerade nicht überlebenswichtig ist, und der Zyklus ist oft das Erste."
+     "Dafür haben wir keinen Beleg gefunden. Der britische Gesundheitsdienst NHS nennt als häufige Ursachen für eine ausbleibende oder verspätete Periode: Schwangerschaft, Stress, den Beginn der Wechseljahre, das polyzystische Ovarsyndrom (inzwischen PMOS genannt), plötzlichen Gewichtsverlust, Übergewicht, zu viel Sport, manche hormonellen Verhütungsmittel und das Stillen. Eisenmangel steht nicht auf dieser Liste."
     ],
     [
      "p",
-     "Die Positionsbestimmung der International Society of Sports Nutrition behandelt beides getrennt: Eisen als Nährstofffrage, den Energiemangel als eigenes und schwerwiegenderes Thema. Wer bei ausbleibender Periode zum Eisenpräparat greift, behandelt in der Regel das Falsche."
+     "Der bekannte Zusammenhang läuft andersherum. Eine starke Regelblutung gehört zu den wichtigsten Ursachen für Eisenmangel bei Frauen im gebärfähigen Alter, und beides wird laut einer Übersicht von 2023 oft als normal abgetan. Wer viel blutet, verliert Eisen. Die Periode bleibt davon aber nicht aus. Woran du eine zu starke Blutung erkennst, steht in <a href=\"/wissen/starke-regelblutung-wann-zu-viel/\">Starke Regelblutung: Wann ist es zu viel?</a>."
+    ],
+    [
+     "p",
+     "Bei Sportlerinnen steckt hinter einer ausbleibenden Periode häufig etwas anderes: zu wenig Energie im Verhältnis zum Training. Das Internationale Olympische Komitee hat dieses Bild 2023 unter dem Namen REDs aktualisiert. Auch die Positionsbestimmung der International Society of Sports Nutrition behandelt beides getrennt: Eisen als Nährstofffrage, den Energiemangel als eigenes und schwerwiegenderes Thema. Wer bei ausbleibender Periode zum Eisenpräparat greift, behandelt also wahrscheinlich das Falsche."
     ],
     [
      "warn",
-     "<strong>Bleibt deine Periode drei Monate oder länger aus, gehört das ärztlich abgeklärt</strong> – auch wenn du dich gut fühlst, und unabhängig davon, ob dein Eisenwert stimmt. Was dahinterstecken kann, steht in <a href=\"/wissen/periode-bleibt-aus-sport/\">Periode bleibt aus beim Sport</a>."
+     "<strong>Ist deine Periode dreimal hintereinander ausgeblieben, gehört das ärztlich abgeklärt.</strong> Das gilt auch, wenn du dich gut fühlst und dein Eisenwert stimmt. Kommt eine Schwangerschaft infrage, ist ein Test der erste Schritt. Was sonst dahinterstecken kann, steht in <a href=\"/wissen/periode-bleibt-aus-sport/\">Periode bleibt aus beim Sport</a>."
     ],
     [
      "h2",
@@ -3467,9 +3480,9 @@
     "en": {
      "slug": "iron-periods-exercise",
      "title": "Iron, periods and exercise: test first, then supplement",
-     "meta_title": "Iron deficiency, periods and exercise: test ferritin first",
-     "description": "Menstruating athletes have a higher risk of iron deficiency. Why you still shouldn't take iron on suspicion and what helps instead.",
-     "lead": "Tiredness, poorer performance, pale skin – with these signs, people quickly reach for an iron supplement from the chemist. The higher need is real, but reaching for the tub on suspicion is still the wrong order.",
+     "meta_title": "Can iron deficiency stop your period? Ferritin explained",
+     "description": "Can iron deficiency make your period stop? What the NHS lists as causes, why it's usually the other way round, which blood value counts and why not to take iron on suspicion.",
+     "lead": "Tiredness, poorer performance, pale skin: with these signs, people quickly reach for an iron supplement from the chemist. The higher need is real. Reaching for the tub on suspicion is still the wrong order.",
      "body": [
       [
        "h2",
@@ -3489,15 +3502,19 @@
       ],
       [
        "p",
-       "This is often assumed, and the order is usually the other way round. Heavy bleeding costs iron – but iron deficiency doesn't make bleeding disappear. If your period stops, something else is much more often behind it: too little available energy over a long period. The body then shuts down what isn't essential for survival, and the cycle is often the first thing to go."
+       "We haven't found any evidence for that. The UK's National Health Service (NHS) lists these as common causes of a missed or late period: pregnancy, stress, the start of menopause, polycystic ovary syndrome (now called PMOS), sudden weight loss, being overweight, too much exercise, some hormonal contraceptives and breastfeeding. Iron deficiency isn't on that list."
       ],
       [
        "p",
-       "The International Society of Sports Nutrition's position stand treats the two separately: iron as a nutrient question, energy deficiency as a separate and more serious topic. If you reach for iron when your period stops, you are usually treating the wrong thing."
+       "The known link runs the other way. Heavy periods are one of the main causes of iron deficiency in women of reproductive age, and according to a 2023 review both are often dismissed as normal. If you bleed a lot, you lose iron. But your period doesn't stop because of it. How to recognise bleeding that's too heavy is in <a href=\"/wissen/starke-regelblutung-wann-zu-viel/\">Heavy periods: how much is too much?</a>."
+      ],
+      [
+       "p",
+       "In athletes, a missed period often has a different cause: too little energy compared with training. The International Olympic Committee updated this picture in 2023 under the name REDs. The International Society of Sports Nutrition's position stand also treats the two separately: iron as a nutrient question, energy deficiency as a separate and more serious topic. If you reach for iron when your period stops, you're probably treating the wrong thing."
       ],
       [
        "warn",
-       "<strong>If your period has been missing for three months or longer, get it checked by a doctor</strong> – even if you feel fine, and regardless of whether your iron level is OK. What can be behind it is in <a href=\"/wissen/periode-bleibt-aus-sport/\">Missed period from exercise</a>."
+       "<strong>If you've missed your period three times in a row, get it checked by a doctor.</strong> That applies even if you feel fine and your iron level is OK. If pregnancy is possible, a test is the first step. What else can be behind it is in <a href=\"/wissen/periode-bleibt-aus-sport/\">Missed period from exercise</a>."
       ],
       [
        "h2",
@@ -3560,14 +3577,18 @@
        "p",
        "In the menstrual phase, the app highlights iron-rich meals, and in the supplements section it notes that iron is a question for the ferritin value, not for self-medication. You won't find a recommendation there to simply take iron – that would be exactly the mistake this text describes."
       ]
+     ],
+     "updated": [
+      "2026-10-22",
+      "October 2026"
      ]
     },
     "es": {
      "slug": "hierro-regla-deporte",
      "title": "Hierro, regla y deporte: primero medir, después tomar",
-     "meta_title": "Falta de hierro, regla y deporte: medir primero la ferritina",
-     "description": "Las deportistas que menstrúan tienen más riesgo de falta de hierro. Por qué aun así no conviene tomar hierro por sospecha y qué ayuda en su lugar.",
-     "lead": "Cansancio, peor rendimiento, piel pálida: con estas señales se acaba rápido en el suplemento de hierro de la droguería. La mayor necesidad es real, pero ir al bote por sospecha sigue siendo el orden equivocado.",
+     "meta_title": "¿La falta de hierro retira la regla? La ferritina, explicada",
+     "description": "¿Se retira la regla por falta de hierro? Qué causas cita el NHS, por qué suele ser al revés, qué valor de la analítica cuenta y por qué no tomar hierro por sospecha.",
+     "lead": "Cansancio, peor rendimiento, piel pálida: con estas señales se acaba rápido en el suplemento de hierro de la droguería. La mayor necesidad es real. Ir al bote por sospecha sigue siendo el orden equivocado.",
      "body": [
       [
        "h2",
@@ -3587,15 +3608,19 @@
       ],
       [
        "p",
-       "Se suele pensar, y el orden suele ser al revés. Un sangrado abundante cuesta hierro, pero la falta de hierro no hace desaparecer el sangrado. Si la regla se retira, detrás hay con mucha más frecuencia otra cosa: poca energía disponible durante mucho tiempo. El cuerpo apaga entonces lo que no es vital, y el ciclo suele ser lo primero."
+       "No hemos encontrado pruebas de ello. El servicio público de salud británico (NHS) cita como causas frecuentes de una regla que falta o se retrasa: embarazo, estrés, el inicio de la menopausia, el síndrome de ovario poliquístico (ahora llamado PMOS), una pérdida de peso brusca, el sobrepeso, demasiado deporte, algunos anticonceptivos hormonales y la lactancia. La falta de hierro no está en esa lista."
       ],
       [
        "p",
-       "El documento de posición de la International Society of Sports Nutrition trata las dos cosas por separado: el hierro como cuestión de nutrientes y la falta de energía como un tema propio y más grave. Quien recurre al hierro cuando se le retira la regla suele tratar lo que no es."
+       "La relación conocida va al revés. Las reglas abundantes son una de las principales causas de falta de hierro en mujeres en edad fértil, y según una revisión de 2023 las dos cosas se suelen ver como normales. Quien sangra mucho pierde hierro. Pero la regla no se retira por eso. Cómo reconocer un sangrado demasiado abundante lo explicamos en <a href=\"/wissen/starke-regelblutung-wann-zu-viel/\">Regla abundante: ¿cuándo es demasiado?</a>."
+      ],
+      [
+       "p",
+       "En deportistas, detrás de una regla que falta suele haber otra cosa: poca energía en relación con el entrenamiento. El Comité Olímpico Internacional actualizó esta visión en 2023 con el nombre de REDs. El documento de posición de la International Society of Sports Nutrition también trata las dos cosas por separado: el hierro como cuestión de nutrientes y la falta de energía como un tema propio y más grave. Quien recurre al hierro cuando se le retira la regla probablemente trata lo que no es."
       ],
       [
        "warn",
-       "<strong>Si llevas tres meses o más sin regla, consúltalo con una médica</strong>, aunque te encuentres bien e independientemente de que tu hierro esté bien. Qué puede haber detrás lo explicamos en <a href=\"/wissen/periode-bleibt-aus-sport/\">Se retira la regla por el deporte</a>."
+       "<strong>Si la regla te ha faltado tres veces seguidas, consúltalo con una médica.</strong> También si te encuentras bien y tu hierro está bien. Si puede haber un embarazo, una prueba es el primer paso. Qué más puede haber detrás lo explicamos en <a href=\"/wissen/periode-bleibt-aus-sport/\">Se retira la regla por el deporte</a>."
       ],
       [
        "h2",
@@ -3658,9 +3683,17 @@
        "p",
        "En la fase menstrual, la app destaca comidas ricas en hierro y, en los suplementos, indica que el hierro es cuestión del valor de ferritina y no de automedicación. No encontrarás ahí una recomendación de tomar hierro sin más: sería justo el error que describe este texto."
       ]
+     ],
+     "updated": [
+      "2026-10-22",
+      "octubre de 2026"
      ]
     }
-   }
+   },
+   "updated": [
+    "2026-10-22",
+    "Oktober 2026"
+   ]
   },
   {
    "slug": "kalorienbedarf-frauen-berechnen",
