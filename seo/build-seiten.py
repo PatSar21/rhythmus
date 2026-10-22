@@ -231,7 +231,7 @@ RECHNER_CSS = """
 RECHNER_BODY = [
     ("h2", "Warum nicht Tag 14"),
     ("p", "Die verbreitete Faustregel zählt vom Periodenbeginn 14 Tage vorwärts. Sie setzt "
-          "einen festen 28-Tage-Zyklus voraus – und rechnet die Schwankung an der falschen "
+          "einen festen 28-Tage-Zyklus voraus und rechnet die Schwankung an der falschen "
           "Stelle ein."),
     ("p", "Denn die beiden Zyklushälften sind unterschiedlich stabil. Die <strong>Follikelphase</strong> "
           "von der Periode bis zum Eisprung ist die variable; sie wird länger oder kürzer. Die "
@@ -242,17 +242,37 @@ RECHNER_BODY = [
           "eher um Tag 18. Die Vorwärtsrechnung läge vier Tage daneben."),
     ("warn", "<strong>Nicht zur Verhütung geeignet.</strong> Das gilt für diesen Rechner und "
              "für jede andere Kalenderrechnung. Den tatsächlichen Zeitpunkt zeigen nur "
-             "Messungen – etwa Ovulationstests oder Basaltemperatur. Wer sicher verhüten will, "
+             "Messungen, etwa Ovulationstests oder Basaltemperatur. Wer sicher verhüten will, "
              "bespricht das ärztlich."),
+    ("h2", "So liest du das Ergebnis"),
+    ("ul", ["<strong>Eisprung, geschätzt:</strong> der Zyklustag „Zykluslänge minus 14“, also "
+            "14 Tage vor der nächsten Periode. Bei 28 Tagen ist das Tag 14, bei 32 Tagen Tag 18, "
+            "bei 25 Tagen Tag 11. Zyklustag 1 ist der erste Tag der Periode.",
+            "<strong>Fruchtbares Fenster:</strong> Der Rechner markiert die fünf Tage vor dem "
+            "geschätzten Eisprung und den Eisprungtag selbst. Das Fenster ist genauso unsicher wie "
+            "der Eisprung, aus dem es gerechnet wird.",
+            "<strong>Nächste Periode:</strong> der letzte Periodenbeginn plus deine "
+            "durchschnittliche Zykluslänge."]),
+    ("h2", "Wie genau ist die Schätzung?"),
+    ("p", "Genauer als die Tag-14-Regel, aber es bleibt eine Schätzung. In einer Langzeitstudie "
+          "verschob sich der Eisprung bei mehr als der Hälfte der Frauen innerhalb eines Jahres um "
+          "eine Woche oder mehr. Auch die Auswertung von über 30.000 Zyklen aus einer Tracking-App "
+          "zeigte, wie stark der Zeitpunkt streut, zwischen Frauen und bei derselben Frau."),
+    ("p", "Der Rechner kann diese Schwankung nicht kennen. Er rechnet mit der Zykluslänge, die du "
+          "einträgst, und tut so, als käme der nächste Zyklus genau so. Kommt die Periode früher "
+          "oder später, lag auch der Eisprung früher oder später."),
     ("h2", "Wenn dein Zyklus schwankt"),
     ("p", "Das ist der Normalfall. Zyklen zwischen etwa 21 und 35 Tagen gelten als "
           "unauffällig, und auch bei derselben Person schwankt die Länge von Monat zu Monat. "
-          "Nimm für die Rechnung deinen Durchschnitt aus mehreren Zyklen – ein einzelner sagt "
+          "Nimm für die Rechnung deinen Durchschnitt aus mehreren Zyklen. Ein einzelner sagt "
           "wenig."),
+    ("p", "Je stärker deine Zyklen schwanken, desto weniger trägt ein Durchschnitt. Dann hilft "
+          "der <a href=\"/periode-berechnen/\">Perioden-Rechner</a>: Er zeigt aus deinen letzten "
+          "Zyklen eine Spanne für die nächste Periode, und der Eisprung liegt entsprechend etwa "
+          "zwei Wochen vor dem Beginn, der dann tatsächlich kommt."),
     ("p", "Mehr dazu, was als normal gilt und wann eine Abklärung sinnvoll ist, steht in "
           "<a href=\"/wissen/wie-lang-ist-ein-normaler-zyklus/\">Wie lang ist ein normaler "
-          "Zyklus?</a>"),    ("p", "Wann die nächste Periode aus deinen eigenen Zyklen wahrscheinlich kommt, zeigt der "
-          "<a href=\"/periode-berechnen/\">Perioden-Rechner</a> als Spanne."),
+          "Zyklus?</a>"),
 ]
 
 RECHNER = {
@@ -266,6 +286,7 @@ RECHNER = {
     "Der Rechner schätzt daraus Eisprung, fruchtbares Fenster und die nächste Periode – mit "
     "der Rechnung, die bei längeren Zyklen näher dranliegt als die Tag-14-Regel.",
     "body": RECHNER_BODY,
+    "quellen": ["clevelandLuteal", "mallioubecher2026", "sohda2017", "acogCycle"],
     "extra_css": RECHNER_CSS,
     "vor_body": RECHNER_FORM,
     "js": RECHNER_JS,
@@ -403,6 +424,19 @@ PERIODE_BODY = [
     ("p", "Dieser Rechner nimmt deshalb deine eigenen letzten Zyklen. Die nächste Periode beginnt "
           "wahrscheinlich zwischen deinem kürzesten und deinem längsten Zyklus, am ehesten um die "
           "Mitte. Je mehr Periodenbeginne du einträgst, desto besser passt die Spanne zu dir."),
+    ("h2", "Ein Rechenbeispiel"),
+    ("p", "Angenommen, deine letzten Perioden begannen am 1. Juli, am 30. Juli, am 31. August und "
+          "am 28. September. Dann dauerten die Zyklen 29, 32 und 28 Tage. Der kürzeste hatte 28 "
+          "Tage, der längste 32, die Mitte liegt bei 29. Die nächste Periode beginnt also "
+          "wahrscheinlich zwischen dem 26. und dem 30. Oktober, am ehesten um den 27. Oktober."),
+    ("p", "Mit nur einem Datum geht das nicht. Dann rechnet der Rechner den Periodenbeginn plus "
+          "die Zykluslänge, die du angibst, und sagt dazu, dass es eine grobe Rechnung ist."),
+    ("h2", "Wie zuverlässig ist die Spanne?"),
+    ("p", "Sie beschreibt, wie deine Zyklen bisher geschwankt haben. Wird der nächste Zyklus kürzer "
+          "oder länger als alle bisherigen, liegt der Beginn außerhalb der Spanne. Drei oder vier "
+          "Zyklen sind dafür wenig: In der Langzeitstudie oben kamen auch über ein Jahr hinweg "
+          "deutliche Verschiebungen vor. Trag deshalb lieber vier Daten ein als zwei, und rechne "
+          "neu, sobald eine weitere Periode dazukommt."),
     ("h2", "Was als normal gilt"),
     ("p", "Zyklen zwischen etwa 21 und 35 Tagen gelten als unauffällig. Wenn dein Zyklus mal 26 "
           "und mal 31 Tage dauert, ist das kein Befund. Mehr dazu in "
@@ -430,6 +464,7 @@ PERIODE = {
     "Zeitraum die nächste wahrscheinlich beginnt, gerechnet aus deinen eigenen Zyklen statt "
     "aus einem Durchschnitt von 28 Tagen.",
     "body": PERIODE_BODY,
+    "quellen": ["mallioubecher2026", "sohda2017", "acogCycle"],
     "extra_css": RECHNER_CSS + ".opt{font-weight:400;color:var(--soft);font-size:13px}",
     "vor_body": PERIODE_FORM,
     "js": PERIODE_JS,
@@ -578,6 +613,19 @@ def rechner_jsonld(seite: dict, canonical: str) -> str:
     return f'<script type="application/ld+json">{roh}</script>'
 
 
+def quellen_block(ids) -> str:
+    """Quellenliste wie unter den Wissensartikeln (seit 22.10.2026 auch unter den
+    Rechnern). W.quelle_any findet auch Belege, die nur in src/lib/sources.ts stehen."""
+    if not ids:
+        return ""
+    rows = []
+    for sid in ids:
+        authors, title, publisher, url = W.quelle_any(sid)
+        rows.append(f'<li>{authors}: <em>{title}</em>. {publisher}. '
+                    f'<a href="{url}" rel="noopener nofollow" target="_blank">Zur Quelle</a></li>')
+    return '<div class="sources"><h2>Quellen</h2><ol>' + "".join(rows) + "</ol></div>"
+
+
 def baue(seite: dict) -> pathlib.Path:
     canonical = f"{SITE}/{seite['slug']}/"
     inhalt = (
@@ -586,6 +634,7 @@ def baue(seite: dict) -> pathlib.Path:
         f'<p class="lead">{seite["lead"]}</p>'
         f'{seite.get("vor_body", "")}'
         f'<article>{W.render_body(seite["body"])}</article>'
+        + quellen_block(seite.get("quellen"))
         + (presse_bilder() if seite["slug"] == "presse" else "")
         +
         '<div class="box"><h2>Rhythmus öffnen</h2>'
