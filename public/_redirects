@@ -21,4 +21,31 @@
 /periode-berechnen       /periode-berechnen/index.html       200
 /presse                  /presse/index.html                  200
 
-/*  /index.html  200
+# App-Routen (src/App.tsx) einzeln statt "/*": Bis 22.10.2026 bekam jede
+# erfundene Adresse 200 und die App-Huelle, das wertet Google als Soft-404.
+# Neue Route in App.tsx => hier eintragen, sonst liefert sie 404.
+# /kalender, /woche und /uebernehmen sind alte Adressen, die die App umleitet.
+/                /index.html   200
+/index.html      /index.html   200
+/zyklus          /index.html   200
+/zyklus/*        /index.html   200
+/experimente     /index.html   200
+/ernaehrung      /index.html   200
+/supplemente     /index.html   200
+/themen          /index.html   200
+/themen/*        /index.html   200
+/sport           /index.html   200
+/profil          /index.html   200
+/profil/*        /index.html   200
+/einstellungen   /index.html   200
+/rezept/*        /index.html   200
+/datenschutz     /index.html   200
+/hilfe           /index.html   200
+/impressum       /index.html   200
+/partner         /index.html   200
+/kalender        /index.html   200
+/woche           /index.html   200
+/uebernehmen     /index.html   200
+
+# Alles andere: echte Fehlerseite mit Status 404.
+/*  /404.html  404
