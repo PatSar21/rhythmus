@@ -10,7 +10,7 @@ import type { Language } from "./types";
  * ersetzen.
  */
 
-export const NEU_VERSION = "1.8.2";
+export const NEU_VERSION = "1.8.3";
 export const NEU_KEY = "rhythmus:neuGesehen";
 
 export interface NeuEintrag {
@@ -23,30 +23,30 @@ export interface NeuEintrag {
 
 export const NEUIGKEITEN: NeuEintrag[] = [
   {
-    id: "ohne-periode",
-    ziel: "/einstellungen",
+    id: "partner",
+    ziel: "/zyklus/teilen",
     text: {
-      de: ["Auch ohne Periode", "Nach der Menopause oder ohne Blutung läuft Rhythmus ohne Zyklusrechnung. Einstellungen → Zyklus."],
-      en: ["Without periods too", "After menopause or without bleeding, Rhythmus runs without a cycle calculation. Settings → Cycle."],
-      es: ["También sin regla", "Tras la menopausia o sin sangrado, Rhythmus funciona sin cálculo del ciclo. Ajustes → Ciclo."],
+      de: ["Mit deinem Partner teilen", "Ein Link zeigt genau das, was du auswählst. Ohne Konto, die Angaben stecken nur im Link."],
+      en: ["Share with your partner", "A link shows exactly what you choose. No account, the details are only in the link."],
+      es: ["Compartir con tu pareja", "Un enlace muestra justo lo que elijas. Sin cuenta, los datos solo van en el enlace."],
     },
   },
   {
-    id: "menopause-artikel",
-    ziel: "/themen/nach-der-menopause",
+    id: "monats-experiment",
+    ziel: "/experimente",
     text: {
-      de: ["Sechs Artikel zur Menopause", "Hormontherapie, Hitzewallungen ohne Hormone, Knochen, frühe Menopause und mehr, mit Quellen."],
-      en: ["Six articles on menopause", "Hormone therapy, hot flushes without hormones, bones, early menopause and more, with sources."],
-      es: ["Seis artículos sobre la menopausia", "Terapia hormonal, sofocos sin hormonas, huesos, menopausia precoz y más, con fuentes."],
+      de: ["Experiment des Monats", "Alle prüfen dieselbe Frage. Dein Ergebnis kannst du anonym beitragen."],
+      en: ["Experiment of the month", "Everyone tests the same question. You can add your result anonymously."],
+      es: ["Experimento del mes", "Todas comprueban la misma pregunta. Puedes aportar tu resultado de forma anónima."],
     },
   },
   {
-    id: "methodik",
-    ziel: "/themen/wie-wir-studien-bewerten",
+    id: "gefragt",
+    ziel: "/themen",
     text: {
-      de: ["Wie wir Studien bewerten", "Bei jeder Einstufung steht jetzt, warum, mit Studientyp und Zahl der Frauen je Quelle."],
-      en: ["How we rate studies", "Every rating now says why, with the study type and number of women for each source."],
-      es: ["Cómo valoramos los estudios", "Cada valoración dice ahora por qué, con el tipo de estudio y el número de mujeres de cada fuente."],
+      de: ["Frag uns etwas", "Unter „Wissen“ schickst du uns Fragen. Häufige werden zu Artikeln mit Quellen."],
+      en: ["Ask us something", "Under “Knowledge” you can send us questions. Common ones become articles with sources."],
+      es: ["Pregúntanos", "En «Conocimiento» puedes enviarnos preguntas. Las frecuentes se convierten en artículos con fuentes."],
     },
   },
 ];
@@ -58,7 +58,7 @@ export const NEU_UI: Record<Language, { titel: string; weg: string; rueck: strin
 };
 
 /** Ab diesem Tag gestartete Nutzerinnen kennen die Neuerungen schon aus dem Start. */
-export const NEU_AB = "2026-10-21";
+export const NEU_AB = "2026-10-22";
 
 /** `seit` = Beginn der lokalen Sitzung (ISO). Wer nach NEU_AB anfing, sieht die Karte nicht. */
 export function neuZeigen(seit?: string | null): boolean {
