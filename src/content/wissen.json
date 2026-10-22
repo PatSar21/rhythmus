@@ -425,6 +425,30 @@
    "Impact of exercise modalities on bone health: a meta-analysis of aerobic, resistance, and combined training on bone mineral density in postmenopausal women",
    "Archives of Osteoporosis 20(1), 105",
    "https://pubmed.ncbi.nlm.nih.gov/40715912/"
+  ],
+  "kanellakis2023": [
+   "Kanellakis, S., Skoufas, E., Simitsopoulou, E. et al. (2023)",
+   "Changes in body weight and body composition during the menstrual cycle",
+   "American Journal of Human Biology 35(11), e23951",
+   "https://pubmed.ncbi.nlm.nih.gov/37395124/"
+  ],
+  "rael2021": [
+   "Rael, B., Romero-Parra, N., Alfaro-Magallanes, V. M. et al. (2021)",
+   "Body Composition Over the Menstrual and Oral Contraceptive Cycle in Trained Females",
+   "International Journal of Sports Physiology and Performance 16(3), 375&ndash;381",
+   "https://pubmed.ncbi.nlm.nih.gov/33004685/"
+  ],
+  "steinbrueggemann2025": [
+   "Stein-Brüggemann, D., Schultz, L., Kiefer, K. M. et al. (2025)",
+   "Are Body Composition Estimates Affected by the Menstrual Cycle in Females With or Without Hormonal Contraception? A Case-Control Study",
+   "European Journal of Sport Science 25(5), e12283",
+   "https://pubmed.ncbi.nlm.nih.gov/40254779/"
+  ],
+  "takano2026": [
+   "Takano, Y., Shirai, T., Tanaka, Y. et al. (2026)",
+   "The difference between subjective symptoms and objective symptom of edema during the menstrual cycle",
+   "Scientific Reports 16(1), 25009",
+   "https://pubmed.ncbi.nlm.nih.gov/42225881/"
   ]
  },
  "articles": [
@@ -2536,9 +2560,13 @@
    "slug": "wassereinlagerungen-vor-der-periode",
    "title": "Vor der Periode zugenommen? Meistens ist es Wasser",
    "meta_title": "Vor der Periode zugenommen? Wassereinlagerungen erklärt",
-   "description": "Nimmt man vor der Periode zu? Meist ist es Wasser, kein Fett. Warum sich in der zweiten Zyklushälfte Wasser einlagert und wie du trotzdem sinnvoll misst.",
-   "lead": "Du trainierst seit Wochen sauber, isst wie geplant – und dann steht in der Woche vor der Periode auf einmal ein Kilo mehr auf der Waage. Das ist der Moment, in dem erfahrungsgemäß die meisten aufhören. Dabei sagt die Zahl etwas anderes, als sie zu sagen scheint.",
+   "description": "Nimmt man vor der Periode zu? Messstudien finden im Schnitt höchstens ein halbes Kilo, und das ist Wasser. Wann es am höchsten ist und an welchem Tag sich das Wiegen lohnt.",
+   "lead": "Du trainierst seit Wochen sauber und isst wie geplant. Dann steht rund um die Periode auf einmal ein Kilo mehr auf der Waage. Das ist der Moment, in dem erfahrungsgemäß die meisten aufhören. Dabei sagt die Zahl etwas anderes, als sie zu sagen scheint.",
    "sources": [
+    "kanellakis2023",
+    "rael2021",
+    "steinbrueggemann2025",
+    "takano2026",
     "clevelandLuteal",
     "acogCycle"
    ],
@@ -2549,15 +2577,31 @@
     ],
     [
      "p",
-     "Nach dem Eisprung beginnt die Lutealphase. Progesteron steigt an und bestimmt die zweite Zyklushälfte, bis kurz vor der Periode beide Hormone wieder abfallen. In diese Phase fallen die Beschwerden, die viele als prämenstruelles Syndrom kennen: Spannungsgefühl, Blähbauch, Brustspannen, Stimmungsschwankungen – und eben ein verändertes Körpergewicht."
+     "Nach dem Eisprung beginnt die Lutealphase. Progesteron steigt an und bestimmt die zweite Zyklushälfte, bis kurz vor der Periode beide Hormone wieder abfallen. In diese Phase fallen die Beschwerden, die viele als prämenstruelles Syndrom kennen: Spannungsgefühl, Blähbauch, Brustspannen, Stimmungsschwankungen und eben ein verändertes Körpergewicht."
     ],
     [
      "p",
-     "Der Körper hält in dieser Zeit vermehrt Wasser zurück. Auf der Waage sieht das aus wie eine Zunahme. Am Körperfett hat sich in dieser Woche nichts geändert; dafür wäre ein erheblicher Energieüberschuss nötig, den ein paar Tage schlicht nicht hergeben."
+     "Der Körper hält in dieser Zeit vermehrt Wasser zurück. Auf der Waage sieht das aus wie eine Zunahme. Am Körperfett hat sich in dieser Woche nichts geändert. Dafür wäre ein erheblicher Energieüberschuss nötig, und den geben ein paar Tage schlicht nicht her."
+    ],
+    [
+     "h2",
+     "Wie viel es ist und wann"
+    ],
+    [
+     "p",
+     "Gemessen ist es meist weniger, als es sich anfühlt. In einer Studie von 2023 wurden 42 Frauen über einen Zyklus zweimal pro Woche gewogen und per Bioimpedanz gemessen. Keine nahm Medikamente, die Zyklus oder Wasserhaushalt beeinflussen. Am leichtesten waren die Frauen in der Woche nach Periodenbeginn, im Schnitt 0,45 kg leichter als am ersten Tag der Periode. Danach stieg das Gewicht langsam wieder an. Der Unterschied ging auf Wasser außerhalb der Zellen zurück. Hautfalten und fast alle Umfänge blieben gleich."
+    ],
+    [
+     "p",
+     "Drei weitere Studien von 2021 bis 2026 fanden über den Zyklus gar keinen messbaren Unterschied. Bei 52 trainierten Frauen änderten sich weder Gewicht noch Körperwasser. Bei 36 Frauen mit und ohne hormonelle Verhütung blieb die Körperzusammensetzung in drei verschiedenen Messverfahren gleich. Und bei 29 Studentinnen blieben Gewicht und Gesamtkörperwasser ebenfalls gleich. Nur im Rumpf und im rechten Arm war in der zweiten Zyklushälfte etwas mehr Wasser."
+    ],
+    [
+     "p",
+     "Die letzte dieser Studien erklärt auch, warum sich das oft stärker anfühlt, als die Waage zeigt. Wo und wann sich die Frauen geschwollen fühlten, passte nicht zu dem, was gemessen wurde. Am häufigsten nannten sie die Unterschenkel."
     ],
     [
      "warn",
-     "Wie stark das ausfällt, ist von Frau zu Frau sehr unterschiedlich – und die genaue Menge lässt sich nicht seriös als feste Zahl angeben. Manche merken nichts, andere sehen deutliche Ausschläge. Beides ist unauffällig."
+     "Das sind Mittelwerte aus kleinen Studien über jeweils einen Zyklus. Wie stark es bei dir ausfällt, kann davon abweichen: Manche merken nichts, andere sehen deutliche Ausschläge. Beides ist unauffällig. Eine feste Zahl, die für alle gilt, gibt es nicht."
     ],
     [
      "h2",
@@ -2565,7 +2609,7 @@
     ],
     [
      "p",
-     "Das eigentliche Problem ist nicht das Wasser, sondern die Deutung. Wer die Zahl für ein Urteil über das eigene Training hält, zieht in genau dieser Woche die falschen Schlüsse: Die Kalorien werden gekürzt, das Training verschärft, oder das Vorhaben wird ganz abgebrochen."
+     "Das eigentliche Problem ist die Deutung. Wer die Zahl für ein Urteil über das eigene Training hält, zieht in genau dieser Woche die falschen Schlüsse: Die Kalorien werden gekürzt, das Training verschärft, oder das Vorhaben wird ganz abgebrochen."
     ],
     [
      "h2",
@@ -2574,11 +2618,19 @@
     [
      "ul",
      [
-      "<strong>Zyklus mit Zyklus vergleichen, nicht Woche mit Woche.</strong> Nimm immer dieselbe Stelle im Zyklus – etwa den dritten Tag nach Periodenbeginn. Nur so vergleichst du Gleiches mit Gleichem.",
-      "<strong>In der Woche vor der Periode die Waage stehen lassen.</strong> Sie liefert dort keine brauchbare Information, kostet aber Motivation.",
+      "<strong>Immer am selben Zyklustag wiegen.</strong> In der Studie von 2023 lag das Gewicht etwa eine Woche nach Periodenbeginn am niedrigsten. Ein fester Tag in dieser Woche macht die Werte von Zyklus zu Zyklus vergleichbar.",
+      "<strong>Rund um den Periodenbeginn sagt die Waage am wenigsten.</strong> Dort lag das Gewicht in derselben Studie am höchsten. Eine Zahl aus diesen Tagen kostet eher Motivation, als dass sie etwas zeigt.",
       "<strong>Mehrere Kennzahlen nutzen.</strong> Kraftwerte, Umfänge, Schlaf und Energielevel zusammen zeichnen ein verlässlicheres Bild als eine einzelne Zahl.",
-      "<strong>Über Monate schauen, nicht über Tage.</strong> Körperzusammensetzung verändert sich langsam. Ein Trend über drei Zyklen sagt etwas, ein Ausschlag über drei Tage nicht."
+      "<strong>Über Monate schauen.</strong> Körperzusammensetzung verändert sich langsam. Ein Trend über drei Zyklen sagt etwas, ein Ausschlag über drei Tage nicht."
      ]
+    ],
+    [
+     "h2",
+     "Wann es kein Wasser aus dem Zyklus ist"
+    ],
+    [
+     "p",
+     "Wasser aus dem Zyklus kommt und geht. In der Messstudie war das Gewicht eine Woche nach Periodenbeginn wieder unten. Steigt dein Wert am selben Zyklustag über mehrere Zyklen hinweg, ist das kein Zykluswasser mehr. Der Vergleich über Zyklen zeigt so etwas früher und klarer als jede Zahl von einem einzelnen Morgen."
     ],
     [
      "h2",
@@ -2586,25 +2638,25 @@
     ],
     [
      "p",
-     "Die App trägt deine Einträge über die Zyklen hinweg zusammen, statt Tageswerte gegeneinander zu stellen. Der tägliche Energie-Check-in ist dabei bewusst kein Gewichtsfeld: Wie du dich fühlst, steuert das Training – nicht, was die Waage an einem einzelnen Morgen anzeigt."
+     "Die App trägt deine Einträge über die Zyklen hinweg zusammen und stellt keine Tageswerte gegeneinander. Der tägliche Energie-Check-in ist bewusst kein Gewichtsfeld: Wie du dich fühlst, steuert das Training. Was die Waage an einem einzelnen Morgen anzeigt, tut das nicht."
     ],
     [
      "warn",
-     "Wenn Beschwerden vor der Periode dich regelmäßig stark einschränken, gehört das in ärztliche Abklärung. Ausgeprägte prämenstruelle Beschwerden sind behandelbar und nichts, was man aushalten muss."
+     "Wenn Beschwerden vor der Periode dich regelmäßig stark einschränken, gehört das in ärztliche Abklärung. Ausgeprägte prämenstruelle Beschwerden sind behandelbar, aushalten musst du sie nicht."
     ]
    ],
    "thema": "zyklus",
    "updated": [
-    "2026-09-28",
-    "September 2026"
+    "2026-10-22",
+    "Oktober 2026"
    ],
    "i18n": {
     "en": {
      "slug": "water-retention-before-your-period",
      "title": "Gained weight before your period? It's usually water",
      "meta_title": "Weight gain before your period: water, not fat – what's behind it",
-     "description": "In the week before your period the scales suddenly show more, even though nothing about your training has changed. Why that's normal and how to measure sensibly.",
-     "lead": "You've been training consistently for weeks, eating as planned – and then in the week before your period there's suddenly an extra kilo on the scales. In our experience, that's the moment most people give up. Yet the number says something different from what it seems to say.",
+     "description": "Do you gain weight before your period? Studies that measure it find half a kilo at most on average, and it's water. When it peaks and which day is worth weighing on.",
+     "lead": "You've been training consistently for weeks and eating as planned. Then, around your period, there's suddenly an extra kilo on the scales. In our experience, that's the moment most people give up. Yet the number says something different from what it seems to say.",
      "body": [
       [
        "h2",
@@ -2612,15 +2664,31 @@
       ],
       [
        "p",
-       "After ovulation, the luteal phase begins. Progesterone rises and shapes the second half of the cycle until, shortly before the period, both hormones fall again. This phase brings the symptoms many know as premenstrual syndrome: tension, bloating, breast tenderness, mood swings – and a change in body weight."
+       "After ovulation, the luteal phase begins. Progesterone rises and shapes the second half of the cycle until, shortly before the period, both hormones fall again. This phase brings the symptoms many know as premenstrual syndrome: tension, bloating, breast tenderness, mood swings and a change in body weight."
       ],
       [
        "p",
-       "During this time the body holds on to more water. On the scales, that looks like weight gain. Your body fat hasn't changed that week; that would take a considerable energy surplus, which a few days simply can't produce."
+       "During this time the body holds on to more water. On the scales, that looks like weight gain. Your body fat hasn't changed that week. That would take a considerable energy surplus, and a few days simply can't produce one."
+      ],
+      [
+       "h2",
+       "How much it is and when"
+      ],
+      [
+       "p",
+       "Measured, it's usually less than it feels. In a 2023 study, 42 women were weighed twice a week over one cycle and measured with bioimpedance. None took medication that affects the cycle or fluid balance. The women were lightest in the week after their period started, on average 0.45 kg lighter than on the first day of the period. After that, weight slowly rose again. The difference came from water outside the cells. Skinfolds and almost all circumferences stayed the same."
+      ],
+      [
+       "p",
+       "Three further studies from 2021 to 2026 found no measurable difference across the cycle at all. In 52 trained women, neither weight nor body water changed. In 36 women with and without hormonal contraception, body composition stayed the same with three different measuring methods. And in 29 students, weight and total body water stayed the same as well. Only the trunk and the right arm held slightly more water in the second half of the cycle."
+      ],
+      [
+       "p",
+       "The last of these studies also explains why it often feels stronger than the scales show. Where and when the women felt swollen didn't match what was measured. They named their lower legs most often."
       ],
       [
        "warn",
-       "How strong this is varies a lot from woman to woman – and the exact amount can't be given seriously as a fixed number. Some notice nothing, others see clear swings. Both are normal."
+       "These are averages from small studies covering one cycle each. How strong it is for you may differ: some notice nothing, others see clear swings. Both are normal. There's no fixed number that applies to everyone."
       ],
       [
        "h2",
@@ -2628,7 +2696,7 @@
       ],
       [
        "p",
-       "The real problem isn't the water but the interpretation. If you take the number as a verdict on your training, you draw the wrong conclusions in exactly that week: calories get cut, training gets harder, or the plan is dropped altogether."
+       "The real problem is the interpretation. If you take the number as a verdict on your training, you draw the wrong conclusions in exactly that week: calories get cut, training gets harder, or the plan is dropped altogether."
       ],
       [
        "h2",
@@ -2637,11 +2705,19 @@
       [
        "ul",
        [
-        "<strong>Compare cycle with cycle, not week with week.</strong> Always use the same point in the cycle – say, the third day after your period starts. Only then are you comparing like with like.",
-        "<strong>Leave the scales alone in the week before your period.</strong> They give no useful information then, but they cost motivation.",
+        "<strong>Always weigh yourself on the same cycle day.</strong> In the 2023 study, weight was lowest about a week after the period started. A fixed day in that week makes the numbers comparable from cycle to cycle.",
+        "<strong>Around the start of your period, the scales tell you the least.</strong> That's where weight was highest in the same study. A number from those days costs motivation more than it shows anything.",
         "<strong>Use several measures.</strong> Strength, measurements, sleep and energy together give a more reliable picture than a single number.",
-        "<strong>Look over months, not days.</strong> Body composition changes slowly. A trend over three cycles says something; a swing over three days doesn't."
+        "<strong>Look over months.</strong> Body composition changes slowly. A trend over three cycles says something; a swing over three days doesn't."
        ]
+      ],
+      [
+       "h2",
+       "When it isn't cycle water"
+      ],
+      [
+       "p",
+       "Water from the cycle comes and goes. In the measuring study, weight was back down a week after the period started. If your number on the same cycle day keeps rising over several cycles, it's no longer cycle water. Comparing across cycles shows that sooner and more clearly than any number from a single morning."
       ],
       [
        "h2",
@@ -2649,24 +2725,24 @@
       ],
       [
        "p",
-       "The app brings your entries together across cycles instead of setting daily values against each other. The daily energy check-in is deliberately not a weight field: how you feel steers training – not what the scales show on a single morning."
+       "The app brings your entries together across cycles and doesn't set daily values against each other. The daily energy check-in is deliberately not a weight field: how you feel steers training. What the scales show on a single morning doesn't."
       ],
       [
        "warn",
-       "If premenstrual symptoms regularly limit you a lot, get them checked by a doctor. Severe premenstrual symptoms can be treated; they're not something you just have to endure."
+       "If premenstrual symptoms regularly limit you a lot, get them checked by a doctor. Severe premenstrual symptoms can be treated; you don't have to endure them."
       ]
      ],
      "updated": [
-      "2026-09-28",
-      "September 2026"
+      "2026-10-22",
+      "October 2026"
      ]
     },
     "es": {
      "slug": "retencion-de-liquidos-antes-de-la-regla",
      "title": "¿Has ganado peso antes de la regla? Casi siempre es agua",
      "meta_title": "Subir de peso antes de la regla: agua, no grasa, y qué hay detrás",
-     "description": "En la semana antes de la regla, la báscula marca de repente más aunque tu entrenamiento no haya cambiado. Por qué es normal y cómo medir con sentido.",
-     "lead": "Llevas semanas entrenando con constancia y comiendo según lo previsto, y en la semana antes de la regla la báscula marca de pronto un kilo más. Según nuestra experiencia, es el momento en que la mayoría abandona. Sin embargo, la cifra dice algo distinto de lo que parece.",
+     "description": "¿Se sube de peso antes de la regla? Los estudios que lo miden encuentran de media medio kilo como mucho, y es agua. Cuándo llega al máximo y qué día conviene pesarse.",
+     "lead": "Llevas semanas entrenando con constancia y comiendo según lo previsto. Y alrededor de la regla la báscula marca de pronto un kilo más. Según nuestra experiencia, es el momento en que la mayoría abandona. Sin embargo, la cifra dice algo distinto de lo que parece.",
      "body": [
       [
        "h2",
@@ -2678,11 +2754,27 @@
       ],
       [
        "p",
-       "En este tiempo el cuerpo retiene más agua. En la báscula parece un aumento de peso. La grasa corporal no ha cambiado esa semana; para eso haría falta un exceso de energía considerable que unos pocos días simplemente no dan."
+       "En este tiempo el cuerpo retiene más agua. En la báscula parece un aumento de peso. La grasa corporal no ha cambiado esa semana. Para eso haría falta un exceso de energía considerable, y unos pocos días simplemente no lo dan."
+      ],
+      [
+       "h2",
+       "Cuánto es y cuándo"
+      ],
+      [
+       "p",
+       "Medido, suele ser menos de lo que parece. En un estudio de 2023 se pesó a 42 mujeres dos veces por semana durante un ciclo y se las midió con bioimpedancia. Ninguna tomaba medicamentos que influyan en el ciclo o en el equilibrio de líquidos. Las mujeres pesaban menos en la semana después de empezar la regla, de media 0,45 kg menos que el primer día de la regla. Después, el peso volvía a subir poco a poco. La diferencia se debía al agua fuera de las células. Los pliegues cutáneos y casi todos los perímetros se mantuvieron iguales."
+      ],
+      [
+       "p",
+       "Otros tres estudios de 2021 a 2026 no encontraron ninguna diferencia medible a lo largo del ciclo. En 52 mujeres entrenadas no cambiaron ni el peso ni el agua corporal. En 36 mujeres con y sin anticoncepción hormonal, la composición corporal se mantuvo igual con tres métodos de medición distintos. Y en 29 estudiantes, el peso y el agua corporal total tampoco cambiaron. Solo el tronco y el brazo derecho tenían algo más de agua en la segunda mitad del ciclo."
+      ],
+      [
+       "p",
+       "El último de estos estudios explica también por qué a menudo se nota más de lo que muestra la báscula. Dónde y cuándo se sentían hinchadas las mujeres no coincidía con lo que se midió. Lo que más mencionaban eran las pantorrillas."
       ],
       [
        "warn",
-       "La intensidad varía mucho de una mujer a otra, y la cantidad exacta no puede darse con rigor como una cifra fija. Algunas no notan nada, otras ven oscilaciones claras. Las dos cosas son normales."
+       "Son medias de estudios pequeños de un ciclo cada uno. En tu caso puede ser distinto: algunas no notan nada, otras ven oscilaciones claras. Las dos cosas son normales. No hay una cifra fija que valga para todas."
       ],
       [
        "h2",
@@ -2690,7 +2782,7 @@
       ],
       [
        "p",
-       "El problema de verdad no es el agua, sino la interpretación. Quien toma la cifra como un juicio sobre su entrenamiento saca justo esa semana las conclusiones equivocadas: recorta calorías, endurece el entrenamiento o abandona el plan."
+       "El problema de verdad es la interpretación. Quien toma la cifra como un juicio sobre su entrenamiento saca justo esa semana las conclusiones equivocadas: recorta calorías, endurece el entrenamiento o abandona el plan."
       ],
       [
        "h2",
@@ -2699,11 +2791,19 @@
       [
        "ul",
        [
-        "<strong>Comparar ciclo con ciclo, no semana con semana.</strong> Usa siempre el mismo momento del ciclo, por ejemplo el tercer día después de empezar la regla. Solo así comparas lo mismo con lo mismo.",
-        "<strong>En la semana antes de la regla, deja la báscula en paz.</strong> Ahí no da información útil, pero cuesta motivación.",
+        "<strong>Pesarte siempre el mismo día del ciclo.</strong> En el estudio de 2023, el peso era más bajo una semana después de empezar la regla, más o menos. Un día fijo de esa semana hace que los valores se puedan comparar de un ciclo a otro.",
+        "<strong>Alrededor del inicio de la regla, la báscula es lo que menos dice.</strong> Ahí estaba el peso más alto en el mismo estudio. Una cifra de esos días cuesta más motivación de lo que muestra.",
         "<strong>Usar varias medidas.</strong> La fuerza, los perímetros, el sueño y la energía juntos dan una imagen más fiable que una sola cifra.",
-        "<strong>Mirar meses, no días.</strong> La composición corporal cambia despacio. Una tendencia de tres ciclos dice algo; una oscilación de tres días, no."
+        "<strong>Mirar meses.</strong> La composición corporal cambia despacio. Una tendencia de tres ciclos dice algo; una oscilación de tres días, no."
        ]
+      ],
+      [
+       "h2",
+       "Cuándo no es agua del ciclo"
+      ],
+      [
+       "p",
+       "El agua del ciclo viene y se va. En el estudio de medición, el peso había vuelto a bajar una semana después de empezar la regla. Si tu cifra del mismo día del ciclo sigue subiendo durante varios ciclos, ya no es agua del ciclo. Comparar entre ciclos lo muestra antes y con más claridad que cualquier cifra de una sola mañana."
       ],
       [
        "h2",
@@ -2711,16 +2811,16 @@
       ],
       [
        "p",
-       "La app reúne tus anotaciones a lo largo de los ciclos en lugar de enfrentar valores diarios entre sí. El registro diario de energía no es, a propósito, un campo de peso: lo que guía el entrenamiento es cómo te encuentras, no lo que marca la báscula una mañana concreta."
+       "La app reúne tus anotaciones a lo largo de los ciclos y no enfrenta valores diarios entre sí. El registro diario de energía no es, a propósito, un campo de peso: lo que guía el entrenamiento es cómo te encuentras. Lo que marca la báscula una mañana concreta, no."
       ],
       [
        "warn",
-       "Si las molestias antes de la regla te limitan mucho con regularidad, consúltalo con una médica. Las molestias premenstruales fuertes tienen tratamiento; no son algo que haya que aguantar."
+       "Si las molestias antes de la regla te limitan mucho con regularidad, consúltalo con una médica. Las molestias premenstruales fuertes tienen tratamiento; no tienes que aguantarlas."
       ]
      ],
      "updated": [
-      "2026-09-28",
-      "septiembre de 2026"
+      "2026-10-22",
+      "octubre de 2026"
      ]
     }
    }

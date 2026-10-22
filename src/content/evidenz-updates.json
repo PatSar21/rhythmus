@@ -1,6 +1,36 @@
 {
  "updates": [
   {
+   "id": "wasser-messtag",
+   "datum": "2026-10-22",
+   "version": null,
+   "artikel": "wassereinlagerungen-vor-der-periode",
+   "quellen": [
+    "kanellakis2023",
+    "rael2021",
+    "steinbrueggemann2025",
+    "takano2026"
+   ],
+   "de": {
+    "titel": "Wassereinlagerungen: anderer Tag zum Wiegen",
+    "vorher": "Der Artikel empfahl, sich am dritten Tag nach Periodenbeginn zu wiegen, und nannte keine Größenordnung.",
+    "jetzt": "Er nennt einen festen Tag etwa eine Woche nach Periodenbeginn und beschreibt, wie viel Gewicht Messstudien im Zyklus tatsächlich finden.",
+    "warum": "Eine Studie von 2023 mit 42 Frauen fand das Gewicht am ersten Tag der Periode am höchsten und eine Woche später im Schnitt 0,45 kg niedriger. Der dritte Tag fällt also noch in die schwerere Zeit. Drei weitere Studien von 2021 bis 2026 fanden gar keinen messbaren Unterschied."
+   },
+   "en": {
+    "titel": "Water retention: a different day to weigh yourself",
+    "vorher": "The article recommended weighing yourself on the third day after your period started and gave no sense of scale.",
+    "jetzt": "It now suggests a fixed day about a week after your period starts and describes how much weight measuring studies actually find across the cycle.",
+    "warum": "A 2023 study of 42 women found weight highest on the first day of the period and 0.45 kg lower on average a week later. So the third day still falls in the heavier stretch. Three further studies from 2021 to 2026 found no measurable difference at all."
+   },
+   "es": {
+    "titel": "Retención de líquidos: otro día para pesarte",
+    "vorher": "El artículo recomendaba pesarse el tercer día después de empezar la regla y no daba ningún orden de magnitud.",
+    "jetzt": "Ahora propone un día fijo una semana después de empezar la regla, más o menos, y describe cuánto peso encuentran de verdad los estudios a lo largo del ciclo.",
+    "warum": "Un estudio de 2023 con 42 mujeres encontró el peso más alto el primer día de la regla y, de media, 0,45 kg menos una semana después. El tercer día cae todavía en la etapa de más peso. Otros tres estudios de 2021 a 2026 no encontraron ninguna diferencia medible."
+   }
+  },
+  {
    "id": "training-phase-anweisungen",
    "datum": "2026-09-28",
    "version": "1.6.0",
