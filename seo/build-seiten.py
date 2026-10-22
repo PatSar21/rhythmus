@@ -5,6 +5,7 @@ Aufruf:  python3 seo/build-seiten.py
 Ergebnis: public/zyklus-app-ohne-konto/index.html
           public/eisprung-berechnen/index.html
           public/periode-berechnen/index.html
+          public/404.html (Fehlerseite, siehe baue_404)
 
 Warum diese beiden und warum nicht unter /wissen: Sie bedienen eine andere
 Absicht als ein Artikel.
@@ -27,6 +28,7 @@ Damit beide erreichbar bleiben, muessen ihre Pfade in `vite.config.ts` in
 `public/_redirects` vor der SPA-Regel. Sonst liefert die App-Huelle sie aus.
 """
 import importlib.util
+import json
 import pathlib
 
 HERE = pathlib.Path(__file__).resolve().parent
@@ -256,7 +258,7 @@ RECHNER_BODY = [
 RECHNER = {
     "slug": "eisprung-berechnen",
     "kicker": "Rechner",
-    "title": "Eisprung berechnen",
+    "title": "Eisprungrechner: Eisprung berechnen",
     "meta_title": "Eisprungrechner: Eisprung berechnen, rückwärts statt Tag 14",
     "description": "Eisprung und fruchtbares Fenster berechnen – vom Beginn der nächsten "
     "Periode rückwärts statt starr ab Tag 14. Kostenlos, ohne Konto, Eingaben bleiben im Browser.",
@@ -420,9 +422,9 @@ PERIODE_BODY = [
 PERIODE = {
     "slug": "periode-berechnen",
     "kicker": "Rechner",
-    "title": "Zyklusrechner: nächste Periode berechnen",
-    "meta_title": "Zyklusrechner: Wann kommt meine nächste Periode?",
-    "description": "Zyklusrechner für die nächste Periode, aus deinen eigenen Zyklen: mit Spanne statt "
+    "title": "Periodenrechner: nächste Periode berechnen",
+    "meta_title": "Periodenrechner & Zyklusrechner: Wann kommt meine Periode?",
+    "description": "Periodenrechner und Zyklusrechner für die nächste Periode, aus deinen eigenen Zyklen: mit Spanne statt "
     "Stichtag, die Rechnung offen erklärt. Kostenlos, ohne Konto, Eingaben bleiben im Browser.",
     "lead": "Trag die Beginne deiner letzten Perioden ein. Der Rechner zeigt dir, in welchem "
     "Zeitraum die nächste wahrscheinlich beginnt, gerechnet aus deinen eigenen Zyklen statt "
@@ -542,6 +544,40 @@ PRESSE = {
 }
 
 
+def rechner_jsonld(seite: dict, canonical: str) -> str:
+    """Schema.org fuer die Rechner: eine kostenlose Web-Anwendung plus Brotkrumen.
+    Ein Rich Result ist damit nicht garantiert (dafuer verlangt Google Bewertungen),
+    aber Google muss nicht raten, dass hier ein Werkzeug und kein Artikel steht.
+    json.dumps statt W.esc: In JSON sind HTML-Entitaeten falsch."""
+    data = {
+        "@context": "https://schema.org",
+        "@graph": [
+            {
+                "@type": "WebApplication",
+                "name": seite["title"],
+                "description": seite["description"],
+                "url": canonical,
+                "inLanguage": "de-DE",
+                "applicationCategory": "HealthApplication",
+                "operatingSystem": "Alle (läuft im Browser)",
+                "isAccessibleForFree": True,
+                "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"},
+                "publisher": {"@type": "Organization", "name": "Rhythmus", "url": SITE},
+            },
+            {
+                "@type": "BreadcrumbList",
+                "itemListElement": [
+                    {"@type": "ListItem", "position": 1, "name": "Rhythmus", "item": f"{SITE}/"},
+                    {"@type": "ListItem", "position": 2, "name": "Wissen", "item": f"{SITE}/wissen/"},
+                    {"@type": "ListItem", "position": 3, "name": seite["title"], "item": canonical},
+                ],
+            },
+        ],
+    }
+    roh = json.dumps(data, ensure_ascii=False).replace("</", "<\\/")
+    return f'<script type="application/ld+json">{roh}</script>'
+
+
 def baue(seite: dict) -> pathlib.Path:
     canonical = f"{SITE}/{seite['slug']}/"
     inhalt = (
@@ -566,7 +602,7 @@ def baue(seite: dict) -> pathlib.Path:
         og_type="website",
         site=SITE,
         css=W.CSS + seite.get("extra_css", ""),
-        jsonld="",
+        jsonld=rechner_jsonld(seite, canonical) if seite["kicker"] == "Rechner" else "",
         content=inhalt,
     )
     if seite.get("js"):
@@ -580,9 +616,44 @@ def baue(seite: dict) -> pathlib.Path:
     return ziel
 
 
+def baue_404() -> pathlib.Path:
+    """Fehlerseite fuer Adressen, die es nicht gibt (seit 22.10.2026).
+    Vorher beantwortete die SPA-Regel JEDEN Pfad mit 200 und der App-Huelle.
+    Google wertet das als Soft-404. Jetzt kennt _redirects die App-Routen
+    einzeln und schickt den Rest mit Status 404 hierher. Keine Canonical-Angabe:
+    Diese Seite hat keine eigene Adresse."""
+    inhalt = (
+        '<div class="kicker">Fehler 404</div>'
+        "<h1>Diese Seite gibt es nicht</h1>"
+        '<p class="lead">Vielleicht hat sich ein Tippfehler eingeschlichen, oder die Seite ist '
+        "umgezogen. Hier geht es weiter:</p>"
+        '<div class="box"><h2>Rhythmus öffnen</h2>'
+        "<p>Zyklus, Training und Ernährung in einer App. Kostenlos, werbefrei, ohne Konto.</p>"
+        '<a class="cta" href="/">Zur Startseite</a></div>'
+        '<a class="back" href="/wissen/">← Zum Wissensbereich</a>'
+    )
+    html = W.SHELL.format(
+        meta_title="Seite nicht gefunden – Rhythmus",
+        description="Diese Adresse gibt es bei Rhythmus nicht.",
+        canonical=f"{SITE}/",
+        og_title="Seite nicht gefunden",
+        og_type="website",
+        site=SITE,
+        css=W.CSS,
+        jsonld="",
+        content=inhalt,
+    )
+    html = html.replace(f'<link rel="canonical" href="{SITE}/">\n',
+                        '<meta name="robots" content="noindex">\n', 1)
+    ziel = PUBLIC / "404.html"
+    ziel.write_text(html, encoding="utf-8")
+    return ziel
+
+
 def main() -> None:
     for seite in (OHNE_KONTO, RECHNER, PERIODE, PRESSE):
         print(baue(seite))
+    print(baue_404())
 
 
 if __name__ == "__main__":

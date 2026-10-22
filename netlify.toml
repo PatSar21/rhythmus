@@ -47,7 +47,10 @@
   to = "/es/conocimiento/:splat/index.html"
   status = 200
 
+# Die App-Routen stehen einzeln in public/_redirects (seit 22.10.2026), der
+# Rest bekommt dort 404. Hier keine SPA-Regel mehr, sonst kaeme die
+# Soft-404-Antwort ueber diese Datei zurueck.
 [[redirects]]
   from = "/*"
-  to = "/index.html"
-  status = 200
+  to = "/404.html"
+  status = 404

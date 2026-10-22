@@ -265,3 +265,15 @@ Quellen unter `sources` ergänzen, dann `python3 seo/build-wissen.py`, Sitemap-
 Eintrag mit Schrägstrich. `src/lib/wissen.test.ts` prüft Quellen, Themen und
 dass Verweise zwischen Artikeln auf existierende Artikel zeigen.
 `thema` ist eines von `koerper`, `zyklus`, `lebensphasen`, `training`, `rhythmus`.
+
+## Echte 404 statt SPA-Fallback (22.10.2026)
+
+`public/_redirects` schickt nicht mehr jede Adresse auf `/index.html`, sondern
+nur die App-Routen aus `src/App.tsx`, einzeln aufgezählt. Alles andere bekommt
+`/404.html` mit Status 404 (gebaut von `baue_404()` in `build-seiten.py`).
+Vorher war jede erfundene Adresse ein 200 mit App-Hülle, also ein Soft-404.
+**Neue Route in `App.tsx` ⇒ auch in `_redirects` eintragen**, sonst liefert
+Netlify für einen direkten Aufruf (Lesezeichen, geteilter Link) die
+Fehlerseite. Innerhalb der App merkt man davon nichts, weil der Router ohne
+Serveranfrage navigiert. Live geprüft: App-Routen mit und ohne Schrägstrich
+200, Dateien (robots, sitemap, sw.js, Verifizierung) 200, `/gibtsnicht` 404.
