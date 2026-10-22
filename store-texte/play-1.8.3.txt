@@ -1,0 +1,53 @@
+================================================================================
+PLAY STORE — Version 1.8.3 (versionCode 53)            Stand: 22.10.2026
+================================================================================
+
+BUNDLE
+  Datei:       ~/Desktop/Rhythmus-1.8.3-code53.aab   (16.477.945 Bytes)
+  Version:     versionName 1.8.3, versionCode 53
+  Signatur:    mit android/rhythmus-upload.jks, jarsigner bestätigt
+  Web-Bundle:  index-CnUsUXVZ.js, identisch mit iOS und Web
+
+LAGE BEI PLAY (öffentliche Store-Seite am 22.10.2026)
+  live        1.8.2 (code 52)
+  Vor dem Hochladen im App-Bundle-Explorer prüfen, dass 53 noch frei ist.
+  Der Text beschreibt nur, was nach 1.8.2 kam.
+
+DATENSICHERHEIT  Neu ist eine freiwillige anonyme Übertragung (Experiment des
+  Monats: nur „ja/nein/unklar“, ohne Kennung). Im Formular „Datensicherheit“
+  prüfen, ob die Angaben dazu passen; siehe Datenschutzerklärung Abschnitt 4a.
+
+RELEASENAME  (max. 50 Zeichen, 44 gezählt)
+
+  1.8.3 (53) Partner teilen, Monats-Experiment
+
+================================================================================
+VERSIONSHINWEISE — max. 500 Zeichen je Sprache
+Gezählt am 22.10.2026: de-DE 464, en-US 454, es-ES 482 Zeichen.
+================================================================================
+
+--- de-DE ---
+
+Neu: Teile deinen Zyklus mit deinem Partner. Unter „Zyklus“ erstellst du einen Link, der genau das zeigt, was du auswählst, mit Ablaufdatum. Kein Konto, die Angaben stecken nur im Link.
+
+Neu bei den Experimenten: das Experiment des Monats. Alle prüfen dieselbe Frage, und wer möchte, trägt das eigene Ergebnis anonym bei. Ein Gesamtbild zeigen wir erst ab 30 Ergebnissen.
+
+Unter „Wissen“ kannst du uns jetzt Fragen schicken. Häufige werden zu Artikeln mit Quellen.
+
+
+--- en-US ---
+
+New: share your cycle with your partner. Under “Cycle” you create a link that shows exactly what you choose, with an expiry date. No account, the details are only in the link.
+
+New in experiments: the experiment of the month. Everyone tests the same question, and if you like, you can add your result anonymously. We only show an overall picture from 30 results.
+
+Under “Knowledge” you can now send us questions. Common ones become articles with sources.
+
+
+--- es-ES ---
+
+Nuevo: comparte tu ciclo con tu pareja. En «Ciclo» creas un enlace que muestra justo lo que elijas, con fecha de caducidad. Sin cuenta, los datos solo van en el enlace.
+
+Nuevo en los experimentos: el experimento del mes. Todas comprueban la misma pregunta y, si quieres, puedes aportar tu resultado de forma anónima. Solo mostramos una imagen general a partir de 30 resultados.
+
+En «Conocimiento» ya puedes enviarnos preguntas. Las frecuentes se convierten en artículos con fuentes.

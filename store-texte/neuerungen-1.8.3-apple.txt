@@ -1,0 +1,65 @@
+================================================================================
+APP STORE — Version 1.8.3 (Build 41)                   Stand: 22.10.2026
+================================================================================
+
+BUILD
+  IPA:     ~/Desktop/Rhythmus-1.8.3-build41.ipa   (15.588.981 Bytes)
+  Archiv:  Xcode → Window → Organizer → „Rhythmus 1.8.3 (41)“
+           → Distribute App → App Store Connect → Upload
+           (oder die IPA mit Transporter hochladen)
+  Signatur: Apple Distribution: Patrick Sarpen (QGN239VM76)
+
+LAGE BEI APPLE
+  live        1.8.2 (seit 22.10.2026, App-Store-Abfrage am 22.10.2026)
+  neu         1.8.3 – der Text beschreibt nur, was nach 1.8.2 kam
+
+  Neue Version 1.8.3 anlegen, Build 41 zuweisen UND „Zur Prüfung einreichen“.
+
+DATENSCHUTZ-ANGABEN  Neu ist eine freiwillige anonyme Übertragung (Experiment
+  des Monats: nur „ja/nein/unklar“, ohne Kennung, nicht mit der Person
+  verknüpft). In App Store Connect unter „App-Datenschutz“ prüfen, ob die
+  Angaben noch stimmen; siehe Datenschutzerklärung Abschnitt 4a.
+
+================================================================================
+NEUERUNGEN — Feld „Neuerungen in dieser Version“
+================================================================================
+
+--- Deutsch ---
+
+Neu: Teile deinen Zyklus mit deinem Partner. Unter „Zyklus“ erstellst du einen Link, der genau das zeigt, was du auswählst, mit Ablaufdatum. Kein Konto, die Angaben stecken nur im Link.
+
+Neu bei den Experimenten: das Experiment des Monats. Alle prüfen dieselbe Frage, und wer möchte, trägt das eigene Ergebnis anonym bei. Ein Gesamtbild zeigen wir erst ab 30 Ergebnissen.
+
+Unter „Wissen“ kannst du uns jetzt Fragen schicken. Häufige werden zu Artikeln mit Quellen.
+
+
+--- Englisch (UK/US) ---
+
+New: share your cycle with your partner. Under “Cycle” you create a link that shows exactly what you choose, with an expiry date. No account, the details are only in the link.
+
+New in experiments: the experiment of the month. Everyone tests the same question, and if you like, you can add your result anonymously. We only show an overall picture from 30 results.
+
+Under “Knowledge” you can now send us questions. Common ones become articles with sources.
+
+
+--- Spanisch ---
+
+Nuevo: comparte tu ciclo con tu pareja. En «Ciclo» creas un enlace que muestra justo lo que elijas, con fecha de caducidad. Sin cuenta, los datos solo van en el enlace.
+
+Nuevo en los experimentos: el experimento del mes. Todas comprueban la misma pregunta y, si quieres, puedes aportar tu resultado de forma anónima. Solo mostramos una imagen general a partir de 30 resultados.
+
+En «Conocimiento» ya puedes enviarnos preguntas. Las frecuentes se convierten en artículos con fuentes.
+
+================================================================================
+WERBETEXT — max. 170 Zeichen, ohne neue Prüfung änderbar
+Gezählt: de 141, en 134, es 141 Zeichen.
+================================================================================
+
+--- Deutsch ---
+Neu: Zyklus mit dem Partner teilen, per Link ohne Konto, und jeden Monat ein gemeinsames Experiment. Deine Einträge bleiben auf deinem Gerät.
+
+--- Englisch ---
+New: share your cycle with your partner via a link, no account, and a shared experiment every month. Your entries stay on your device.
+
+--- Spanisch ---
+Nuevo: comparte tu ciclo con tu pareja con un enlace, sin cuenta, y cada mes un experimento común. Tus registros se quedan en tu dispositivo.
