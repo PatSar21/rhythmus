@@ -485,6 +485,24 @@
    "2023 International Olympic Committee's (IOC) consensus statement on Relative Energy Deficiency in Sport (REDs)",
    "British Journal of Sports Medicine 57(17), 1073&ndash;1097",
    "https://pubmed.ncbi.nlm.nih.gov/37752011/"
+  ],
+  "hurtova2026": [
+   "Hurtová, A., Gimunová, M. &amp; Beníčková, M. (2026)",
+   "Resting metabolic rate fluctuations across the menstrual cycle: a systematic review",
+   "Frontiers in Physiology 17, 1778735 (korrigiert 17, 1854612)",
+   "https://pubmed.ncbi.nlm.nih.gov/41971666/"
+  ],
+  "ducharme2021": [
+   "Ducharme, J. B., Fennel, Z. J., Pike, B. et al. (2021)",
+   "Comparison of resting metabolic rate prediction equations in college-aged adults",
+   "Applied Physiology, Nutrition, and Metabolism 46(7), 711&ndash;718",
+   "https://pubmed.ncbi.nlm.nih.gov/33471612/"
+  ],
+  "amarogahete2019": [
+   "Amaro-Gahete, F. J., Sanchez-Delgado, G., Alcantara, J. M. A. et al. (2019)",
+   "Congruent Validity of Resting Energy Expenditure Predictive Equations in Young Adults",
+   "Nutrients 11(2), 223",
+   "https://pubmed.ncbi.nlm.nih.gov/30678176/"
   ]
  },
  "articles": [
@@ -3699,10 +3717,14 @@
    "slug": "kalorienbedarf-frauen-berechnen",
    "title": "Kalorienbedarf berechnen: Was die Zahl kann und was nicht",
    "meta_title": "Kalorienbedarf für Frauen berechnen: Formel, Grenzen, Zyklus",
-   "description": "Wie der tägliche Kalorienbedarf berechnet wird, warum jede Formel nur eine Schätzung ist und was der Zyklus damit zu tun hat.",
-   "lead": "Jede App wirft dir eine Kalorienzahl aus, und sie klingt sehr genau. Sie ist es nicht – sie ist eine Schätzung mit erheblicher Streuung. Das zu wissen ändert, wie man mit ihr umgeht.",
+   "description": "Kalorienbedarf für Frauen berechnen: die Mifflin-St-Jeor-Formel Schritt für Schritt, ein Rechenbeispiel, wie genau sie ist und was der Zyklus am Bedarf ändert. Mit Quellen.",
+   "lead": "Jede App wirft dir eine Kalorienzahl aus, und sie klingt sehr genau. Tatsächlich ist sie eine Schätzung mit spürbarer Streuung. Wer das weiß, geht anders mit ihr um.",
    "sources": [
     "mifflin1990",
+    "amarogahete2019",
+    "ducharme2021",
+    "hurtova2026",
+    "tucker2025",
     "sims2023",
     "jaeger2017"
    ],
@@ -3713,27 +3735,39 @@
     ],
     [
      "p",
-     "Ausgangspunkt ist der Grundumsatz: der Energieverbrauch in völliger Ruhe. Die gebräuchlichste Schätzformel stammt von Mifflin und St Jeor aus dem Jahr 1990 und verrechnet Gewicht, Größe, Alter und Geschlecht. Auf diesen Wert kommt ein Faktor für deine Aktivität – heraus kommt der Tagesbedarf."
+     "Ausgangspunkt ist der Grundumsatz, also der Energieverbrauch in völliger Ruhe. Die gebräuchlichste Schätzformel stammt von Mifflin und St Jeor aus dem Jahr 1990. Sie wurde an 498 Menschen entwickelt, davon 247 Frauen, deren Ruheumsatz im Labor gemessen wurde. Für Frauen lautet sie: <strong>10 × Gewicht in kg + 6,25 × Größe in cm − 5 × Alter in Jahren − 161</strong>."
     ],
     [
      "p",
-     "Rhythmus benutzt genau diese Formel. Nicht, weil sie besonders exakt wäre, sondern weil sie unter den einfachen Schätzformeln vergleichsweise gut abschneidet und ohne Messgeräte auskommt."
+     "Auf den Grundumsatz kommt ein Faktor für deine Aktivität, heraus kommt der Tagesbedarf. Rhythmus nimmt dafür deine Trainingstage und die Intensität aus deinem Profil: 1,2 ohne Training, 1,44 bei drei moderaten Trainingstagen pro Woche, 1,75 bei sieben, höchstens 1,9 bei sehr intensivem Training. Diese Abstufung haben wir selbst festgelegt; sie deckt den üblichen Bereich solcher Faktoren ab."
     ],
     [
      "h2",
-     "Warum die Zahl nur ein Startpunkt ist"
+     "Ein Rechenbeispiel"
     ],
     [
      "p",
-     "Eine Formel mit vier Eingabewerten kann nicht abbilden, was zwischen zwei Menschen unterschiedlich ist: Muskelanteil, Schilddrüse, wie viel man sich unbewusst bewegt, wie gut man verwertet. Bei zwei Frauen mit identischen Angaben kann der tatsächliche Verbrauch mehrere hundert Kilokalorien auseinanderliegen."
+     "Eine Frau, 30 Jahre, 168 cm, 65 kg, trainiert dreimal pro Woche moderat. Grundumsatz: 650 + 1.050 − 150 − 161 = <strong>1.389 kcal</strong>. Mit dem Faktor 1,44 ergibt das einen Tagesbedarf von rund <strong>2.000 kcal</strong>."
+    ],
+    [
+     "h2",
+     "Wie genau ist die Formel?"
     ],
     [
      "p",
-     "Sinnvoll ist deshalb dieses Vorgehen: Nimm die Zahl als Ausgangspunkt, iss zwei bis drei Wochen ungefähr danach und beobachte, was passiert. Deine Beobachtung schlägt die Formel – derselbe Gedanke wie beim Training."
+     "Für normalgewichtige Frauen gehört sie zu den genauesten. Eine Studie von 2019 hat bei 132 jungen Erwachsenen 45 Schätzformeln mit dem gemessenen Ruheumsatz verglichen. Bei normalgewichtigen Frauen gehörte die Formel von Mifflin zu den beiden genauesten, bei Frauen mit Übergewicht oder Adipositas passten andere Formeln besser. Welche Formel am besten trifft, hängt also vom Körper ab."
+    ],
+    [
+     "p",
+     "Auch die beste Formel liegt daneben. In einer Studie von 2021 mit 31 Studentinnen schätzte sie den Ruheumsatz im Schnitt zu niedrig, blieb aber innerhalb der ±10 Prozent, die als klinisch annehmbar gelten. Schon diese annehmbare Abweichung ist im Beispiel oben gut 140 kcal beim Grundumsatz und rund 200 kcal beim Tagesbedarf, also irgendwo zwischen 1.800 und 2.200 kcal. Bei einzelnen Frauen kann es auch mehr sein."
+    ],
+    [
+     "p",
+     "Sinnvoll ist deshalb dieses Vorgehen: Nimm die Zahl als Ausgangspunkt, iss zwei bis drei Wochen ungefähr danach und beobachte, was passiert. Deine Beobachtung schlägt die Formel, genau wie beim Training."
     ],
     [
      "warn",
-     "Und die Waage täuscht in der zweiten Zyklushälfte. Wie du damit umgehst, steht in <a href=\"/wissen/wassereinlagerungen-vor-der-periode/\">Vor der Periode zugenommen?</a>"
+     "Und die Waage schwankt rund um die Periode. Wie du damit umgehst, steht in <a href=\"/wissen/wassereinlagerungen-vor-der-periode/\">Vor der Periode zugenommen?</a>"
     ],
     [
      "h2",
@@ -3741,11 +3775,11 @@
     ],
     [
      "p",
-     "Es gibt Hinweise auf einen leicht erhöhten Ruheumsatz in der zweiten Zyklushälfte. Die Größenordnung ist klein und die Datenlage uneinheitlich – klein genug, dass sie in der Ungenauigkeit der Formel untergeht. Wir rechnen das deshalb nicht in eine eigene Zahl um."
+     "In der zweiten Zyklushälfte steigt der Ruheumsatz leicht. Eine Übersicht von 2026 fand sieben Studien aus den Jahren 2020 bis 2025. Fünf sahen in der Lutealphase einen höheren Verbrauch, geschätzt <strong>30 bis 120 kcal am Tag</strong>, das sind etwa 3 bis 5 Prozent. Die Autorinnen schreiben selbst, dass das in den normalen Schwankungen von Tag zu Tag und in Messfehlern untergehen kann. Es ist kleiner als die Unsicherheit der Formel. Wir rechnen es deshalb nicht in eine eigene Zahl um."
     ],
     [
      "p",
-     "Praktisch relevanter ist etwas anderes: Der Appetit verändert sich über den Zyklus spürbar. Wer in der Lutealphase mehr Hunger hat, hat kein Disziplinproblem."
+     "Spürbarer ist der Appetit. Eine Meta-Analyse fand in der zweiten Zyklushälfte im Mittel 168 kcal mehr Energieaufnahme pro Tag als in der ersten. Wer in der Lutealphase mehr Hunger hat, hat kein Disziplinproblem. Mehr dazu in <a href=\"/wissen/heisshunger-vor-der-periode/\">Heißhunger im Zyklus</a>."
     ],
     [
      "h2",
@@ -3754,7 +3788,7 @@
     [
      "ul",
      [
-      "<strong>Überhaupt genug essen.</strong> Zu wenig Energie über längere Zeit hat Folgen, die weit über das Gewicht hinausgehen – siehe <a href=\"/wissen/periode-bleibt-aus-sport/\">Wenn die Periode ausbleibt</a>.",
+      "<strong>Überhaupt genug essen.</strong> Zu wenig Energie über längere Zeit hat Folgen, die weit über das Gewicht hinausgehen. Mehr dazu in <a href=\"/wissen/periode-bleibt-aus-sport/\">Wenn die Periode ausbleibt</a>.",
       "<strong>Ausreichend Protein.</strong> Für Menschen, die Kraft trainieren, liegen die Empfehlungen deutlich über dem, was allgemeine Referenzwerte für Erwachsene angeben.",
       "<strong>Regelmäßigkeit.</strong> Eine grob passende Zufuhr, die du durchhältst, schlägt eine exakt berechnete, die du nach zwei Wochen aufgibst."
      ]
@@ -3766,8 +3800,8 @@
      "slug": "calorie-needs-women",
      "title": "Calculating calorie needs: what the number can and can't do",
      "meta_title": "Calculating calorie needs for women: formula, limits, cycle",
-     "description": "How daily calorie needs are calculated, why every formula is only an estimate and what the cycle has to do with it.",
-     "lead": "Every app gives you a calorie number, and it sounds very precise. It isn't – it's an estimate with considerable spread. Knowing that changes how you use it.",
+     "description": "Calculating calorie needs for women: the Mifflin-St Jeor equation step by step, a worked example, how accurate it is and what the cycle changes. With sources.",
+     "lead": "Every app gives you a calorie number, and it sounds very precise. In fact it's an estimate with noticeable spread. Knowing that changes how you use it.",
      "body": [
       [
        "h2",
@@ -3775,27 +3809,39 @@
       ],
       [
        "p",
-       "The starting point is basal metabolic rate: energy use at complete rest. The most common estimation formula comes from Mifflin and St Jeor in 1990 and combines weight, height, age and sex. An activity factor is applied to this value – and the result is your daily need."
+       "The starting point is the basal metabolic rate, the energy you use at complete rest. The most widely used estimation formula comes from Mifflin and St Jeor in 1990. It was developed from 498 people, 247 of them women, whose resting energy expenditure was measured in the lab. For women it reads: <strong>10 × weight in kg + 6.25 × height in cm − 5 × age in years − 161</strong>."
       ],
       [
        "p",
-       "Rhythmus uses exactly this formula. Not because it's particularly exact, but because it performs comparatively well among simple estimation formulas and needs no measuring equipment."
+       "An activity factor is applied to the basal rate, giving your daily need. Rhythmus takes it from the training days and intensity in your profile: 1.2 without training, 1.44 with three moderate training days a week, 1.75 with seven, and at most 1.9 for very intense training. We set these steps ourselves; they cover the usual range of such factors."
       ],
       [
        "h2",
-       "Why the number is only a starting point"
+       "A worked example"
       ],
       [
        "p",
-       "A formula with four inputs can't capture what differs between two people: muscle mass, thyroid, how much you move without noticing, how efficiently you use food. Two women with identical details can differ in actual energy use by several hundred kilocalories."
+       "A woman, 30 years old, 168 cm, 65 kg, trains moderately three times a week. Basal rate: 650 + 1,050 − 150 − 161 = <strong>1,389 kcal</strong>. With the factor 1.44, that gives a daily need of around <strong>2,000 kcal</strong>."
+      ],
+      [
+       "h2",
+       "How accurate is the formula?"
       ],
       [
        "p",
-       "A sensible approach is therefore: take the number as a starting point, eat roughly to it for two to three weeks and watch what happens. Your observation beats the formula – the same idea as with training."
+       "For women of normal weight, it's one of the most accurate. A 2019 study compared 45 estimation formulas with the measured resting rate in 132 young adults. In women of normal weight, the Mifflin formula was one of the two most accurate; in women with overweight or obesity, other formulas fitted better. So which formula works best depends on the body."
+      ],
+      [
+       "p",
+       "Even the best formula misses. In a 2021 study of 31 female students, it underestimated the resting rate on average, but stayed within the ±10 percent that counts as clinically acceptable. Even that acceptable deviation is a good 140 kcal of basal rate in the example above, and around 200 kcal of daily need, so anywhere between 1,800 and 2,200 kcal. For individual women it can be more."
+      ],
+      [
+       "p",
+       "So this approach makes sense: take the number as a starting point, eat roughly to it for two to three weeks and watch what happens. Your observation beats the formula, just as in training."
       ],
       [
        "warn",
-       "And the scales mislead in the second half of the cycle. How to deal with that is in <a href=\"/wissen/wassereinlagerungen-vor-der-periode/\">Gained weight before your period?</a>"
+       "And the scales fluctuate around your period. How to deal with that is in <a href=\"/wissen/wassereinlagerungen-vor-der-periode/\">Gained weight before your period?</a>"
       ],
       [
        "h2",
@@ -3803,11 +3849,11 @@
       ],
       [
        "p",
-       "There are indications of a slightly higher resting metabolic rate in the second half of the cycle. The size is small and the data are inconsistent – small enough to disappear in the formula's inaccuracy. So we don't turn it into a separate number."
+       "In the second half of the cycle, the resting rate rises slightly. A 2026 review found seven studies from 2020 to 2025. Five saw higher expenditure in the luteal phase, estimated at <strong>30 to 120 kcal a day</strong>, roughly 3 to 5 percent. The authors note themselves that this may be lost in normal day-to-day variation and measurement error. It's smaller than the formula's uncertainty, so we don't turn it into a separate number."
       ],
       [
        "p",
-       "Of more practical relevance is something else: appetite noticeably changes across the cycle. If you're hungrier in the luteal phase, you don't have a discipline problem."
+       "Appetite is more noticeable. A meta-analysis found an energy intake on average 168 kcal per day higher in the second half of the cycle than in the first. If you're hungrier in the luteal phase, you don't have a discipline problem. There's more in <a href=\"/wissen/heisshunger-vor-der-periode/\">Cravings across the cycle</a>."
       ],
       [
        "h2",
@@ -3816,19 +3862,23 @@
       [
        "ul",
        [
-        "<strong>Eat enough at all.</strong> Too little energy over a long time has consequences far beyond weight – see <a href=\"/wissen/periode-bleibt-aus-sport/\">When your period stops</a>.",
+        "<strong>Eat enough at all.</strong> Too little energy over a long time has consequences far beyond weight. There's more in <a href=\"/wissen/periode-bleibt-aus-sport/\">When your period stops</a>.",
         "<strong>Enough protein.</strong> For people who strength train, recommendations are well above what general reference values for adults state.",
         "<strong>Consistency.</strong> A roughly suitable intake you can keep up beats an exactly calculated one you give up after two weeks."
        ]
       ]
+     ],
+     "updated": [
+      "2026-10-22",
+      "October 2026"
      ]
     },
     "es": {
      "slug": "calcular-calorias-mujeres",
      "title": "Calcular las calorías que necesitas: lo que la cifra puede y no puede",
      "meta_title": "Calcular las calorías para mujeres: fórmula, límites, ciclo",
-     "description": "Cómo se calculan las calorías diarias que necesitas, por qué cualquier fórmula es solo una estimación y qué tiene que ver el ciclo.",
-     "lead": "Cualquier app te da una cifra de calorías, y suena muy exacta. No lo es: es una estimación con una dispersión considerable. Saberlo cambia cómo la usas.",
+     "description": "Calcular las calorías que necesitan las mujeres: la fórmula de Mifflin-St Jeor paso a paso, un ejemplo, lo precisa que es y qué cambia el ciclo. Con fuentes.",
+     "lead": "Todas las apps te dan una cifra de calorías y suena muy exacta. En realidad es una estimación con bastante margen. Saberlo cambia cómo la usas.",
      "body": [
       [
        "h2",
@@ -3836,27 +3886,39 @@
       ],
       [
        "p",
-       "El punto de partida es el metabolismo basal: la energía que se gasta en reposo absoluto. La fórmula de estimación más habitual es la de Mifflin y St Jeor, de 1990, y combina peso, estatura, edad y sexo. A ese valor se le aplica un factor de actividad, y el resultado es la necesidad diaria."
+       "El punto de partida es el metabolismo basal, la energía que gastas en reposo total. La fórmula de estimación más usada es la de Mifflin y St Jeor, de 1990. Se desarrolló con 498 personas, 247 de ellas mujeres, cuyo gasto en reposo se midió en laboratorio. Para mujeres es: <strong>10 × peso en kg + 6,25 × altura en cm − 5 × edad en años − 161</strong>."
       ],
       [
        "p",
-       "Rhythmus usa exactamente esta fórmula. No porque sea especialmente exacta, sino porque entre las fórmulas sencillas funciona comparativamente bien y no necesita aparatos de medida."
+       "Al metabolismo basal se le aplica un factor de actividad y sale la necesidad diaria. Rhythmus lo toma de los días de entrenamiento y la intensidad de tu perfil: 1,2 sin entrenar, 1,44 con tres días moderados por semana, 1,75 con siete y como máximo 1,9 con entrenamiento muy intenso. Estos escalones los hemos fijado nosotros; cubren el rango habitual de estos factores."
       ],
       [
        "h2",
-       "Por qué la cifra es solo un punto de partida"
+       "Un ejemplo"
       ],
       [
        "p",
-       "Una fórmula con cuatro datos no puede reflejar lo que diferencia a dos personas: la proporción de músculo, la tiroides, cuánto te mueves sin darte cuenta, cómo aprovechas los alimentos. Entre dos mujeres con los mismos datos, el gasto real puede diferir en varios cientos de kilocalorías."
+       "Una mujer de 30 años, 168 cm y 65 kg entrena de forma moderada tres veces por semana. Metabolismo basal: 650 + 1.050 − 150 − 161 = <strong>1.389 kcal</strong>. Con el factor 1,44 sale una necesidad diaria de unas <strong>2.000 kcal</strong>."
+      ],
+      [
+       "h2",
+       "¿Qué precisión tiene la fórmula?"
       ],
       [
        "p",
-       "Por eso tiene sentido proceder así: toma la cifra como punto de partida, come más o menos según ella durante dos o tres semanas y observa lo que pasa. Tu observación gana a la fórmula, igual que con el entrenamiento."
+       "En mujeres con peso normal, es de las más precisas. Un estudio de 2019 comparó 45 fórmulas con el gasto en reposo medido en 132 adultos jóvenes. En mujeres con peso normal, la de Mifflin fue una de las dos más precisas; en mujeres con sobrepeso u obesidad encajaban mejor otras. Qué fórmula acierta más depende, por tanto, del cuerpo."
+      ],
+      [
+       "p",
+       "Hasta la mejor fórmula se equivoca. En un estudio de 2021 con 31 estudiantes, estimó de media un gasto en reposo demasiado bajo, aunque dentro del ±10 % que se considera clínicamente aceptable. Solo ese margen aceptable supone en el ejemplo de arriba unas 140 kcal de metabolismo basal y unas 200 kcal de necesidad diaria, es decir, entre 1.800 y 2.200 kcal. En mujeres concretas puede ser más."
+      ],
+      [
+       "p",
+       "Por eso tiene sentido hacerlo así: toma la cifra como punto de partida, come más o menos según ella durante dos o tres semanas y observa qué pasa. Tu observación gana a la fórmula, igual que en el entrenamiento."
       ],
       [
        "warn",
-       "Y la báscula engaña en la segunda mitad del ciclo. Cómo manejarlo lo explicamos en <a href=\"/wissen/wassereinlagerungen-vor-der-periode/\">¿Has ganado peso antes de la regla?</a>"
+       "Y la báscula oscila alrededor de la regla. Cómo manejarlo lo explicamos en <a href=\"/wissen/wassereinlagerungen-vor-der-periode/\">¿Has ganado peso antes de la regla?</a>"
       ],
       [
        "h2",
@@ -3864,11 +3926,11 @@
       ],
       [
        "p",
-       "Hay indicios de un metabolismo en reposo algo más alto en la segunda mitad del ciclo. La magnitud es pequeña y los datos son dispares, tan pequeña que se pierde en la imprecisión de la fórmula. Por eso no la convertimos en una cifra propia."
+       "En la segunda mitad del ciclo, el gasto en reposo sube un poco. Una revisión de 2026 encontró siete estudios de 2020 a 2025. Cinco vieron un gasto mayor en la fase lútea, estimado en <strong>30 a 120 kcal al día</strong>, alrededor de un 3 a un 5 %. Las propias autoras señalan que puede perderse en la variación normal de un día a otro y en los errores de medida. Es menos que la incertidumbre de la fórmula, así que no lo convertimos en una cifra aparte."
       ],
       [
        "p",
-       "En la práctica importa más otra cosa: el apetito cambia de forma notable a lo largo del ciclo. Si en la fase lútea tienes más hambre, no tienes un problema de disciplina."
+       "Lo que más se nota es el apetito. Un metaanálisis encontró en la segunda mitad del ciclo una ingesta de energía de media 168 kcal diarias mayor que en la primera. Si en la fase lútea tienes más hambre, no tienes un problema de disciplina. Hay más en <a href=\"/wissen/heisshunger-vor-der-periode/\">Antojos a lo largo del ciclo</a>."
       ],
       [
        "h2",
@@ -3877,14 +3939,22 @@
       [
        "ul",
        [
-        "<strong>Comer lo suficiente, para empezar.</strong> Poca energía durante mucho tiempo tiene consecuencias que van mucho más allá del peso: lo explicamos en <a href=\"/wissen/periode-bleibt-aus-sport/\">Si se te retira la regla</a>.",
+        "<strong>Comer lo suficiente, para empezar.</strong> Poca energía durante mucho tiempo tiene consecuencias que van mucho más allá del peso. Hay más en <a href=\"/wissen/periode-bleibt-aus-sport/\">Si se te retira la regla</a>.",
         "<strong>Proteína suficiente.</strong> Para quien entrena fuerza, las recomendaciones están bastante por encima de lo que indican los valores de referencia generales para adultos.",
         "<strong>Regularidad.</strong> Una ingesta más o menos adecuada que mantienes gana a una calculada al detalle que abandonas a las dos semanas."
        ]
       ]
+     ],
+     "updated": [
+      "2026-10-22",
+      "octubre de 2026"
      ]
     }
-   }
+   },
+   "updated": [
+    "2026-10-22",
+    "Oktober 2026"
+   ]
   },
   {
    "slug": "endometriose-symptome-diagnose",
