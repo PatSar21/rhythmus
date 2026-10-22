@@ -22,7 +22,13 @@ import type { Language } from "./types";
 export const MINDESTZAHL = 30;
 export const ERGEBNISSE = ["ja", "nein", "unklar"] as const;
 export type MonatsErgebnis = (typeof ERGEBNISSE)[number];
-export const API_PFAD = "/api/monats-experiment";
+/**
+ * Der Standardpfad von Netlify, kein eigener wie /api/…: Die Weiterleitung
+ * `/*` → index.html in netlify.toml greift vor eigenen Funktionspfaden (am
+ * 22.10.2026 live gesehen: /api/… lieferte die App-Seite). /.netlify/… fasst
+ * keine Weiterleitung an.
+ */
+export const API_PFAD = "/.netlify/functions/monats-experiment";
 
 export interface MonatsExperiment {
   /** Zugleich Schlüssel auf dem Server, z. B. "2026-11-koffein". */

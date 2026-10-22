@@ -1,6 +1,6 @@
 import { getStore } from "@netlify/blobs";
 import type { Config } from "@netlify/functions";
-import { API_PFAD, gesamtbild, monatsExperiment, pruefeAbgabe, zaehle } from "../../src/lib/monatsExperiment.ts";
+import { gesamtbild, monatsExperiment, pruefeAbgabe, zaehle } from "../../src/lib/monatsExperiment.ts";
 
 /**
  * Anonyme Ergebnisse des Monats-Experiments (src/lib/monatsExperiment.ts).
@@ -61,8 +61,8 @@ export default async (req: Request) => {
   return antwort(405, { fehler: "methode" }, req);
 };
 
+// Ohne `path`: erreichbar unter /.netlify/functions/monats-experiment (API_PFAD), siehe dort.
 export const config: Config = {
-  path: API_PFAD,
   method: ["GET", "POST", "OPTIONS"],
   // Grobe Bremse gegen Massenabgaben. Netlify zählt dafür selbst; wir speichern keine IP.
   rateLimit: { windowLimit: 20, windowSize: 60, aggregateBy: ["ip", "domain"] },
