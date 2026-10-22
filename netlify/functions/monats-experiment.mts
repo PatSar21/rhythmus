@@ -36,9 +36,12 @@ function gleich(a: string, b: string): boolean {
   return unterschied === 0;
 }
 
+// Leerzeichen und Zeilenumbrüche am Rand zählen nicht: Beim Einfügen in die Netlify-Oberfläche rutschen sie leicht mit.
+const internSoll = () => (Netlify.env.get("MONATS_INTERN_SCHLUESSEL") ?? "").trim();
+
 function intern(req: Request): boolean {
-  const soll = Netlify.env.get("MONATS_INTERN_SCHLUESSEL") ?? "";
-  const ist = req.headers.get("x-rhythmus-schluessel") ?? "";
+  const soll = internSoll();
+  const ist = (req.headers.get("x-rhythmus-schluessel") ?? "").trim();
   return soll.length >= 32 && gleich(ist, soll);
 }
 
@@ -67,7 +70,8 @@ export default async (req: Request) => {
     if (url.searchParams.get("intern") === "1") {
       return intern(req)
         ? antwort(200, { intern: true, zaehlung }, req, { "cache-control": "no-store" })
-        : antwort(403, { fehler: "schluessel" }, req, { "cache-control": "no-store" });
+        : // Verrät nur, ob die Variable in dieser Funktion ankommt – nie ihren Wert oder ihre Länge.
+          antwort(403, { fehler: "schluessel", eingerichtet: internSoll().length >= 32 }, req, { "cache-control": "no-store" });
     }
     return antwort(200, gesamtbild(zaehlung), req, { "cache-control": "public, max-age=300" });
   }
