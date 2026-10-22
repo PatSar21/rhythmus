@@ -10,6 +10,7 @@ import { baueListe, meineListe } from "../lib/supplementList";
 import { MYTHEN } from "../lib/mythen";
 import { AENDERUNGEN_UI, UPDATES, leseGesehen, startStandSetzen, ungesehen } from "../lib/evidenzUpdates";
 import { ARTIKEL, TEILS_DEUTSCH, THEMA_LABEL, THEMEN_REIHENFOLGE, ansicht, lesezeit, type Thema } from "../lib/wissen";
+import { FRAGE_UI, frageLink } from "../lib/rueckmeldung";
 
 /**
  * Reiter "Wissen" (Handoff v4): Suche, Themen-Chips, die eigene
@@ -98,6 +99,18 @@ export default function WissenPage() {
         <Icon name="chevron" size={18} className="chev" />
       </Link>
 
+      {/* Von euch gefragt: Fragen per Mail, keine Antworten im Einzelnen (siehe lib/rueckmeldung.ts). */}
+      <a href={frageLink(lang)} className="card supp-karte">
+        <div className="dot ic-purple">
+          <Icon name="chat" />
+        </div>
+        <div className="t">
+          <b>{FRAGE_UI[lang].titel}</b>
+          <span>{FRAGE_UI[lang].text}</span>
+        </div>
+        <Icon name="chevron" size={18} className="chev" />
+      </a>
+
       {hinweis && <div className="infobox" style={{ marginTop: 0, marginBottom: 12 }}>{hinweis}</div>}
 
       <div className="card">
@@ -112,6 +125,7 @@ export default function WissenPage() {
               <b>
                 {a.title}
                 {!a.uebersetzt && <span className="sprachmarke">DE</span>}
+                {a.gefragt && <span className="sprachmarke gefragt-marke">{FRAGE_UI[lang].marke}</span>}
               </b>
               <span>{a.description}</span>
               <em>

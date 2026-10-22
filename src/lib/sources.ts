@@ -64,7 +64,12 @@ export type SourceId =
   | "dgeEnergie"
   | "dgeFolat"
   | "dgeJod"
-  | "dgeVitaminD";
+  | "dgeVitaminD"
+  // Monats-Experimente (lib/monatsExperiment.ts), seit 22.10.2026
+  | "gardiner2023"
+  | "chang2025"
+  | "bourke2026"
+  | "wender2022";
 
 export interface Source {
   /** Autorinnen, Autoren oder Herausgeber, mit Jahr. */
@@ -346,6 +351,30 @@ export const SOURCES: Record<SourceId, Source> = {
     publisher: "DGE",
     url: "https://www.dge.de/wissenschaft/referenzwerte/vitamin-d/",
   },
+  gardiner2023: {
+    authors: "Gardiner, C., Weakley, J., Burke, L. M. et al. (2023)",
+    title: "The effect of caffeine on subsequent sleep: A systematic review and meta-analysis",
+    publisher: "Sleep Medicine Reviews 69, 101764",
+    url: "https://pubmed.ncbi.nlm.nih.gov/36870101/",
+  },
+  chang2025: {
+    authors: "Chang, Y. H., Cheng, Y. C. & Cheng, W. J. (2025)",
+    title: "Age- and dose-specific effects of caffeine on sleep: A meta-analysis of controlled crossover trials",
+    publisher: "Sleep Medicine 136, 106874",
+    url: "https://pubmed.ncbi.nlm.nih.gov/41124973/",
+  },
+  bourke2026: {
+    authors: "Bourke, M., Maddren, C. I., Sippel, F. et al. (2026)",
+    title: "Within-Person Association Between Daily Screen Use and Sleep in Youth: A Systematic Review and Meta-Analysis",
+    publisher: "JAMA Pediatrics 180(5), 500–509",
+    url: "https://pubmed.ncbi.nlm.nih.gov/41770550/",
+  },
+  wender2022: {
+    authors: "Wender, C. L. A., Manninen, M. & O'Connor, P. J. (2022)",
+    title: "The Effect of Chronic Exercise on Energy and Fatigue States: A Systematic Review and Meta-Analysis of Randomized Trials",
+    publisher: "Frontiers in Psychology 13, 907637",
+    url: "https://pubmed.ncbi.nlm.nih.gov/35726269/",
+  },
 };
 
 /** Reihenfolge der vollstaendigen Liste auf der Hilfe-Seite. */
@@ -393,6 +422,10 @@ export const ALL_SOURCE_IDS: SourceId[] = [
   "robinson2025",
   "mohammadi2022",
   "willett2019",
+  "gardiner2023",
+  "chang2025",
+  "bourke2026",
+  "wender2022",
 ];
 
 export type SourceTopic = "zyklus" | "ernaehrung" | "supplemente" | "training";

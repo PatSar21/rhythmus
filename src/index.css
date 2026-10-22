@@ -5432,3 +5432,14 @@ button.setrow2 {
   color: var(--ink);
   margin: 12px 0 14px;
 }
+
+/* „Von euch gefragt“ in der Artikelliste */
+.sprachmarke.gefragt-marke {
+  background: var(--tint-purple);
+  color: var(--purple-text);
+}
+
+/* Experiment des Monats */
+.monat-karte { border: 1.5px solid var(--tint-coral); }
+.monat-beitrag { margin-top: 12px; padding-top: 12px; border-top: 1px solid var(--line); }
+.monat-beitrag > b { display: block; font-size: 14px; color: var(--ink); margin-bottom: 4px; }

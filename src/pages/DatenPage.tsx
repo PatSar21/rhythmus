@@ -40,7 +40,8 @@ export default function DatenPage() {
 
   const artLabel: Record<NetzArt, string> = {
     lokal: t("dieses Gerät", lang),
-    app: t("App-Dateien", lang),
+    // Seit dem Monats-Experiment nicht mehr nur Dateien: auch die beiden Knöpfe dort.
+    app: "rhythmus.app",
     fremd: t("fremde Adresse", lang),
   };
 

@@ -52,6 +52,10 @@ export interface Experiment {
   /** Zyklus-Fragen: abgeschlossene Zyklen; Gewohnheit: Tage. */
   dauer: number;
   beendet?: string;
+  /** Teil des Monats-Experiments (`monatsExperiment.ts`): dessen Id. */
+  monat?: string;
+  /** Ergebnis wurde anonym eingeschickt – nur damit der Knopf nicht ein zweites Mal erscheint. */
+  beigetragen?: boolean;
 }
 
 export interface ExperimentEintrag {

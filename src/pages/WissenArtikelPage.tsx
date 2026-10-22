@@ -10,6 +10,7 @@ import { NUR_DEUTSCH, QUELLEN, THEMA_LABEL, ansicht, appZiel, artikel, lesezeit,
 import { Link } from "react-router-dom";
 import { artikelUrl, teile } from "../lib/teilen";
 import { useToast } from "../components/Toast";
+import { FRAGE_UI } from "../lib/rueckmeldung";
 
 /** Innerhalb der App vorhandene Seiten, auf die Artikel verlinken dürfen. */
 const APP_SEITEN = new Set(["/", "/hilfe", "/datenschutz", "/impressum"]);
@@ -67,6 +68,7 @@ export default function WissenArtikelPage() {
       <div className="app-body">
       <div className="artikel-eyebrow">
         {THEMA_LABEL[lang][a.thema]} · {lesezeit(a)} {t("Min", lang)}
+        {a.gefragt && ` · ${FRAGE_UI[lang].marke}`}
       </div>
       <h1 className="artikel-titel">{a.title}</h1>
       {a.updated && <div className="artikel-stand">{`${t("Aktualisiert:", lang)} ${a.updated[1]}`}</div>}

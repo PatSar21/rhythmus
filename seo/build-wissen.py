@@ -353,7 +353,7 @@ def article_jsonld(art: dict) -> str:
 
 def build_article(art: dict) -> None:
     content = (
-        '<div class="kicker">Wissen</div>'
+        '<div class="kicker">Wissen' + (" · Von euch gefragt" if art.get("gefragt") else "") + '</div>'
         f'<h1>{art["title"]}</h1>'
         f'<p class="lead">{art["lead"]}</p>'
         + (f'<p class="stand">Aktualisiert: {art["updated"][1]}</p>' if art.get("updated") else "")
@@ -447,7 +447,7 @@ def build_overview() -> None:
 SPRACHEN = {
     "en": {
         "base": "/en/knowledge/", "out": HERE.parent / "public" / "en" / "knowledge", "html": "en",
-        "locale": "en_GB", "hreflang": "en", "kicker": "Knowledge", "updated": "Updated:",
+        "locale": "en_GB", "hreflang": "en", "kicker": "Knowledge", "updated": "Updated:", "gefragt": "You asked",
         "sources": "Sources", "tosource": "View source",
         "fulllist": 'The complete list of sources is in the app under <a href="/hilfe">Help &amp; FAQ</a>.',
         "try_h": "Try Rhythmus",
@@ -460,7 +460,7 @@ SPRACHEN = {
     },
     "es": {
         "base": "/es/conocimiento/", "out": HERE.parent / "public" / "es" / "conocimiento", "html": "es",
-        "locale": "es_ES", "hreflang": "es", "kicker": "Conocimiento", "updated": "Actualizado:",
+        "locale": "es_ES", "hreflang": "es", "kicker": "Conocimiento", "updated": "Actualizado:", "gefragt": "Lo preguntasteis",
         "sources": "Fuentes", "tosource": "Ver fuente",
         "fulllist": 'La lista completa de fuentes está en la app, en <a href="/hilfe">Ayuda y preguntas frecuentes</a>.',
         "try_h": "Prueba Rhythmus",
@@ -580,7 +580,7 @@ def build_article_i18n(art: dict, lang: str) -> None:
     f = art["i18n"][lang]
     body = links_umbiegen(render_body([tuple(b) for b in f["body"]]), lang)
     content = (
-        f'<div class="kicker">{L["kicker"]}</div>'
+        f'<div class="kicker">{L["kicker"]}' + (f' · {L["gefragt"]}' if art.get("gefragt") else "") + '</div>'
         f'<h1>{f["title"]}</h1>'
         f'<p class="lead">{f["lead"]}</p>'
         + (f'<p class="stand">{L["updated"]} {f["updated"][1]}</p>' if f.get("updated") else "")

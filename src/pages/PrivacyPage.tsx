@@ -19,7 +19,7 @@ function P({ children }: { children: ReactNode }) {
 
 export default function PrivacyPage() {
   return (
-    <SubPage backTo="/" backLabel="← Zurück" title="Datenschutzerklärung" subtitle="Stand: 21.10.2026">
+    <SubPage backTo="/" backLabel="← Zurück" title="Datenschutzerklärung" subtitle="Stand: 22.10.2026">
       <Abschnitt titel="1. Verantwortlicher">
         <P>
           Patrick Sarpen
@@ -47,7 +47,8 @@ export default function PrivacyPage() {
           Rhythmus ist ein kostenloses, privates Angebot zur Zyklus-, Ernährungs- und Trainingsbegleitung. Diese
           Erklärung gilt für die Web-App unter rhythmus.app sowie für die Apps für iOS und Android. Rhythmus
           funktioniert ohne Registrierung und ohne Nutzerkonto. Alles, was du in der App eingibst, bleibt auf deinem
-          Gerät, solange du es nicht selbst über einen Link teilst (Abschnitt 3). Diese Erklärung beschreibt, welche personenbezogenen Daten trotzdem anfallen und wie damit umgegangen
+          Gerät, solange du es nicht selbst über einen Link teilst (Abschnitt 3) oder ein Experiment-Ergebnis
+          beiträgst (Abschnitt 4a). Diese Erklärung beschreibt, welche personenbezogenen Daten trotzdem anfallen und wie damit umgegangen
           wird.
         </P>
       </Abschnitt>
@@ -145,6 +146,29 @@ export default function PrivacyPage() {
         </P>
       </Abschnitt>
 
+      <Abschnitt titel="4a. Experiment des Monats (freiwillig)">
+        <P>
+          Unter „Eigene Experimente“ kannst du beim Experiment des Monats mitmachen. Die Auswertung läuft wie bei
+          jedem Experiment nur auf deinem Gerät. Erst wenn du am Ende ausdrücklich „Anonym beitragen“ antippst,
+          schickt die App eine einzige Angabe an rhythmus.app: welches Experiment es war und ob sich bei dir ein
+          Unterschied gezeigt hat („ja“, „nein“ oder „zu wenige Einträge“). Es werden keine Einträge, keine
+          Datumsangaben, keine Kennung und keine Profildaten übertragen.
+        </P>
+        <P>
+          Gespeichert wird je Abgabe nur dieser eine Wert, ohne Zeitpunkt und ohne IP-Adresse, bei Netlify (Netlify
+          Blobs, Speicherort Frankfurt am Main). Beim Abruf selbst verarbeitet Netlify technisch bedingt die
+          Zugriffsdaten aus Abschnitt 4; zum Schutz vor massenhaften Abgaben zählt Netlify Abrufe kurzzeitig je
+          IP-Adresse, ohne dass der Anbieter diese erhält. Die gespeicherte Angabe lässt sich keiner Person zuordnen,
+          auch nicht vom Anbieter, und kann deshalb nachträglich weder herausgegeben noch einzeln gelöscht werden.
+          „Gesamtbild ansehen“ ruft nur die Summe ab, angezeigt erst ab 30 Abgaben. Die Einträge werden spätestens
+          zwei Jahre nach Ende des jeweiligen Experiments gelöscht.
+        </P>
+        <P>
+          <strong className="text-ink">Rechtsgrundlage:</strong> deine Einwilligung durch das Antippen von „Anonym
+          beitragen“ (Art. 6 Abs. 1 lit. a DSGVO). Ohne diesen Schritt findet keine Übertragung statt.
+        </P>
+      </Abschnitt>
+
       <Abschnitt titel="5. Apps für iOS und Android">
         <P>
           Die Apps werden über den Apple App Store und Google Play bereitgestellt. Für Download, Installation,
@@ -155,7 +179,8 @@ export default function PrivacyPage() {
         </P>
         <P>
           Die Programmdateien sind in der App enthalten; beim normalen Gebrauch baut die App keine Verbindung zu
-          Servern des Anbieters auf. Links auf externe Seiten öffnen sich erst, wenn du sie antippst.
+          Servern des Anbieters auf. Ausnahmen sind nur die beiden Knöpfe beim Experiment des Monats (Abschnitt 4a)
+          und Wissensartikel, die du im Browser öffnest. Links auf externe Seiten öffnen sich erst, wenn du sie antippst.
         </P>
         <P>
           Ausnahme: Die Wissensartikel öffnen sich aus der App heraus im Browser auf rhythmus.app. Damit ruft dein

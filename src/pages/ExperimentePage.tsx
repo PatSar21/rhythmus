@@ -6,10 +6,12 @@ import { Icon } from "../components/icons";
 import { useToast } from "../components/Toast";
 import { toLocalDateKey } from "../lib/cycle";
 import { buildCycleHistory } from "../lib/history";
-import { VORLAGEN, auswerten, type Bezug, type Experiment, type ExperimentArt, type ZyklusFenster } from "../lib/experimente";
+import { MIN_TAGE_JE_SEITE, VORLAGEN, auswerten, type Bezug, type Experiment, type ExperimentArt, type ZyklusFenster } from "../lib/experimente";
 import { ergebnisText, fensterText } from "../lib/experimenteText";
 import { t } from "../lib/i18n";
 import { OHNE_TEXTE, ohnePeriode } from "../lib/ohnePeriode";
+import { MONATS_EXPERIMENTE, aktuellesMonatsExperiment } from "../lib/monatsExperiment";
+import { BeitragenKarte, MONAT_TEXTE, MonatsWissen } from "../components/MonatsExperiment";
 
 /** Mehr als zwei gleichzeitig macht die taegliche Abfrage zur Pflicht. */
 const MAX_AKTIV = 2;
@@ -40,6 +42,11 @@ export default function ExperimentePage() {
   const heute = toLocalDateKey(new Date());
   // Ohne Periode gibt es keinen Zyklus, gegen den eine Zyklus-Frage pruefen koennte – nur Gewohnheiten.
   const ohne = ohnePeriode(profile);
+  const monat = aktuellesMonatsExperiment();
+  const monatVorlage = monat ? VORLAGEN.find((v) => v.id === monat.vorlage) : undefined;
+  const monatDabei = monat ? experimente.some((e) => e.monat === monat.id) : false;
+  const planVorbei = !monat && heute.slice(0, 7) > MONATS_EXPERIMENTE[MONATS_EXPERIMENTE.length - 1].monat;
+  const mtx = MONAT_TEXTE[lang];
 
   function starte(e: Omit<Experiment, "id" | "start">) {
     if (voll) {
@@ -95,12 +102,50 @@ export default function ExperimentePage() {
         </ul>
       </details>
 
+      {/* Experiment des Monats: dieselbe Auswertung, nur fuer alle zur selben Zeit (lib/monatsExperiment.ts). */}
+      {monat && monatVorlage && (
+        <div className="card exp-karte monat-karte">
+          <div className="exp-kopf">
+            <span className="badge" style={{ background: "var(--coral)" }}>
+              {mtx.titel}
+            </span>
+          </div>
+          <b className="exp-titel">{monatVorlage.frage[lang]}</b>
+          {monatVorlage.gewohnheit && <span className="exp-sub">{monatVorlage.gewohnheit[lang]}</span>}
+          <MonatsWissen m={monat} lang={lang} />
+          {monatDabei ? (
+            <p className="hint" style={{ textAlign: "left" }}>{mtx.dabei}</p>
+          ) : (
+            <button
+              type="button"
+              className="pbtn"
+              disabled={voll}
+              onClick={() =>
+                starte({
+                  art: monatVorlage.art,
+                  vorlage: monatVorlage.id,
+                  frage: monatVorlage.frage[lang],
+                  messgroesse: monatVorlage.messgroesse[lang],
+                  bezug: monatVorlage.bezug,
+                  gewohnheit: monatVorlage.gewohnheit?.[lang],
+                  dauer: monatVorlage.dauer,
+                  monat: monat.id,
+                })
+              }
+            >
+              {mtx.mitmachen}
+            </button>
+          )}
+        </div>
+      )}
+      {planVorbei && <p className="hint" style={{ textAlign: "left" }}>{mtx.vorbei}</p>}
+
       {aktiv.length > 0 && <div className="slabel">{t("Läuft gerade", lang)}</div>}
       {aktiv.map(({ e, r }) => (
         <div key={e.id} className="card exp-karte">
           <div className="exp-kopf">
-            <span className="badge" style={{ background: e.art === "zyklus" ? "var(--violet)" : "var(--blue)" }}>
-              {e.art === "zyklus" ? t("Zyklus-Frage", lang) : t("Gewohnheit", lang)}
+            <span className="badge" style={{ background: e.monat ? "var(--coral)" : e.art === "zyklus" ? "var(--violet)" : "var(--blue)" }}>
+              {e.monat ? mtx.titel : e.art === "zyklus" ? t("Zyklus-Frage", lang) : t("Gewohnheit", lang)}
             </span>
             <span className="zaehler">{r.stand === "laeuft" ? fortschritt(e, r.erreicht, r.dauer) : ""}</span>
           </div>
@@ -156,6 +201,16 @@ export default function ExperimentePage() {
                 <p className="exp-text">{r.stand === "zu_wenig" ? t(r.grund, lang) : ""}</p>
               </>
             )}
+            {e.monat && (
+              <BeitragenKarte
+                monatsId={e.monat}
+                ergebnis={r}
+                beigetragen={Boolean(e.beigetragen)}
+                genugTeilgenommen={experimentEintraege.filter((x) => x.experimentId === e.id).length >= MIN_TAGE_JE_SEITE}
+                lang={lang}
+                onBeigetragen={() => speichereExperiment({ ...e, beigetragen: true })}
+              />
+            )}
             <button type="button" className="text-knopf" onClick={() => loescheExperiment(e.id)}>
               {t("Ergebnis löschen", lang)}
             </button>
@@ -166,7 +221,7 @@ export default function ExperimentePage() {
       <div className="slabel">{t("Neues Experiment", lang)}</div>
       {voll && <div className="infobox" style={{ marginTop: 0, marginBottom: 10 }}>{t("Höchstens zwei Experimente gleichzeitig.", lang)}</div>}
       <div className="card" style={{ paddingTop: 4, paddingBottom: 4 }}>
-        {VORLAGEN.filter((v) => !(ohne && v.art === "zyklus") && !experimente.some((e) => e.vorlage === v.id && !e.beendet)).map((v) => (
+        {VORLAGEN.filter((v) => !(ohne && v.art === "zyklus") && v.id !== monat?.vorlage && !experimente.some((e) => e.vorlage === v.id && !e.beendet)).map((v) => (
           <button
             key={v.id}
             type="button"

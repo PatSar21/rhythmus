@@ -39,7 +39,7 @@ const PUBLIC_PAGES: Record<string, PageMeta> = {
   "/datenschutz": {
     title: "Datenschutzerklärung – Rhythmus",
     description:
-      "Rhythmus speichert alles nur lokal auf deinem Gerät: kein Konto, kein Server, kein Tracking. Die vollständige Erklärung nach DSGVO.",
+      "Was du in Rhythmus einträgst, bleibt auf deinem Gerät: kein Konto, kein Tracking. Die vollständige Erklärung nach DSGVO.",
   },
   "/impressum": {
     title: "Impressum – Rhythmus",

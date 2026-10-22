@@ -1,0 +1,12 @@
+{
+  "name": "rhythmus-netlify-deploy",
+  "private": true,
+  "description": "Wird beim Deploy als package.json neben dist/ gelegt, damit Netlify nur die Abhängigkeit der Funktion installiert (siehe netlify/functions/).",
+  "type": "module",
+  "dependencies": {
+    "@netlify/blobs": "11.1.6"
+  },
+  "devDependencies": {
+    "@netlify/functions": "6.0.3"
+  }
+}

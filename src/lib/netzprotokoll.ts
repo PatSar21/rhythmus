@@ -43,7 +43,9 @@ function einordnen(url: string): { host: string; art: NetzArt; url: string } {
     return { host: "?", art: "fremd", url };
   }
   if (u.protocol === "data:" || u.protocol === "blob:") return { host: u.protocol.replace(":", ""), art: "lokal", url: u.protocol };
-  const eigen = u.host === location.host;
+  // rhythmus.app zählt auch in der nativen App als eigene Adresse: Dorthin gehen
+  // nur Wissensartikel und, auf Knopfdruck, das Monats-Experiment.
+  const eigen = u.host === location.host || u.host === "rhythmus.app";
   const geraet = ["localhost", "127.0.0.1"].includes(u.hostname) || location.protocol === "capacitor:";
   return {
     host: u.host,

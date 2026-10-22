@@ -28,6 +28,8 @@ export interface Fassung {
 export interface Artikel extends Fassung {
   thema: Thema;
   sources: string[];
+  /** Entstanden aus einer Frage, die uns Nutzerinnen geschickt haben („Von euch gefragt“). */
+  gefragt?: boolean;
   /** Übersetzungen; `slug` darin ist die Webadresse der Fassung, nicht die App-Route. */
   i18n?: Partial<Record<"en" | "es", Fassung>>;
 }
