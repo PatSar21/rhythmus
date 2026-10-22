@@ -449,6 +449,36 @@
    "The difference between subjective symptoms and objective symptom of edema during the menstrual cycle",
    "Scientific Reports 16(1), 25009",
    "https://pubmed.ncbi.nlm.nih.gov/42225881/"
+  ],
+  "millerPmd2026": [
+   "Miller, C. &amp; Carlson, K. (2026)",
+   "Premenstrual Disorders",
+   "StatPearls Publishing",
+   "https://pubmed.ncbi.nlm.nih.gov/30335340/"
+  ],
+  "candan2025": [
+   "Candan, E., Metin, Z. E. &amp; Tengilimoglu-Metin, M. M. (2025)",
+   "The role of premenstrual syndrome in hedonic hunger and food craving during the menstrual cycle",
+   "Journal of Nutritional Science 14, e66",
+   "https://pubmed.ncbi.nlm.nih.gov/40988709/"
+  ],
+  "fenton2021": [
+   "Fenton, S., Burrows, T. L., Skinner, J. A. &amp; Duncan, M. J. (2021)",
+   "The influence of sleep health on dietary intake: a systematic review and meta-analysis of intervention studies",
+   "Journal of Human Nutrition and Dietetics 34(2), 273&ndash;285",
+   "https://pubmed.ncbi.nlm.nih.gov/33001515/"
+  ],
+  "nhsSchwangerschaftZeichen": [
+   "NHS (überarbeitet 2026)",
+   "Signs and symptoms that might mean you're pregnant",
+   "NHS, 31. Juli 2026",
+   "https://www.nhs.uk/pregnancy/trying-for-a-baby/signs-and-symptoms-of-pregnancy/"
+  ],
+  "nhsSchwangerschaftstest": [
+   "NHS (überarbeitet 2022)",
+   "Doing a pregnancy test",
+   "NHS, 9. Februar 2022",
+   "https://www.nhs.uk/pregnancy/trying-for-a-baby/doing-a-pregnancy-test/"
   ]
  },
  "articles": [
@@ -1938,14 +1968,19 @@
    "slug": "heisshunger-vor-der-periode",
    "title": "Heißhunger im Zyklus: vor der Periode, um den Eisprung, währenddessen",
    "meta_title": "Heißhunger & Fressattacken vor der Periode: woher sie kommen",
-   "description": "Fressattacken vor der Periode, Heißhunger um den Eisprung und während der Blutung: was zum Zyklus gehört, was an zu wenig Essen liegt und was tatsächlich hilft.",
-   "lead": "Es ist selten der Wunsch nach Brokkoli. In der Woche vor der Periode kippt der Appetit bei vielen ins Süße oder Salzige – und weil das als Willensschwäche gilt, folgt am nächsten Tag das Gegensteuern. Genau da fängt das eigentliche Problem an.",
+   "description": "Heißhunger und Fressattacken vor der Periode: wie viel mehr Frauen dann essen, wie lange es dauert, was PMS und Schlaf damit zu tun haben und was hilft. Mit Quellen.",
+   "lead": "Es ist selten der Wunsch nach Brokkoli. In der Woche vor der Periode kippt der Appetit bei vielen ins Süße oder Salzige. Und weil das als Willensschwäche gilt, folgt am nächsten Tag das Gegensteuern. Genau da fängt das eigentliche Problem an.",
    "sources": [
-    "clevelandLuteal",
     "tucker2025",
+    "millerPmd2026",
+    "candan2025",
+    "fenton2021",
+    "clevelandLuteal",
     "sohda2017",
     "sims2023",
-    "jaeger2017"
+    "jaeger2017",
+    "nhsSchwangerschaftZeichen",
+    "nhsSchwangerschaftstest"
    ],
    "body": [
     [
@@ -1954,7 +1989,7 @@
     ],
     [
      "p",
-     "Nach dem Eisprung beginnt die Lutealphase, die zweite Zyklushälfte. Zu den Beschwerden, die viele daraus kennen, zählen neben Spannungsgefühl, Blähbauch und Stimmungsschwankungen ausdrücklich auch Appetitveränderungen und Heißhunger. Das ist beschrieben und verbreitet – du erfindest es dir nicht."
+     "Nach dem Eisprung beginnt die <a href=\"/wissen/lutealphase-was-passiert/\">Lutealphase</a>, die zweite Zyklushälfte. Zu den Beschwerden, die viele daraus kennen, zählen neben Spannungsgefühl, Blähbauch und Stimmungsschwankungen ausdrücklich auch Appetitveränderungen und Heißhunger. Das ist beschrieben und verbreitet. Du bildest es dir nicht ein."
     ],
     [
      "p",
@@ -1966,11 +2001,11 @@
     ],
     [
      "h2",
-     "Der häufigere Grund steht woanders"
+     "Ein Grund, der oft übersehen wird"
     ],
     [
      "p",
-     "Bevor der Zyklus die Erklärung wird, lohnt der Blick auf den Tag davor. Heißhunger am Abend ist sehr oft die Rechnung für zu wenig Essen am Morgen und Mittag – ein ausgelassenes Frühstück, ein Mittagessen aus dem Automaten, danach Training. Der Körper holt sich abends zurück, was ihm tagsüber gefehlt hat, und er holt es sich bevorzugt in schnell verfügbarer Form."
+     "Bevor der Zyklus die Erklärung wird, lohnt der Blick auf den Tag davor. Heißhunger am Abend kann auch die Rechnung für zu wenig Essen am Morgen und Mittag sein: ein ausgelassenes Frühstück, ein Mittagessen aus dem Automaten, danach Training. Wie oft das der eigentliche Grund ist, hat unseres Wissens niemand im Zusammenhang mit dem Zyklus untersucht. Wir nennen es trotzdem, weil du es leicht an dir selbst prüfen kannst."
     ],
     [
      "p",
@@ -1998,7 +2033,7 @@
     ],
     [
      "p",
-     "Mit dem Einsetzen der Blutung verschwindet bei vielen der Heißhunger der Vorwoche ziemlich abrupt. Was dafür häufig bleibt, ist Erschöpfung – und die wird leicht mit Hunger verwechselt, weil beides sich nach Energiebedarf anfühlt."
+     "Prämenstruelle Beschwerden beginnen meist ein bis zwei Wochen vor der Periode und klingen kurz nach Beginn der Blutung ab. Das gilt auch für den Heißhunger, der bei vielen mit den ersten Blutungstagen ziemlich plötzlich nachlässt. Was dafür häufig bleibt, ist Erschöpfung. Die wird leicht mit Hunger verwechselt, weil sich beides nach Energiebedarf anfühlt."
     ],
     [
      "p",
@@ -2012,9 +2047,9 @@
      "ul",
      [
       "<strong>Tagsüber genug essen.</strong> Die wirksamste Maßnahme gegen abendlichen Heißhunger findet vormittags statt. Wer bis 16 Uhr kaum etwas isst, verhandelt abends nicht mehr mit dem Verstand.",
-      "<strong>Protein zu jeder Hauptmahlzeit.</strong> Für Menschen, die Kraft trainieren, liegen die Empfehlungen deutlich über den allgemeinen Referenzwerten für Erwachsene – und Mahlzeiten mit Protein sättigen spürbar länger.",
+      "<strong>Protein zu jeder Hauptmahlzeit.</strong> Für Menschen, die Kraft trainieren, liegen die Empfehlungen deutlich über den allgemeinen Referenzwerten für Erwachsene, und Mahlzeiten mit Protein sättigen spürbar länger.",
       "<strong>Nicht gegensteuern.</strong> Der Tag nach einem großen Abend ist der denkbar schlechteste, um Kalorien zu streichen. Damit baust du den nächsten Heißhunger auf.",
-      "<strong>Schlaf ernst nehmen.</strong> Kurze Nächte verschieben Appetit und Impulskontrolle in genau die falsche Richtung – und in der zweiten Zyklushälfte schlafen viele ohnehin schlechter.",
+      "<strong>Schlaf ernst nehmen.</strong> In Studien, die den Schlaf gezielt auf höchstens fünfeinhalb Stunden verkürzten, aßen die Teilnehmenden im Schnitt rund 200 Kilokalorien mehr am Tag. Das ist mehr als der Unterschied zwischen den Zyklushälften.",
       "<strong>Das Verlangen einplanen statt bekämpfen.</strong> Etwas Süßes nach dem Abendessen, bewusst und in normaler Menge, kostet weniger als der Kampf dagegen und das, was auf ihn folgt."
      ]
     ],
@@ -2024,7 +2059,27 @@
     ],
     [
      "p",
-     "In derselben Woche steigt bei vielen das Gewicht, ohne dass sich am Körperfett etwas geändert hätte – es ist überwiegend Wasser. Wer diese Zahl als Urteil über den eigenen Abend liest, verschärft genau den Kreislauf aus Verzicht und Heißhunger. Warum das so ist, steht in <a href=\"/wissen/wassereinlagerungen-vor-der-periode/\">unserem Artikel zu Wassereinlagerungen</a>."
+     "In derselben Zeit zeigt die Waage bei manchen mehr an, ohne dass sich am Körperfett etwas geändert hätte. Es ist Wasser, und Messstudien finden im Schnitt höchstens ein halbes Kilo. Wer diese Zahl als Urteil über den eigenen Abend liest, verschärft genau den Kreislauf aus Verzicht und Heißhunger. Mehr dazu steht in <a href=\"/wissen/wassereinlagerungen-vor-der-periode/\">unserem Artikel zu Wassereinlagerungen</a>."
+    ],
+    [
+     "h2",
+     "Häufige Fragen"
+    ],
+    [
+     "p",
+     "<strong>Wie lange dauert Heißhunger vor der Periode?</strong> Beschwerden der zweiten Zyklushälfte setzen meist ein bis zwei Wochen vor der Periode ein und lassen kurz nach Beginn der Blutung nach. Kommt der Heißhunger regelmäßig zu ganz anderen Zeiten, lohnt sich der Blick auf Essen, Schlaf und Training mehr als der auf den Zyklus."
+    ],
+    [
+     "p",
+     "<strong>Ist er stärker, wenn man PMS hat?</strong> Darauf deutet eine Studie von 2025 mit 150 Frauen hin. Frauen mit prämenstruellem Syndrom hatten in der zweiten Zyklushälfte deutlich mehr Lust auf Essen, auch ohne Hunger, und gaben im Schnitt rund 2.200 statt 1.880 Kilokalorien am Tag an. Die Angaben stammen aus Fragebögen, gemessen wurde das Essen nicht."
+    ],
+    [
+     "p",
+     "<strong>Warum ausgerechnet Süßes?</strong> Das berichten viele, belegen können wir es nicht. Die Meta-Analyse hinter den 168 Kilokalorien hat ausgewertet, wie viel Energie aufgenommen wurde, und nicht, aus welchen Lebensmitteln. Eine verlässliche Aussage darüber, worauf sich der Heißhunger richtet, gibt die Studienlage, auf die wir uns stützen, nicht her."
+    ],
+    [
+     "p",
+     "<strong>Kann Heißhunger ein Zeichen für eine Schwangerschaft sein?</strong> Ja, auch. Der britische Gesundheitsdienst NHS nennt Lust auf neue Lebensmittel oder Abneigung gegen gewohnte unter den frühen Anzeichen. Sie beginnen meist um die vierte bis sechste Schwangerschaftswoche, und auch das Brustspannen kann sich anfühlen wie vor der Periode. Am Gefühl lässt sich das deshalb nicht unterscheiden. Die meisten Schwangerschaftstests sind ab dem ersten Tag der ausgebliebenen Periode zuverlässig."
     ],
     [
      "h2",
@@ -2036,21 +2091,21 @@
     ],
     [
      "warn",
-     "Wenn regelmäßig ein Kontrollverlust dazugehört – größere Mengen in kurzer Zeit, Scham danach, Gegenmaßnahmen wie Erbrechen, Fasten oder exzessives Training –, ist das kein prämenstruelles Thema mehr. Dafür gibt es Hilfe, und sie zu suchen ist keine Überreaktion. In Deutschland berät das Bundesinstitut für Öffentliche Gesundheit (früher BZgA) unter 0221 892031; die Beratung selbst ist kostenfrei."
+     "Wenn regelmäßig ein Kontrollverlust dazugehört, ist das kein prämenstruelles Thema mehr. Gemeint sind größere Mengen in kurzer Zeit, Scham danach und Gegenmaßnahmen wie Erbrechen, Fasten oder exzessives Training. Dafür gibt es Hilfe, und sie zu suchen ist keine Überreaktion. In Deutschland berät das Bundesinstitut für Öffentliche Gesundheit (früher BZgA) unter 0221 892031; die Beratung selbst ist kostenfrei."
     ]
    ],
    "thema": "zyklus",
    "updated": [
-    "2026-09-28",
-    "September 2026"
+    "2026-10-22",
+    "Oktober 2026"
    ],
    "i18n": {
     "en": {
      "slug": "cravings-before-your-period",
      "title": "Cravings across the cycle: before your period, around ovulation, during",
      "meta_title": "Cravings before your period and around ovulation: what really helps",
-     "description": "Cravings before your period, around ovulation and during bleeding: what belongs to the cycle, what comes from eating too little and what actually helps.",
-     "lead": "It's rarely a craving for broccoli. In the week before their period, many people's appetite tips towards sweet or salty – and because that's seen as weak willpower, the next day brings the counter-move. That's exactly where the real problem starts.",
+     "description": "Cravings and binges before your period: how much more women eat then, how long it lasts, what PMS and sleep have to do with it and what helps. With sources.",
+     "lead": "It's rarely a craving for broccoli. In the week before their period, many people's appetite tips towards sweet or salty. And because that's seen as weak willpower, the next day brings the counter-move. That's exactly where the real problem starts.",
      "body": [
       [
        "h2",
@@ -2058,11 +2113,11 @@
       ],
       [
        "p",
-       "After ovulation, the luteal phase begins, the second half of the cycle. Besides tension, bloating and mood swings, the symptoms many people know from it explicitly include changes in appetite and cravings. This is documented and common – you're not imagining it."
+       "After ovulation, the <a href=\"/wissen/lutealphase-was-passiert/\">luteal phase</a> begins, the second half of the cycle. Besides tension, bloating and mood swings, the symptoms many people know from it explicitly include changes in appetite and cravings. This is documented and common. You're not imagining it."
       ],
       [
        "p",
-       "And it can be put in numbers. A meta-analysis of 15 data sets with 330 participants found an energy intake that was on average <strong>168 kilocalories per day</strong> higher in the second half of the cycle than in the first. That's roughly a slice of wholegrain bread with butter. The hunger is real and measurable – not imagination and not weak willpower."
+       "And it can be put in numbers. A meta-analysis of 15 data sets with 330 participants found an energy intake that was on average <strong>168 kilocalories per day</strong> higher in the second half of the cycle than in the first. That's roughly a slice of wholegrain bread with butter. The hunger is real and measurable. It isn't imagination and it isn't weak willpower."
       ],
       [
        "warn",
@@ -2070,11 +2125,11 @@
       ],
       [
        "h2",
-       "The more common reason lies elsewhere"
+       "A reason that's often overlooked"
       ],
       [
        "p",
-       "Before the cycle becomes the explanation, look at the day before. Evening cravings are very often the bill for eating too little in the morning and at lunch – a skipped breakfast, a lunch from the vending machine, then training. In the evening your body takes back what it lacked during the day, and it prefers it in a quickly available form."
+       "Before the cycle becomes the explanation, look at the day before. Evening cravings can also be the bill for eating too little in the morning and at lunch: a skipped breakfast, a lunch from the vending machine, then training. As far as we know, nobody has studied how often that's the real reason in connection with the cycle. We mention it anyway because you can easily check it for yourself."
       ],
       [
        "p",
@@ -2102,7 +2157,7 @@
       ],
       [
        "p",
-       "Once bleeding starts, the cravings of the previous week disappear fairly abruptly for many. What often remains instead is exhaustion – and that is easily mistaken for hunger, because both feel like needing energy."
+       "Premenstrual symptoms usually start one to two weeks before the period and ease off shortly after bleeding begins. That applies to cravings too, which for many fade fairly suddenly in the first days of bleeding. What often remains instead is exhaustion. It's easily mistaken for hunger, because both feel like needing energy."
       ],
       [
        "p",
@@ -2116,9 +2171,9 @@
        "ul",
        [
         "<strong>Eat enough during the day.</strong> The most effective measure against evening cravings happens in the morning. If you barely eat anything until 4 pm, you won't be negotiating with reason in the evening.",
-        "<strong>Protein with every main meal.</strong> For people who strength train, recommendations are well above the general reference values for adults – and meals with protein keep you full noticeably longer.",
+        "<strong>Protein with every main meal.</strong> For people who strength train, recommendations are well above the general reference values for adults, and meals with protein keep you full noticeably longer.",
         "<strong>Don't compensate.</strong> The day after a big evening is the worst possible time to cut calories. That's how you build the next craving.",
-        "<strong>Take sleep seriously.</strong> Short nights shift appetite and impulse control in exactly the wrong direction – and many people sleep worse in the second half of the cycle anyway.",
+        "<strong>Take sleep seriously.</strong> In studies that deliberately cut sleep to five and a half hours or less, participants ate around 200 kilocalories more per day on average. That's more than the difference between the two halves of the cycle.",
         "<strong>Plan for the craving instead of fighting it.</strong> Something sweet after dinner, consciously and in a normal amount, costs less than the fight against it and what follows."
        ]
       ],
@@ -2128,7 +2183,27 @@
       ],
       [
        "p",
-       "In the same week, many people's weight goes up without any change in body fat – it's mostly water. If you read that number as a verdict on your evening, you intensify exactly the cycle of restriction and cravings. Why that happens is in <a href=\"/wissen/wassereinlagerungen-vor-der-periode/\">our article on water retention</a>."
+       "Around the same time, the scales show more for some people without any change in body fat. It's water, and measuring studies find half a kilo at most on average. If you read that number as a verdict on your evening, you intensify exactly the cycle of restriction and cravings. There's more in <a href=\"/wissen/wassereinlagerungen-vor-der-periode/\">our article on water retention</a>."
+      ],
+      [
+       "h2",
+       "Common questions"
+      ],
+      [
+       "p",
+       "<strong>How long do cravings before your period last?</strong> Symptoms of the second half of the cycle usually start one to two weeks before the period and ease off shortly after bleeding begins. If the cravings regularly come at completely different times, looking at food, sleep and training tells you more than looking at the cycle."
+      ],
+      [
+       "p",
+       "<strong>Are they stronger if you have PMS?</strong> A 2025 study of 150 women points that way. Women with premenstrual syndrome had a clearly stronger appetite for food in the second half of the cycle, even without hunger, and reported around 2,200 instead of 1,880 kilocalories a day on average. The figures come from questionnaires; what they ate wasn't measured."
+      ],
+      [
+       "p",
+       "<strong>Why sweet things of all things?</strong> Many people say so, but we can't back it up. The meta-analysis behind the 168 kilocalories looked at how much energy was eaten, not which foods it came from. The research we rely on doesn't allow a reliable statement about what the cravings are directed at."
+      ],
+      [
+       "p",
+       "<strong>Can cravings be a sign of pregnancy?</strong> Yes, they can. The UK's National Health Service (NHS) lists cravings for new foods or losing interest in usual ones among the early signs. They usually start around four to six weeks into the pregnancy, and sore breasts can also feel the way they do before a period. So you can't tell the difference by how it feels. Most pregnancy tests are reliable from the first day of a missed period."
       ],
       [
        "h2",
@@ -2140,20 +2215,20 @@
       ],
       [
        "warn",
-       "If loss of control is a regular part of it – large amounts in a short time, shame afterwards, countermeasures such as vomiting, fasting or excessive exercise – it's no longer a premenstrual issue. There is help for this, and seeking it is not an overreaction. In Germany, the Federal Institute for Public Health (BIÖG, formerly BZgA) offers advice on 0221 892031; the counselling itself is free."
+       "If loss of control is a regular part of it, it's no longer a premenstrual issue. That means large amounts in a short time, shame afterwards and countermeasures such as vomiting, fasting or excessive exercise. There is help for this, and seeking it is not an overreaction. In Germany, the Federal Institute for Public Health (BIÖG, formerly BZgA) offers advice on 0221 892031; the counselling itself is free of charge."
       ]
      ],
      "updated": [
-      "2026-09-28",
-      "September 2026"
+      "2026-10-22",
+      "October 2026"
      ]
     },
     "es": {
      "slug": "antojos-antes-de-la-regla",
      "title": "Antojos a lo largo del ciclo: antes de la regla, en la ovulación, durante",
      "meta_title": "Antojos antes de la regla y en la ovulación: qué ayuda de verdad",
-     "description": "Antojos antes de la regla, alrededor de la ovulación y durante el sangrado: qué forma parte del ciclo, qué se debe a comer poco y qué ayuda de verdad.",
-     "lead": "Rara vez son ganas de brócoli. En la semana antes de la regla, el apetito de muchas se inclina hacia lo dulce o lo salado, y como eso se ve como falta de voluntad, al día siguiente llega la compensación. Justo ahí empieza el problema de verdad.",
+     "description": "Antojos y atracones antes de la regla: cuánto más se come entonces, cuánto duran, qué tienen que ver el SPM y el sueño y qué ayuda. Con fuentes.",
+     "lead": "Rara vez son ganas de brócoli. En la semana antes de la regla, el apetito de muchas se inclina hacia lo dulce o lo salado. Y como eso se ve como falta de voluntad, al día siguiente llega la compensación. Justo ahí empieza el problema de verdad.",
      "body": [
       [
        "h2",
@@ -2161,7 +2236,7 @@
       ],
       [
        "p",
-       "Tras la ovulación empieza la fase lútea, la segunda mitad del ciclo. Entre las molestias que muchas conocen de esta fase, además de tensión, hinchazón y cambios de humor, figuran expresamente los cambios de apetito y los antojos. Está descrito y es frecuente: no te lo inventas."
+       "Tras la ovulación empieza la <a href=\"/wissen/lutealphase-was-passiert/\">fase lútea</a>, la segunda mitad del ciclo. Entre las molestias que muchas conocen de esta fase, además de tensión, hinchazón y cambios de humor, figuran expresamente los cambios de apetito y los antojos. Está descrito y es frecuente. No te lo inventas."
       ],
       [
        "p",
@@ -2173,11 +2248,11 @@
       ],
       [
        "h2",
-       "La causa más frecuente está en otra parte"
+       "Una causa que se pasa por alto a menudo"
       ],
       [
        "p",
-       "Antes de que el ciclo sea la explicación, merece la pena mirar el día anterior. Los antojos de la noche son muy a menudo la factura de haber comido poco por la mañana y al mediodía: un desayuno que te saltas, una comida de máquina expendedora y después entrenamiento. Por la noche el cuerpo recupera lo que le faltó durante el día, y prefiere hacerlo de forma rápida."
+       "Antes de que el ciclo sea la explicación, merece la pena mirar el día anterior. Los antojos de la noche también pueden ser la factura de haber comido poco por la mañana y al mediodía: un desayuno que te saltas, una comida de máquina expendedora y después entrenamiento. Que sepamos, nadie ha estudiado con qué frecuencia esa es la causa real en relación con el ciclo. Lo mencionamos de todos modos porque puedes comprobarlo fácilmente en ti misma."
       ],
       [
        "p",
@@ -2205,7 +2280,7 @@
       ],
       [
        "p",
-       "Cuando empieza el sangrado, en muchas los antojos de la semana anterior desaparecen de forma bastante brusca. Lo que suele quedar es el agotamiento, que se confunde fácilmente con hambre porque los dos se sienten como falta de energía."
+       "Las molestias premenstruales suelen empezar una o dos semanas antes de la regla y remiten poco después de que empiece el sangrado. Eso vale también para los antojos, que en muchas desaparecen de forma bastante brusca en los primeros días de sangrado. Lo que suele quedar es el agotamiento. Se confunde fácilmente con hambre porque los dos se sienten como falta de energía."
       ],
       [
        "p",
@@ -2221,7 +2296,7 @@
         "<strong>Comer lo suficiente durante el día.</strong> La medida más eficaz contra los antojos de la noche ocurre por la mañana. Quien apenas come hasta las cuatro de la tarde, por la noche ya no negocia con la razón.",
         "<strong>Proteína en cada comida principal.</strong> Para quien entrena fuerza, las recomendaciones están bastante por encima de los valores de referencia generales para adultos, y las comidas con proteína sacian claramente durante más tiempo.",
         "<strong>No compensar.</strong> El día después de una cena abundante es el peor momento para recortar calorías. Así preparas el siguiente antojo.",
-        "<strong>Tomarse en serio el sueño.</strong> Las noches cortas empujan el apetito y el control de los impulsos justo en la dirección equivocada, y en la segunda mitad del ciclo muchas duermen peor de todos modos.",
+        "<strong>Tomarse en serio el sueño.</strong> En estudios que acortaron el sueño a propósito a cinco horas y media o menos, las personas participantes comieron de media unas 200 kilocalorías más al día. Es más que la diferencia entre las dos mitades del ciclo.",
         "<strong>Planificar el antojo en vez de combatirlo.</strong> Algo dulce después de cenar, de forma consciente y en una cantidad normal, cuesta menos que la lucha contra ello y lo que viene después."
        ]
       ],
@@ -2231,7 +2306,27 @@
       ],
       [
        "p",
-       "En esa misma semana, a muchas les sube el peso sin que haya cambiado la grasa corporal: es sobre todo agua. Quien lee esa cifra como un juicio sobre su cena refuerza justo el círculo de restricción y antojos. Por qué ocurre lo explicamos en <a href=\"/wissen/wassereinlagerungen-vor-der-periode/\">nuestro artículo sobre la retención de líquidos</a>."
+       "En esos mismos días, a algunas la báscula les marca más sin que haya cambiado la grasa corporal. Es agua, y los estudios que lo miden encuentran de media medio kilo como mucho. Quien lee esa cifra como un juicio sobre su cena refuerza justo el círculo de restricción y antojos. Hay más en <a href=\"/wissen/wassereinlagerungen-vor-der-periode/\">nuestro artículo sobre la retención de líquidos</a>."
+      ],
+      [
+       "h2",
+       "Preguntas frecuentes"
+      ],
+      [
+       "p",
+       "<strong>¿Cuánto duran los antojos antes de la regla?</strong> Las molestias de la segunda mitad del ciclo suelen empezar una o dos semanas antes de la regla y remiten poco después de que empiece el sangrado. Si los antojos llegan con regularidad en momentos muy distintos, mirar la comida, el sueño y el entrenamiento te dice más que mirar el ciclo."
+      ],
+      [
+       "p",
+       "<strong>¿Son más fuertes si tienes SPM?</strong> Un estudio de 2025 con 150 mujeres apunta en esa dirección. Las mujeres con síndrome premenstrual tenían claramente más ganas de comer en la segunda mitad del ciclo, incluso sin hambre, y declararon de media unas 2.200 kilocalorías al día en lugar de 1.880. Los datos salen de cuestionarios; lo que comieron no se midió."
+      ],
+      [
+       "p",
+       "<strong>¿Por qué justo lo dulce?</strong> Muchas lo cuentan, pero no podemos demostrarlo. El metaanálisis de las 168 kilocalorías analizó cuánta energía se ingería, no de qué alimentos venía. Los estudios en los que nos basamos no permiten decir con fiabilidad hacia qué se dirigen los antojos."
+      ],
+      [
+       "p",
+       "<strong>¿Pueden los antojos ser una señal de embarazo?</strong> Sí, también. El servicio público de salud británico (NHS) incluye las ganas de alimentos nuevos o el rechazo de los habituales entre las primeras señales. Suelen empezar hacia la cuarta a sexta semana de embarazo, y el pecho sensible también puede notarse como antes de la regla. Por eso no se distingue por cómo se siente. La mayoría de las pruebas de embarazo son fiables desde el primer día de la falta."
       ],
       [
        "h2",
@@ -2243,12 +2338,12 @@
       ],
       [
        "warn",
-       "Si la pérdida de control forma parte habitual –grandes cantidades en poco tiempo, vergüenza después, medidas como vomitar, ayunar o hacer ejercicio en exceso–, ya no es un tema premenstrual. Hay ayuda para ello, y buscarla no es exagerar. En Alemania, el Instituto Federal de Salud Pública (BIÖG, antes BZgA) ofrece asesoramiento en el 0221 892031; el asesoramiento en sí es gratuito."
+       "Si la pérdida de control forma parte habitual, ya no es un tema premenstrual. Hablamos de grandes cantidades en poco tiempo, vergüenza después y medidas como vomitar, ayunar o hacer ejercicio en exceso. Hay ayuda para ello, y buscarla no es exagerar. En Alemania, el Instituto Federal de Salud Pública (BIÖG, antes BZgA) ofrece asesoramiento en el 0221 892031; el asesoramiento en sí es gratuito."
       ]
      ],
      "updated": [
-      "2026-09-28",
-      "septiembre de 2026"
+      "2026-10-22",
+      "octubre de 2026"
      ]
     }
    }
