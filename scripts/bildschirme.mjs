@@ -11,6 +11,7 @@
 //   BREITE=390                   Breite des Bildschirms in CSS-Pixeln
 //   PRUEFEN=1                    meldet abgeschnittenen oder zu breiten Text je Bildschirm
 //   AXE=1                        prüft jeden Bildschirm mit axe-core (WCAG 2.2 A/AA), nur im Test-Browser
+//   CSP=1                        meldet Verletzungen der Content-Security-Policy (nicht mit AXE, das lädt von cdnjs)
 //
 // Demo-Daten: dieselbe „Lena“ wie store-screenshots/aufnahme.mjs.
 import { spawn } from "node:child_process";
@@ -214,6 +215,12 @@ const c = cdp(ws);
 try {
   await c.senden("Page.enable");
   await c.senden("Runtime.enable");
+  // CSP=1: sammelt jede Verletzung der Content-Security-Policy (z. B. gegen den
+  // CSP-Testserver mit den Headern aus netlify.toml).
+  if (process.env.CSP)
+    await c.senden("Page.addScriptToEvaluateOnNewDocument", {
+      source: `window.__csp=[];document.addEventListener("securitypolicyviolation",e=>window.__csp.push(e.violatedDirective+" "+(e.blockedURI||"inline")+" "+(e.sourceFile||"")+":"+e.lineNumber))`,
+    });
   await c.senden("Emulation.setEmulatedMedia", {
     features: [
       { name: "prefers-reduced-motion", value: "reduce" },
@@ -242,6 +249,7 @@ try {
       const befund = await auswerten(c, AXE_JS);
       console.log(`--- ${name ?? pfad}\n${befund}`);
     }
+    if (process.env.CSP) console.log(`--- ${name ?? pfad} CSP: ${(await auswerten(c, "JSON.stringify(window.__csp)"))}`);
     if (process.env.PRUEFEN) {
       const befund = await auswerten(c, PRUEF_JS);
       console.log(`--- ${name ?? pfad}\n${befund}`);
