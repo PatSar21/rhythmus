@@ -1,6 +1,8 @@
 import { StrictMode } from 'react'
 import { createRoot } from 'react-dom/client'
 import { Capacitor } from '@capacitor/core'
+import { App as CapApp } from '@capacitor/app'
+import { TextZoom } from '@capacitor/text-zoom'
 import './index.css'
 import { applyPreference, getStoredPreference, watchSystemTheme } from './lib/theme'
 import App from './App.tsx'
@@ -23,6 +25,23 @@ if (Capacitor.isNativePlatform()) {
       'content',
       'width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover',
     )
+}
+
+// Weil der Zoom nativ gesperrt ist, folgt die Schrift dort der Systemeinstellung
+// (iOS: Dynamic Type, Android: Schriftgröße). Bei der Standardgröße ist der Wert 1,
+// es ändert sich also nichts. Gedeckelt bei 200 %: bis dahin ist jeder Bildschirm
+// geprüft. Beim Zurückkehren in die App erneut, falls die Einstellung geändert wurde.
+if (Capacitor.isNativePlatform()) {
+  const schriftAnpassen = async () => {
+    try {
+      const { value } = await TextZoom.getPreferred()
+      await TextZoom.set({ value: Math.min(Math.max(value, 1), 2) })
+    } catch {
+      /* ohne Plugin bleibt es bei 100 % */
+    }
+  }
+  void schriftAnpassen()
+  void CapApp.addListener('resume', schriftAnpassen)
 }
 
 // Der Service Worker übernimmt bei jedem Deploy automatisch die Kontrolle (skipWaiting +
