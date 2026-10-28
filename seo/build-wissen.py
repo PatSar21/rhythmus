@@ -361,6 +361,7 @@ def build_article(art: dict) -> None:
         +
         f'<article>{render_body(art["body"])}</article>'
         f'{render_sources(art["sources"])}'
+        + durchsicht_hinweis("de") +
         '<div class="box"><h2>Rhythmus ausprobieren</h2>'
         "<p>Zyklus, Training und Ernährung in einer App. Kostenlos, werbefrei, ohne Konto – "
         "deine Daten bleiben auf deinem Gerät.</p>"
@@ -587,6 +588,7 @@ def build_article_i18n(art: dict, lang: str) -> None:
         + sprachzeile(art, lang)
         + f'<article>{body}</article>'
         + render_sources_i18n(art["sources"], lang)
+        + durchsicht_hinweis(lang)
         + f'<div class="box"><h2>{L["try_h"]}</h2><p>{L["try_p"]}</p>'
         f'<a class="cta" href="/">{L["open"]}</a></div>'
         f'<a class="back" href="{L["base"]}">{L["back"]}</a>'
@@ -880,8 +882,181 @@ def aenderungen_karte(lang: str) -> str:
             f'<p>{M["karte_p"].format(n=len(UPDATES))}</p><div class="more">{M["karte"]}</div></a>')
 
 
+# ------------------------------------------- Fachliche Durchsicht gesucht ----
+# Seit dem 28.10.2026. Fachleute sollen sich von sich aus melden: Kalt-Mails an
+# selbst gesuchte Praxen kommen nicht in Frage (§ 7 UWG, LSSI in Spanien), und
+# die 17 Anfragen vom 30.09. brachten keine inhaltliche Antwort. Jeder Artikel
+# verlinkt die Seite in seiner Sprache (`durchsicht_hinweis`). Genannt wird nur,
+# wer schriftlich zustimmt; Kontakt nach Abschnitt 6 der Datenschutzerklärung.
+
+_DURCHSICHT_ARTIKEL = ["lutealphase-was-passiert", "wassereinlagerungen-vor-der-periode", "heisshunger-vor-der-periode",
+                       "eisen-periode-sport", "eisenmangel-ohne-blutarmut", "beckenboden-inkontinenz-sport"]
+_MAILTO = "mailto:contact@rhythmus.app?subject="
+
+DURCHSICHT_SEITE = {
+    "de": {
+        "pfad": "/wissen/fachliche-durchsicht/", "out": OUT / "fachliche-durchsicht", "kicker": "Mitmachen",
+        "title": "Fachliche Durchsicht gesucht",
+        "meta": "Fachliche Durchsicht gesucht: Ärztinnen, Ärzte und Hebammen | Rhythmus",
+        "desc": "Wir suchen Ärztinnen, Ärzte und Hebammen, die unsere Artikel zu Zyklus und Frauengesundheit gegenlesen. "
+                "15 bis 20 Minuten, Nennung mit Name und Link, kein Honorar.",
+        "lead": "Wir schreiben über Zyklus, Training und Frauengesundheit und belegen jede Aussage mit einer Quelle. "
+                "Was uns fehlt, ist der Blick von Menschen, die jeden Tag mit diesen Fragen arbeiten.",
+        "hinweis": "Sie sind Ärztin, Arzt oder Hebamme?", "hinweis_link": "Prüfen Sie diesen Artikel mit.",
+        "betreff": "Fachliche%20Durchsicht", "back": "← Alle Beiträge", "uebersicht": "/wissen/",
+        "body": [
+            ("h2", "Worum wir bitten"),
+            ("p", "Sie lesen einen oder mehrere unserer Artikel und sagen uns, was falsch, überzogen oder unvollständig ist. "
+                  "Jeder Artikel ist in drei bis fünf Minuten gelesen. Eine kurze Antwort reicht, zum Beispiel "
+                  "„Artikel 2 passt, beim dritten fehlt ein Hinweis auf …“."),
+            ("h2", "Wen wir suchen"),
+            ("ul", ["Ärztinnen und Ärzte, vor allem aus Gynäkologie, Allgemein- und Sportmedizin",
+                    "Hebammen",
+                    "Fachleute für Ernährung, etwa aus Ökotrophologie oder Diätassistenz"]),
+            ("p", "Unsere Artikel gibt es auf Deutsch, Englisch und Spanisch. Eine Durchsicht in jeder dieser Sprachen hilft uns."),
+            ("h2", "Was Sie davon haben"),
+            ("ul", ["Auf Wunsch nennen wir Sie unter den Artikeln, die Sie geprüft haben: mit Name, Beruf, Datum der Prüfung "
+                    "und einem Link zu Ihrer Praxis oder Website.",
+                    "Wir nennen niemanden ohne ausdrückliche schriftliche Zustimmung.",
+                    "Jede Korrektur, die Sie anregen, steht mit Begründung auf der Seite "
+                    "<a href=\"/wissen/aenderungen/\">Was wir geändert haben</a>.",
+                    "Ein Honorar können wir nicht zahlen, weil Rhythmus nichts einnimmt: keine Werbung, kein Abo, kein Verkauf von Daten."]),
+            ("h2", "Wo Sie anfangen können"),
+            ("p", "Diese Artikel werden am häufigsten gelesen:"),
+            ("artikel", None),
+            ("h2", "So melden Sie sich"),
+            ("p", "Schreiben Sie an <a href=\"{mail}\">contact@rhythmus.app</a> mit dem Betreff „Fachliche Durchsicht“. "
+                  "Nennen Sie kurz Ihren Beruf und welche Artikel Sie lesen möchten. Ihre Anmerkungen können Sie auch gleich mitschicken."),
+            ("warn", "Ihre E-Mail nutzen wir nur, um die Durchsicht mit Ihnen abzustimmen. Wir geben sie nicht weiter und schreiben "
+                     "Ihnen zu nichts anderem. Mehr dazu in Abschnitt 6 der <a href=\"/datenschutz\">Datenschutzerklärung</a>."),
+        ],
+    },
+    "en": {
+        "pfad": "/en/knowledge/expert-review/", "out": SPRACHEN["en"]["out"] / "expert-review", "kicker": "Get involved",
+        "title": "Looking for expert reviewers",
+        "meta": "Expert review wanted: doctors and midwives | Rhythmus",
+        "desc": "We are looking for doctors and midwives to review our articles on the menstrual cycle and women's health. "
+                "15 to 20 minutes, credit with your name and a link, no fee.",
+        "lead": "We write about the menstrual cycle, training and women's health, and back every statement with a source. "
+                "What we are missing is the view of people who work with these questions every day.",
+        "hinweis": "Are you a doctor or midwife?", "hinweis_link": "Help us review this article.",
+        "betreff": "Expert%20review", "back": "← All articles", "uebersicht": "/en/knowledge/",
+        "body": [
+            ("h2", "What we are asking"),
+            ("p", "You read one or more of our articles and tell us what is wrong, overstated or missing. Each article takes "
+                  "three to five minutes to read. A short reply is enough, for example “Article 2 is fine, the third one "
+                  "should mention …”."),
+            ("h2", "Who we are looking for"),
+            ("ul", ["Doctors, especially in gynaecology, general practice and sports medicine",
+                    "Midwives",
+                    "Nutrition professionals such as dietitians"]),
+            ("p", "Our articles are available in English, Spanish and German. A review in any of these languages helps us."),
+            ("h2", "What you get"),
+            ("ul", ["If you wish, we credit you below the articles you reviewed: with your name, profession, the date of the "
+                    "review and a link to your practice or website.",
+                    "We never name anyone without explicit written consent.",
+                    "Every correction you suggest is listed with its reason on the page "
+                    "<a href=\"/wissen/aenderungen/\">What we've changed</a>.",
+                    "We can't pay a fee, because Rhythmus earns nothing: no ads, no subscription, no selling of data."]),
+            ("h2", "Where to start"),
+            ("p", "These are our most-read articles:"),
+            ("artikel", None),
+            ("h2", "How to get in touch"),
+            ("p", "Write to <a href=\"{mail}\">contact@rhythmus.app</a> with the subject “Expert review”. Briefly "
+                  "mention your profession and which articles you'd like to read. You are welcome to send your comments straight away."),
+            ("warn", "We only use your email to arrange the review with you. We don't pass it on and won't write to you about "
+                     "anything else. Details are in section 6 of our <a href=\"/datenschutz\">privacy policy</a> (in German)."),
+        ],
+    },
+    "es": {
+        "pfad": "/es/conocimiento/revision-profesional/", "out": SPRACHEN["es"]["out"] / "revision-profesional",
+        "kicker": "Colabora",
+        "title": "Buscamos revisión profesional",
+        "meta": "Buscamos revisión profesional: médicas, médicos y matronas | Rhythmus",
+        "desc": "Buscamos médicas, médicos y matronas que revisen nuestros artículos sobre el ciclo y la salud de la mujer. "
+                "De 15 a 20 minutos, mención con nombre y enlace, sin honorarios.",
+        "lead": "Escribimos sobre el ciclo, el entrenamiento y la salud de la mujer, y respaldamos cada afirmación con una fuente. "
+                "Nos falta la mirada de quienes trabajan con estas cuestiones cada día.",
+        "hinweis": "¿Es usted médica, médico o matrona?", "hinweis_link": "Ayúdenos a revisar este artículo.",
+        "betreff": "Revisi%C3%B3n%20profesional", "back": "← Todos los artículos", "uebersicht": "/es/conocimiento/",
+        "body": [
+            ("h2", "Qué le pedimos"),
+            ("p", "Usted lee uno o varios de nuestros artículos y nos dice qué es incorrecto, exagerado o incompleto. Cada artículo "
+                  "se lee en tres a cinco minutos. Basta con una respuesta breve, por ejemplo «el artículo 2 está bien, en el "
+                  "tercero falta mencionar …»."),
+            ("h2", "A quién buscamos"),
+            ("ul", ["Médicas y médicos, sobre todo de ginecología, medicina general y medicina deportiva",
+                    "Matronas",
+                    "Profesionales de la nutrición, por ejemplo dietistas-nutricionistas"]),
+            ("p", "Nuestros artículos están en español, inglés y alemán. Una revisión en cualquiera de estos idiomas nos ayuda."),
+            ("h2", "Qué obtiene usted"),
+            ("ul", ["Si lo desea, le mencionamos debajo de los artículos que haya revisado: con su nombre, profesión, la fecha "
+                    "de la revisión y un enlace a su consulta o sitio web.",
+                    "Nunca mencionamos a nadie sin su consentimiento expreso por escrito.",
+                    "Cada corrección que proponga aparece con su motivo en la página "
+                    "<a href=\"/wissen/aenderungen/\">Lo que hemos cambiado</a>.",
+                    "No podemos pagar honorarios, porque Rhythmus no ingresa nada: sin publicidad, sin suscripción y sin vender datos."]),
+            ("h2", "Por dónde empezar"),
+            ("p", "Estos son nuestros artículos más leídos:"),
+            ("artikel", None),
+            ("h2", "Cómo contactarnos"),
+            ("p", "Escriba a <a href=\"{mail}\">contact@rhythmus.app</a> con el asunto «Revisión profesional». "
+                  "Indique brevemente su profesión y qué artículos le gustaría leer. También puede enviarnos sus comentarios directamente."),
+            ("warn", "Solo usamos su correo para coordinar la revisión con usted. No lo cedemos a nadie y no le escribiremos sobre "
+                     "ningún otro tema. Más información en el apartado 6 de nuestra <a href=\"/datenschutz\">política de privacidad</a> (en alemán)."),
+        ],
+    },
+}
+
+
+def durchsicht_hinweis(lang: str) -> str:
+    """Kurze Zeile unter jedem Artikel, verlinkt die Seite in derselben Sprache."""
+    D = DURCHSICHT_SEITE[lang]
+    return f'<p class="stand" style="margin-top:22px">{D["hinweis"]} <a href="{D["pfad"]}">{D["hinweis_link"]}</a></p>'
+
+
+def build_durchsicht(lang: str) -> None:
+    D = DURCHSICHT_SEITE[lang]
+    teile = []
+    for kind, value in D["body"]:
+        if kind == "artikel":
+            items = []
+            for slug in _DURCHSICHT_ARTIKEL:
+                art = _NACH_SLUG[slug]
+                f = art.get("i18n", {}).get(lang) if lang != "de" else None
+                titel = f["title"] if f else art["title"]
+                href = f"/wissen/{slug}/" if lang == "de" else url_fuer(slug, lang)
+                items.append(f'<a href="{href}">{titel}</a>')
+            teile.append(("ul", items))
+        else:
+            teile.append((kind, value.replace("{mail}", _MAILTO + D["betreff"]) if isinstance(value, str) else value))
+    body = render_body(teile)
+    if lang != "de":
+        body = links_umbiegen(body, lang)
+    zeile = " · ".join(f'<a href="{DURCHSICHT_SEITE[l]["pfad"]}" hreflang="{l}" lang="{l}">{SPRACHNAME[l]}</a>'
+                       for l in DURCHSICHT_SEITE if l != lang)
+    content = (
+        f'<div class="kicker">{D["kicker"]}</div><h1>{D["title"]}</h1><p class="lead">{D["lead"]}</p>'
+        f'<p class="stand">{AUCH_AUF[lang]} {zeile}</p>'
+        f'<article>{body}</article>'
+        f'<a class="back" href="{D["uebersicht"]}">{D["back"]}</a>'
+    )
+    shell = SHELL if lang == "de" else shell_fuer(lang)
+    canonical = f"{SITE}{D['pfad']}"
+    alt = "\n".join([f'<link rel="alternate" hreflang="{l}" href="{SITE}{X["pfad"]}">' for l, X in DURCHSICHT_SEITE.items()]
+                    + [f'<link rel="alternate" hreflang="x-default" href="{SITE}{DURCHSICHT_SEITE["de"]["pfad"]}">'])
+    page = shell.format(meta_title=esc(D["meta"]), description=esc(D["desc"]), canonical=canonical, og_title=esc(D["title"]),
+                        og_type="website", site=SITE, css=CSS, jsonld="", content=content)
+    page = page.replace(f'<link rel="canonical" href="{canonical}">', f'<link rel="canonical" href="{canonical}">\n{alt}')
+    D["out"].mkdir(parents=True, exist_ok=True)
+    (D["out"] / "index.html").write_text(page, encoding="utf-8")
+
+
 def main() -> None:
     build_overview()
+    for lang in DURCHSICHT_SEITE:
+        build_durchsicht(lang)
+        print(f"{DURCHSICHT_SEITE[lang]['out']}/index.html")
     for art in ARTICLES:
         build_article(art)
     print(f"{OUT}/index.html")
