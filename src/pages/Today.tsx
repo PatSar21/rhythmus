@@ -384,7 +384,7 @@ export default function Today() {
               <Icon name="bolt" />
             </div>
             <div className="t">
-              <span style={{ fontSize: 14, lineHeight: 1.5, color: "var(--ink)" }}>
+              <span style={{ fontSize: "0.875rem", lineHeight: 1.5, color: "var(--ink)" }}>
                 {vorschauSatz(musterVorschau, daysUntilNextPeriod, lang)}
               </span>
             </div>
@@ -457,7 +457,7 @@ export default function Today() {
         )}
 
         {workout.exercises.length === 0 || restOnly ? (
-          <p style={{ fontSize: 14, color: "var(--muted-2)", margin: "4px 0 0" }}>{t("Heute ist Ruhetag – Regeneration zählt auch.", lang)}</p>
+          <p style={{ fontSize: "0.875rem", color: "var(--muted-2)", margin: "4px 0 0" }}>{t("Heute ist Ruhetag – Regeneration zählt auch.", lang)}</p>
         ) : (
           <>
             <div className="bar" role="progressbar" aria-valuemin={0} aria-valuemax={rohNamen.length} aria-valuenow={anzahlErledigt}>

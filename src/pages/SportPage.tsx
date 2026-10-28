@@ -168,7 +168,7 @@ export default function SportPage() {
         <span className="badge" style={{ background: stil.farbe, color: stil.schrift }}>
           {phase.label}
         </span>
-        <p style={{ fontSize: 14, lineHeight: 1.55, color: "var(--ink)", margin: "10px 0 0" }}>
+        <p style={{ fontSize: "0.875rem", lineHeight: 1.55, color: "var(--ink)", margin: "10px 0 0" }}>
           {t("Dein Wochenplan bleibt, wie du ihn eingestellt hast – unabhängig von der Zyklusphase.", lang)}
         </p>
       </div>
@@ -344,7 +344,7 @@ export default function SportPage() {
             )}
           </div>
         ) : nurRuhe ? (
-          <p style={{ fontSize: 14, color: "var(--muted-2)", margin: "10px 0 0" }}>
+          <p style={{ fontSize: "0.875rem", color: "var(--muted-2)", margin: "10px 0 0" }}>
             {t("Ruhetag – Regeneration zählt auch. Ein Spaziergang tut gut, protokollieren musst du nichts.", lang)}
           </p>
         ) : (

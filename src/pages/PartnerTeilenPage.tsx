@@ -105,7 +105,7 @@ export default function PartnerTeilenPage() {
       <div className="card">
         <div className="card-h">{tx.grenzenTitel}</div>
         {tx.grenzen.map((g) => (
-          <p key={g} style={{ fontSize: 14, lineHeight: 1.55, color: "var(--ink)", margin: "0 0 10px" }}>
+          <p key={g} style={{ fontSize: "0.875rem", lineHeight: 1.55, color: "var(--ink)", margin: "0 0 10px" }}>
             {g}
           </p>
         ))}

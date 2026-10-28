@@ -67,7 +67,7 @@ export default function MythenPage() {
 
       {treffer.length === 0 && (
         <div className="card">
-          <p style={{ fontSize: 14, color: "var(--muted-2)", margin: 0 }}>{t("Keine Behauptung passt zu deiner Suche.", lang)}</p>
+          <p style={{ fontSize: "0.875rem", color: "var(--muted-2)", margin: 0 }}>{t("Keine Behauptung passt zu deiner Suche.", lang)}</p>
         </div>
       )}
 

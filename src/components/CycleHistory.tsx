@@ -95,7 +95,7 @@ export function CycleHistory({
       <>
         <div className="card">
           <div className="card-h">{t("Noch kein Verlauf", lang)}</div>
-          <p style={{ fontSize: 13, color: "var(--muted)", lineHeight: 1.5 }}>
+          <p style={{ fontSize: "0.8125rem", color: "var(--muted)", lineHeight: 1.5 }}>
             {t(
               "Sobald zwei Perioden eingetragen sind, entsteht hier deine eigene Auswertung: Zykluslängen, Energie pro Phase und wiederkehrende Symptome.",
               lang,
@@ -131,7 +131,7 @@ export function CycleHistory({
     <>
       <div className="card">
         <div className="card-h">{DEIN_MUSTER[lang]}</div>
-        <p style={{ fontSize: 13, lineHeight: 1.5, color: "var(--ink)" }}>{standSatz(muster, lang)}</p>
+        <p style={{ fontSize: "0.8125rem", lineHeight: 1.5, color: "var(--ink)" }}>{standSatz(muster, lang)}</p>
         {muster.stand === "befund" &&
           muster.befunde.map((b) => (
             <div key={`${b.reihe.art}-${b.reihe.art === "symptom" ? b.reihe.symptom : ""}`} className="row">
@@ -147,8 +147,8 @@ export function CycleHistory({
         {muster.stand === "zu_wenig" && <div className="infobox">{WAS_GEPRUEFT[lang]}</div>}
         <details className="why">
           <summary>{WIE_GEPRUEFT[lang].titel}</summary>
-          <p style={{ fontSize: 12.5, lineHeight: 1.6, color: "var(--ink)", marginTop: 8 }}>{WIE_GEPRUEFT[lang].text}</p>
-          <Link to={mitHerkunft(METHODIK_PFAD, "/zyklus?tab=verlauf")} className="quellen-link" style={{ fontSize: 12.5 }}>
+          <p style={{ fontSize: "0.78125rem", lineHeight: 1.6, color: "var(--ink)", marginTop: 8 }}>{WIE_GEPRUEFT[lang].text}</p>
+          <Link to={mitHerkunft(METHODIK_PFAD, "/zyklus?tab=verlauf")} className="quellen-link" style={{ fontSize: "0.78125rem" }}>
             {t("Wie wir Studien bewerten", lang)}
           </Link>
         </details>
@@ -184,7 +184,7 @@ export function CycleHistory({
           </div>
           <div className="metric">
             <div className="ic ic-orange"><Icon name="sparkle" /></div>
-            <div className="val" style={{ fontSize: 15 }}>
+            <div className="val" style={{ fontSize: "0.9375rem" }}>
               {t(REGULARITY_LABEL[stats.regularity], lang)}
             </div>
             <div className="lbl">{t("Schwankung", lang)}</div>
@@ -284,7 +284,7 @@ export function CycleHistory({
               </div>
               <div
                 className="gv"
-                style={{ fontSize: 11, color: belastbar ? undefined : "var(--muted)", fontWeight: belastbar ? undefined : 500 }}
+                style={{ fontSize: "0.6875rem", color: belastbar ? undefined : "var(--muted)", fontWeight: belastbar ? undefined : 500 }}
               >
                 {belastbar
                   ? `${energyLabel(tally.average as number, lang)} (${tally.days})`
@@ -304,7 +304,7 @@ export function CycleHistory({
       <div className="card">
         <div className="card-h">{t("Symptome pro Phase", lang)}</div>
         {PHASE_IDS.every((id) => symptoms[id].daysWithEntry === 0) ? (
-          <p style={{ fontSize: 13, color: "var(--muted)" }}>
+          <p style={{ fontSize: "0.8125rem", color: "var(--muted)" }}>
             {t("Noch keine Symptome eingetragen – du findest sie im Reiter „Symptome“.", lang)}
           </p>
         ) : (

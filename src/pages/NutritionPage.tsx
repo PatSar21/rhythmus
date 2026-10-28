@@ -191,16 +191,16 @@ export default function NutritionPage() {
           {ohne ? (
             <div className="card">
               <div className="card-h">{ohneTx.ernaehrungTitel}</div>
-              <p style={{ fontSize: 14, lineHeight: 1.55, color: "var(--ink)", margin: 0 }}>{ohneTx.ernaehrungText}</p>
+              <p style={{ fontSize: "0.875rem", lineHeight: 1.55, color: "var(--ink)", margin: 0 }}>{ohneTx.ernaehrungText}</p>
             </div>
           ) : (
             <div className="card" style={{ background: phaseStil(rawPhase.id).toenung }}>
               <span className="badge" style={{ background: phaseStil(rawPhase.id).farbe, color: phaseStil(rawPhase.id).schrift }}>
                 {t("Heute ·", lang)} {phase.label}
               </span>
-              <h2 className="sec" style={{ fontSize: 15.5, fontWeight: 700, marginTop: 10 }}>{phase.ernaehrungKurz}</h2>
+              <h2 className="sec" style={{ fontSize: "0.96875rem", fontWeight: 700, marginTop: 10 }}>{phase.ernaehrungKurz}</h2>
               {phaseLebensmittel(rawPhase, profile.dietType).map((item) => (
-                <div key={item} style={{ fontSize: 14, color: "var(--ink)", lineHeight: 1.8 }}>
+                <div key={item} style={{ fontSize: "0.875rem", color: "var(--ink)", lineHeight: 1.8 }}>
                   · {t(item, lang)}
                 </div>
               ))}
@@ -230,7 +230,7 @@ export default function NutritionPage() {
               <div className="gi" style={{ background: "var(--blue)" }} />
               <div className="gt">
                 <b>{t("Protein / Tag", lang)}</b>
-                <span style={{ fontSize: 12.5, color: "var(--muted-2)", lineHeight: 1.45, display: "block", marginTop: 2 }}>{PROTEIN_HINWEIS[lang]}</span>
+                <span style={{ fontSize: "0.78125rem", color: "var(--muted-2)", lineHeight: 1.45, display: "block", marginTop: 2 }}>{PROTEIN_HINWEIS[lang]}</span>
               </div>
               <div className="gv">{targets.proteinTargetG} g</div>
             </div>
@@ -238,7 +238,7 @@ export default function NutritionPage() {
               <div className="gi" style={{ background: "var(--purple)" }} />
               <div className="gt">
                 <b>{t("BMI", lang)}</b>
-                <span style={{ fontSize: 12.5, color: "var(--muted-2)" }}>{targets.bmiCategory}</span>
+                <span style={{ fontSize: "0.78125rem", color: "var(--muted-2)" }}>{targets.bmiCategory}</span>
               </div>
               <div className="gv">{targets.bmi.toFixed(1)}</div>
             </div>
@@ -272,7 +272,7 @@ export default function NutritionPage() {
                     <button
                       key={m}
                       className={`optbtn ${newMealType === m ? "on" : ""}`}
-                      style={{ padding: "10px 4px", fontSize: 12 }}
+                      style={{ padding: "10px 4px", fontSize: "0.75rem" }}
                       onClick={() => setNewMealType(m)}
                     >
                       {mealLabel(m, lang)}
@@ -295,7 +295,7 @@ export default function NutritionPage() {
                   className="tinput"
                   style={{ marginTop: 10, resize: "vertical" }}
                 />
-                <label style={{ display: "flex", gap: 10, alignItems: "flex-start", fontSize: 11, color: "var(--muted)", marginTop: 10, lineHeight: 1.5 }}>
+                <label style={{ display: "flex", gap: 10, alignItems: "flex-start", fontSize: "0.6875rem", color: "var(--muted)", marginTop: 10, lineHeight: 1.5 }}>
                   <input
                     type="checkbox"
                     checked={addIngredientsToList}
@@ -304,14 +304,14 @@ export default function NutritionPage() {
                   />
                   {t("Zutaten dieses Rezepts auch zur Einkaufsliste hinzufügen", lang)}
                 </label>
-                <button className="savebig" style={{ fontSize: 13, padding: 12 }} onClick={handleAddRecipe} disabled={!newTitle.trim()}>
+                <button className="savebig" style={{ fontSize: "0.8125rem", padding: 12 }} onClick={handleAddRecipe} disabled={!newTitle.trim()}>
                   {t("Rezept speichern", lang)}
                 </button>
               </div>
             )}
 
             {customRecipes.length === 0 && !showAddForm ? (
-              <p style={{ fontSize: 13, color: "var(--muted)" }}>{t("Noch keine eigenen Rezepte hinzugefügt.", lang)}</p>
+              <p style={{ fontSize: "0.8125rem", color: "var(--muted)" }}>{t("Noch keine eigenen Rezepte hinzugefügt.", lang)}</p>
             ) : (
               customRecipes.map((recipe) => {
                 const isOpen = openCustomRecipe === recipe.id;
@@ -337,21 +337,21 @@ export default function NutritionPage() {
                           <>
                             <div className="card-h" style={{ marginBottom: 6 }}>{t("Zutaten", lang)}</div>
                             {recipe.ingredients.split("\n").filter(Boolean).map((line) => (
-                              <div key={line} style={{ fontSize: 12.5, color: "var(--muted)", lineHeight: 1.7 }}>· {line}</div>
+                              <div key={line} style={{ fontSize: "0.78125rem", color: "var(--muted)", lineHeight: 1.7 }}>· {line}</div>
                             ))}
                           </>
                         )}
                         {recipe.steps.trim() && (
                           <>
                             <div className="card-h" style={{ margin: "12px 0 6px" }}>{t("Zubereitung", lang)}</div>
-                            <ol className="schritte" style={{ fontSize: 12.5, color: "var(--muted)", lineHeight: 1.7 }}>
+                            <ol className="schritte" style={{ fontSize: "0.78125rem", color: "var(--muted)", lineHeight: 1.7 }}>
                               {recipe.steps.split("\n").filter(Boolean).map((line) => (
                                 <li key={line}>{line}</li>
                               ))}
                             </ol>
                           </>
                         )}
-                        <button className="danger" style={{ marginTop: 10, fontSize: 11 }} onClick={() => deleteCustomRecipe(recipe.id)}>
+                        <button className="danger" style={{ marginTop: 10, fontSize: "0.6875rem" }} onClick={() => deleteCustomRecipe(recipe.id)}>
                           {t("Rezept löschen", lang)}
                         </button>
                       </div>

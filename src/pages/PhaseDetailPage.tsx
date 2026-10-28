@@ -123,12 +123,12 @@ export default function PhaseDetailPage() {
                 <div style={{ padding: "10px 0 16px" }}>
                   <div className="card-h" style={{ marginBottom: 6 }}>{t("Zutaten", lang)}</div>
                   {recipe.ingredients.map((ing) => (
-                    <div key={ing.name} style={{ fontSize: 12.5, color: "var(--muted)", lineHeight: 1.7 }}>
+                    <div key={ing.name} style={{ fontSize: "0.78125rem", color: "var(--muted)", lineHeight: 1.7 }}>
                       · {formatIngredient(ing, profile.dietType, scaleFactor)}
                     </div>
                   ))}
                   <div className="card-h" style={{ margin: "12px 0 6px" }}>{t("Zubereitung", lang)}</div>
-                  <ol className="schritte" style={{ fontSize: 12.5, color: "var(--muted)", lineHeight: 1.7 }}>
+                  <ol className="schritte" style={{ fontSize: "0.78125rem", color: "var(--muted)", lineHeight: 1.7 }}>
                     {recipe.steps.map((step) => (
                       <li key={step}>{step}</li>
                     ))}

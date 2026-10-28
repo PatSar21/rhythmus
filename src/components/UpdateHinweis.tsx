@@ -52,12 +52,12 @@ export function UpdateHinweis({ lang }: { lang: Language }) {
         <button
           onClick={wegwischen}
           aria-label={t("Hinweis ausblenden", lang)}
-          style={{ background: "none", border: "none", color: "var(--muted)", fontSize: 16, cursor: "pointer" }}
+          style={{ background: "none", border: "none", color: "var(--muted)", fontSize: "1rem", cursor: "pointer" }}
         >
           ×
         </button>
       </div>
-      <p style={{ fontSize: 12.5, lineHeight: 1.6, color: "var(--ink)", margin: "0 0 10px" }}>
+      <p style={{ fontSize: "0.78125rem", lineHeight: 1.6, color: "var(--ink)", margin: "0 0 10px" }}>
         {fertig
           ? t("Die neue Fassung ist geladen. Ein Neustart schließt sie ab.", lang)
           : schritt === "laedt"

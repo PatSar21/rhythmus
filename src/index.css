@@ -204,7 +204,7 @@ input[type="date"] {
   gap: 12px;
 }
 .appbar h1 {
-  font-size: 27px;
+  font-size: 1.6875rem;
   font-weight: 700;
   color: var(--darkpurple);
   line-height: 1.15;
@@ -223,7 +223,7 @@ input[type="date"] {
   flex-shrink: 0;
 }
 .appbar .greet {
-  font-size: 13px;
+  font-size: 0.8125rem;
   color: var(--muted-2);
   font-weight: 500;
   margin-bottom: 1px;
@@ -237,7 +237,7 @@ input[type="date"] {
   align-items: center;
   justify-content: center;
   color: #fff;
-  font-size: 16px;
+  font-size: 1rem;
   font-weight: 700;
   flex-shrink: 0;
   border: none;
@@ -260,7 +260,7 @@ input[type="date"] {
   min-height: 44px;
 }
 .backbar .bk {
-  font-size: 15px;
+  font-size: 0.9375rem;
   color: var(--muted);
   font-weight: 600;
   cursor: pointer;
@@ -278,7 +278,7 @@ input[type="date"] {
 }
 .setttl {
   padding: 4px 16px 12px;
-  font-size: 27px;
+  font-size: 1.6875rem;
   font-weight: 700;
   line-height: 1.15;
   letter-spacing: -0.01em;
@@ -294,7 +294,7 @@ input[type="date"] {
   margin-bottom: 12px;
 }
 .card-h {
-  font-size: 12.5px;
+  font-size: 0.78125rem;
   font-weight: 700;
   letter-spacing: 0.06em;
   text-transform: uppercase;
@@ -306,7 +306,7 @@ input[type="date"] {
   gap: 10px;
 }
 h2.sec {
-  font-size: 15px;
+  font-size: 0.9375rem;
   font-weight: 600;
   color: var(--darkpurple);
   margin: 2px 0 10px;
@@ -323,17 +323,17 @@ h2.sec {
   overflow: hidden;
 }
 .phasehero .day {
-  font-size: 14px;
+  font-size: 0.875rem;
   font-weight: 600;
 }
 .phasehero .phase {
-  font-size: 28px;
+  font-size: 1.75rem;
   font-weight: 700;
   line-height: 1.15;
   margin: 2px 0 8px;
 }
 .phasehero .desc {
-  font-size: 14px;
+  font-size: 0.875rem;
   line-height: 1.5;
   max-width: 270px;
   position: relative;
@@ -380,13 +380,13 @@ h2.sec {
   margin-bottom: 10px;
 }
 .metric .val {
-  font-size: 21px;
+  font-size: 1.3125rem;
   font-weight: 700;
   color: var(--darkpurple);
   line-height: 1.15;
 }
 .metric .lbl {
-  font-size: 13px;
+  font-size: 0.8125rem;
   color: var(--muted-2);
   margin-top: 3px;
   line-height: 1.35;
@@ -428,25 +428,25 @@ h2.sec {
   align-items: center;
   justify-content: center;
   flex-shrink: 0;
-  font-size: 18px;
+  font-size: 1.125rem;
 }
 .row .t {
   flex: 1;
   min-width: 0;
 }
 .row .t b {
-  font-size: 14.5px;
+  font-size: 0.90625rem;
   font-weight: 600;
   color: var(--ink);
   display: block;
   line-height: 1.35;
 }
 .row .t span {
-  font-size: 13px;
+  font-size: 0.8125rem;
   color: var(--muted-2);
 }
 .row .meta {
-  font-size: 14px;
+  font-size: 0.875rem;
   font-weight: 600;
   color: var(--ink);
   flex-shrink: 0;
@@ -455,7 +455,7 @@ h2.sec {
   margin-left: auto;
   color: var(--chev);
   cursor: pointer;
-  font-size: 16px;
+  font-size: 1rem;
   background: none;
   border: none;
   font-family: inherit;
@@ -502,7 +502,7 @@ h2.sec {
   min-width: 0;
 }
 .goal .gt b {
-  font-size: 14px;
+  font-size: 0.875rem;
   font-weight: 600;
   display: block;
   color: var(--ink);
@@ -520,7 +520,7 @@ h2.sec {
   border-radius: 99px;
 }
 .goal .gv {
-  font-size: 13px;
+  font-size: 0.8125rem;
   font-weight: 600;
   color: var(--muted);
   flex-shrink: 0;
@@ -541,7 +541,7 @@ h2.sec {
   flex: 1;
   min-height: 40px;
   text-align: center;
-  font-size: 13.5px;
+  font-size: 0.84375rem;
   font-weight: 600;
   padding: 8px 4px;
   border-radius: 12px;
@@ -564,7 +564,7 @@ h2.sec {
   gap: 8px;
 }
 .chip {
-  font-size: 14px;
+  font-size: 0.875rem;
   font-weight: 600;
   min-height: 44px;
   padding: 0 16px;
@@ -597,7 +597,7 @@ h2.sec {
   display: flex;
   align-items: center;
   justify-content: center;
-  font-size: 14.5px;
+  font-size: 0.90625rem;
   font-weight: 700;
   color: var(--ink);
   border: none;
@@ -608,7 +608,7 @@ h2.sec {
   position: relative;
 }
 .cal .lbl {
-  font-size: 12px;
+  font-size: 0.75rem;
   color: var(--muted);
   font-weight: 700;
   padding-bottom: 4px;
@@ -656,16 +656,16 @@ h2.sec {
   margin-bottom: 10px;
 }
 .exhead b {
-  font-size: 15px;
+  font-size: 0.9375rem;
   color: var(--darkpurple);
 }
 .exhead span {
-  font-size: 13px;
+  font-size: 0.8125rem;
   color: var(--muted-2);
   flex-shrink: 0;
 }
 .exdesc {
-  font-size: 13px;
+  font-size: 0.8125rem;
   color: var(--muted-2);
   margin: -2px 0 10px;
   line-height: 1.45;
@@ -679,7 +679,7 @@ h2.sec {
   display: flex;
   align-items: center;
   gap: 8px;
-  font-size: 14px;
+  font-size: 0.875rem;
 }
 .setrow .n {
   width: 24px;
@@ -690,7 +690,7 @@ h2.sec {
   display: flex;
   align-items: center;
   justify-content: center;
-  font-size: 11px;
+  font-size: 0.6875rem;
   font-weight: 700;
   flex-shrink: 0;
 }
@@ -705,7 +705,7 @@ h2.sec {
   margin-left: auto;
   color: var(--chev);
   cursor: pointer;
-  font-size: 16px;
+  font-size: 1rem;
   background: none;
   border: none;
   font-family: inherit;
@@ -719,7 +719,7 @@ h2.sec {
   background: transparent;
   color: var(--muted);
   font-family: inherit;
-  font-size: 14px;
+  font-size: 0.875rem;
   font-weight: 600;
   min-height: 48px;
   padding: 10px;
@@ -735,7 +735,7 @@ h2.sec {
   gap: 12px;
   min-height: 52px;
   padding: 8px 0;
-  font-size: 14.5px;
+  font-size: 0.90625rem;
   border-bottom: 1px solid var(--line);
 }
 .shop .it:last-of-type {
@@ -754,7 +754,7 @@ h2.sec {
   align-items: center;
   justify-content: center;
   color: #fff;
-  font-size: 14px;
+  font-size: 0.875rem;
   font-weight: 700;
 }
 .check.on {
@@ -763,7 +763,7 @@ h2.sec {
 }
 .tag-auto {
   margin-left: auto;
-  font-size: 11px;
+  font-size: 0.6875rem;
   font-weight: 700;
   letter-spacing: 0.04em;
   color: var(--muted);
@@ -786,7 +786,7 @@ h2.sec {
   min-height: 48px;
   padding: 10px 14px;
   font-family: inherit;
-  font-size: 16px;
+  font-size: 1rem;
   color: var(--ink);
   background: var(--cream);
   outline: none;
@@ -803,7 +803,7 @@ h2.sec {
   padding: 0 16px;
   min-height: 48px;
   font-family: inherit;
-  font-size: 14px;
+  font-size: 0.875rem;
   font-weight: 700;
   cursor: pointer;
 }
@@ -824,16 +824,16 @@ h2.sec {
   align-items: center;
   justify-content: center;
   color: #fff;
-  font-size: 28px;
+  font-size: 1.75rem;
   font-weight: 700;
 }
 .profhead b {
-  font-size: 20px;
+  font-size: 1.25rem;
   color: var(--darkpurple);
   display: block;
 }
 .profhead span {
-  font-size: 13px;
+  font-size: 0.8125rem;
   color: var(--muted-2);
 }
 .setrow2 {
@@ -843,7 +843,7 @@ h2.sec {
   min-height: 52px;
   padding: 12px 0;
   border-bottom: 1px solid var(--line);
-  font-size: 15px;
+  font-size: 0.9375rem;
   font-weight: 500;
   color: var(--ink);
   width: 100%;
@@ -871,7 +871,7 @@ h2.sec {
   align-items: center;
   justify-content: center;
   flex-shrink: 0;
-  font-size: 16px;
+  font-size: 1rem;
 }
 
 /* ---------- Tabbar ---------- */
@@ -898,7 +898,7 @@ h2.sec {
   align-items: center;
   gap: 4px;
   color: var(--tab-off);
-  font-size: 10.5px;
+  font-size: 0.65625rem;
   font-weight: 600;
   text-decoration: none;
   min-width: 0;
@@ -931,19 +931,19 @@ h2.sec {
   pointer-events: none;
 }
 .ringctr .big {
-  font-size: 44px;
+  font-size: 2.75rem;
   font-weight: 700;
   color: var(--darkpurple);
   line-height: 1;
 }
 .ringctr .ph {
-  font-size: 14px;
+  font-size: 0.875rem;
   font-weight: 700;
   color: var(--coral);
   margin-top: 4px;
 }
 .ringctr .sm {
-  font-size: 12px;
+  font-size: 0.75rem;
   color: var(--muted-2);
   margin-top: 2px;
 }
@@ -953,7 +953,7 @@ h2.sec {
   position: absolute;
   top: 3px;
   left: 5px;
-  font-size: 8.5px;
+  font-size: 0.53125rem;
   font-weight: 700;
   opacity: 0.85;
 }
@@ -965,7 +965,7 @@ h2.sec {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  font-size: 8.5px;
+  font-size: 0.53125rem;
   font-weight: 700;
   color: #fff;
 }
@@ -1001,7 +1001,7 @@ h2.sec {
   justify-content: center;
 }
 .legend span {
-  font-size: 12px;
+  font-size: 0.75rem;
   color: var(--muted);
   display: flex;
   align-items: center;
@@ -1029,13 +1029,13 @@ h2.sec {
   background: var(--card);
   color: var(--ink);
   font-weight: 700;
-  font-size: 18px;
+  font-size: 1.125rem;
   cursor: pointer;
   font-family: inherit;
   line-height: 1;
 }
 .stepper b {
-  font-size: 16px;
+  font-size: 1rem;
   color: var(--darkpurple);
   min-width: 28px;
   text-align: center;
@@ -1048,7 +1048,7 @@ h2.sec {
   padding: 12px;
   font-family: inherit;
   font-weight: 700;
-  font-size: 14px;
+  font-size: 0.875rem;
   color: #fff;
   background: var(--grad-cta);
   cursor: pointer;
@@ -1060,7 +1060,7 @@ h2.sec {
   color: var(--ink);
 }
 .hint {
-  font-size: 12.5px;
+  font-size: 0.78125rem;
   color: var(--muted-2);
   text-align: center;
   margin-top: 8px;
@@ -1068,7 +1068,7 @@ h2.sec {
 }
 .edit {
   color: var(--coral);
-  font-size: 13px;
+  font-size: 0.8125rem;
   font-weight: 700;
   cursor: pointer;
   text-transform: none;
@@ -1088,7 +1088,7 @@ h2.sec {
   display: flex;
   align-items: center;
   justify-content: center;
-  font-size: 14px;
+  font-size: 0.875rem;
   font-weight: 700;
   color: #fff;
   cursor: pointer;
@@ -1105,7 +1105,7 @@ h2.sec {
 /* ---------- Einstellungen ---------- */
 
 .slabel {
-  font-size: 12.5px;
+  font-size: 0.78125rem;
   font-weight: 700;
   letter-spacing: 0.06em;
   text-transform: uppercase;
@@ -1113,7 +1113,7 @@ h2.sec {
   margin: 24px 0 10px;
 }
 .shelp {
-  font-size: 13px;
+  font-size: 0.8125rem;
   color: var(--muted-2);
   line-height: 1.5;
   margin: -4px 0 10px;
@@ -1126,7 +1126,7 @@ h2.sec {
   min-height: 48px;
   padding: 12px;
   font-family: inherit;
-  font-size: 14px;
+  font-size: 0.875rem;
   font-weight: 600;
   color: var(--ink);
   display: flex;
@@ -1147,7 +1147,7 @@ h2.sec {
   min-height: 48px;
   padding: 12px;
   text-align: center;
-  font-size: 14px;
+  font-size: 0.875rem;
   font-weight: 600;
   color: var(--muted);
   cursor: pointer;
@@ -1174,14 +1174,14 @@ h2.sec {
   background: var(--tint-rose);
 }
 .optrow b {
-  font-size: 15px;
+  font-size: 0.9375rem;
   font-weight: 700;
   color: var(--darkpurple);
   display: block;
   margin-bottom: 2px;
 }
 .optrow span {
-  font-size: 13px;
+  font-size: 0.8125rem;
   color: var(--muted-2);
   line-height: 1.45;
 }
@@ -1191,7 +1191,7 @@ h2.sec {
   padding: 16px;
 }
 .field label {
-  font-size: 13px;
+  font-size: 0.8125rem;
   color: var(--muted);
   font-weight: 600;
   display: block;
@@ -1204,7 +1204,7 @@ h2.sec {
   min-height: 48px;
   padding: 10px 14px;
   font-family: inherit;
-  font-size: 16px;
+  font-size: 1rem;
   color: var(--darkpurple);
   background: var(--cream);
   outline: none;
@@ -1231,7 +1231,7 @@ h2.sec {
   border: 1.5px solid var(--line-strong);
   background: var(--card);
   color: var(--ink);
-  font-size: 18px;
+  font-size: 1.125rem;
   font-weight: 700;
   cursor: pointer;
   font-family: inherit;
@@ -1267,7 +1267,7 @@ h2.sec {
   background: var(--pill-bg);
   border-radius: 14px;
   padding: 12px 14px;
-  font-size: 13px;
+  font-size: 0.8125rem;
   color: var(--muted);
   line-height: 1.5;
   margin-top: 10px;
@@ -1319,14 +1319,14 @@ h2.sec {
   left: 22px;
 }
 .switchrow .tx b {
-  font-size: 15px;
+  font-size: 0.9375rem;
   font-weight: 600;
   color: var(--darkpurple);
   display: block;
   margin-bottom: 2px;
 }
 .switchrow .tx span {
-  font-size: 13px;
+  font-size: 0.8125rem;
   color: var(--muted-2);
   line-height: 1.4;
 }
@@ -1338,7 +1338,7 @@ h2.sec {
   border-top: 1px dashed var(--line);
 }
 .condhead {
-  font-size: 12px;
+  font-size: 0.75rem;
   font-weight: 700;
   letter-spacing: 0.06em;
   text-transform: uppercase;
@@ -1351,13 +1351,13 @@ h2.sec {
   color: var(--muted);
   border-radius: 8px;
   padding: 2px 8px;
-  font-size: 11px;
+  font-size: 0.6875rem;
   font-weight: 700;
   margin-bottom: 4px;
 }
 .condwrap .row .t span:not(.condtag) {
   display: block;
-  font-size: 12px;
+  font-size: 0.75rem;
   color: var(--ink);
 }
 
@@ -1385,14 +1385,14 @@ h2.sec {
   margin-bottom: 18px;
 }
 .nw-brand h1 {
-  font-size: 27px;
+  font-size: 1.6875rem;
   line-height: 1.2;
   font-weight: 700;
   color: var(--darkpurple);
   margin: 0 0 10px;
 }
 .nw-brand p {
-  font-size: 14px;
+  font-size: 0.875rem;
   line-height: 1.5;
   color: var(--muted);
   margin: 0;
@@ -1405,7 +1405,7 @@ h2.sec {
   border: 1.5px solid var(--line);
   border-radius: 13px;
   padding: 14px;
-  font-size: 12px;
+  font-size: 0.75rem;
   line-height: 1.45;
   color: var(--ink);
 }
@@ -1421,7 +1421,7 @@ h2.sec {
   font-weight: 600;
 }
 .nw-note {
-  font-size: 12px;
+  font-size: 0.75rem;
   color: var(--muted);
   text-align: center;
   margin: 12px 0 0;
@@ -1435,7 +1435,7 @@ h2.sec {
 }
 .nw-recover a,
 .nw-recover button {
-  font-size: 13px;
+  font-size: 0.8125rem;
   font-weight: 600;
   color: var(--purple-text);
   text-decoration: underline;
@@ -1466,7 +1466,7 @@ h2.sec {
 }
 .stepbar span {
   margin-left: 8px;
-  font-size: 12.5px;
+  font-size: 0.78125rem;
   font-weight: 600;
   color: var(--muted);
 }
@@ -1479,7 +1479,7 @@ h2.sec {
   padding: 6px 0;
 }
 .histrow .hlbl {
-  font-size: 12.5px;
+  font-size: 0.78125rem;
   color: var(--muted-2);
   width: 64px;
   flex-shrink: 0;
@@ -1499,7 +1499,7 @@ h2.sec {
   background: linear-gradient(90deg, #dc6784, #c8405f);
 }
 .histrow .hval {
-  font-size: 13px;
+  font-size: 0.8125rem;
   font-weight: 600;
   color: var(--darkpurple);
   width: 64px;
@@ -1520,7 +1520,7 @@ h2.sec {
   margin: 0;
 }
 .timerow label {
-  font-size: 13px;
+  font-size: 0.8125rem;
   color: var(--muted);
 }
 .timerow input {
@@ -1530,7 +1530,7 @@ h2.sec {
   min-height: 44px;
   padding: 8px 12px;
   font-family: inherit;
-  font-size: 16px;
+  font-size: 1rem;
   color: var(--darkpurple);
   background: var(--cream);
   outline: none;
@@ -1545,7 +1545,7 @@ h2.sec {
   min-height: 54px;
   padding: 14px;
   font-family: inherit;
-  font-size: 15px;
+  font-size: 0.9375rem;
   font-weight: 700;
   color: #fff;
   background: var(--grad-cta);
@@ -1573,7 +1573,7 @@ h2.sec {
   margin: 16px 0;
 }
 .acct {
-  font-size: 11px;
+  font-size: 0.6875rem;
   color: var(--muted);
   margin-bottom: 10px;
 }
@@ -1584,13 +1584,13 @@ h2.sec {
   padding: 16px;
 }
 .kontocard b {
-  font-size: 15px;
+  font-size: 0.9375rem;
   color: var(--darkpurple);
   display: block;
   margin-bottom: 3px;
 }
 .kontocard p {
-  font-size: 13px;
+  font-size: 0.8125rem;
   color: var(--muted-2);
   line-height: 1.5;
   margin-bottom: 12px;
@@ -1598,7 +1598,7 @@ h2.sec {
 .danger {
   color: var(--danger);
   font-weight: 600;
-  font-size: 14px;
+  font-size: 0.875rem;
   text-decoration: none;
   background: none;
   border: none;
@@ -1609,7 +1609,7 @@ h2.sec {
 }
 .privacy {
   color: var(--muted);
-  font-size: 14px;
+  font-size: 0.875rem;
   text-decoration: none;
 }
 
@@ -1622,7 +1622,7 @@ h2.sec {
   min-height: 48px;
   padding: 10px 14px;
   font-family: inherit;
-  font-size: 16px;
+  font-size: 1rem;
   color: var(--ink);
   background: var(--cream);
   outline: none;
@@ -1634,7 +1634,7 @@ h2.sec {
 
 /* Abschnittsüberschrift auf langen Inhaltsseiten (Hilfe, Datenschutz). */
 .pagesec {
-  font-size: 17px;
+  font-size: 1.0625rem;
   font-weight: 700;
   color: var(--darkpurple);
   margin: 24px 0 8px;
@@ -1682,7 +1682,7 @@ h2.sec {
   background: var(--lp-dark);
   color: #fff;
   text-align: center;
-  font-size: 13px;
+  font-size: 0.8125rem;
   font-weight: 600;
   padding: 9px 24px;
   letter-spacing: 0.2px;
@@ -1714,7 +1714,7 @@ h2.sec {
 }
 .lp .logo span {
   font-weight: 700;
-  font-size: 22px;
+  font-size: 1.375rem;
   color: var(--lp-dark);
 }
 .lp .nav-links {
@@ -1728,7 +1728,7 @@ h2.sec {
   color: var(--lp-dark);
   text-decoration: none;
   font-weight: 600;
-  font-size: 14px;
+  font-size: 0.875rem;
   white-space: nowrap;
 }
 .lp .nav-links a:hover {
@@ -1750,7 +1750,7 @@ h2.sec {
   border-radius: 100px;
   padding: 5px 11px;
   font-family: inherit;
-  font-size: 11px;
+  font-size: 0.6875rem;
   font-weight: 700;
   cursor: pointer;
 }
@@ -1766,7 +1766,7 @@ h2.sec {
   border-radius: 100px;
   text-decoration: none;
   font-weight: 700;
-  font-size: 14px;
+  font-size: 0.875rem;
   border: none;
   font-family: inherit;
   cursor: pointer;
@@ -1785,14 +1785,14 @@ h2.sec {
   background: #fff;
   padding: 8px 18px;
   border-radius: 100px;
-  font-size: 14px;
+  font-size: 0.875rem;
   font-weight: 600;
   color: var(--lp-purple);
   box-shadow: 0 2px 12px rgba(61, 43, 82, 0.08);
   margin-bottom: 28px;
 }
 .lp .hero h1 {
-  font-size: 56px;
+  font-size: 3.5rem;
   line-height: 1.1;
   max-width: 780px;
   margin: 0 auto 20px;
@@ -1805,7 +1805,7 @@ h2.sec {
   color: transparent;
 }
 .lp .hero p {
-  font-size: 19px;
+  font-size: 1.1875rem;
   color: var(--lp-muted);
   max-width: 560px;
   margin: 0 auto 36px;
@@ -1824,7 +1824,7 @@ h2.sec {
   border-radius: 100px;
   text-decoration: none;
   font-weight: 700;
-  font-size: 16px;
+  font-size: 1rem;
   box-shadow: 0 8px 24px rgba(200, 64, 95, 0.35);
   border: none;
   font-family: inherit;
@@ -1842,7 +1842,7 @@ h2.sec {
   border-radius: 100px;
   text-decoration: none;
   font-weight: 700;
-  font-size: 16px;
+  font-size: 1rem;
   border: 2px solid rgba(61, 43, 82, 0.12);
   font-family: inherit;
   cursor: pointer;
@@ -1874,7 +1874,7 @@ h2.sec {
   border-radius: 100px;
   text-decoration: none;
   font-weight: 700;
-  font-size: 15px;
+  font-size: 0.9375rem;
   box-shadow: 0 8px 22px rgba(61, 43, 82, 0.25);
   transition: transform 0.15s ease;
 }
@@ -1884,7 +1884,7 @@ h2.sec {
 .lp .store-new {
   background: linear-gradient(135deg, var(--lp-coral), var(--lp-orange));
   color: #fff;
-  font-size: 11px;
+  font-size: 0.6875rem;
   font-weight: 800;
   letter-spacing: 0.06em;
   text-transform: uppercase;
@@ -1893,7 +1893,7 @@ h2.sec {
 }
 .lp .store-note {
   margin-top: 12px;
-  font-size: 14px;
+  font-size: 0.875rem;
   color: var(--lp-muted);
 }
 
@@ -1948,12 +1948,12 @@ h2.sec {
 }
 .lp .phase-strip h4 {
   color: var(--lp-dark);
-  font-size: 15px;
+  font-size: 0.9375rem;
   margin-bottom: 4px;
 }
 .lp .phase-strip p {
   color: var(--lp-muted);
-  font-size: 12px;
+  font-size: 0.75rem;
 }
 .lp .p-mens {
   background: linear-gradient(135deg, #c23f63, #cf4d71)
@@ -1979,20 +1979,20 @@ h2.sec {
   color: var(--lp-purple);
   padding: 6px 16px;
   border-radius: 100px;
-  font-size: 13px;
+  font-size: 0.8125rem;
   font-weight: 700;
   letter-spacing: 0.5px;
   text-transform: uppercase;
   margin-bottom: 16px;
 }
 .lp .section-head h2 {
-  font-size: 38px;
+  font-size: 2.375rem;
   color: var(--lp-dark);
   margin-bottom: 12px;
 }
 .lp .section-head p {
   color: var(--lp-muted);
-  font-size: 17px;
+  font-size: 1.0625rem;
 }
 
 .lp .features {
@@ -2023,16 +2023,16 @@ h2.sec {
   display: flex;
   align-items: center;
   justify-content: center;
-  font-size: 30px;
+  font-size: 1.875rem;
   margin: 0 auto 20px;
 }
 .lp .feature h3 {
-  font-size: 19px;
+  font-size: 1.1875rem;
   margin-bottom: 10px;
   color: var(--lp-dark);
 }
 .lp .feature p {
-  font-size: 14px;
+  font-size: 0.875rem;
   color: var(--lp-muted);
 }
 .lp .f-cycle .feature-icon {
@@ -2075,7 +2075,7 @@ h2.sec {
   display: flex;
   align-items: center;
   justify-content: center;
-  font-size: 52px;
+  font-size: 3.25rem;
 }
 .lp .how-num {
   width: 48px;
@@ -2087,15 +2087,15 @@ h2.sec {
   align-items: center;
   justify-content: center;
   font-weight: 700;
-  font-size: 18px;
+  font-size: 1.125rem;
   margin: 0 auto 20px;
 }
 .lp .how-step h3 {
-  font-size: 18px;
+  font-size: 1.125rem;
   margin-bottom: 8px;
 }
 .lp .how-step p {
-  font-size: 14px;
+  font-size: 0.875rem;
   color: var(--lp-muted);
 }
 
@@ -2122,19 +2122,19 @@ h2.sec {
   box-shadow: 0 10px 28px rgba(61, 43, 82, 0.1);
 }
 .lp .free-card h3 {
-  font-size: 20px;
+  font-size: 1.25rem;
   line-height: 1.35;
   color: var(--lp-dark);
   margin-bottom: 8px;
 }
 .lp .free-card p {
-  font-size: 15px;
+  font-size: 0.9375rem;
   color: var(--lp-muted);
 }
 .lp .free-more {
   display: inline-block;
   margin-top: 14px;
-  font-size: 15px;
+  font-size: 0.9375rem;
   font-weight: 600;
   color: var(--lp-coral);
 }
@@ -2155,7 +2155,7 @@ h2.sec {
 }
 .lp .origin-text p {
   color: var(--lp-muted);
-  font-size: 17px;
+  font-size: 1.0625rem;
   line-height: 1.7;
 }
 .lp .origin-text p + p {
@@ -2200,12 +2200,12 @@ h2.sec {
 }
 .lp .phase-grid h4 {
   color: #fff;
-  font-size: 16px;
+  font-size: 1rem;
   margin-bottom: 6px;
 }
 .lp .phase-grid p {
   color: rgba(255, 255, 255, 0.65);
-  font-size: 13px;
+  font-size: 0.8125rem;
 }
 
 .lp .cta {
@@ -2214,13 +2214,13 @@ h2.sec {
   background: linear-gradient(135deg, var(--lp-coral), var(--lp-orange));
 }
 .lp .cta h2 {
-  font-size: 38px;
+  font-size: 2.375rem;
   color: #fff;
   margin-bottom: 16px;
 }
 .lp .cta > p {
   color: rgba(255, 255, 255, 0.9);
-  font-size: 17px;
+  font-size: 1.0625rem;
   margin-bottom: 32px;
 }
 .lp .cta .btn-primary {
@@ -2236,7 +2236,7 @@ h2.sec {
   margin: 0 auto 24px;
   text-align: left;
   color: #fff;
-  font-size: 13px;
+  font-size: 0.8125rem;
   line-height: 1.55;
 }
 .lp .consent input {
@@ -2276,7 +2276,7 @@ h2.sec {
 .lp .footer-logo span {
   color: #fff;
   font-weight: 700;
-  font-size: 18px;
+  font-size: 1.125rem;
 }
 .lp .footer-links {
   display: flex;
@@ -2288,7 +2288,7 @@ h2.sec {
   display: block;
   color: rgba(255, 255, 255, 0.6);
   text-decoration: none;
-  font-size: 14px;
+  font-size: 0.875rem;
   margin-bottom: 10px;
   background: none;
   border: none;
@@ -2303,14 +2303,14 @@ h2.sec {
 }
 .lp .footer-col h4 {
   color: #fff;
-  font-size: 13px;
+  font-size: 0.8125rem;
   margin-bottom: 14px;
   text-transform: uppercase;
   letter-spacing: 0.5px;
 }
 .lp .footer-bottom {
   text-align: center;
-  font-size: 13px;
+  font-size: 0.8125rem;
   border-top: 1px solid rgba(255, 255, 255, 0.1);
   padding-top: 24px;
   max-width: 1100px;
@@ -2342,14 +2342,14 @@ h2.sec {
     padding: 48px 20px 40px;
   }
   .lp .hero h1 {
-    font-size: 36px;
+    font-size: 2.25rem;
   }
   .lp .hero p {
-    font-size: 16px;
+    font-size: 1rem;
   }
   .lp .section-head h2,
   .lp .cta h2 {
-    font-size: 28px;
+    font-size: 1.75rem;
   }
   .lp .feature-grid,
   .lp .how-grid {
@@ -2364,7 +2364,7 @@ h2.sec {
    und der Nav-Button entfällt — der Hero-CTA steht direkt darunter. */
 @media (max-width: 640px) {
   .lp .topbar {
-    font-size: 12px;
+    font-size: 0.75rem;
     padding: 8px 16px;
   }
   .lp nav .wrap {
@@ -2374,7 +2374,7 @@ h2.sec {
     height: 32px;
   }
   .lp .logo span {
-    font-size: 18px;
+    font-size: 1.125rem;
   }
   .lp .nav-cta {
     display: none;
@@ -2404,7 +2404,7 @@ h2.sec {
   display: flex;
   align-items: center;
   justify-content: center;
-  font-size: 14px;
+  font-size: 0.875rem;
   font-weight: 700;
   flex-shrink: 0;
   cursor: pointer;
@@ -2431,7 +2431,7 @@ h2.sec {
   background: transparent;
   cursor: pointer;
   font-family: inherit;
-  font-size: 14px;
+  font-size: 0.875rem;
   font-weight: 600;
   color: var(--muted);
   transition: background 0.15s, border-color 0.15s, color 0.15s;
@@ -2444,7 +2444,7 @@ h2.sec {
   display: flex;
   align-items: center;
   justify-content: center;
-  font-size: 13px;
+  font-size: 0.8125rem;
   flex-shrink: 0;
   color: transparent;
 }
@@ -2512,13 +2512,13 @@ h2.sec {
 }
 .wt-title {
   font-family: var(--font-serif);
-  font-size: 19px;
+  font-size: 1.1875rem;
   font-weight: 700;
   color: var(--ink);
   margin: 0 0 8px;
 }
 .wt-text {
-  font-size: 13.5px;
+  font-size: 0.84375rem;
   line-height: 1.55;
   color: var(--muted);
   margin: 0 0 16px;
@@ -2547,7 +2547,7 @@ h2.sec {
   border: 0;
   border-radius: 18px;
   font-family: inherit;
-  font-size: 15px;
+  font-size: 0.9375rem;
   font-weight: 700;
   color: #fff;
   background: var(--grad-cta);
@@ -2560,7 +2560,7 @@ h2.sec {
   border: 0;
   background: none;
   font-family: inherit;
-  font-size: 13.5px;
+  font-size: 0.84375rem;
   font-weight: 600;
   color: var(--muted);
   cursor: pointer
@@ -2580,7 +2580,7 @@ h2.sec {
   display: flex;
   flex-direction: column;
   gap: 10px;
-  font-size: 12.5px;
+  font-size: 0.78125rem;
   line-height: 1.55;
   color: var(--muted-2);
 }
@@ -2598,7 +2598,7 @@ h2.sec {
 }
 .quellen-fuss {
   margin: 12px 0 0;
-  font-size: 12.5px;
+  font-size: 0.78125rem;
   line-height: 1.55;
   color: var(--muted-2);
 }
@@ -2627,7 +2627,7 @@ details.why {
 }
 details.why > summary {
   cursor: pointer;
-  font-size: 13px;
+  font-size: 0.8125rem;
   font-weight: 700;
   color: var(--coral);
   list-style: none;
@@ -2675,23 +2675,23 @@ details.why[open] > summary::after {
   margin-bottom: 6px;
 }
 .fakten .fakt-kopf b {
-  font-size: 15px;
+  font-size: 0.9375rem;
   color: var(--ink);
 }
 .fakten .fakt p {
-  font-size: 14px;
+  font-size: 0.875rem;
   line-height: 1.6;
   color: var(--ink);
   margin: 0;
 }
 .fakten .fakt-quellen {
-  font-size: 12.5px;
+  font-size: 0.78125rem;
   color: var(--muted-2);
   margin-top: 6px;
 }
 .fakten .fakt-warum {
   margin-top: 6px;
-  font-size: 12.5px;
+  font-size: 0.78125rem;
   color: var(--muted-2);
 }
 .fakten .fakt-warum summary {
@@ -2701,19 +2701,19 @@ details.why[open] > summary::after {
 }
 .fakten .fakt-warum p {
   margin-top: 4px;
-  font-size: 12.5px;
+  font-size: 0.78125rem;
   line-height: 1.5;
   color: var(--muted-2);
 }
 .fakten .methodik-link {
   display: block;
   width: fit-content;
-  font-size: 12.5px;
+  font-size: 0.78125rem;
   margin-top: 10px;
 }
 .stufe {
   flex-shrink: 0;
-  font-size: 11px;
+  font-size: 0.6875rem;
   font-weight: 700;
   letter-spacing: 0.02em;
   border-radius: 8px;
@@ -2735,20 +2735,20 @@ details.why[open] > summary::after {
 
 /* Wissensbereich: Artikel in der App (Texte aus src/content/wissen.json) */
 .artikel .artikel-lead {
-  font-size: 15.5px;
+  font-size: 0.96875rem;
   line-height: 1.6;
   color: var(--muted);
   margin: 0 0 8px;
 }
 .artikel h2 {
-  font-size: 17px;
+  font-size: 1.0625rem;
   font-weight: 700;
   color: var(--ink);
   margin: 22px 0 8px;
 }
 .artikel p,
 .artikel li {
-  font-size: 15.5px;
+  font-size: 0.96875rem;
   line-height: 1.7;
   color: var(--ink);
 }
@@ -2774,7 +2774,7 @@ details.why[open] > summary::after {
   margin-left: 6px;
   padding: 1px 6px;
   border-radius: 6px;
-  font-size: 10px;
+  font-size: 0.625rem;
   font-weight: 700;
   vertical-align: 2px;
   background: var(--sand);
@@ -2804,7 +2804,7 @@ details.why[open] > summary::after {
   gap: 14px;
   background: var(--toast-bg);
   color: var(--cream);
-  font-size: 13px;
+  font-size: 0.8125rem;
   font-weight: 500;
   padding: 10px 16px;
   border-radius: 99px;
@@ -2863,7 +2863,7 @@ details.why[open] > summary::after {
   border: none;
   padding: 4px 0;
   font-family: inherit;
-  font-size: 14.5px;
+  font-size: 0.90625rem;
   font-weight: 500;
   color: var(--ink);
   text-align: left;
@@ -2871,7 +2871,7 @@ details.why[open] > summary::after {
 }
 .uebung-name em {
   font-style: normal;
-  font-size: 12px;
+  font-size: 0.75rem;
   color: var(--muted-2);
 }
 .uebung-name.durch span {
@@ -2879,7 +2879,7 @@ details.why[open] > summary::after {
   color: var(--faint);
 }
 .uebung-menge {
-  font-size: 13px;
+  font-size: 0.8125rem;
   font-weight: 600;
   color: var(--ink);
   flex-shrink: 0;
@@ -2903,7 +2903,7 @@ details.why[open] > summary::after {
   border: none;
   background: var(--darkpurple);
   color: var(--cream);
-  font-size: 16px;
+  font-size: 1rem;
   font-weight: 700;
   cursor: pointer;
 }
@@ -2913,7 +2913,7 @@ details.why[open] > summary::after {
   background: none;
   border: none;
   font: inherit;
-  font-size: 13px;
+  font-size: 0.8125rem;
   color: var(--muted);
   cursor: pointer;
 }
@@ -2938,7 +2938,7 @@ details.why[open] > summary::after {
   margin-top: 16px;
   padding-top: 14px;
   border-top: 1px solid rgba(255, 255, 255, 0.28);
-  font-size: 12.5px;
+  font-size: 0.78125rem;
   font-weight: 500;
   line-height: 1.4;
 }
@@ -2950,7 +2950,7 @@ details.why[open] > summary::after {
   border: none;
   background: #fff;
   font-family: inherit;
-  font-size: 13px;
+  font-size: 0.8125rem;
   font-weight: 700;
   cursor: pointer;
 }
@@ -2966,7 +2966,7 @@ details.why[open] > summary::after {
   background: var(--card);
   color: var(--ink);
   font-family: inherit;
-  font-size: 14px;
+  font-size: 0.875rem;
   font-weight: 600;
   display: inline-flex;
   align-items: center;
@@ -3000,18 +3000,18 @@ details.why[open] > summary::after {
 }
 .einheit-kopf b {
   display: block;
-  font-size: 15px;
+  font-size: 0.9375rem;
   font-weight: 600;
   color: var(--ink);
 }
 .einheit-kopf span {
-  font-size: 12.5px;
+  font-size: 0.78125rem;
   color: var(--muted-2);
 }
 .badge {
   display: inline-block;
   align-self: flex-start;
-  font-size: 11px;
+  font-size: 0.6875rem;
   font-weight: 700;
   letter-spacing: 0.06em;
   text-transform: uppercase;
@@ -3031,12 +3031,12 @@ details.why[open] > summary::after {
   color: var(--ink);
 }
 .teaser b {
-  font-size: 15.5px;
+  font-size: 0.96875rem;
   font-weight: 700;
   line-height: 1.4;
 }
 .teaser-link {
-  font-size: 13px;
+  font-size: 0.8125rem;
   font-weight: 700;
   color: var(--coral-deep);
 }
@@ -3054,7 +3054,7 @@ details.why[open] > summary::after {
   gap: 4px;
 }
 .kal-monat b {
-  font-size: 15px;
+  font-size: 0.9375rem;
   font-weight: 700;
   color: var(--ink);
 }
@@ -3064,13 +3064,13 @@ details.why[open] > summary::after {
   background: none;
   border: none;
   font: inherit;
-  font-size: 20px;
+  font-size: 1.25rem;
   font-weight: 700;
   color: var(--ink);
   cursor: pointer;
 }
 .kal-schnitt {
-  font-size: 11.5px;
+  font-size: 0.71875rem;
   font-weight: 700;
   letter-spacing: 0.06em;
   text-transform: uppercase;
@@ -3125,11 +3125,11 @@ details.why[open] > summary::after {
   gap: 10px;
 }
 .tag-kopf b {
-  font-size: 15px;
+  font-size: 0.9375rem;
   color: var(--ink);
 }
 .tag-satz {
-  font-size: 14px;
+  font-size: 0.875rem;
   line-height: 1.5;
   color: var(--ink);
   margin: 8px 0 0;
@@ -3138,7 +3138,7 @@ details.why[open] > summary::after {
   display: flex;
   align-items: center;
   gap: 6px;
-  font-size: 13px;
+  font-size: 0.8125rem;
   color: var(--muted);
   margin-top: 8px;
 }
@@ -3152,7 +3152,7 @@ details.why[open] > summary::after {
   display: flex;
   align-items: center;
   gap: 8px;
-  font-size: 14px;
+  font-size: 0.875rem;
   font-weight: 700;
   color: var(--ink);
   padding: 10px 0 6px;
@@ -3164,7 +3164,7 @@ details.why[open] > summary::after {
   min-height: 44px;
   padding: 6px 0;
   border-top: 1px solid var(--line);
-  font-size: 14px;
+  font-size: 0.875rem;
   color: var(--ink);
   text-decoration: none;
 }
@@ -3176,7 +3176,7 @@ details.why[open] > summary::after {
 }
 .tag-zeile b {
   font-weight: 600;
-  font-size: 13px;
+  font-size: 0.8125rem;
   flex-shrink: 0;
 }
 .tag-rezept > span:nth-child(1) {
@@ -3191,7 +3191,7 @@ details.why[open] > summary::after {
   display: block;
   font-style: normal;
   font-weight: 400;
-  font-size: 12.5px;
+  font-size: 0.78125rem;
   color: var(--muted-2);
 }
 .tag-rezept .chev {
@@ -3213,7 +3213,7 @@ details.why[open] > summary::after {
 .knopfreihe .savebig {
   margin: 0;
   min-height: 48px;
-  font-size: 14px;
+  font-size: 0.875rem;
   flex: 1;
 }
 .knopfreihe .optbtn {
@@ -3239,7 +3239,7 @@ details.why[open] > summary::after {
   display: flex;
   align-items: center;
   gap: 8px;
-  font-size: 15px;
+  font-size: 0.9375rem;
   font-weight: 700;
   flex: 1;
 }
@@ -3253,17 +3253,17 @@ details.why[open] > summary::after {
 }
 .phasenkarte p {
   margin: 8px 0 0;
-  font-size: 14px;
+  font-size: 0.875rem;
   line-height: 1.5;
 }
 .phasenkarte .phasenkarte-essen {
   color: var(--muted-2);
-  font-size: 13px;
+  font-size: 0.8125rem;
 }
 .zaehler {
   text-transform: none;
   letter-spacing: 0;
-  font-size: 13px;
+  font-size: 0.8125rem;
   font-weight: 600;
   color: var(--muted-2);
 }
@@ -3271,7 +3271,7 @@ details.why[open] > summary::after {
   margin-top: 16px;
 }
 .gruppen-titel {
-  font-size: 13px;
+  font-size: 0.8125rem;
   font-weight: 700;
   color: var(--ink);
   margin-bottom: 8px;
@@ -3304,7 +3304,7 @@ details.why[open] > summary::after {
   min-width: 0;
 }
 .saeule b {
-  font-size: 13px;
+  font-size: 0.8125rem;
   font-weight: 700;
   color: var(--ink);
 }
@@ -3322,7 +3322,7 @@ details.why[open] > summary::after {
   background: rgba(238, 127, 152, 0.35);
 }
 .saeule span {
-  font-size: 11.5px;
+  font-size: 0.71875rem;
   color: var(--muted-2);
 }
 .bericht-karte {
@@ -3337,12 +3337,12 @@ details.why[open] > summary::after {
 }
 .bericht-karte b {
   display: block;
-  font-size: 16px;
+  font-size: 1rem;
   font-weight: 700;
   margin-bottom: 4px;
 }
 .bericht-karte span {
-  font-size: 13px;
+  font-size: 0.8125rem;
   line-height: 1.5;
   opacity: 0.85;
 }
@@ -3354,14 +3354,14 @@ details.why[open] > summary::after {
   border-radius: 14px;
   background: #fff;
   color: #3d2b52;
-  font-size: 14px;
+  font-size: 0.875rem;
   font-weight: 700;
   text-decoration: none;
 }
 
 /* ---------- Zyklusbericht (Handoff v4) ---------- */
 .bericht-zweck {
-  font-size: 14.5px;
+  font-size: 0.90625rem;
   line-height: 1.5;
   color: var(--muted-2);
   margin: -4px 0 16px;
@@ -3403,11 +3403,11 @@ details.why[open] > summary::after {
   min-width: 0;
 }
 .bericht-info b {
-  font-size: 15px;
+  font-size: 0.9375rem;
   color: var(--ink);
 }
 .bericht-info span {
-  font-size: 13px;
+  font-size: 0.8125rem;
   color: var(--muted);
   line-height: 1.45;
 }
@@ -3416,7 +3416,7 @@ details.why[open] > summary::after {
   gap: 6px;
   align-items: flex-start;
   color: var(--green);
-  font-size: 12.5px;
+  font-size: 0.78125rem;
 }
 .bericht-info .lokal svg {
   flex-shrink: 0;
@@ -3430,7 +3430,7 @@ details.why[open] > summary::after {
   color: var(--green);
   border-radius: 14px;
   padding: 12px 14px;
-  font-size: 13.5px;
+  font-size: 0.84375rem;
   font-weight: 600;
   margin: 4px 0 8px;
 }
@@ -3475,7 +3475,7 @@ details.why[open] > summary::after {
   justify-content: space-between;
   gap: 12px;
   margin: 0 2px 10px;
-  font-size: 13px;
+  font-size: 0.8125rem;
   color: var(--muted);
 }
 .woche-kopf .edit {
@@ -3510,20 +3510,20 @@ details.why[open] > summary::after {
   min-width: 0;
 }
 .tk-links b {
-  font-size: 15px;
+  font-size: 0.9375rem;
   font-weight: 700;
 }
 .tk-links b em {
   font-style: normal;
   font-weight: 500;
-  font-size: 13px;
+  font-size: 0.8125rem;
   color: var(--muted-2);
 }
 .tk-phase {
   display: flex;
   align-items: center;
   gap: 6px;
-  font-size: 12.5px;
+  font-size: 0.78125rem;
   color: var(--muted);
 }
 .tk-phase i {
@@ -3532,7 +3532,7 @@ details.why[open] > summary::after {
   border-radius: 50%;
 }
 .badge.klein {
-  font-size: 10px;
+  font-size: 0.625rem;
   padding: 2px 7px;
   margin-left: 2px;
 }
@@ -3543,7 +3543,7 @@ details.why[open] > summary::after {
   flex-shrink: 0;
 }
 .tk-kcal {
-  font-size: 12.5px;
+  font-size: 0.78125rem;
   font-weight: 600;
   color: var(--muted);
 }
@@ -3586,18 +3586,18 @@ details.why[open] > summary::after {
 }
 .mz-text em {
   font-style: normal;
-  font-size: 11px;
+  font-size: 0.6875rem;
   font-weight: 700;
   letter-spacing: 0.06em;
   text-transform: uppercase;
 }
 .mz-text b {
-  font-size: 14.5px;
+  font-size: 0.90625rem;
   font-weight: 600;
   line-height: 1.35;
 }
 .mz-text span {
-  font-size: 12.5px;
+  font-size: 0.78125rem;
   color: var(--muted-2);
 }
 .mahlzeit .chev,
@@ -3612,11 +3612,11 @@ details.why[open] > summary::after {
   gap: 10px;
 }
 .einkauf-zeitraum b {
-  font-size: 15px;
+  font-size: 0.9375rem;
   color: var(--ink);
 }
 .einkauf-zeitraum span {
-  font-size: 13px;
+  font-size: 0.8125rem;
   color: var(--muted);
 }
 .bar.gruen > i {
@@ -3633,7 +3633,7 @@ details.why[open] > summary::after {
   align-items: center;
   justify-content: center;
   gap: 6px;
-  font-size: 13px;
+  font-size: 0.8125rem;
   color: var(--ink);
 }
 .bereich-kopf {
@@ -3644,14 +3644,14 @@ details.why[open] > summary::after {
   margin-bottom: 4px;
 }
 .bereich-kopf b {
-  font-size: 12.5px;
+  font-size: 0.78125rem;
   font-weight: 700;
   letter-spacing: 0.06em;
   text-transform: uppercase;
   flex: 1;
 }
 .bereich-kopf span {
-  font-size: 12.5px;
+  font-size: 0.78125rem;
   font-weight: 600;
 }
 .it-name {
@@ -3666,11 +3666,11 @@ details.why[open] > summary::after {
 }
 .it-name em {
   font-style: normal;
-  font-size: 12px;
+  font-size: 0.75rem;
   color: var(--muted-2);
 }
 .it-menge {
-  font-size: 13px;
+  font-size: 0.8125rem;
   font-weight: 600;
   color: var(--ink);
   flex-shrink: 0;
@@ -3685,13 +3685,13 @@ details.why[open] > summary::after {
   align-items: center;
   gap: 6px;
   margin-top: 16px;
-  font-size: 12px;
+  font-size: 0.75rem;
   font-weight: 700;
   letter-spacing: 0.06em;
   text-transform: uppercase;
 }
 .rezept-titel {
-  font-size: 24px;
+  font-size: 1.5rem;
   font-weight: 700;
   line-height: 1.2;
   color: var(--ink);
@@ -3711,12 +3711,12 @@ details.why[open] > summary::after {
 }
 .naehr b {
   display: block;
-  font-size: 18px;
+  font-size: 1.125rem;
   font-weight: 700;
   color: var(--ink);
 }
 .naehr span {
-  font-size: 12.5px;
+  font-size: 0.78125rem;
   color: var(--muted-2);
 }
 .zutaten-kopf {
@@ -3741,7 +3741,7 @@ details.why[open] > summary::after {
   border: none;
   background: var(--card);
   color: var(--ink);
-  font-size: 18px;
+  font-size: 1.125rem;
   font-weight: 700;
   cursor: pointer;
   font-family: inherit;
@@ -3751,7 +3751,7 @@ details.why[open] > summary::after {
   cursor: default;
 }
 .pillen-stepper span {
-  font-size: 13px;
+  font-size: 0.8125rem;
   font-weight: 600;
   color: var(--ink);
   min-width: 74px;
@@ -3763,7 +3763,7 @@ details.why[open] > summary::after {
   gap: 12px;
   padding: 10px 0;
   border-bottom: 1px solid var(--line);
-  font-size: 14.5px;
+  font-size: 0.90625rem;
   color: var(--ink);
 }
 .zutat b {
@@ -3779,7 +3779,7 @@ details.why[open] > summary::after {
   background: var(--card);
   color: var(--ink);
   font-family: inherit;
-  font-size: 14px;
+  font-size: 0.875rem;
   font-weight: 700;
   cursor: pointer;
 }
@@ -3809,7 +3809,7 @@ details.why[open] > summary::after {
   border-radius: 50%;
   background: var(--darkpurple);
   color: var(--cream);
-  font-size: 13px;
+  font-size: 0.8125rem;
   font-weight: 700;
   display: flex;
   align-items: center;
@@ -3817,7 +3817,7 @@ details.why[open] > summary::after {
 }
 .schritte-kreis li p {
   margin: 3px 0 0;
-  font-size: 14.5px;
+  font-size: 0.90625rem;
   line-height: 1.55;
   color: var(--ink);
 }
@@ -3845,7 +3845,7 @@ details.why[open] > summary::after {
   background: none;
   outline: none;
   font-family: inherit;
-  font-size: 16px;
+  font-size: 1rem;
   color: var(--ink);
   min-height: 44px;
 }
@@ -3864,7 +3864,7 @@ details.why[open] > summary::after {
   min-height: 38px;
   flex-shrink: 0;
   white-space: nowrap;
-  font-size: 13.5px;
+  font-size: 0.84375rem;
 }
 .supp-karte {
   display: flex;
@@ -3888,10 +3888,10 @@ details.why[open] > summary::after {
 }
 .supp-karte .t b {
   display: block;
-  font-size: 15px;
+  font-size: 0.9375rem;
 }
 .supp-karte .t span {
-  font-size: 13px;
+  font-size: 0.8125rem;
   color: var(--muted-2);
 }
 .supp-karte .chev {
@@ -3921,18 +3921,18 @@ details.why[open] > summary::after {
   gap: 4px;
 }
 .az-text b {
-  font-size: 15px;
+  font-size: 0.9375rem;
   font-weight: 700;
   line-height: 1.35;
 }
 .az-text span {
-  font-size: 13px;
+  font-size: 0.8125rem;
   line-height: 1.5;
   color: var(--muted);
 }
 .az-text em {
   font-style: normal;
-  font-size: 11.5px;
+  font-size: 0.71875rem;
   font-weight: 600;
   color: var(--faint);
 }
@@ -3941,7 +3941,7 @@ details.why[open] > summary::after {
   flex-shrink: 0;
 }
 .artikel-eyebrow {
-  font-size: 12px;
+  font-size: 0.75rem;
   font-weight: 700;
   letter-spacing: 0.06em;
   text-transform: uppercase;
@@ -3949,7 +3949,7 @@ details.why[open] > summary::after {
   margin-top: 8px;
 }
 .artikel-titel {
-  font-size: 25px;
+  font-size: 1.5625rem;
   font-weight: 700;
   line-height: 1.2;
   color: var(--ink);
@@ -3957,7 +3957,7 @@ details.why[open] > summary::after {
   text-wrap: balance;
 }
 .artikel-stand {
-  font-size: 12.5px;
+  font-size: 0.78125rem;
   color: var(--muted-2);
   margin-bottom: 14px;
 }
@@ -3966,7 +3966,7 @@ details.why[open] > summary::after {
 }
 .kurz-gesagt p {
   margin: 0;
-  font-size: 15.5px;
+  font-size: 0.96875rem;
   line-height: 1.6;
   color: var(--ink);
   font-weight: 500;
@@ -4016,7 +4016,7 @@ details.why[open] > summary::after {
   background: var(--cream);
   color: var(--ink);
   font-family: inherit;
-  font-size: 12.5px;
+  font-size: 0.78125rem;
   font-weight: 700;
   display: flex;
   flex-direction: column;
@@ -4041,7 +4041,7 @@ details.why[open] > summary::after {
   margin: 14px 0 4px;
   padding-top: 12px;
   border-top: 1px solid var(--line);
-  font-size: 13px;
+  font-size: 0.8125rem;
   color: var(--muted);
 }
 .knopf {
@@ -4050,7 +4050,7 @@ details.why[open] > summary::after {
   border-radius: 12px;
   border: none;
   font-family: inherit;
-  font-size: 13.5px;
+  font-size: 0.84375rem;
   font-weight: 700;
   cursor: pointer;
   display: inline-flex;
@@ -4072,7 +4072,7 @@ details.why[open] > summary::after {
   border: 1.5px solid var(--line-strong);
   color: var(--ink);
   padding: 0 10px;
-  font-size: 12.5px;
+  font-size: 0.78125rem;
 }
 .knopf.entfernen {
   background: var(--tint-coral);
@@ -4109,7 +4109,7 @@ details.why[open] > summary::after {
 }
 .bearb-stepper .pillen-stepper span {
   min-width: 62px;
-  font-size: 12.5px;
+  font-size: 0.78125rem;
 }
 .bearb-stepper .pillen-stepper button {
   width: 36px;
@@ -4122,7 +4122,7 @@ details.why[open] > summary::after {
   align-items: center;
   gap: 8px;
   padding: 0 16px 8px;
-  font-size: 13px;
+  font-size: 0.8125rem;
   font-weight: 600;
   color: var(--green);
 }
@@ -4149,7 +4149,7 @@ details.why[open] > summary::after {
 .sprungleiste .chip {
   min-height: 38px;
   flex-shrink: 0;
-  font-size: 13.5px;
+  font-size: 0.84375rem;
 }
 .einstellungen section {
   scroll-margin-top: 104px;
@@ -4161,7 +4161,7 @@ details.why[open] > summary::after {
   margin-top: 8px;
 }
 .radio-titel {
-  font-size: 13px;
+  font-size: 0.8125rem;
   font-weight: 600;
   color: var(--muted);
   margin: 0 0 8px;
@@ -4201,7 +4201,7 @@ details.why[open] > summary::after {
   gap: 2px;
 }
 .rz-text b {
-  font-size: 15px;
+  font-size: 0.9375rem;
   font-weight: 700;
   display: flex;
   justify-content: space-between;
@@ -4209,12 +4209,12 @@ details.why[open] > summary::after {
 }
 .rz-text b em {
   font-style: normal;
-  font-size: 12.5px;
+  font-size: 0.78125rem;
   font-weight: 600;
   color: var(--muted-2);
 }
 .rz-text > span {
-  font-size: 13px;
+  font-size: 0.8125rem;
   line-height: 1.45;
   color: var(--muted-2);
 }
@@ -4244,7 +4244,7 @@ details.why[open] > summary::after {
   align-items: center;
   justify-content: space-between;
   gap: 10px;
-  font-size: 14px;
+  font-size: 0.875rem;
   font-weight: 600;
   color: var(--ink);
 }
@@ -4262,7 +4262,7 @@ details.why[open] > summary::after {
   padding: 12px 14px;
   border-radius: 14px;
   background: #f6f0f8;
-  font-size: 14px;
+  font-size: 0.875rem;
   color: var(--ink);
 }
 :root[data-theme="dark"] .bmi-zeile {
@@ -4279,12 +4279,12 @@ details.why[open] > summary::after {
 }
 .live-kacheln b {
   display: block;
-  font-size: 20px;
+  font-size: 1.25rem;
   font-weight: 700;
   color: var(--ink);
 }
 .live-kacheln span {
-  font-size: 12.5px;
+  font-size: 0.78125rem;
   color: var(--muted);
 }
 .share-btn + .share-btn,
@@ -4299,7 +4299,7 @@ details.why[open] > summary::after {
   background: var(--card);
   color: var(--danger);
   font-family: inherit;
-  font-size: 14px;
+  font-size: 0.875rem;
   font-weight: 700;
   cursor: pointer;
 }
@@ -4309,11 +4309,11 @@ details.why[open] > summary::after {
   padding: 16px;
 }
 .loeschen-bestaetigen b {
-  font-size: 15px;
+  font-size: 0.9375rem;
   color: var(--ink);
 }
 .loeschen-bestaetigen p {
-  font-size: 13px;
+  font-size: 0.8125rem;
   line-height: 1.5;
   color: var(--ink);
   margin: 6px 0 0;
@@ -4326,7 +4326,7 @@ details.why[open] > summary::after {
   background: var(--danger);
   color: #fff;
   font-family: inherit;
-  font-size: 14px;
+  font-size: 0.875rem;
   font-weight: 700;
   cursor: pointer;
 }
@@ -4358,7 +4358,7 @@ button.setrow2 {
   border-radius: 99px;
   background: var(--grad-cta);
   color: #fff;
-  font-size: 13px;
+  font-size: 0.8125rem;
   font-weight: 700;
   text-decoration: none;
 }
@@ -4379,11 +4379,11 @@ button.setrow2 {
 }
 .sicherung-zeile b {
   display: block;
-  font-size: 14px;
+  font-size: 0.875rem;
   color: var(--ink);
 }
 .sicherung-zeile span {
-  font-size: 12.5px;
+  font-size: 0.78125rem;
   color: var(--muted);
 }
 .sicherung-zeile .knopf {
@@ -4396,7 +4396,7 @@ button.setrow2 {
   background: none;
   border: none;
   font-family: inherit;
-  font-size: 13px;
+  font-size: 0.8125rem;
   color: var(--muted-2);
   text-decoration: underline;
   cursor: pointer;
@@ -4419,7 +4419,7 @@ button.setrow2 {
   min-height: 44px;
 }
 .ob-kopf .bk {
-  font-size: 15px;
+  font-size: 0.9375rem;
   font-weight: 600;
   color: var(--muted);
   background: none;
@@ -4440,7 +4440,7 @@ button.setrow2 {
   border: 1.5px solid var(--line-strong);
   background: var(--card);
   color: var(--muted);
-  font: 700 11px var(--font-sans);
+  font: 700 0.6875rem var(--font-sans);
   cursor: pointer;
 }
 .ob-sprachen button.an {
@@ -4449,7 +4449,7 @@ button.setrow2 {
   color: var(--cream);
 }
 .ob-schritt {
-  font-size: 12.5px;
+  font-size: 0.78125rem;
   font-weight: 600;
   color: var(--muted);
   white-space: nowrap;
@@ -4477,7 +4477,7 @@ button.setrow2 {
   padding: 22px 0 24px;
 }
 .ob-titel {
-  font-size: 28px;
+  font-size: 1.75rem;
   font-weight: 700;
   line-height: 1.2;
   letter-spacing: -0.01em;
@@ -4486,7 +4486,7 @@ button.setrow2 {
   text-wrap: balance;
 }
 .ob-unter {
-  font-size: 14.5px;
+  font-size: 0.90625rem;
   line-height: 1.5;
   color: var(--muted-2);
   margin: 8px 0 22px;
@@ -4498,7 +4498,7 @@ button.setrow2 {
   border: 1.5px solid var(--line-strong);
   background: var(--card);
   padding: 0 18px;
-  font: 600 18px var(--font-sans);
+  font: 600 1.125rem var(--font-sans);
   color: var(--ink);
   outline: none;
 }
@@ -4550,17 +4550,17 @@ button.setrow2 {
 }
 .ob-vorschau span {
   display: block;
-  font-size: 12.5px;
+  font-size: 0.78125rem;
   font-weight: 500;
   opacity: 0.9;
 }
 .ob-vorschau b {
-  font-size: 22px;
+  font-size: 1.375rem;
   font-weight: 700;
 }
 .ob-vorschau em {
   font-style: normal;
-  font-size: 12px;
+  font-size: 0.75rem;
   font-weight: 700;
   padding: 4px 10px;
   border-radius: 99px;
@@ -4580,15 +4580,15 @@ button.setrow2 {
 }
 .ob-kcal span {
   display: block;
-  font-size: 12.5px;
+  font-size: 0.78125rem;
   opacity: 0.8;
 }
 .ob-kcal b {
-  font-size: 24px;
+  font-size: 1.5rem;
   font-weight: 700;
 }
 .ob-kcal div + div b {
-  font-size: 18px;
+  font-size: 1.125rem;
 }
 .ob-fuss {
   position: sticky;
@@ -4609,7 +4609,7 @@ button.setrow2 {
   border: none;
   background: var(--grad-cta);
   color: #fff;
-  font: 700 16px var(--font-sans);
+  font: 700 1rem var(--font-sans);
   cursor: pointer;
 }
 .ob-cta.gesperrt {
@@ -4623,7 +4623,7 @@ button.setrow2 {
   min-height: 44px;
   background: none;
   border: none;
-  font: 600 14px var(--font-sans);
+  font: 600 0.875rem var(--font-sans);
   color: var(--ink);
   cursor: pointer;
 }
@@ -4655,7 +4655,7 @@ button.setrow2 {
   gap: 12px;
   padding: 12px 0;
   border-bottom: 1px solid var(--line);
-  font-size: 13.5px;
+  font-size: 0.84375rem;
 }
 .ob-summe-zeile:last-child {
   border-bottom: none;
@@ -4671,7 +4671,7 @@ button.setrow2 {
   display: flex;
   align-items: center;
   gap: 8px;
-  font-size: 20px;
+  font-size: 1.25rem;
   font-weight: 700;
   color: var(--ink);
 }
@@ -4680,7 +4680,7 @@ button.setrow2 {
   height: 34px;
 }
 .ob-hero {
-  font-size: 40px;
+  font-size: 2.5rem;
   font-weight: 700;
   line-height: 1.08;
   letter-spacing: -0.025em;
@@ -4694,7 +4694,7 @@ button.setrow2 {
   color: transparent;
 }
 .ob-intro {
-  font-size: 15.5px;
+  font-size: 0.96875rem;
   line-height: 1.55;
   color: var(--muted);
   margin: 0 0 22px;
@@ -4720,12 +4720,12 @@ button.setrow2 {
 }
 .ob-nutzen b {
   display: block;
-  font-size: 15px;
+  font-size: 0.9375rem;
   color: var(--ink);
 }
 .ob-nutzen em {
   font-style: normal;
-  font-size: 13px;
+  font-size: 0.8125rem;
   color: var(--muted-2);
 }
 .ob-privat {
@@ -4736,7 +4736,7 @@ button.setrow2 {
   background: var(--card);
   border-radius: 16px;
   padding: 14px;
-  font-size: 13.5px;
+  font-size: 0.84375rem;
   color: var(--ink);
 }
 .ob-privat svg {
@@ -4747,7 +4747,7 @@ button.setrow2 {
   display: flex;
   gap: 12px;
   align-items: flex-start;
-  font-size: 12.5px;
+  font-size: 0.78125rem;
   line-height: 1.45;
   color: var(--ink);
   padding: 4px 0 6px;
@@ -4770,13 +4770,13 @@ button.setrow2 {
   border-bottom: 1px solid var(--line);
 }
 .spanne-warum p {
-  font-size: 13.5px;
+  font-size: 0.84375rem;
   line-height: 1.55;
   color: var(--ink);
   margin: 4px 0 0;
 }
 .spanne-warum .fakt-quellen {
-  font-size: 12.5px;
+  font-size: 0.78125rem;
   color: var(--muted-2);
   margin-top: 6px;
 }
@@ -4786,7 +4786,7 @@ button.setrow2 {
   margin: 10px 0 4px;
   padding-left: 18px;
   list-style: disc;
-  font-size: 13.5px;
+  font-size: 0.84375rem;
   line-height: 1.55;
   color: var(--ink);
 }
@@ -4809,18 +4809,18 @@ button.setrow2 {
 }
 .exp-titel {
   display: block;
-  font-size: 15.5px;
+  font-size: 0.96875rem;
   font-weight: 700;
   line-height: 1.35;
   color: var(--ink);
 }
 .exp-sub {
-  font-size: 13px;
+  font-size: 0.8125rem;
   color: var(--muted-2);
 }
 .exp-text {
   margin: 0;
-  font-size: 14px;
+  font-size: 0.875rem;
   line-height: 1.55;
   color: var(--ink);
 }
@@ -4836,7 +4836,7 @@ button.setrow2 {
   gap: 8px;
   border-radius: 12px;
   padding: 10px 12px;
-  font-size: 13.5px;
+  font-size: 0.84375rem;
   color: var(--ink);
 }
 .exp-plan.mit {
@@ -4849,7 +4849,7 @@ button.setrow2 {
   background: var(--sand);
 }
 .exp-frage {
-  font-size: 14px;
+  font-size: 0.875rem;
   font-weight: 600;
   color: var(--ink);
 }
@@ -4864,7 +4864,7 @@ button.setrow2 {
   border: 1.5px solid var(--line-strong);
   background: var(--card);
   color: var(--ink);
-  font: 700 16px var(--font-sans);
+  font: 700 1rem var(--font-sans);
   cursor: pointer;
 }
 .exp-skala button.an {
@@ -4875,14 +4875,14 @@ button.setrow2 {
 .exp-skala-text {
   display: flex;
   justify-content: space-between;
-  font-size: 12px;
+  font-size: 0.75rem;
   color: var(--muted-2);
 }
 .exp-abweichung {
   display: flex;
   gap: 10px;
   align-items: flex-start;
-  font-size: 13px;
+  font-size: 0.8125rem;
   color: var(--muted);
   line-height: 1.45;
   min-height: 32px;
@@ -4943,7 +4943,7 @@ button.setrow2 {
 }
 .urteil {
   align-self: flex-start;
-  font-size: 11.5px;
+  font-size: 0.71875rem;
   font-weight: 700;
   letter-spacing: 0.05em;
   text-transform: uppercase;
@@ -4951,14 +4951,14 @@ button.setrow2 {
   border-radius: 8px;
 }
 .mythos-behauptung {
-  font-size: 16px;
+  font-size: 1rem;
   font-weight: 700;
   line-height: 1.4;
   margin: 2px 0 0;
   color: var(--ink);
 }
 .mythos-antwort {
-  font-size: 14.5px;
+  font-size: 0.90625rem;
   line-height: 1.6;
   color: var(--muted);
   margin: 0;
@@ -4972,7 +4972,7 @@ button.setrow2 {
   margin-top: 4px;
 }
 .mythos-link {
-  font-size: 13.5px;
+  font-size: 0.84375rem;
   font-weight: 600;
   color: var(--coral-deep);
   text-decoration: none;
@@ -4982,7 +4982,7 @@ button.setrow2 {
 }
 .mythos-quellen-knopf {
   font: inherit;
-  font-size: 13px;
+  font-size: 0.8125rem;
   font-weight: 600;
   color: var(--muted-2);
   background: none;
@@ -5018,7 +5018,7 @@ button.setrow2 {
 
 .daten-bilanz p,
 .daten-leer {
-  font-size: 13.5px;
+  font-size: 0.84375rem;
   line-height: 1.55;
   color: var(--muted);
   margin: 10px 0 4px;
@@ -5038,12 +5038,12 @@ button.setrow2 {
   gap: 2px;
 }
 .daten-zahlen b {
-  font-size: 20px;
+  font-size: 1.25rem;
   font-weight: 700;
   color: var(--ink);
 }
 .daten-zahlen span {
-  font-size: 11.5px;
+  font-size: 0.71875rem;
   line-height: 1.35;
   color: var(--muted-2);
 }
@@ -5084,17 +5084,17 @@ button.setrow2 {
   transform: rotate(90deg);
 }
 .daten-kopf .meta {
-  font-size: 12.5px;
+  font-size: 0.78125rem;
   font-weight: 600;
   color: var(--muted-2);
 }
 .daten-schluessel {
-  font-size: 12px;
+  font-size: 0.75rem;
   color: var(--muted-2);
   margin: 0 0 6px;
 }
 .daten-roh {
-  font-size: 11.5px;
+  font-size: 0.71875rem;
   line-height: 1.45;
   background: var(--cream);
   border: 1px solid var(--line);
@@ -5124,7 +5124,7 @@ button.setrow2 {
   margin: 12px 0 0;
   max-height: 320px;
   overflow: auto;
-  font-size: 11.5px;
+  font-size: 0.71875rem;
 }
 .daten-protokoll li {
   display: flex;
@@ -5147,7 +5147,7 @@ button.setrow2 {
 .daten-liste {
   margin: 4px 0 8px;
   padding-left: 18px;
-  font-size: 13.5px;
+  font-size: 0.84375rem;
   line-height: 1.55;
   color: var(--muted);
 }
@@ -5165,7 +5165,7 @@ button.setrow2 {
 
 .termin-einleitung,
 .termin-leer {
-  font-size: 13.5px;
+  font-size: 0.84375rem;
   line-height: 1.55;
   color: var(--muted);
   margin: 0 0 4px;
@@ -5177,30 +5177,30 @@ button.setrow2 {
 }
 .termin-titel {
   display: block;
-  font-size: 15.5px;
+  font-size: 0.96875rem;
   color: var(--ink);
 }
 .termin-beob {
-  font-size: 14px;
+  font-size: 0.875rem;
   line-height: 1.55;
   color: var(--ink);
   margin: 6px 0 0;
 }
 .termin-hinweis {
-  font-size: 13px;
+  font-size: 0.8125rem;
   line-height: 1.55;
   color: var(--muted);
   margin: 6px 0 0;
 }
 .termin-schwelle {
-  font-size: 12px;
+  font-size: 0.75rem;
   line-height: 1.5;
   color: var(--muted);
   font-style: italic;
   margin: 4px 0 0;
 }
 .termin-fragen-h {
-  font-size: 11.5px;
+  font-size: 0.71875rem;
   font-weight: 700;
   letter-spacing: 0.06em;
   text-transform: uppercase;
@@ -5210,7 +5210,7 @@ button.setrow2 {
 .termin-fragen {
   margin: 6px 0 0;
   padding-left: 18px;
-  font-size: 14px;
+  font-size: 0.875rem;
   line-height: 1.5;
   color: var(--ink);
 }
@@ -5230,7 +5230,7 @@ button.setrow2 {
   align-items: center;
   justify-content: space-between;
   gap: 8px;
-  font-size: 12.5px;
+  font-size: 0.78125rem;
   font-weight: 600;
   color: var(--muted-2);
 }
@@ -5239,11 +5239,11 @@ button.setrow2 {
   display: grid;
   grid-template-columns: auto 1fr;
   gap: 8px 12px;
-  font-size: 14px;
+  font-size: 0.875rem;
   line-height: 1.55;
 }
 .aenderung-teile dt {
-  font-size: 11.5px;
+  font-size: 0.71875rem;
   font-weight: 700;
   letter-spacing: 0.05em;
   text-transform: uppercase;
@@ -5258,7 +5258,7 @@ button.setrow2 {
   color: var(--ink);
 }
 .aenderung-eigen {
-  font-size: 13px;
+  font-size: 0.8125rem;
   color: var(--muted-2);
 }
 @media (max-width: 360px) {
@@ -5274,14 +5274,14 @@ button.setrow2 {
 /* ---------- Perimenopause ---------- */
 
 .peri-karte p {
-  font-size: 13.5px;
+  font-size: 0.84375rem;
   line-height: 1.55;
   color: var(--muted);
   margin: 0 0 8px;
 }
 .peri-karte p:first-of-type {
   color: var(--ink);
-  font-size: 14px;
+  font-size: 0.875rem;
 }
 
 /* ---------- Neu in Rhythmus ---------- */
@@ -5293,7 +5293,7 @@ button.setrow2 {
 }
 .neu-weg {
   font: inherit;
-  font-size: 12.5px;
+  font-size: 0.78125rem;
   font-weight: 600;
   text-transform: none;
   letter-spacing: 0;
@@ -5320,10 +5320,10 @@ button.setrow2 {
   gap: 2px;
 }
 .neu-zeile b {
-  font-size: 14.5px;
+  font-size: 0.90625rem;
 }
 .neu-zeile span span {
-  font-size: 13px;
+  font-size: 0.8125rem;
   line-height: 1.45;
   color: var(--muted);
 }
@@ -5422,12 +5422,12 @@ button.setrow2 {
   align-items: center;
   gap: 8px;
   font-weight: 700;
-  font-size: 16px;
+  font-size: 1rem;
   color: var(--ink);
   text-decoration: none;
 }
 .partner-titel {
-  font-size: 24px;
+  font-size: 1.5rem;
   font-weight: 700;
   color: var(--ink);
   margin: 12px 0 14px;
@@ -5442,4 +5442,4 @@ button.setrow2 {
 /* Experiment des Monats */
 .monat-karte { border: 1.5px solid var(--tint-coral); }
 .monat-beitrag { margin-top: 12px; padding-top: 12px; border-top: 1px solid var(--line); }
-.monat-beitrag > b { display: block; font-size: 14px; color: var(--ink); margin-bottom: 4px; }
+.monat-beitrag > b { display: block; font-size: 0.875rem; color: var(--ink); margin-bottom: 4px; }

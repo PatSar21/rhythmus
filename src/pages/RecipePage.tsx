@@ -63,7 +63,7 @@ export default function RecipePage() {
     return (
       <SubPage backTo={herkunft.backTo} backLabel={t(herkunft.backLabel, lang)} title={t("Rezept", lang)}>
         <div className="card">
-          <p style={{ fontSize: 14, color: "var(--muted-2)" }}>{t("Dieses Gericht gibt es an diesem Tag nicht mehr.", lang)}</p>
+          <p style={{ fontSize: "0.875rem", color: "var(--muted-2)" }}>{t("Dieses Gericht gibt es an diesem Tag nicht mehr.", lang)}</p>
           <Link to={herkunft.backTo} className="addset" style={{ display: "block", textAlign: "center", textDecoration: "none" }}>
             {t(herkunft.backLabel, lang)}
           </Link>
@@ -131,7 +131,7 @@ export default function RecipePage() {
             <span className="badge" style={{ background: stil.farbe, color: stil.schrift }}>
               {phase.label}
             </span>
-            <p style={{ fontSize: 14, lineHeight: 1.55, color: "var(--ink)", margin: "10px 0 0" }}>{rezeptHinweis(rawPhase.id, lang)}</p>
+            <p style={{ fontSize: "0.875rem", lineHeight: 1.55, color: "var(--ink)", margin: "10px 0 0" }}>{rezeptHinweis(rawPhase.id, lang)}</p>
           </div>
         )}
 
@@ -210,7 +210,7 @@ export default function RecipePage() {
 
         <div className="card">
           <div className="card-h">{t("Mach was draus", lang)}</div>
-          <p style={{ fontSize: 14, lineHeight: 1.6, color: "var(--ink)", margin: 0 }}>
+          <p style={{ fontSize: "0.875rem", lineHeight: 1.6, color: "var(--ink)", margin: 0 }}>
             {t(
               "Tausch Zutaten, würze anders, nimm mehr oder weniger. Wenn daraus dein Gericht wird, leg es unter Ernährung als eigenes Rezept an – dann steht es dort dauerhaft.",
               lang,

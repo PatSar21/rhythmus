@@ -23,7 +23,7 @@ export function RueckblickOhnePeriode({ checkIns, symptomLogs, lang }: { checkIn
       <div className="card">
         <div className="card-h">{tx.rueckblickTitel(r.tage)}</div>
         {leer ? (
-          <p style={{ fontSize: 13, color: "var(--muted)", lineHeight: 1.5 }}>{tx.rueckblickLeer}</p>
+          <p style={{ fontSize: "0.8125rem", color: "var(--muted)", lineHeight: 1.5 }}>{tx.rueckblickLeer}</p>
         ) : (
           <>
             <div className="row">

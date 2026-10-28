@@ -296,7 +296,7 @@ export function Kalender() {
         )}
 
         {periodLogs.length === 0 && !showAddForm && (
-          <p style={{ fontSize: 14, color: "var(--muted-2)" }}>{ohne ? ohneTx.keineBlutung : t("Noch keine Periode eingetragen.", lang)}</p>
+          <p style={{ fontSize: "0.875rem", color: "var(--muted-2)" }}>{ohne ? ohneTx.keineBlutung : t("Noch keine Periode eingetragen.", lang)}</p>
         )}
         {[...periodLogs]
           .sort((a, b) => b.startDate.localeCompare(a.startDate))

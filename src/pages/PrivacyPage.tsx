@@ -7,7 +7,7 @@ const LINK = { color: "var(--purple-text)" };
 function Abschnitt({ titel, children }: { titel: string; children: ReactNode }) {
   return (
     <section className="card">
-      <h2 className="sec" style={{ fontSize: 15 }}>{titel}</h2>
+      <h2 className="sec" style={{ fontSize: "0.9375rem" }}>{titel}</h2>
       {children}
     </section>
   );

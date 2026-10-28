@@ -16,7 +16,7 @@ export default function ImpressumPage() {
     <SubPage backTo="/" backLabel="← Zurück" title="Impressum" subtitle="Stand: 24.09.2026">
 
       <section className="card">
-        <h2 className="sec" style={{ fontSize: 15 }}>Angaben gemäß § 5 DDG</h2>
+        <h2 className="sec" style={{ fontSize: "0.9375rem" }}>Angaben gemäß § 5 DDG</h2>
         <p className="mt-2 text-sm text-ink-soft">
           Patrick Sarpen
           <br />
@@ -29,7 +29,7 @@ export default function ImpressumPage() {
       </section>
 
       <section className="card">
-        <h2 className="sec" style={{ fontSize: 15 }}>Kontakt</h2>
+        <h2 className="sec" style={{ fontSize: "0.9375rem" }}>Kontakt</h2>
         <p className="mt-2 text-sm text-ink-soft">
           E-Mail:{" "}
           <a href="mailto:contact@rhythmus.app" style={link}>
@@ -47,12 +47,12 @@ export default function ImpressumPage() {
       </section>
 
       <section className="card">
-        <h2 className="sec" style={{ fontSize: 15 }}>Verantwortlich für den Inhalt nach § 18 Abs. 2 MStV</h2>
+        <h2 className="sec" style={{ fontSize: "0.9375rem" }}>Verantwortlich für den Inhalt nach § 18 Abs. 2 MStV</h2>
         <p className="mt-2 text-sm text-ink-soft">Patrick Sarpen, Anschrift wie oben.</p>
       </section>
 
       <section className="card">
-        <h2 className="sec" style={{ fontSize: 15 }}>Art des Angebots</h2>
+        <h2 className="sec" style={{ fontSize: "0.9375rem" }}>Art des Angebots</h2>
         <p className="mt-2 text-sm text-ink-soft">
           Rhythmus ist ein kostenloses, werbefreies Projekt. Es gibt keine Bezahlfunktion, kein Abonnement und keine
           In-App-Käufe. Ein Handelsregistereintrag und eine Umsatzsteuer-Identifikationsnummer bestehen nicht.
@@ -60,7 +60,7 @@ export default function ImpressumPage() {
       </section>
 
       <section className="card">
-        <h2 className="sec" style={{ fontSize: 15 }}>Verbraucherstreitbeilegung</h2>
+        <h2 className="sec" style={{ fontSize: "0.9375rem" }}>Verbraucherstreitbeilegung</h2>
         <p className="mt-2 text-sm text-ink-soft">
           Wir sind nicht bereit und nicht verpflichtet, an Streitbeilegungsverfahren vor einer
           Verbraucherschlichtungsstelle teilzunehmen. Die Online-Streitbeilegungsplattform der Europäischen Kommission
@@ -69,7 +69,7 @@ export default function ImpressumPage() {
       </section>
 
       <section className="card">
-        <h2 className="sec" style={{ fontSize: 15 }}>Haftung für Inhalte und Links</h2>
+        <h2 className="sec" style={{ fontSize: "0.9375rem" }}>Haftung für Inhalte und Links</h2>
         <p className="mt-2 text-sm text-ink-soft">
           Die Inhalte dieser App erstellen wir mit Sorgfalt, können aber keine Gewähr für Richtigkeit, Vollständigkeit
           und Aktualität übernehmen. Für Inhalte externer Seiten, auf die wir verlinken – etwa die in der Hilfe
@@ -80,7 +80,7 @@ export default function ImpressumPage() {
       </section>
 
       <section className="card">
-        <h2 className="sec" style={{ fontSize: 15 }}>Urheberrecht</h2>
+        <h2 className="sec" style={{ fontSize: "0.9375rem" }}>Urheberrecht</h2>
         <p className="mt-2 text-sm text-ink-soft">
           Texte, Grafiken und Logo dieser App sind urheberrechtlich geschützt. Für den privaten Gebrauch darfst du sie
           selbstverständlich nutzen; eine Weiterverbreitung oder Bearbeitung braucht unsere Zustimmung.
@@ -88,7 +88,7 @@ export default function ImpressumPage() {
       </section>
 
       <section className="card">
-        <h2 className="sec" style={{ fontSize: 15 }}>Kein Ersatz für ärztlichen Rat</h2>
+        <h2 className="sec" style={{ fontSize: "0.9375rem" }}>Kein Ersatz für ärztlichen Rat</h2>
         <p className="mt-2 text-sm text-ink-soft">
           Rhythmus ist kein Medizinprodukt und stellt keine Diagnosen. Alle Angaben zu Training, Ernährung und
           Supplementen sind allgemeine Informationen und ersetzen keine ärztliche oder therapeutische Beratung. Bei
@@ -98,7 +98,7 @@ export default function ImpressumPage() {
       </section>
 
       <section className="card">
-        <h2 className="sec" style={{ fontSize: 15 }}>Datenschutz</h2>
+        <h2 className="sec" style={{ fontSize: "0.9375rem" }}>Datenschutz</h2>
         <p className="mt-2 text-sm text-ink-soft">
           Wie wir mit deinen Daten umgehen – kurz gesagt: Sie bleiben auf deinem Gerät – steht in der{" "}
           <Link to="/datenschutz" style={link}>

@@ -113,7 +113,7 @@ export default function SupplementsPage() {
                   display: "flex",
                   justifyContent: "space-between",
                   gap: 12,
-                  fontSize: 12.5,
+                  fontSize: "0.78125rem",
                   padding: "5px 0",
                   borderBottom: "1px solid var(--line)",
                 }}
@@ -165,7 +165,7 @@ export default function SupplementsPage() {
           Praeparaten, ueber die sie nie entschieden hatte. */}
       <div className="card" style={{ background: "var(--tint-coral)" }}>
         <div className="card-h" style={{ color: "var(--coral-text)" }}>{t("Erst das Blutbild, dann die Dose", lang)}</div>
-        <p style={{ fontSize: 12.5, lineHeight: 1.6, color: "var(--ink)" }}>
+        <p style={{ fontSize: "0.78125rem", lineHeight: 1.6, color: "var(--ink)" }}>
           {t(
             "Nahrungsergänzung ergänzt – sie ersetzt keine Diagnostik. Ob dir etwas fehlt, zeigt ein Laborwert, nicht ein Gefühl: Bei Eisen ist das der Ferritinwert, bei anderen Nährstoffen sind es andere Marker. Besprich das mit deiner Ärztin oder deinem Arzt, bevor du etwas nimmst.",
             lang,
@@ -176,7 +176,7 @@ export default function SupplementsPage() {
             erschlagen. Die Kernaussage oben bleibt immer sichtbar. */}
         <details className="why">
           <summary>{t("Warum wir hier vorsichtig sind", lang)}</summary>
-        <p style={{ fontSize: 12.5, lineHeight: 1.6, color: "var(--ink)", marginTop: 8 }}>
+        <p style={{ fontSize: "0.78125rem", lineHeight: 1.6, color: "var(--ink)", marginTop: 8 }}>
           {t(
             "Die Deutsche Gesellschaft für Ernährung hält fest, dass gesunde Menschen mit ausgewogener Ernährung in der Regel versorgt sind und ein Verdacht auf einen Mangel abgeklärt gehört – bei einigen Nährstoffen über eine Blutuntersuchung.",
             lang,
@@ -194,7 +194,7 @@ export default function SupplementsPage() {
       <div className="card">
         <div className="card-h">
           {t("Deine Liste", lang)}
-          <span style={{ color: "var(--muted)", textTransform: "none", letterSpacing: 0, fontSize: 11 }}>
+          <span style={{ color: "var(--muted)", textTransform: "none", letterSpacing: 0, fontSize: "0.6875rem" }}>
             {meine.length} {t("Einträge", lang)}
           </span>
         </div>
@@ -275,7 +275,7 @@ export default function SupplementsPage() {
                       <div style={{ display: "flex", gap: 8, marginTop: 10 }}>
                         <button
                           className="savebig"
-                          style={{ margin: 0, padding: 11, fontSize: 13 }}
+                          style={{ margin: 0, padding: 11, fontSize: "0.8125rem" }}
                           onClick={() => speichereBearbeitung(s)}
                         >
                           {t("Speichern", lang)}
@@ -323,13 +323,13 @@ export default function SupplementsPage() {
 
       <div className="card" style={{ background: "var(--tint-coral)" }}>
         <div className="card-h" style={{ color: "var(--coral-text)" }}>{t("Woher die Vorschläge kommen", lang)}</div>
-        <p style={{ fontSize: 12.5, lineHeight: 1.6, color: "var(--ink)" }}>
+        <p style={{ fontSize: "0.78125rem", lineHeight: 1.6, color: "var(--ink)" }}>
           {t(
             "Die Einträge unten stammen aus dem Blueprint-Protokoll von Bryan Johnson, dem Grundgedanken von Rhythmus seit Projektstart. Es ist das Protokoll einer einzelnen Person, keine medizinische Vorgabe und keine individuelle Beratung. Auf deine Liste kommt davon nur, was du selbst übernimmst – besprich das vorher mit deiner Ärztin oder deinem Arzt.",
             lang,
           )}
         </p>
-        <p style={{ fontSize: 11.5, lineHeight: 1.6, color: "var(--muted)", marginTop: 8 }}>
+        <p style={{ fontSize: "0.71875rem", lineHeight: 1.6, color: "var(--muted)", marginTop: 8 }}>
           {t(
             "Rhythmus verkauft nichts, nennt keine Marke und verlinkt keinen Händler. Was hier steht, sind Wirkstoffe und Mengen – wo du ein Präparat kaufst und welches, entscheidest du.",
             lang,
@@ -352,7 +352,7 @@ export default function SupplementsPage() {
         <div className="card">
           <div className="card-h">
             {t("Im Blueprint-Protokoll", lang)}
-            <span style={{ color: "var(--muted)", textTransform: "none", letterSpacing: 0, fontSize: 11 }}>
+            <span style={{ color: "var(--muted)", textTransform: "none", letterSpacing: 0, fontSize: "0.6875rem" }}>
               {katalog.length} {t("Einträge", lang)}
             </span>
           </div>

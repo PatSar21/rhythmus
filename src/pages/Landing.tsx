@@ -401,7 +401,7 @@ export default function Landing({
         <button className="btn-primary" disabled={!consentGiven} onClick={onStart}>
           {t("Jetzt kostenlos starten", lang)}
         </button>
-        <p style={{ marginTop: 18, marginBottom: 0, fontSize: 13 }}>
+        <p style={{ marginTop: 18, marginBottom: 0, fontSize: "0.8125rem" }}>
           {t("Ohne Konto – deine Daten bleiben lokal auf diesem Gerät.", lang)}
         </p>
 
@@ -414,7 +414,7 @@ export default function Landing({
             color: "#fff",
             textDecoration: "underline",
             fontFamily: "inherit",
-            fontSize: 13,
+            fontSize: "0.8125rem",
             cursor: "pointer",
           }}
         >
@@ -433,7 +433,7 @@ export default function Landing({
           }}
         />
         {restoreError && (
-          <p style={{ marginTop: 10, marginBottom: 0, fontSize: 13, color: "#fff", fontWeight: 600 }}>
+          <p style={{ marginTop: 10, marginBottom: 0, fontSize: "0.8125rem", color: "#fff", fontWeight: 600 }}>
             {t("Datei konnte nicht gelesen werden.", lang)}
           </p>
         )}

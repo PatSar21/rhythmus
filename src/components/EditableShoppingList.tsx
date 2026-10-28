@@ -90,7 +90,7 @@ export function EditableShoppingList({
       })}
 
       {isEmpty && (
-        <p style={{ fontSize: 13, color: "var(--muted)", padding: "6px 0" }}>
+        <p style={{ fontSize: "0.8125rem", color: "var(--muted)", padding: "6px 0" }}>
           {t("Deine Einkaufsliste ist leer.", lang)}
         </p>
       )}

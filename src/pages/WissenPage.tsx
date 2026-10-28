@@ -118,7 +118,7 @@ export default function WissenPage() {
           {thema === "alle" ? t("Alle Artikel", lang) : THEMA_LABEL[lang][thema]}
           <span className="zaehler">{treffer.length}</span>
         </div>
-        {treffer.length === 0 && <p style={{ fontSize: 14, color: "var(--muted-2)", margin: "4px 0 8px" }}>{t("Kein Artikel passt zu deiner Suche.", lang)}</p>}
+        {treffer.length === 0 && <p style={{ fontSize: "0.875rem", color: "var(--muted-2)", margin: "4px 0 8px" }}>{t("Kein Artikel passt zu deiner Suche.", lang)}</p>}
         {treffer.map((a) => (
           <Link key={a.slug} to={mitHerkunft(`/themen/${a.slug}`, "/themen")} className="artikel-zeile">
             <span className="az-text">

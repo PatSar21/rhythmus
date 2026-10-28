@@ -144,7 +144,7 @@ export default function CyclePage() {
           </div>
           <div className="card">
             <div className="card-h">{ohneTx.blutungTitel}</div>
-            <p style={{ fontSize: 14, lineHeight: 1.55, color: "var(--ink)", marginTop: 0 }}>{ohneTx.blutungText}</p>
+            <p style={{ fontSize: "0.875rem", lineHeight: 1.55, color: "var(--ink)", marginTop: 0 }}>{ohneTx.blutungText}</p>
             {juengsteBlutung && (
               <div className="infobox">
                 {ohneTx.blutungEingetragen(format(new Date(`${juengsteBlutung.startDate}T12:00`), datePattern("d. MMMM yyyy", lang), { locale }))}

@@ -63,7 +63,7 @@ export default function PartnerPage() {
         {kopf}
         <div className="card">
           <div className="card-h">{kaputt ? tx.kaputtTitel : tx.abgelaufenTitel}</div>
-          <p style={{ fontSize: 14, lineHeight: 1.55, color: "var(--ink)", margin: 0 }}>{kaputt ? tx.kaputtText : tx.abgelaufenText}</p>
+          <p style={{ fontSize: "0.875rem", lineHeight: 1.55, color: "var(--ink)", margin: 0 }}>{kaputt ? tx.kaputtText : tx.abgelaufenText}</p>
         </div>
         <p className="hint">{tx.fuss}</p>
       </div>
@@ -120,7 +120,7 @@ export default function PartnerPage() {
       )}
 
       <div className="card">
-        <p style={{ fontSize: 14, lineHeight: 1.55, color: "var(--ink)", marginTop: 0 }}>{tx.hinweisFragen}</p>
+        <p style={{ fontSize: "0.875rem", lineHeight: 1.55, color: "var(--ink)", marginTop: 0 }}>{tx.hinweisFragen}</p>
         {daten.z && <p className="hint" style={{ textAlign: "left" }}>{tx.rechnung}</p>}
         <a href={`${SITE}${WISSEN[lang]}`} className="mythos-link">
           {tx.mehr} →
