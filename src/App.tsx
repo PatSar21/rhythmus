@@ -67,6 +67,12 @@ function Shell() {
     if (profile.onboardingComplete) setShowTour(!walkthroughSeen());
   }, [profile.onboardingComplete]);
 
+  // Sprache der Seite an die Oberfläche koppeln. Bildschirmleser wählen danach
+  // die Aussprache, der Browser die Silbentrennung; index.html sagt fest "de".
+  useEffect(() => {
+    document.documentElement.lang = profile.language;
+  }, [profile.language]);
+
   // Titel und Beschreibung an die Route haengen. Ohne das traegt jede Seite
   // den Titel aus index.html, weil der Server ueberall dieselbe Datei liefert.
   useEffect(() => {

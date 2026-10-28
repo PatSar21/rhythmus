@@ -5443,3 +5443,95 @@ button.setrow2 {
 .monat-karte { border: 1.5px solid var(--tint-coral); }
 .monat-beitrag { margin-top: 12px; padding-top: 12px; border-top: 1px solid var(--line); }
 .monat-beitrag > b { display: block; font-size: 0.875rem; color: var(--ink); margin-bottom: 4px; }
+
+/* ---------- Barrierefreiheit: größere Schrift (seit 1.8.4) ----------
+   Seit die Schriftgrößen in rem stehen, wächst die App mit der eingestellten
+   Systemschrift mit. Die Regeln hier greifen nur, wenn Text sonst nicht passt.
+   Bei Standardschrift ist die Darstellung pixelgleich (geprüft mit
+   scripts/bildschirme.mjs gegen Vorher-Aufnahmen); bei 200 % findet
+   `PRUEFEN=1 SCHRIFT=200 node scripts/bildschirme.mjs …` nichts mehr. */
+
+/* Ein einzelnes langes Wort (etwa „Menstruation“, „Datenschutzerklärung“) darf
+   umbrechen, statt abgeschnitten zu werden oder die Seite zu verbreitern.
+   „anywhere“ statt „break-word“, weil es auch in Flex-Zeilen wirkt (dort
+   bestimmt das längste Wort sonst die Mindestbreite). Ändert nichts, solange
+   jedes Wort in seine Zeile passt. */
+body {
+  overflow-wrap: anywhere;
+}
+/* Bedienelemente behalten ihr Wort („Herunterladen“ bleibt ganz); nachgeben
+   soll der Fließtext daneben. break-word bricht nur, wenn das Wort allein
+   nicht mehr in die Zeile passt. */
+button,
+a,
+label,
+.edit,
+.knopf,
+.chip,
+.badge,
+.urteil,
+.zaehler {
+  overflow-wrap: break-word;
+}
+/* Ganze Listenzeilen sind zwar Links oder Knöpfe, tragen aber Fließtext
+   („Datenschutzerklärung“, Schalter-Beschriftungen). Dort soll der Text nachgeben. */
+.setrow2,
+.switchrow {
+  overflow-wrap: anywhere;
+}
+/* Große Phasen-Überschrift auf Heute: lieber sauber trennen („Menstru-ation“)
+   als irgendwo brechen. Greift nur, wenn das Wort nicht in die Zeile passt. */
+.phasehero .phase {
+  hyphens: auto;
+}
+/* Kartenüberschrift mit Knopf daneben („Neu in Rhythmus · Ausblenden“):
+   Wörter bleiben ganz, der Knopf rutscht bei Bedarf in die nächste Zeile. */
+.card-h {
+  flex-wrap: wrap;
+  overflow-wrap: break-word;
+}
+
+/* Heute: Text links füllt den Platz; erst wenn Text und Knopf nicht mehr
+   nebeneinander passen, rutscht der Knopf in die nächste Zeile. */
+.hero-fuss {
+  flex-wrap: wrap;
+}
+.hero-fuss > span {
+  flex: 1 1 0;
+  min-width: 8em;
+}
+
+/* Umschalter (Zyklus-Reiter, Sprache): zweite Zeile statt aus dem Bild. */
+.seg {
+  flex-wrap: wrap;
+}
+
+/* Untere Leiste: sechs Reiter auf Telefonbreite. Die Beschriftung wächst bis
+   12 px mit, darüber würden sich die Wörter überlagern. So halten es auch die
+   Tab-Leisten von iOS; die Symbole bleiben gleich groß. */
+.tab {
+  font-size: min(0.65625rem, 12px);
+}
+
+/* Kalender: Datum und Phasen-Marke untereinander, wenn es eng wird. */
+.tag-kopf {
+  flex-wrap: wrap;
+}
+
+/* Sicherungshinweis im Profil: Knopf unter den Text, wenn es eng wird. */
+.sicherung-zeile {
+  flex-wrap: wrap;
+}
+.sicherung-zeile > :first-child {
+  flex: 1 1 0;
+  min-width: 9em;
+}
+
+/* Kachel-Raster: Spalten dürfen schmaler werden als ihr längstes Wort,
+   der Text bricht dann innerhalb der Kachel um. */
+.mgrid {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+.daten-zahlen {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}

@@ -9,6 +9,7 @@
 //   KURZ=4000                    maximale Höhe der Aufnahme in CSS-Pixeln
 //   SCHRIFT=200                  Schriftgröße der Seite in Prozent (wie „Größerer Text“)
 //   BREITE=390                   Breite des Bildschirms in CSS-Pixeln
+//   PRUEFEN=1                    meldet abgeschnittenen oder zu breiten Text je Bildschirm
 //
 // Demo-Daten: dieselbe „Lena“ wie store-screenshots/aufnahme.mjs.
 import { spawn } from "node:child_process";
@@ -110,6 +111,35 @@ function demoDaten(lang) {
   };
 }
 
+// Findet Text, der aus seinem Element ragt (abgeschnitten) oder über den Bildschirmrand hinausgeht.
+const PRUEF_JS = `(() => {
+  const out = [];
+  const W = document.documentElement.clientWidth;
+  for (const el of document.querySelectorAll("body *")) {
+    const cs = getComputedStyle(el);
+    if (cs.display === "none" || cs.visibility === "hidden") continue;
+    const r = el.getBoundingClientRect();
+    if (!r.width || !r.height) continue;
+    const name = el.tagName.toLowerCase() + (typeof el.className === "string" && el.className ? "." + el.className.split(" ")[0] : "");
+    const text = (el.innerText || "").trim().replace(/\\s+/g, " ").slice(0, 40);
+    if (!text) continue;
+    const versteckt = [cs.overflow, cs.overflowX, cs.overflowY].includes("hidden") || cs.textOverflow === "ellipsis";
+    if (versteckt && el.childElementCount < 4 && (el.scrollWidth > el.clientWidth + 2 || el.scrollHeight > el.clientHeight + 2))
+      out.push("abgeschnitten  " + name + "  " + JSON.stringify(text));
+    if (r.right > W + 1 && el.childElementCount === 0 && !el.closest("[data-scrollt]"))
+      out.push("zu breit       " + name + "  " + JSON.stringify(text) + " rechts " + Math.round(r.right));
+  }
+  if (document.documentElement.scrollWidth > W) {
+    for (const el of document.querySelectorAll("body *")) {
+      const r = el.getBoundingClientRect();
+      const p = el.parentElement?.getBoundingClientRect();
+      if (r.right > W + 0.5 && p && p.right <= W + 0.5 && !el.closest("[data-scrollt]"))
+        out.push("Seite zu breit durch " + el.tagName.toLowerCase() + "." + String(el.className).split(" ")[0] + " (" + Math.round(r.width) + " px)");
+    }
+  }
+  return [...new Set(out)].join("\\n") || "ok";
+})()`;
+
 const warte = (ms) => new Promise((r) => setTimeout(r, ms));
 
 async function starteChrome() {
@@ -183,6 +213,10 @@ try {
       await warte(700);
     }
     await warte(300);
+    if (process.env.PRUEFEN) {
+      const befund = await auswerten(c, PRUEF_JS);
+      console.log(`--- ${name ?? pfad}\n${befund}`);
+    }
     const hoch = await auswerten(c, "Math.max(document.documentElement.scrollHeight, 844)");
     await c.senden("Emulation.setDeviceMetricsOverride", { width: BREITE, height: Math.min(hoch, KURZ), deviceScaleFactor: 2, mobile: true });
     await warte(500);
