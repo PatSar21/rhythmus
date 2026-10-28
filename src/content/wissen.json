@@ -1429,8 +1429,8 @@
     "es": {
      "slug": "proteina-mujeres-entrenamiento-fuerza",
      "title": "¿Cuánta proteína necesitas si entrenas?",
-     "meta_title": "Proteína para mujeres que entrenan fuerza: las cifras",
-     "description": "¿1,2 g? ¿2 g? Lo que la Sociedad Alemana de Nutrición recomienda para todas, lo que indica la sociedad de nutrición deportiva para quien entrena y con qué calcula Rhythmus.",
+     "meta_title": "Proteína para mujeres que van al gym: cuánta necesitas",
+     "description": "¿Cuánta proteína necesita una mujer que entrena fuerza? Lo que recomienda la Sociedad Alemana de Nutrición, lo que indica la sociedad de nutrición deportiva y con qué calcula Rhythmus.",
      "lead": "Pocas cifras se repiten tanto y de formas tan distintas como la necesidad de proteína. Sin embargo, hay un documento de posición de una sociedad científica al respecto, con un rango en lugar de una cifra y con una salvedad que importa especialmente a las mujeres.",
      "body": [
       [
@@ -1507,8 +1507,8 @@
   {
    "slug": "lutealphase-was-passiert",
    "title": "Die Lutealphase: die zwei Wochen vor der Periode",
-   "meta_title": "Lutealphase: Dauer, was im Körper passiert, was normal ist",
-   "description": "Wann die Lutealphase beginnt, wie lange sie normalerweise dauert, was Progesteron dabei tut – und warum ausgerechnet diese Phase die Zyklusberechnung trägt.",
+   "meta_title": "Lutealphase: was sie ist, Dauer, Symptome und Ausfluss",
+   "description": "Was ist die Lutealphase? Die Zeit vom Eisprung bis zur Periode, meist 12 bis 14 Tage. Typische Symptome, wie sich Ausfluss und Temperatur verändern und was als zu kurz gilt.",
    "lead": "Die Lutealphase ist die Zeit zwischen Eisprung und nächster Periode. Sie ist die Phase, über die am meisten geklagt wird – und zugleich die, auf der jede Zyklusvorhersage aufbaut, auch unsere.",
    "sources": [
     "clevelandLuteal",
@@ -1516,6 +1516,10 @@
     "hackney2025"
    ],
    "body": [
+    [
+     "p",
+     "<strong>Kurz gesagt:</strong> Die Lutealphase ist die zweite Hälfte des Zyklus. Sie beginnt nach dem Eisprung und endet mit dem ersten Tag der nächsten Periode. Im Schnitt dauert sie 12 bis 14 Tage, als normal gelten 10 bis 17."
+    ],
     [
      "h2",
      "Wann sie beginnt und wie lange sie dauert"
@@ -1539,6 +1543,36 @@
     [
      "p",
      "Bleibt die Befruchtung aus, bildet sich der Gelbkörper zurück, der Progesteronspiegel fällt – und mit diesem Abfall beginnt die Blutung. Die Beschwerden, über die in dieser Zeit berichtet wird, fallen in dieses Fenster: Stimmungsschwankungen, Spannen der Brust, Wassereinlagerungen, Hautveränderungen, veränderter Appetit."
+    ],
+    [
+     "h2",
+     "Typische Symptome der Lutealphase"
+    ],
+    [
+     "p",
+     "Die Beschwerden ähneln denen, die man vom prämenstruellen Syndrom kennt. Häufig genannt werden:"
+    ],
+    [
+     "ul",
+     [
+      "Stimmungsschwankungen",
+      "Spannen in der Brust",
+      "Blähbauch und das Gefühl, Wasser einzulagern",
+      "Hautunreinheiten",
+      "mehr oder anderer Appetit"
+     ]
+    ],
+    [
+     "h2",
+     "Woran du die Lutealphase erkennst"
+    ],
+    [
+     "p",
+     "<strong>Ausfluss:</strong> Um den Eisprung ist der Zervixschleim nass und glitschig, ähnlich wie rohes Eiweiß. In der Lutealphase wird er dick, trocken und pastenartig."
+    ],
+    [
+     "p",
+     "<strong>Temperatur:</strong> Wer morgens direkt nach dem Aufwachen misst, sieht nach dem Eisprung einen leichten Anstieg der Körpertemperatur, manchmal nur um etwa 0,2 °C. Er zeigt im Nachhinein, dass der Eisprung schon war."
     ],
     [
      "h2",
@@ -1585,10 +1619,14 @@
     "en": {
      "slug": "luteal-phase-what-happens",
      "title": "The luteal phase: the two weeks before your period",
-     "meta_title": "Luteal phase: length, what happens in the body, what's normal",
-     "description": "When the luteal phase starts, how long it usually lasts, what progesterone does – and why this very phase carries cycle predictions.",
+     "meta_title": "Luteal phase: what it is, symptoms, discharge and length",
+     "description": "What is the luteal phase? The time from ovulation to your period, usually 12 to 14 days. Typical symptoms, how discharge and temperature change and what counts as too short.",
      "lead": "The luteal phase is the time between ovulation and your next period. It's the phase people complain about most – and at the same time the one every cycle prediction is built on, including ours.",
      "body": [
+      [
+       "p",
+       "<strong>In short:</strong> The luteal phase is the second half of the cycle. It starts after ovulation and ends on the first day of your next period. On average it lasts 12 to 14 days; 10 to 17 is considered normal."
+      ],
       [
        "h2",
        "When it starts and how long it lasts"
@@ -1612,6 +1650,36 @@
       [
        "p",
        "If there is no fertilisation, the corpus luteum shrinks, progesterone falls – and that drop starts the bleed. The symptoms reported during this time fall into this window: mood swings, breast tenderness, water retention, skin changes, changes in appetite."
+      ],
+      [
+       "h2",
+       "Typical symptoms of the luteal phase"
+      ],
+      [
+       "p",
+       "The symptoms resemble those known from premenstrual syndrome. Commonly mentioned are:"
+      ],
+      [
+       "ul",
+       [
+        "mood changes",
+        "tender breasts",
+        "bloating and a feeling of holding water",
+        "breakouts or acne",
+        "more or different appetite"
+       ]
+      ],
+      [
+       "h2",
+       "How to recognise the luteal phase"
+      ],
+      [
+       "p",
+       "<strong>Discharge:</strong> Around ovulation, cervical mucus is wet and slippery, a bit like raw egg white. In the luteal phase it becomes thick, dry and paste-like."
+      ],
+      [
+       "p",
+       "<strong>Temperature:</strong> If you measure first thing after waking, you'll see a slight rise in body temperature after ovulation, sometimes only about 0.2 °C. It shows afterwards that ovulation has already happened."
       ],
       [
        "h2",
@@ -1652,15 +1720,23 @@
        "warn",
        "If your luteal phase is repeatedly much shorter than ten days, if symptoms seriously limit your daily life, or if something suddenly changes, talk to a doctor – especially if you want to get pregnant. An app can neither detect nor rule this out."
       ]
+     ],
+     "updated": [
+      "2026-10-28",
+      "October 2026"
      ]
     },
     "es": {
      "slug": "fase-lutea-que-pasa",
      "title": "La fase lútea: las dos semanas antes de la regla",
-     "meta_title": "Fase lútea: duración, qué pasa en el cuerpo, qué es normal",
-     "description": "Cuándo empieza la fase lútea, cuánto suele durar, qué hace la progesterona y por qué precisamente esta fase sostiene el cálculo del ciclo.",
+     "meta_title": "Fase lútea: qué es, síntomas, flujo y cuánto dura",
+     "description": "¿Qué es la fase lútea? El tiempo entre la ovulación y la regla, normalmente de 12 a 14 días. Síntomas típicos, cómo cambian el flujo y la temperatura y cuándo se considera corta.",
      "lead": "La fase lútea es el tiempo entre la ovulación y la siguiente regla. Es la fase de la que más se habla con queja y, a la vez, aquella sobre la que se construye cualquier predicción del ciclo, también la nuestra.",
      "body": [
+      [
+       "p",
+       "<strong>En pocas palabras:</strong> la fase lútea es la segunda mitad del ciclo. Empieza después de la ovulación y termina el primer día de la siguiente regla. De media dura de 12 a 14 días, y se considera normal de 10 a 17."
+      ],
       [
        "h2",
        "Cuándo empieza y cuánto dura"
@@ -1684,6 +1760,36 @@
       [
        "p",
        "Si no hay fecundación, el cuerpo lúteo se reduce, la progesterona baja y con esa caída empieza el sangrado. Las molestias que se describen en este tiempo caen en esta ventana: cambios de humor, tensión en el pecho, retención de líquidos, cambios en la piel, cambios en el apetito."
+      ],
+      [
+       "h2",
+       "Síntomas típicos de la fase lútea"
+      ],
+      [
+       "p",
+       "Las molestias se parecen a las del síndrome premenstrual. Las más citadas son:"
+      ],
+      [
+       "ul",
+       [
+        "cambios de humor",
+        "pecho sensible",
+        "hinchazón y sensación de retener líquidos",
+        "granos o acné",
+        "más apetito o un apetito distinto"
+       ]
+      ],
+      [
+       "h2",
+       "Cómo reconocer la fase lútea"
+      ],
+      [
+       "p",
+       "<strong>Flujo:</strong> alrededor de la ovulación, el moco cervical es húmedo y resbaladizo, parecido a la clara de huevo cruda. En la fase lútea se vuelve espeso, seco y pastoso."
+      ],
+      [
+       "p",
+       "<strong>Temperatura:</strong> si la mides nada más despertarte, verás una ligera subida de la temperatura corporal después de la ovulación, a veces de solo unos 0,2 °C. Indica a posteriori que la ovulación ya ha ocurrido."
       ],
       [
        "h2",
@@ -1724,9 +1830,17 @@
        "warn",
        "Si tu fase lútea es una y otra vez mucho más corta de diez días, si las molestias limitan de verdad tu día a día o si algo cambia de repente, coméntalo con tu médica, sobre todo si buscas un embarazo. Una app no puede detectarlo ni descartarlo."
       ]
+     ],
+     "updated": [
+      "2026-10-28",
+      "octubre de 2026"
      ]
     }
-   }
+   },
+   "updated": [
+    "2026-10-28",
+    "Oktober 2026"
+   ]
   },
   {
    "slug": "training-waehrend-der-periode",
@@ -2773,7 +2887,7 @@
     "en": {
      "slug": "water-retention-before-your-period",
      "title": "Gained weight before your period? It's usually water",
-     "meta_title": "Weight gain before your period: water, not fat – what's behind it",
+     "meta_title": "How much weight do you gain before your period? Mostly water",
      "description": "Do you gain weight before your period? Studies that measure it find half a kilo at most on average, and it's water. When it peaks and which day is worth weighing on.",
      "lead": "You've been training consistently for weeks and eating as planned. Then, around your period, there's suddenly an extra kilo on the scales. In our experience, that's the moment most people give up. Yet the number says something different from what it seems to say.",
      "body": [
@@ -5435,8 +5549,8 @@
     "en": {
      "slug": "iron-deficiency-without-anaemia",
      "title": "Iron deficiency without anaemia: when the blood count is normal",
-     "meta_title": "Iron deficiency without anaemia: ferritin, causes, treatment",
-     "description": "“Blood count normal” – and yet the iron stores are empty. Why this happens so often in women, which value shows it and what the studies say about treatment.",
+     "meta_title": "Low ferritin without anaemia: what it means",
+     "description": "Low ferritin but a normal blood count? What it means, why it's so common in women and what the studies say about treatment.",
      "lead": "“Your blood count is normal” – and yet the iron stores are empty. This happens because haemoglobin only falls late. Why it is especially common in women and which value shows it.",
      "body": [
       [
@@ -5492,8 +5606,8 @@
     "es": {
      "slug": "falta-de-hierro-sin-anemia",
      "title": "Falta de hierro sin anemia: cuando el análisis sale normal",
-     "meta_title": "Falta de hierro sin anemia: ferritina, causas y tratamiento",
-     "description": "«Análisis de sangre normal» y, aun así, las reservas de hierro vacías. Por qué pasa tanto en mujeres, qué valor lo muestra y qué dicen los estudios sobre el tratamiento.",
+     "meta_title": "Ferritina baja sin anemia: qué significa y qué dicen los estudios",
+     "description": "¿Ferritina baja con un análisis de sangre normal? Qué significa, por qué es tan frecuente en mujeres y qué dicen los estudios sobre el tratamiento.",
      "lead": "«El análisis de sangre sale normal» y, aun así, las reservas de hierro están vacías. Ocurre porque la hemoglobina baja tarde. Por qué es tan frecuente en las mujeres y qué valor lo muestra.",
      "body": [
       [

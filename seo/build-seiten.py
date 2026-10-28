@@ -456,7 +456,7 @@ PERIODE_BODY = [
 PERIODE = {
     "slug": "periode-berechnen",
     "kicker": "Rechner",
-    "title": "Periodenrechner: nächste Periode berechnen",
+    "title": "Periodenrechner & Zyklusrechner: nächste Periode berechnen",
     "meta_title": "Periodenrechner & Zyklusrechner: Wann kommt meine Periode?",
     "description": "Periodenrechner und Zyklusrechner für die nächste Periode, aus deinen eigenen Zyklen: mit Spanne statt "
     "Stichtag, die Rechnung offen erklärt. Kostenlos, ohne Konto, Eingaben bleiben im Browser.",
