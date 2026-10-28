@@ -8,6 +8,10 @@ const base = {
   strokeLinecap: "round" as const,
   strokeLinejoin: "round" as const,
   viewBox: "0 0 24 24",
+  // Symbole sind Schmuck; die Bedeutung steht immer im Text oder im aria-label
+  // des Knopfs. Ohne das liest VoiceOver jedes Icon als „Bild“ vor.
+  "aria-hidden": true,
+  focusable: "false" as const,
 };
 
 export function IconToday({ className }: IconProps) {
