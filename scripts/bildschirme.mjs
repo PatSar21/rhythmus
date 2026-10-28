@@ -10,6 +10,7 @@
 //   SCHRIFT=200                  Schriftgröße der Seite in Prozent (wie „Größerer Text“)
 //   BREITE=390                   Breite des Bildschirms in CSS-Pixeln
 //   PRUEFEN=1                    meldet abgeschnittenen oder zu breiten Text je Bildschirm
+//   AXE=1                        prüft jeden Bildschirm mit axe-core (WCAG 2.2 A/AA), nur im Test-Browser
 //
 // Demo-Daten: dieselbe „Lena“ wie store-screenshots/aufnahme.mjs.
 import { spawn } from "node:child_process";
@@ -140,6 +141,21 @@ const PRUEF_JS = `(() => {
   return [...new Set(out)].join("\\n") || "ok";
 })()`;
 
+// axe-core aus cdnjs nur in diesen Test-Browser laden; die App bindet nichts davon ein.
+const AXE_JS = `(async () => {
+  if (!window.axe) {
+    await new Promise((ok, fehler) => {
+      const s = document.createElement("script");
+      s.src = "https://cdnjs.cloudflare.com/ajax/libs/axe-core/4.10.2/axe.min.js";
+      s.onload = ok; s.onerror = fehler; document.head.appendChild(s);
+    });
+  }
+  const r = await axe.run(document, { runOnly: { type: "tag", values: ["wcag2a", "wcag2aa", "wcag21a", "wcag21aa", "wcag22aa"] } });
+  if (!r.violations.length) return "ok";
+  return r.violations.map(v => v.impact + "  " + v.id + " (" + v.nodes.length + ")  " +
+    v.nodes.slice(0, 3).map(n => n.target.join(" ") + (n.any[0]?.data?.contrastRatio ? " [" + n.any[0].data.contrastRatio + ":1 " + n.any[0].data.fgColor + " auf " + n.any[0].data.bgColor + "]" : "")).join(" | ")).join("\\n");
+})()`;
+
 const warte = (ms) => new Promise((r) => setTimeout(r, ms));
 
 async function starteChrome() {
@@ -184,6 +200,15 @@ async function auswerten(c, ausdruck) {
   return r.result?.value;
 }
 
+// Ohne laufenden Server prüft man sonst Chromes Fehlerseite (die z. B. den Zoom sperrt).
+try {
+  const r = await fetch(BASIS + "/");
+  if (!r.ok) throw new Error(String(r.status));
+} catch (e) {
+  console.error(`ABBRUCH: ${BASIS} ist nicht erreichbar (${e.message}). Dev-Server starten.`);
+  process.exit(1);
+}
+
 const { prozess, ws, profil } = await starteChrome();
 const c = cdp(ws);
 try {
@@ -213,6 +238,10 @@ try {
       await warte(700);
     }
     await warte(300);
+    if (process.env.AXE) {
+      const befund = await auswerten(c, AXE_JS);
+      console.log(`--- ${name ?? pfad}\n${befund}`);
+    }
     if (process.env.PRUEFEN) {
       const befund = await auswerten(c, PRUEF_JS);
       console.log(`--- ${name ?? pfad}\n${befund}`);

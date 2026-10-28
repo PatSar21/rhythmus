@@ -18,7 +18,7 @@ export default function HelpPage() {
       {/* ===== DIE VIER ZYKLUSPHASEN ===== */}
       <section>
         <h2 className="pagesec">{c.phasesHeading}</h2>
-        <p className="mt-1.5 text-[13px] text-ink-soft">{c.phasesIntro}</p>
+        <p className="mt-1.5 text-[0.8125rem] text-ink-soft">{c.phasesIntro}</p>
         <div className="flex flex-col">
           {CYCLE_PHASES.map((phase) => (
             <div key={phase.id} className="card">
@@ -27,13 +27,13 @@ export default function HelpPage() {
                 <h3 className="font-serif text-base font-bold text-ink">{t(phase.label, lang)}</h3>
                 <span className="text-xs text-ink-soft">· {c.phaseDays[phase.id]}</span>
               </div>
-              <p className="mt-1.5 text-[13px] leading-relaxed text-ink-soft">{c.phaseText[phase.id]}</p>
+              <p className="mt-1.5 text-[0.8125rem] leading-relaxed text-ink-soft">{c.phaseText[phase.id]}</p>
             </div>
           ))}
         </div>
         <p className="mt-2.5 text-xs text-ink-soft">
           {c.phasesOutro}
-          <Link to="/zyklus" className="text-accent underline underline-offset-2">
+          <Link to="/zyklus" className="text-[color:var(--coral-text)] underline underline-offset-2">
             {c.phasesLinkLabel}
           </Link>
           {c.phasesOutroAfter}
@@ -46,7 +46,7 @@ export default function HelpPage() {
         {c.how.map((item, i) => (
           <div key={item.title} className={i === 0 ? "mt-4 rounded-2xl bg-surface p-4" : "card"}>
             <h3 className="font-medium text-ink">{item.title}</h3>
-            <p className="mt-1.5 text-[13px] text-ink-soft">{item.text}</p>
+            <p className="mt-1.5 text-[0.8125rem] text-ink-soft">{item.text}</p>
           </div>
         ))}
       </section>
@@ -60,7 +60,7 @@ export default function HelpPage() {
               <p>
                 {item.a}
                 {item.link && (
-                  <Link to={item.link.to} className="text-accent underline underline-offset-2">
+                  <Link to={item.link.to} className="text-[color:var(--coral-text)] underline underline-offset-2">
                     {item.link.label}
                   </Link>
                 )}
@@ -79,8 +79,8 @@ export default function HelpPage() {
         <h2 className="pagesec">{c.knowledgeHeading}</h2>
         <a {...wissenLinkProps("/wissen/")} className="card block no-underline">
           <h3 className="font-medium text-ink">{c.knowledgeTitle}</h3>
-          <p className="mt-1.5 text-[13px] leading-relaxed text-ink-soft">{c.knowledgeText}</p>
-          <span className="mt-2.5 inline-block text-[13px] font-medium text-accent">{c.knowledgeLinkLabel}</span>
+          <p className="mt-1.5 text-[0.8125rem] leading-relaxed text-ink-soft">{c.knowledgeText}</p>
+          <span className="mt-2.5 inline-block text-[0.8125rem] font-medium text-[color:var(--coral-text)]">{c.knowledgeLinkLabel}</span>
         </a>
       </section>
 
@@ -99,9 +99,9 @@ export default function HelpPage() {
       <section className="mt-4">
         <div className="card">
           <div className="card-h">{c.contactHeading}</div>
-          <p className="text-[13px] leading-relaxed text-ink-soft">
+          <p className="text-[0.8125rem] leading-relaxed text-ink-soft">
             {c.contactText}
-            <a href="mailto:contact@rhythmus.app" style={{ color: "var(--purple-text)" }}>
+            <a href="mailto:contact@rhythmus.app" style={{ color: "var(--purple-text)", textDecoration: "underline" }}>
               contact@rhythmus.app
             </a>
           </p>
@@ -120,7 +120,7 @@ function FaqItem({ question, children }: { question: string; children: React.Rea
           <span className="shrink-0 text-ink-soft transition-transform group-open:rotate-45">+</span>
         </span>
       </summary>
-      <div className="mt-2.5 text-[13px] leading-relaxed text-ink-soft">{children}</div>
+      <div className="mt-2.5 text-[0.8125rem] leading-relaxed text-ink-soft">{children}</div>
     </details>
   );
 }

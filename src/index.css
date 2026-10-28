@@ -58,10 +58,12 @@
   --ink: #3d2b52;
   --muted: #5e4d72;
   --muted-2: #6a5a7c;
-  --faint: #8a7a9b;
+  --faint: #78688a; /* vorher #8a7a9b: 3,6:1 auf Weiß, jetzt 4,6:1 (WCAG AA) */
   --chev: #b3a6bf;
   --box: #cdbfd6;
-  --coral-text: #c8405f;
+  --coral-text: #bb3654; /* Koralle als SCHRIFT: vorher #c8405f (4,0:1 auf Rosa), jetzt ≥ 4,6:1. Flächen bleiben --coral. */
+  --meal-fruehstueck: #996016; /* Frühstück-Beschriftung; Symbol-Orange #b8741a bleibt für Flächen/Icons */
+  --follikel-text: #a0600f;
   --purple-text: #5e4d72;
   --line: rgba(61, 43, 82, 0.08);
   --line-strong: rgba(61, 43, 82, 0.14);
@@ -107,6 +109,8 @@
   --chev: #6f6479;
   --box: #5a4d66;
   --coral-text: #ee7f98;
+  --meal-fruehstueck: #bc771b;
+  --follikel-text: #c17412;
   --purple-text: #cfc3d8;
   --line: rgba(244, 237, 231, 0.1);
   --line-strong: rgba(244, 237, 231, 0.18);
@@ -393,7 +397,7 @@ h2.sec {
 }
 .ic-coral {
   background: var(--tint-coral);
-  color: var(--coral);
+  color: var(--coral-text);
 }
 .ic-orange {
   background: var(--tint-orange);
@@ -792,7 +796,7 @@ h2.sec {
   outline: none;
 }
 .addfield input:focus {
-  border-color: var(--coral);
+  border-color: var(--coral-text);
   background: var(--card);
 }
 .addfield button {
@@ -907,7 +911,7 @@ h2.sec {
   text-align: center;
 }
 .tab.on {
-  color: var(--coral);
+  color: var(--coral-text);
 }
 .tab svg {
   width: 26px;
@@ -939,7 +943,7 @@ h2.sec {
 .ringctr .ph {
   font-size: 0.875rem;
   font-weight: 700;
-  color: var(--coral);
+  color: var(--coral-text);
   margin-top: 4px;
 }
 .ringctr .sm {
@@ -1067,7 +1071,7 @@ h2.sec {
   line-height: 1.45;
 }
 .edit {
-  color: var(--coral);
+  color: var(--coral-text);
   font-size: 0.8125rem;
   font-weight: 700;
   cursor: pointer;
@@ -1154,7 +1158,7 @@ h2.sec {
   font-family: inherit;
 }
 .optbtn.on {
-  border-color: var(--coral);
+  border-color: var(--coral-text);
   background: var(--tint-rose);
   color: var(--darkpurple);
 }
@@ -1170,7 +1174,7 @@ h2.sec {
   font-family: inherit;
 }
 .optrow.on {
-  border-color: var(--coral);
+  border-color: var(--coral-text);
   background: var(--tint-rose);
 }
 .optrow b {
@@ -1210,7 +1214,7 @@ h2.sec {
   outline: none;
 }
 .field input:focus {
-  border-color: var(--coral);
+  border-color: var(--coral-text);
   background: var(--card);
 }
 .fieldgrid {
@@ -1413,11 +1417,11 @@ h2.sec {
   width: 21px;
   height: 21px;
   flex-shrink: 0;
-  accent-color: var(--coral);
+  accent-color: var(--coral-text);
   margin-top: 1px;
 }
 .nw-consent a {
-  color: var(--coral);
+  color: var(--coral-text);
   font-weight: 600;
 }
 .nw-note {
@@ -1536,7 +1540,7 @@ h2.sec {
   outline: none;
 }
 .timerow input:focus {
-  border-color: var(--coral);
+  border-color: var(--coral-text);
 }
 .savebig {
   width: 100%;
@@ -1628,7 +1632,7 @@ h2.sec {
   outline: none;
 }
 .tinput:focus {
-  border-color: var(--coral);
+  border-color: var(--coral-text);
   background: var(--card);
 }
 
@@ -1650,6 +1654,7 @@ h2.sec {
 .lp {
   /* Farben aus dem Design-Handoff v4, dieselben wie in der App. */
   --lp-coral: #c8405f;
+  --lp-coral-text: #bb3654; /* als Schrift, ≥ 4,6:1 auf allen Landing-Flächen */
   --lp-orange: #d9603f;
   --lp-purple: #5e4d72;
   --lp-dark: #3d2b52;
@@ -1670,7 +1675,7 @@ h2.sec {
   font-weight: 700;
 }
 .lp a {
-  color: var(--lp-coral);
+  color: var(--lp-coral-text);
 }
 .lp .wrap {
   max-width: 1100px;
@@ -1732,7 +1737,7 @@ h2.sec {
   white-space: nowrap;
 }
 .lp .nav-links a:hover {
-  color: var(--lp-coral);
+  color: var(--lp-coral-text);
 }
 .lp .nav-right {
   display: flex;
@@ -2136,7 +2141,7 @@ h2.sec {
   margin-top: 14px;
   font-size: 0.9375rem;
   font-weight: 600;
-  color: var(--lp-coral);
+  color: var(--lp-coral-text);
 }
 
 /* Entstehungsgeschichte zwischen dem weissen .free und dem dunklen .phases.
@@ -2225,7 +2230,7 @@ h2.sec {
 }
 .lp .cta .btn-primary {
   background: #fff;
-  color: var(--lp-coral);
+  color: var(--lp-coral-text);
   box-shadow: 0 8px 24px rgba(0, 0, 0, 0.15);
 }
 .lp .consent {
@@ -2617,7 +2622,7 @@ h2.sec {
   margin-bottom: 6px;
 }
 .schritte li::marker {
-  color: var(--coral);
+  color: var(--coral-text);
   font-weight: 700;
 }
 
@@ -2629,7 +2634,7 @@ details.why > summary {
   cursor: pointer;
   font-size: 0.8125rem;
   font-weight: 700;
-  color: var(--coral);
+  color: var(--coral-text);
   list-style: none;
   min-height: 44px;
   display: flex;
@@ -2764,7 +2769,7 @@ details.why[open] > summary::after {
   margin-bottom: 4px;
 }
 .artikel a {
-  color: var(--coral);
+  color: var(--coral-text);
   text-decoration: underline;
 }
 
@@ -3836,7 +3841,7 @@ details.why[open] > summary::after {
   border: 1.5px solid transparent;
 }
 .suche:focus-within {
-  border-color: var(--coral);
+  border-color: var(--coral-text);
 }
 .suche input {
   flex: 1;
@@ -3945,7 +3950,7 @@ details.why[open] > summary::after {
   font-weight: 700;
   letter-spacing: 0.06em;
   text-transform: uppercase;
-  color: var(--coral);
+  color: var(--coral-text);
   margin-top: 8px;
 }
 .artikel-titel {
@@ -4227,7 +4232,7 @@ details.why[open] > summary::after {
   position: relative;
 }
 .radiozeile.an .radio {
-  border-color: var(--coral);
+  border-color: var(--coral-text);
 }
 .radiozeile.an .radio::after {
   content: "";
@@ -4251,7 +4256,7 @@ details.why[open] > summary::after {
 .stepslider input[type="range"] {
   width: 100%;
   margin-top: 8px;
-  accent-color: var(--coral);
+  accent-color: var(--coral-text);
   min-height: 28px;
 }
 .bmi-zeile {
@@ -4503,7 +4508,7 @@ button.setrow2 {
   outline: none;
 }
 .ob-name:focus {
-  border-color: var(--coral);
+  border-color: var(--coral-text);
   box-shadow: 0 0 0 4px rgba(200, 64, 95, 0.12);
 }
 .ob-karten {
@@ -4526,11 +4531,11 @@ button.setrow2 {
   cursor: pointer;
 }
 .ob-karte.an {
-  border-color: var(--coral);
+  border-color: var(--coral-text);
   background: var(--tint-rose);
 }
 .ob-karte.an .radio {
-  border-color: var(--coral);
+  border-color: var(--coral-text);
 }
 .ob-karte.an .radio::after {
   content: "";
@@ -4755,12 +4760,12 @@ button.setrow2 {
 .ob-einwilligung input {
   width: 22px;
   height: 22px;
-  accent-color: var(--coral);
+  accent-color: var(--coral-text);
   flex-shrink: 0;
   margin-top: 1px;
 }
 .ob-einwilligung a {
-  color: var(--coral);
+  color: var(--coral-text);
   font-weight: 600;
 }
 
@@ -4890,7 +4895,7 @@ button.setrow2 {
 .exp-abweichung input {
   width: 20px;
   height: 20px;
-  accent-color: var(--coral);
+  accent-color: var(--coral-text);
   flex-shrink: 0;
   margin-top: 1px;
 }
@@ -5534,4 +5539,30 @@ label,
 }
 .daten-zahlen {
   grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+/* ---------- Barrierefreiheit: Kontrast (seit 1.8.4) ----------
+   Mit axe-core gemessen (AXE=1 node scripts/bildschirme.mjs …). Jede Farbe nur so
+   weit angepasst, bis sie auf ihrem Untergrund 4,5:1 erreicht. */
+.urteil.ic-blue {
+  color: #196bba; /* vorher #1a6fc0 auf #e1eef7: 4,35:1 */
+}
+:root[data-theme="dark"] .urteil.ic-blue {
+  color: var(--blue);
+}
+.bericht-info .lokal {
+  color: #2c734b; /* vorher #2f7a4f auf Sand: 4,2:1 */
+}
+:root[data-theme="dark"] .bericht-info .lokal {
+  color: var(--green);
+}
+/* Dunkelmodus: Weiß auf hellem Rosa hatte nur 2,6:1, dunkle Schrift hat 7,1:1. */
+:root[data-theme="dark"] .badge {
+  color: var(--cream);
+}
+/* Quellenangaben: 85 % Deckkraft ergab im hellen Modus 4,39:1. Gleicher
+   Farbton als feste Farbe, 4,6:1 auf Sand und Weiß. */
+:root:not([data-theme="dark"]) .quellen-org {
+  opacity: 1;
+  color: #756985;
 }

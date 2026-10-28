@@ -66,7 +66,7 @@ export function WochenPlan({ tage }: { tage: Wochentag[] }) {
                   {phase && (
                     <>
                       <i style={{ background: stil.farbe }} />
-                      <span style={{ color: phaseId === "follikel" ? "#a0600f" : undefined }}>{phase.label}</span>
+                      <span style={{ color: phaseId === "follikel" ? "var(--follikel-text)" : undefined }}>{phase.label}</span>
                     </>
                   )}
                   {heute && <span className="badge klein">{t("Heute", lang)}</span>}

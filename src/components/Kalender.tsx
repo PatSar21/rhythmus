@@ -45,7 +45,7 @@ const PHASE_LEGEND: { id: string; label: string }[] = [
   { id: "luteal", label: "Lutealphase" },
 ];
 export const MEAL_ICON: Record<MealType, IconName> = { fruehstueck: "sunrise", mittag: "sun", abendessen: "moon" };
-export const MEAL_FARBE: Record<MealType, string> = { fruehstueck: "#b8741a", mittag: "var(--blue)", abendessen: "var(--coral)" };
+export const MEAL_FARBE: Record<MealType, string> = { fruehstueck: "var(--meal-fruehstueck)", mittag: "var(--blue)", abendessen: "var(--coral-text)" };
 const ENERGIE_ICON: Record<string, IconName> = { niedrig: "moon", ok: "cloud", gut: "sun" };
 
 /**
