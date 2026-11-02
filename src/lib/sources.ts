@@ -44,6 +44,7 @@ export type SourceId =
   | "uspstf2022"
   | "geller2015"
   | "dsouza2026"
+  | "singer2024"
   | "munteanu2026"
   | "mallioubecher2026"
   | "hurtova2026"
@@ -219,6 +220,12 @@ export const SOURCES: Record<SourceId, Source> = {
     publisher: "DGE",
     url: "https://www.dge.de/gesunde-ernaehrung/gut-essen-und-trinken/dge-empfehlungen/",
   },
+  singer2024: {
+    authors: "Singer, A., Wolf, M., Generoso, L. et al. (2024)",
+    title: "Give it a rest: a systematic review with Bayesian meta-analysis on the effect of inter-set rest interval duration on muscle hypertrophy",
+    publisher: "Frontiers in Sports and Active Living 6, 1429789",
+    url: "https://pubmed.ncbi.nlm.nih.gov/39205815/",
+  },
   dsouza2026: {
     authors: "D'Souza, A. C., Van Every, D. W., Bhinder, A. et al. (2026)",
     title: "Menstrual Cycle Phase Does Not Influence Training-Induced Muscle Hypertrophy or Strength: A Randomized Controlled Trial",
@@ -380,6 +387,7 @@ export const SOURCES: Record<SourceId, Source> = {
 /** Reihenfolge der vollstaendigen Liste auf der Hilfe-Seite. */
 export const ALL_SOURCE_IDS: SourceId[] = [
   "dsouza2026",
+  "singer2024",
   "munteanu2026",
   "britton2026",
   "schlie2025",
@@ -484,6 +492,7 @@ export const SOURCES_BY_TOPIC: Record<SourceTopic, SourceId[]> = {
   training: [
     "dsouza2026",
     "munteanu2026",
+    "singer2024",
     "schlie2025",
     "hackney2025",
     "who2020",

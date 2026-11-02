@@ -32,6 +32,15 @@ export const NEUIGKEITEN: NeuEintrag[] = [
     },
   },
   {
+    id: "satzpause",
+    ziel: "/sport",
+    text: {
+      de: ["Satzpause", "Unter Training läuft ein Countdown zwischen den Sätzen, mit Ton und Vibration am Ende."],
+      en: ["Rest between sets", "Under Training, a countdown runs between your sets, with a tone and vibration at the end."],
+      es: ["Descanso entre series", "En Entrenamiento hay una cuenta atrás entre series, con tono y vibración al final."],
+    },
+  },
+  {
     id: "schrift",
     ziel: "/einstellungen",
     text: {

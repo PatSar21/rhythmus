@@ -2,6 +2,7 @@ import { Capacitor } from "@capacitor/core";
 import { LocalNotifications } from "@capacitor/local-notifications";
 import { REMINDER_IDS, buildReminderSchedule, toPermission, type ReminderPermission } from "./reminderPlan";
 import type { UserProfile } from "./types";
+import { SATZPAUSE_NOTIFICATION_ID } from "./satzpause";
 
 export type { ReminderPermission };
 
@@ -102,11 +103,38 @@ export async function cancelAllReminders(): Promise<void> {
   if (!remindersSupported()) return;
   try {
     const pending = await LocalNotifications.getPending();
-    const own = pending.notifications.filter((n) => REMINDER_IDS.includes(n.id));
+    const own = pending.notifications.filter((n) => REMINDER_IDS.includes(n.id) || n.id === SATZPAUSE_NOTIFICATION_ID);
     if (own.length > 0) {
       await LocalNotifications.cancel({ notifications: own.map((n) => ({ id: n.id })) });
     }
   } catch {
     // siehe oben
+  }
+}
+
+/**
+ * Satzpause: eine einzelne Mitteilung zum Ende des Countdowns. Nur geplant,
+ * solange die App im Hintergrund ist; im Vordergrund meldet sich die Karte
+ * selbst mit Ton und Vibration (siehe `SatzpauseKarte`).
+ */
+export async function planeSatzpauseEnde(endetUm: number, titel: string, text: string): Promise<void> {
+  if (!remindersSupported() || endetUm <= Date.now() + 1000) return;
+  try {
+    const current = await LocalNotifications.checkPermissions();
+    if (current.display !== "granted") return;
+    await LocalNotifications.schedule({
+      notifications: [{ id: SATZPAUSE_NOTIFICATION_ID, title: titel, body: text, schedule: { at: new Date(endetUm), allowWhileIdle: true } }],
+    });
+  } catch {
+    // Ohne Mitteilung bleibt die Restzeit beim Zurückkehren trotzdem richtig.
+  }
+}
+
+export async function storniereSatzpauseEnde(): Promise<void> {
+  if (!remindersSupported()) return;
+  try {
+    await LocalNotifications.cancel({ notifications: [{ id: SATZPAUSE_NOTIFICATION_ID }] });
+  } catch {
+    // nichts geplant
   }
 }

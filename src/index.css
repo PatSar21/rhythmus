@@ -5642,3 +5642,98 @@ label,
 .essenspause .ep-fuss .text-knopf {
   margin: 0;
 }
+
+/* ---------- Satzpause (seit 1.8.4) ---------- */
+.satzpause.aktiv {
+  /* Läuft der Countdown, bleibt die Karte beim Scrollen durch die Übungen unten sichtbar. */
+  position: sticky;
+  bottom: calc(96px + env(safe-area-inset-bottom));
+  z-index: 30;
+  box-shadow: 0 -4px 24px rgba(42, 27, 56, 0.12);
+}
+.satzpause .sp-mitte {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+.satzpause .sp-ring {
+  position: relative;
+  width: 8.5rem;
+  height: 8.5rem;
+  flex-shrink: 0;
+}
+.satzpause .sp-ring svg {
+  width: 100%;
+  height: 100%;
+}
+.satzpause .sp-ring-grund {
+  fill: none;
+  stroke: var(--track);
+  stroke-width: 8;
+}
+.satzpause .sp-ring-rest {
+  fill: none;
+  stroke: var(--coral);
+  stroke-width: 8;
+  stroke-linecap: round;
+  transition: stroke-dashoffset 0.25s linear;
+}
+.satzpause .sp-zeit {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 0 10px;
+}
+.satzpause .sp-zeit b {
+  font-size: 1.75rem;
+  font-weight: 800;
+  color: var(--ink);
+  font-variant-numeric: tabular-nums;
+  line-height: 1.1;
+}
+.satzpause .sp-zeit span {
+  font-size: 0.75rem;
+  color: var(--muted-2);
+  margin-top: 2px;
+}
+.satzpause.aktiv .sp-ring {
+  width: 6.5rem;
+  height: 6.5rem;
+}
+.satzpause.aktiv .sp-zeit b {
+  font-size: 1.5rem;
+}
+.satzpause .sp-schritte {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.satzpause .sp-schritte .knopf {
+  min-width: 64px;
+  font-size: 0.875rem;
+  font-variant-numeric: tabular-nums;
+}
+.satzpause .sp-vorwahl {
+  margin: 12px 0 0;
+  padding: 0;
+  flex-wrap: wrap;
+  overflow: visible;
+}
+.satzpause .sp-haupt {
+  flex: 1;
+}
+.satzpause .sp-ton {
+  margin-top: 8px;
+}
+.satzpause .sp-hinweis {
+  font-size: 0.78125rem;
+  line-height: 1.5;
+  color: var(--muted-2);
+  margin: 10px 0 0;
+}

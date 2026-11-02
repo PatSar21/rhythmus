@@ -1,3 +1,4 @@
+import { SatzpauseKarte } from "../components/SatzpauseKarte";
 import { useState } from "react";
 import { useSearchParams } from "react-router-dom";
 import { addDays, startOfWeek } from "date-fns";
@@ -367,6 +368,8 @@ export default function SportPage() {
           </>
         )}
       </div>
+
+      {!nurRuhe && <SatzpauseKarte lang={lang} />}
 
       <PhaseFakten phase={phase.id} lang={lang} themen={["training"]} aufklappbar />
 

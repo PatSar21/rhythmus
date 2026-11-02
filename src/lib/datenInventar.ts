@@ -34,6 +34,7 @@ const BEREICHE: Record<string, Bereich> = {
   "rhythmus:customShoppingItems": { label: "Eigene Einkaufsposten", gruppe: "eintraege" },
   "rhythmus:einkaufHaken": { label: "Abgehakte Einkäufe", gruppe: "eintraege" },
   "rhythmus:essenspause": { label: "Essenspause", gruppe: "eintraege" },
+  "rhythmus:satzpause": { label: "Satzpause", gruppe: "technik" },
   "rhythmus:session": { label: "Lokale Sitzung", gruppe: "technik" },
   "rhythmus:einwilligung": { label: "Zustimmung zur Datenschutzerklärung", gruppe: "technik" },
   "rhythmus:supplementAuswahl": { label: "Umstellung der Supplement-Auswahl", gruppe: "technik" },
