@@ -10,7 +10,7 @@ import type { Language } from "./types";
  * ersetzen.
  */
 
-export const NEU_VERSION = "1.8.3";
+export const NEU_VERSION = "1.8.4";
 export const NEU_KEY = "rhythmus:neuGesehen";
 
 export interface NeuEintrag {
@@ -23,30 +23,21 @@ export interface NeuEintrag {
 
 export const NEUIGKEITEN: NeuEintrag[] = [
   {
-    id: "partner",
-    ziel: "/zyklus/teilen",
+    id: "essenspause",
+    ziel: "/ernaehrung",
     text: {
-      de: ["Mit deinem Partner teilen", "Ein Link zeigt genau das, was du auswählst. Ohne Konto, die Angaben stecken nur im Link."],
-      en: ["Share with your partner", "A link shows exactly what you choose. No account, the details are only in the link."],
-      es: ["Compartir con tu pareja", "Un enlace muestra justo lo que elijas. Sin cuenta, los datos solo van en el enlace."],
+      de: ["Essenspause", "Unter Ernährung zählt ein Timer ab deiner letzten Mahlzeit hoch. Er ist aus, bis du ihn einschaltest, und kommt mit einem Artikel zur Studienlage."],
+      en: ["Meal break", "Under Nutrition, a timer counts up from your last meal. It's off until you turn it on and comes with an article on the evidence."],
+      es: ["Pausa entre comidas", "En Alimentación, un temporizador cuenta desde tu última comida. Está apagado hasta que lo activas y viene con un artículo sobre los estudios."],
     },
   },
   {
-    id: "monats-experiment",
-    ziel: "/experimente",
+    id: "schrift",
+    ziel: "/einstellungen",
     text: {
-      de: ["Experiment des Monats", "Alle prüfen dieselbe Frage. Dein Ergebnis kannst du anonym beitragen."],
-      en: ["Experiment of the month", "Everyone tests the same question. You can add your result anonymously."],
-      es: ["Experimento del mes", "Todas comprueban la misma pregunta. Puedes aportar tu resultado de forma anónima."],
-    },
-  },
-  {
-    id: "gefragt",
-    ziel: "/themen",
-    text: {
-      de: ["Frag uns etwas", "Unter „Wissen“ schickst du uns Fragen. Häufige werden zu Artikeln mit Quellen."],
-      en: ["Ask us something", "Under “Knowledge” you can send us questions. Common ones become articles with sources."],
-      es: ["Pregúntanos", "En «Conocimiento» puedes enviarnos preguntas. Las frecuentes se convierten en artículos con fuentes."],
+      de: ["Größere Schrift", "In der App folgt die Schrift jetzt der Schriftgröße deines Geräts, bis 200 %, und im Browser lässt sich alles so weit vergrößern. Dazu kräftigere Kontraste im hellen Modus."],
+      en: ["Larger text", "In the app, text now follows your device's text size up to 200 %, and in the browser everything can be enlarged that far. Plus stronger contrast in light mode."],
+      es: ["Texto más grande", "En la app, el texto sigue ahora el tamaño de letra de tu dispositivo hasta el 200 %, y en el navegador todo se puede ampliar hasta ahí. Además, más contraste en el modo claro."],
     },
   },
 ];
@@ -58,7 +49,7 @@ export const NEU_UI: Record<Language, { titel: string; weg: string; rueck: strin
 };
 
 /** Ab diesem Tag gestartete Nutzerinnen kennen die Neuerungen schon aus dem Start. */
-export const NEU_AB = "2026-10-22";
+export const NEU_AB = "2026-11-02";
 
 /** `seit` = Beginn der lokalen Sitzung (ISO). Wer nach NEU_AB anfing, sieht die Karte nicht. */
 export function neuZeigen(seit?: string | null): boolean {

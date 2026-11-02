@@ -131,6 +131,12 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://rhythmus.app/wissen/essenspausen-snacks/</loc>
+    <lastmod>2026-11-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://rhythmus.app/hilfe</loc>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
@@ -566,8 +572,20 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://rhythmus.app/en/knowledge/meal-breaks-and-snacks/</loc>
+    <lastmod>2026-11-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://rhythmus.app/es/conocimiento/calcular-calorias-mujeres/</loc>
     <lastmod>2026-10-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://rhythmus.app/es/conocimiento/pausas-entre-comidas-y-picoteo/</loc>
+    <lastmod>2026-11-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>

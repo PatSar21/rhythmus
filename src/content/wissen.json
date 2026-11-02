@@ -503,6 +503,60 @@
    "Congruent Validity of Resting Energy Expenditure Predictive Equations in Young Adults",
    "Nutrients 11(2), 223",
    "https://pubmed.ncbi.nlm.nih.gov/30678176/"
+  ],
+  "blazey2023": [
+   "Blazey, P., Habibi, A., Hassen, N. et al. (2023)",
+   "The effects of eating frequency on changes in body composition and cardiometabolic health in adults: a systematic review with meta-analysis of randomized trials",
+   "International Journal of Behavioral Nutrition and Physical Activity 20(1), 133",
+   "https://pubmed.ncbi.nlm.nih.gov/37964316/"
+  ],
+  "schwingshackl2020": [
+   "Schwingshackl, L., Nitschke, K., Zähringer, J. et al. (2020)",
+   "Impact of Meal Frequency on Anthropometric Outcomes: A Systematic Review and Network Meta-Analysis of Randomized Controlled Trials",
+   "Advances in Nutrition 11(5), 1108&ndash;1122",
+   "https://pubmed.ncbi.nlm.nih.gov/32437566/"
+  ],
+  "liu2024": [
+   "Liu, H. Y., Eso, A. A., Cook, N. et al. (2024)",
+   "Meal Timing and Anthropometric and Metabolic Outcomes: A Systematic Review and Meta-Analysis",
+   "JAMA Network Open 7(11), e2442163",
+   "https://pubmed.ncbi.nlm.nih.gov/39485353/"
+  ],
+  "bermingham2024": [
+   "Bermingham, K. M., May, A., Asnicar, F. et al. (2024)",
+   "Snack quality and snack timing are associated with cardiometabolic blood markers: the ZOE PREDICT study",
+   "European Journal of Nutrition 63(1), 121&ndash;133",
+   "https://pubmed.ncbi.nlm.nih.gov/37709944/"
+  ],
+  "kalam2023": [
+   "Kalam, F., Akasheh, R. T., Cienfuegos, S. et al. (2023)",
+   "Effect of time-restricted eating on sex hormone levels in premenopausal and postmenopausal females",
+   "Obesity 31(Suppl 1), 57&ndash;62",
+   "https://pubmed.ncbi.nlm.nih.gov/36203273/"
+  ],
+  "silva2025": [
+   "Silva, A. D., Guimarães, K. C., Oliveira, R. A. et al. (2025)",
+   "Time-restricted eating increases hunger in adults with overweight and obesity: A systematic review and meta-analysis of randomized controlled studies",
+   "Nutrition Research 138, 76&ndash;88",
+   "https://pubmed.ncbi.nlm.nih.gov/40318250/"
+  ],
+  "ganson2022": [
+   "Ganson, K. T., Cuccolo, K., Hallward, L. et al. (2022)",
+   "Intermittent fasting: Describing engagement and associations with eating disorder behaviors and psychopathology among Canadian adolescents and young adults",
+   "Eating Behaviors 47, 101681",
+   "https://pubmed.ncbi.nlm.nih.gov/36368052/"
+  ],
+  "deloose2012": [
+   "Deloose, E., Janssen, P., Depoortere, I. et al. (2012)",
+   "The migrating motor complex: control mechanisms and its role in health and disease",
+   "Nature Reviews Gastroenterology &amp; Hepatology 9(5), 271&ndash;285",
+   "https://pubmed.ncbi.nlm.nih.gov/22450306/"
+  ],
+  "tack2021": [
+   "Tack, J., Verbeure, W., Mori, H. et al. (2021)",
+   "The gastrointestinal tract in hunger and satiety signalling",
+   "United European Gastroenterology Journal 9(6), 727&ndash;734",
+   "https://pubmed.ncbi.nlm.nih.gov/34153172/"
   ]
  },
  "articles": [
@@ -4069,6 +4123,287 @@
     "2026-10-22",
     "Oktober 2026"
    ]
+  },
+  {
+   "slug": "essenspausen-snacks",
+   "title": "Essenspausen und Snacks: was im Körper passiert und was belegt ist",
+   "meta_title": "Snacks weglassen, 4–5 Stunden Pause? Was Studien zeigen",
+   "description": "Brauchen Mahlzeiten Pausen dazwischen? Was der Darm zwischen zwei Mahlzeiten macht, was Studien zur Zahl der Mahlzeiten und zu Snacks finden und wann Fasten keine gute Idee ist. Mit Quellen.",
+   "lead": "Drei Mahlzeiten und dazwischen nichts: Für manche ist das selbstverständlich, für andere undenkbar. Wir schlagen 4 bis 5 Stunden Pause zum Ausprobieren vor. Hier steht, was dafür spricht, was dagegen und was Studien tatsächlich zeigen.",
+   "sources": [
+    "deloose2012",
+    "tack2021",
+    "blazey2023",
+    "schwingshackl2020",
+    "liu2024",
+    "bermingham2024",
+    "kalam2023",
+    "silva2025",
+    "ganson2022"
+   ],
+   "body": [
+    [
+     "h2",
+     "Was zwischen zwei Mahlzeiten passiert"
+    ],
+    [
+     "p",
+     "Ist eine Mahlzeit verdaut, schaltet der Verdauungstrakt in ein eigenes Muster: Eine Welle aus Muskelbewegungen läuft in Abständen vom Magen durch den Dünndarm und schiebt nach gängiger Erklärung Reste weiter. Fachleute nennen sie den migrierenden motorischen Komplex. Er läuft nur, solange nichts gegessen wird. Jede Mahlzeit, auch ein kleiner Snack, unterbricht ihn."
+    ],
+    [
+     "p",
+     "Die kräftigste Phase dieser Welle löst unter anderem das Hormon Motilin aus. Eine Übersichtsarbeit der Universität Leuven von 2021 beschreibt Motilin als wichtigsten Auslöser dafür, dass der Hunger nach einer Mahlzeit zurückkommt. Wenn der Magen ein paar Stunden nach dem Essen knurrt, gehört das also zu diesem Muster. Es heißt nicht, dass dir sofort etwas fehlt."
+    ],
+    [
+     "warn",
+     "<strong>Die Abläufe im Körper sind gut beschrieben, ein Nutzen für gesunde Menschen nicht.</strong> Dass der Darm in den Pausen Reste weiterschiebt, gilt als wahrscheinlich, ganz verstanden ist seine Rolle laut der Übersicht von 2012 aber nicht. Ob es gesünder ist, ihm dafür regelmäßig 4 oder 5 Stunden zu lassen, hat unseres Wissens keine Studie an gesunden Erwachsenen gemessen."
+    ],
+    [
+     "h2",
+     "Weniger oder mehr Mahlzeiten: was Studien finden"
+    ],
+    [
+     "p",
+     "Die neueste Meta-Analyse randomisierter Studien (2023, 16 Studien) verglich drei oder weniger mit vier oder mehr Mahlzeiten am Tag. Sie fand <strong>keinen erkennbaren Vorteil</strong> für eines der beiden Muster, weder beim Gewicht noch bei Blutfetten, Blutzucker und ähnlichen Stoffwechselwerten. Wie sicher das ist, stufen die Autorinnen und Autoren als sehr gering ein: 15 der 16 Studien hatten ein hohes Verzerrungsrisiko."
+    ],
+    [
+     "p",
+     "Eine Netzwerk-Meta-Analyse aus Freiburg (2020, 22 Studien, jeweils gleiche Kalorienmenge) geht etwas weiter. Mit zwei Mahlzeiten am Tag nahmen die Teilnehmenden im Mittel etwa 1 Kilogramm mehr ab als mit drei, bei mittlerer Sicherheit. Für noch weniger Mahlzeiten waren die Ergebnisse unsicher. Eine Meta-Analyse in JAMA Network Open (2024, 29 Studien) fand für weniger Mahlzeiten und für Essfenster ebenfalls kleine Gewichtseffekte und nennt deren Bedeutung selbst unsicher."
+    ],
+    [
+     "h2",
+     "Snacks: wann und was zählt mehr als wie oft"
+    ],
+    [
+     "p",
+     "Die ZOE-PREDICT-Studie hat bei rund 850 Erwachsenen genau hingeschaut, drei Viertel davon Frauen. 95 Prozent aßen mindestens einen Snack am Tag, im Schnitt gut zwei. Wie oft jemand snackte, hing nicht mit den Blutwerten zusammen. Bei der Qualität zeigte sich ein Zusammenhang mit ungünstigeren Blutfetten und Insulinwerten, der aber nach der Korrektur für die vielen Vergleiche nicht mehr hielt. Deutlicher war die Uhrzeit: Wer ab 21 Uhr snackte, hatte einen etwas höheren Langzeitblutzucker (HbA1c) als bei Snacks zu anderen Zeiten."
+    ],
+    [
+     "p",
+     "Das ist eine Beobachtungsstudie, sie zeigt Zusammenhänge und keine Ursachen. Für die Frage, ob ein Snack schadet, heißt das: Ein Apfel am Nachmittag ist wahrscheinlich etwas anderes als Chips um 23 Uhr."
+    ],
+    [
+     "h2",
+     "Und der Zyklus?"
+    ],
+    [
+     "p",
+     "Eine kleine Studie hat 12 Frauen vor den Wechseljahren acht Wochen lang nur in einem Fenster von vier bis sechs Stunden essen lassen. Testosteron, Androstendion und das Bindungsprotein SHBG veränderten sich nicht, DHEA sank. Östrogen und Progesteron wurden bei diesen Frauen nicht gemessen. Alle hatten starkes Übergewicht, und zwölf sind zu wenige für eine allgemeine Aussage. Dass normale Pausen zwischen drei Mahlzeiten den Zyklus stören, dafür gibt es keinen Hinweis."
+    ],
+    [
+     "h2",
+     "Wann längere Pausen keine gute Idee sind"
+    ],
+    [
+     "p",
+     "Wer längere Pausen ausprobiert, hat anfangs oft mehr Hunger. Eine Meta-Analyse von 2025 fand bei Erwachsenen mit Übergewicht unter einem Essfenster etwas mehr Hunger als bei gleicher Kalorienmenge ohne Zeitvorgabe."
+    ],
+    [
+     "warn",
+     "In einer kanadischen Befragung von 2.762 Jugendlichen und jungen Erwachsenen hatte knapp die Hälfte der Frauen im Jahr davor gefastet. Fasten hing dort mit gestörtem Essverhalten zusammen, bei Frauen am deutlichsten. Wenn Essen für dich gerade mit Kontrolle, Schuld oder Ausgleichen verbunden ist, sind feste Pausen kein guter Plan. Woran man das erkennt und wo es Hilfe gibt, steht im <a href=\"/wissen/heisshunger-vor-der-periode/\">Artikel über Heißhunger</a>."
+    ],
+    [
+     "p",
+     "Eigene Regeln gelten auch in der Schwangerschaft und Stillzeit, bei Jugendlichen im Wachstum, bei sehr viel Training und wenn Medikamente zu festen Mahlzeiten gehören. Dann gehört die Frage in eine ärztliche oder ernährungsmedizinische Beratung."
+    ],
+    [
+     "h2",
+     "Unser Vorschlag und was Rhythmus damit macht"
+    ],
+    [
+     "p",
+     "Wir finden drei Mahlzeiten mit 4 bis 5 Stunden dazwischen einen vernünftigen Ausgangspunkt. Der Darm bekommt seine nüchterne Phase, der Hunger darf zurückkommen, und Snacks aus Langeweile fallen eher weg. Als Regel belegt ist das nicht. Wer mit vier Mahlzeiten oder einem Snack am Nachmittag gut zurechtkommt, macht nichts falsch."
+    ],
+    [
+     "p",
+     "Unter Ernährung gibt es dafür einen Timer, der ab deiner letzten Mahlzeit hochzählt. Er ist aus, bis du ihn einschaltest, setzt kein Ziel und zählt keine Serien. Nach ein paar Tagen zeigt er, wie lang deine Abstände im Mittel sind. Die Zeitpunkte bleiben auf deinem Gerät und werden nach 14 Tagen gelöscht."
+    ]
+   ],
+   "thema": "training",
+   "updated": [
+    "2026-11-02",
+    "November 2026"
+   ],
+   "i18n": {
+    "en": {
+     "slug": "meal-breaks-and-snacks",
+     "title": "Meal breaks and snacks: what happens in the body and what the evidence says",
+     "meta_title": "Skip snacks, wait 4–5 hours? What studies show",
+     "description": "Do meals need breaks in between? What the gut does between two meals, what studies find on the number of meals and on snacking, and when fasting is not a good idea. With sources.",
+     "lead": "Three meals and nothing in between: for some people that's a given, for others unthinkable. We suggest trying 4 to 5 hour breaks. Here's what speaks for it, what speaks against it and what studies actually show.",
+     "body": [
+      [
+       "h2",
+       "What happens between two meals"
+      ],
+      [
+       "p",
+       "Once a meal is digested, the digestive tract switches to a pattern of its own: a wave of muscle contractions runs from the stomach through the small intestine at intervals and, according to the usual explanation, pushes leftovers along. Specialists call it the migrating motor complex. It only runs while you're not eating. Every meal, even a small snack, interrupts it."
+      ],
+      [
+       "p",
+       "The strongest phase of this wave is triggered by, among other things, the hormone motilin. A 2021 review from the University of Leuven describes motilin as the main trigger for hunger returning after a meal. So when your stomach growls a few hours after eating, that's part of this pattern. It doesn't mean you're missing something right away."
+      ],
+      [
+       "warn",
+       "<strong>The processes in the body are well described, a benefit for healthy people isn't.</strong> That the gut moves leftovers along during breaks is considered likely, but according to the 2012 review its role isn't fully understood. Whether it's healthier to regularly give it 4 or 5 hours for that has, as far as we know, not been measured in any study of healthy adults."
+      ],
+      [
+       "h2",
+       "Fewer or more meals: what studies find"
+      ],
+      [
+       "p",
+       "The most recent meta-analysis of randomised trials (2023, 16 trials) compared three or fewer with four or more meals a day. It found <strong>no discernible advantage</strong> for either pattern, not for weight, blood lipids, blood sugar or similar metabolic markers. The authors rate the certainty as very low: 15 of the 16 trials had a high risk of bias."
+      ],
+      [
+       "p",
+       "A network meta-analysis from Freiburg (2020, 22 trials, same calorie intake in each) goes a little further. With two meals a day, participants lost about 1 kilogram more on average than with three, with moderate certainty. For even fewer meals the results were uncertain. A meta-analysis in JAMA Network Open (2024, 29 trials) also found small weight effects for fewer meals and for eating windows, and itself calls their importance uncertain."
+      ],
+      [
+       "h2",
+       "Snacks: when and what matter more than how often"
+      ],
+      [
+       "p",
+       "The ZOE PREDICT study took a close look at around 850 adults, three quarters of them women. 95 per cent ate at least one snack a day, on average just over two. How often someone snacked was not linked to their blood markers. Snack quality showed a link with less favourable blood lipids and insulin, but it no longer held after correcting for the many comparisons. Timing was clearer: people who snacked from 9 pm had slightly higher long-term blood sugar (HbA1c) than with snacks at other times."
+      ],
+      [
+       "p",
+       "This is an observational study, it shows associations, not causes. For the question of whether a snack does harm, that means: an apple in the afternoon is probably something different from crisps at 11 pm."
+      ],
+      [
+       "h2",
+       "And the cycle?"
+      ],
+      [
+       "p",
+       "A small study had 12 premenopausal women eat only within a four- to six-hour window for eight weeks. Testosterone, androstenedione and the binding protein SHBG did not change, DHEA fell. Oestrogen and progesterone were not measured in these women. All of them had obesity, and twelve is too few for a general statement. There's no indication that normal breaks between three meals disturb the cycle."
+      ],
+      [
+       "h2",
+       "When longer breaks aren't a good idea"
+      ],
+      [
+       "p",
+       "People who try longer breaks often feel hungrier at first. A 2025 meta-analysis found slightly more hunger with an eating window than with the same calorie intake and no time limit, in adults with overweight."
+      ],
+      [
+       "warn",
+       "In a Canadian survey of 2,762 adolescents and young adults, almost half of the women had fasted in the previous year. Fasting was linked to disordered eating there, most clearly in women. If eating is tied up with control, guilt or making up for things right now, fixed breaks are not a good plan. How to recognise that and where to find help is in the <a href=\"/wissen/heisshunger-vor-der-periode/\">article on cravings</a>."
+      ],
+      [
+       "p",
+       "Different rules also apply in pregnancy and while breastfeeding, for teenagers who are still growing, with a lot of training and when medication belongs with set meals. Then the question belongs with a doctor or a clinical nutrition service."
+      ],
+      [
+       "h2",
+       "Our suggestion and what Rhythmus does with it"
+      ],
+      [
+       "p",
+       "We think three meals with 4 to 5 hours in between is a sensible starting point. The gut gets its fasting phase, hunger is allowed to come back, and snacks out of boredom tend to drop away. It isn't backed as a rule. If four meals or an afternoon snack work well for you, you're doing nothing wrong."
+      ],
+      [
+       "p",
+       "Under Nutrition there's a timer that counts up from your last meal. It's off until you turn it on, sets no goal and counts no streaks. After a few days it shows how long your gaps are on average. The times stay on your device and are deleted after 14 days."
+      ]
+     ],
+     "updated": [
+      "2026-11-02",
+      "November 2026"
+     ]
+    },
+    "es": {
+     "slug": "pausas-entre-comidas-y-picoteo",
+     "title": "Pausas entre comidas y picoteo: qué pasa en el cuerpo y qué está demostrado",
+     "meta_title": "¿Dejar de picar y esperar 4–5 horas? Qué dicen los estudios",
+     "description": "¿Hacen falta pausas entre comidas? Qué hace el intestino entre dos comidas, qué encuentran los estudios sobre el número de comidas y el picoteo, y cuándo ayunar no es buena idea. Con fuentes.",
+     "lead": "Tres comidas y nada entre medias: para algunas personas es lo normal, para otras impensable. Proponemos probar pausas de 4 a 5 horas. Aquí está lo que habla a favor, lo que habla en contra y lo que muestran de verdad los estudios.",
+     "body": [
+      [
+       "h2",
+       "Qué pasa entre dos comidas"
+      ],
+      [
+       "p",
+       "Cuando una comida está digerida, el aparato digestivo pasa a un patrón propio: una onda de contracciones musculares recorre a intervalos el estómago y el intestino delgado y, según la explicación habitual, empuja los restos. Los especialistas la llaman complejo motor migratorio. Solo funciona mientras no comes. Cada comida, también un tentempié pequeño, lo interrumpe."
+      ],
+      [
+       "p",
+       "La fase más intensa de esta onda la desencadena, entre otras cosas, la hormona motilina. Una revisión de la Universidad de Lovaina de 2021 describe la motilina como el principal desencadenante de que el hambre vuelva después de comer. Así que si te suenan las tripas unas horas después de comer, forma parte de este patrón. No significa que te falte algo de inmediato."
+      ],
+      [
+       "warn",
+       "<strong>Los procesos del cuerpo están bien descritos, un beneficio para personas sanas no.</strong> Que el intestino empuje los restos durante las pausas se considera probable, pero según la revisión de 2012 su papel no se entiende del todo. Si es más sano dejarle para ello 4 o 5 horas de forma regular no lo ha medido, que sepamos, ningún estudio en adultos sanos."
+      ],
+      [
+       "h2",
+       "Menos o más comidas: qué encuentran los estudios"
+      ],
+      [
+       "p",
+       "El metaanálisis más reciente de ensayos aleatorizados (2023, 16 ensayos) comparó tres comidas al día o menos con cuatro o más. No encontró <strong>ninguna ventaja apreciable</strong> para ninguno de los dos patrones, ni en el peso ni en los lípidos, el azúcar en sangre u otros valores metabólicos parecidos. Los autores califican la certeza como muy baja: 15 de los 16 ensayos tenían alto riesgo de sesgo."
+      ],
+      [
+       "p",
+       "Un metaanálisis en red de Friburgo (2020, 22 ensayos, con las mismas calorías en cada caso) va algo más allá. Con dos comidas al día, las personas participantes perdieron de media alrededor de 1 kilo más que con tres, con certeza moderada. Para todavía menos comidas los resultados eran inciertos. Un metaanálisis en JAMA Network Open (2024, 29 ensayos) encontró también efectos pequeños sobre el peso con menos comidas y con ventanas de alimentación, y él mismo califica su importancia de incierta."
+      ],
+      [
+       "h2",
+       "Picoteo: cuándo y qué importan más que cuántas veces"
+      ],
+      [
+       "p",
+       "El estudio ZOE PREDICT observó de cerca a unas 850 personas adultas, tres cuartas partes mujeres. El 95 % tomaba al menos un tentempié al día, de media algo más de dos. La frecuencia con la que alguien picoteaba no se relacionó con sus análisis de sangre. La calidad se relacionó con peores valores de lípidos e insulina, pero la relación dejó de ser significativa al corregir por las muchas comparaciones. La hora fue más clara: quien picaba a partir de las 21 h tenía un azúcar en sangre a largo plazo (HbA1c) algo más alto que con tentempiés a otras horas."
+      ],
+      [
+       "p",
+       "Es un estudio observacional: muestra relaciones, no causas. Para la pregunta de si un tentempié perjudica, quiere decir que una manzana por la tarde probablemente no es lo mismo que patatas fritas a las once de la noche."
+      ],
+      [
+       "h2",
+       "¿Y el ciclo?"
+      ],
+      [
+       "p",
+       "Un estudio pequeño hizo que 12 mujeres premenopáusicas comieran durante ocho semanas solo dentro de una ventana de cuatro a seis horas. La testosterona, la androstenediona y la proteína transportadora SHBG no cambiaron, la DHEA bajó. En estas mujeres no se midieron estrógenos ni progesterona. Todas tenían obesidad, y doce son muy pocas para una conclusión general. No hay ningún indicio de que las pausas normales entre tres comidas alteren el ciclo."
+      ],
+      [
+       "h2",
+       "Cuándo las pausas largas no son buena idea"
+      ],
+      [
+       "p",
+       "Quien prueba pausas más largas suele tener más hambre al principio. Un metaanálisis de 2025 encontró en adultos con sobrepeso algo más de hambre con una ventana de alimentación que con las mismas calorías sin horario."
+      ],
+      [
+       "warn",
+       "En una encuesta canadiense a 2.762 adolescentes y jóvenes adultos, casi la mitad de las mujeres había ayunado durante el año anterior. Allí el ayuno se relacionó con conductas alimentarias alteradas, con más claridad en las mujeres. Si ahora mismo comer va unido a control, culpa o compensar, las pausas fijas no son un buen plan. Cómo reconocerlo y dónde encontrar ayuda está en el <a href=\"/wissen/heisshunger-vor-der-periode/\">artículo sobre los antojos</a>."
+      ],
+      [
+       "p",
+       "También hay reglas propias en el embarazo y la lactancia, en adolescentes en crecimiento, con mucho entrenamiento y cuando hay medicamentos que van con comidas fijas. En esos casos, la pregunta es para tu médica o un servicio de nutrición clínica."
+      ],
+      [
+       "h2",
+       "Nuestra propuesta y qué hace Rhythmus con ella"
+      ],
+      [
+       "p",
+       "Nos parece que tres comidas con 4 a 5 horas entre ellas son un punto de partida razonable. El intestino tiene su fase en ayunas, el hambre puede volver y el picoteo por aburrimiento tiende a desaparecer. Como regla no está demostrado. Si te va bien con cuatro comidas o con algo a media tarde, no haces nada mal."
+      ],
+      [
+       "p",
+       "En Alimentación hay un temporizador que cuenta desde tu última comida. Está apagado hasta que lo activas, no fija objetivos ni cuenta rachas. Al cabo de unos días muestra cuánto duran de media tus pausas. Las horas se quedan en tu dispositivo y se borran a los 14 días."
+      ]
+     ],
+     "updated": [
+      "2026-11-02",
+      "noviembre de 2026"
+     ]
+    }
+   }
   },
   {
    "slug": "endometriose-symptome-diagnose",

@@ -41,6 +41,7 @@ import { format } from "date-fns";
 import { de as deLocale, enUS, es as esLocale } from "date-fns/locale";
 import { datePattern } from "../lib/i18n";
 import { OHNE_TEXTE, ohnePeriode } from "../lib/ohnePeriode";
+import { EssenspauseKarte } from "../components/EssenspauseKarte";
 
 const MEAL_TYPES: MealType[] = ["fruehstueck", "mittag", "abendessen"];
 const MEAL_TINT: Record<MealType, string> = { fruehstueck: "ic-orange", mittag: "ic-blue", abendessen: "ic-coral" };
@@ -187,6 +188,8 @@ export default function NutritionPage() {
               </Link>
             ))}
           </div>
+
+          <EssenspauseKarte lang={lang} />
 
           {ohne ? (
             <div className="card">
