@@ -1,6 +1,6 @@
 # „Kurz gesagt“ auf Englisch und Spanisch: Entwürfe zum Gegenlesen
 
-**Stand:** 04.11.2026 · **Status:** Entwurf, nicht veröffentlicht
+**Stand:** 04.11.2026 · **Status:** freigegeben und eingebaut (Feld `kurz` der Übersetzungen in `src/content/wissen.json`)
 
 ## Grundlage
 

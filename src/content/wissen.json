@@ -691,6 +691,7 @@
      "meta_title": "Free period tracker without ads: how to tell",
      "description": "Most free period apps make money from ads, subscriptions or data. How these models work, how to check them yourself and how Rhythmus is funded.",
      "lead": "Almost every period app is free in the store at first. Yet behind them are companies with staff, servers and investors. The money comes from somewhere – and where it comes from helps decide what happens to what you enter.",
+     "kurz": "Almost every period app is free in the store and still makes money: through ads, a paywall in front of the useful features, a subscription after the trial, or data. With cycle data this matters more, because it is health data. Whether an app has ads, a subscription or an account, and where your data is stored, you can check yourself in five minutes.",
      "body": [
       [
        "h2",
@@ -813,6 +814,7 @@
      "meta_title": "App de ciclo menstrual gratis sin anuncios: cómo reconocerla",
      "description": "La mayoría de las apps de ciclo gratuitas ganan dinero con anuncios, suscripciones o datos. Cómo funcionan estos modelos, cómo comprobarlos tú misma y cómo se financia Rhythmus.",
      "lead": "En la tienda, casi todas las apps de ciclo son gratis al principio. Aun así, detrás hay empresas con personal, servidores e inversores. El dinero sale de algún sitio, y de dónde sale influye en lo que pasa con lo que anotas.",
+     "kurz": "Casi todas las apps de ciclo son gratis en la tienda y aun así ganan dinero: con anuncios, con un muro de pago delante de las funciones útiles, con una suscripción tras la prueba o con datos. Con los datos del ciclo esto pesa más, porque son datos de salud. Si una app tiene anuncios, suscripción o cuenta, y dónde guarda tus datos, puedes comprobarlo tú misma en cinco minutos.",
      "body": [
       [
        "h2",
@@ -1069,6 +1071,7 @@
      "meta_title": "Flo Premium vs. free & Clue Plus: what actually costs money?",
      "description": "Flo and Clue are listed as “Free”, yet both sell a subscription. Which features are free and which only Premium unlocks, based on what the companies list themselves.",
      "lead": "Flo and Clue are the two best-known period apps, and both are listed as “Free” in the store. Both also sell a subscription. We looked at exactly where the line runs – based on what the providers list themselves.",
+     "kurz": "With Flo and Clue, logging is free: period, symptoms, calendar and a prediction. What costs money is mainly the analysis of your own data: “cycle trends” at Flo, data visualisation and extended predictions at Clue. Content and partner features come on top. That is how the providers list it themselves, checked on 7 September 2026. Prices and features may have changed since.",
      "body": [
       [
        "h2",
@@ -1198,6 +1201,7 @@
      "meta_title": "Flo Premium y Clue Plus: ¿qué es gratis y qué se paga?",
      "description": "Flo y Clue aparecen como «Gratis», pero las dos venden una suscripción. Qué funciones son gratuitas y cuáles desbloquea Premium, según lo que indican las propias empresas.",
      "lead": "Flo y Clue son las dos apps de ciclo más conocidas, y las dos aparecen como «Gratis» en la tienda. Las dos venden además una suscripción. Hemos mirado dónde está exactamente el límite, según lo que enumeran los propios proveedores.",
+     "kurz": "En Flo y Clue, registrar es gratis: regla, síntomas, calendario y una predicción. Lo que cuesta es sobre todo analizar tus propios datos: las «tendencias del ciclo» en Flo, la visualización de datos y las predicciones ampliadas en Clue. Se suman contenidos y funciones para la pareja. Así lo indican los propios proveedores, consultado el 7 de septiembre de 2026. Precios y funciones pueden haber cambiado.",
      "body": [
       [
        "h2",
@@ -1413,6 +1417,7 @@
      "meta_title": "Protein needs for women who strength train: the numbers",
      "description": "1.2 g? 2 g? What the German Nutrition Society recommends for everyone, what the sports nutrition society gives for people who train, and what Rhythmus calculates with.",
      "lead": "Few numbers are quoted as often and as differently as protein needs. Yet there is a position paper from a professional society on it – with a range instead of a single number, and with a caveat that matters especially for women.",
+     "kurz": "For people who train, the ISSN sports nutrition society gives 1.4 to 2.0 grams of protein per kilogram of body weight per day, so 91 to 130 g at 65 kg. Most of the research behind it was done on men, so the range is a guide. Going above it has no proven extra benefit for building muscle. Different values apply with kidney disease, during pregnancy and while breastfeeding.",
      "body": [
       [
        "h2",
@@ -1489,6 +1494,7 @@
      "meta_title": "Proteína para mujeres que van al gym: cuánta necesitas",
      "description": "¿Cuánta proteína necesita una mujer que entrena fuerza? Lo que recomienda la Sociedad Alemana de Nutrición, lo que indica la sociedad de nutrición deportiva y con qué calcula Rhythmus.",
      "lead": "Pocas cifras se repiten tanto y de formas tan distintas como la necesidad de proteína. Sin embargo, hay un documento de posición de una sociedad científica al respecto, con un rango en lugar de una cifra y con una salvedad que importa especialmente a las mujeres.",
+     "kurz": "Para quienes entrenan, la sociedad de nutrición deportiva ISSN indica de 1,4 a 2,0 gramos de proteína por kilo de peso corporal y día, es decir, de 91 a 130 g con 65 kg. La investigación procede sobre todo de hombres, así que el intervalo es orientativo. Superarlo no aporta un beneficio demostrado para ganar músculo. Con enfermedad renal, en el embarazo y en la lactancia rigen otros valores.",
      "body": [
       [
        "h2",
@@ -1676,7 +1682,7 @@
      "meta_title": "Luteal phase: what it is, symptoms, discharge and length",
      "description": "What is the luteal phase? The time from ovulation to your period, usually 12 to 14 days. Typical symptoms, how discharge and temperature change and what counts as too short.",
      "lead": "The luteal phase is the time between ovulation and your next period. It's the phase people complain about most – and at the same time the one every cycle prediction is built on, including ours.",
-     "kurz": "The luteal phase is the second half of the cycle. It starts after ovulation and ends on the first day of your next period. On average it lasts 12 to 14 days; 10 to 17 is considered normal.",
+     "kurz": "The luteal phase is the second half of the cycle. It starts after ovulation and ends on the first day of your next period. On average it lasts 12 to 14 days; 10 to 17 is considered normal. Progesterone rises; many notice tender breasts, bloating, mood changes or more appetite during this time.",
      "body": [
       [
        "h2",
@@ -1783,7 +1789,7 @@
      "meta_title": "Fase lútea: qué es, síntomas, flujo y cuánto dura",
      "description": "¿Qué es la fase lútea? El tiempo entre la ovulación y la regla, normalmente de 12 a 14 días. Síntomas típicos, cómo cambian el flujo y la temperatura y cuándo se considera corta.",
      "lead": "La fase lútea es el tiempo entre la ovulación y la siguiente regla. Es la fase de la que más se habla con queja y, a la vez, aquella sobre la que se construye cualquier predicción del ciclo, también la nuestra.",
-     "kurz": "La fase lútea es la segunda mitad del ciclo. Empieza después de la ovulación y termina el primer día de la siguiente regla. De media dura de 12 a 14 días, y se considera normal de 10 a 17.",
+     "kurz": "La fase lútea es la segunda mitad del ciclo. Empieza después de la ovulación y termina el primer día de la siguiente regla. De media dura de 12 a 14 días, y se considera normal de 10 a 17. La progesterona sube; muchas notan el pecho sensible, hinchazón, cambios de humor o más apetito en estos días.",
      "body": [
       [
        "h2",
@@ -1989,6 +1995,7 @@
      "meta_title": "Exercise during your period: what works and what to adjust",
      "description": "Pause or keep going? What the evidence says about performance during your period, how to adjust sensibly and when pain should be checked.",
      "lead": "“Take it easy during your period” says one half of the internet, “exercise helps with cramps” the other. Both are presented as fact. We looked at what can actually be shown – and what you can make of it.",
+     "kurz": "Yes. There is no reason not to train during your period, and no reason not to go lighter on a day with cramps. For the days of bleeding, studies find at most small, inconsistent differences in performance; strength stays largely the same. Decide by the day, not by the calendar. Pain that regularly knocks you out of daily life should be checked by a doctor.",
      "body": [
       [
        "h2",
@@ -2072,6 +2079,7 @@
      "meta_title": "Deporte durante la regla: qué se puede hacer y qué ajustar",
      "description": "¿Parar o seguir? Lo que dicen los estudios sobre el rendimiento durante la regla, cómo ajustar con sentido y cuándo hay que revisar el dolor.",
      "lead": "«Durante la regla hay que descansar», dice una mitad de internet; «el deporte ayuda contra los calambres», la otra. Las dos cosas se cuentan como hechos. Hemos mirado qué se puede demostrar y qué puedes sacar de ello.",
+     "kurz": "Sí. No hay motivo para no entrenar con la regla, ni para no aflojar un día con dolores. Para los días de sangrado, los estudios encuentran como mucho diferencias de rendimiento pequeñas y poco constantes; la fuerza se mantiene casi igual. Decide según el día, no según el calendario. Un dolor que te saca a menudo de tu vida diaria debe valorarlo un médico.",
      "body": [
       [
        "h2",
@@ -2294,6 +2302,7 @@
      "meta_title": "Cravings before your period and around ovulation: what really helps",
      "description": "Cravings and binges before your period: how much more women eat then, how long it lasts, what PMS and sleep have to do with it and what helps. With sources.",
      "lead": "It's rarely a craving for broccoli. In the week before their period, many people's appetite tips towards sweet or salty. And because that's seen as weak willpower, the next day brings the counter-move. That's exactly where the real problem starts.",
+     "kurz": "The cravings are real. According to a meta-analysis, women eat around 168 kilocalories more per day on average in the second half of the cycle. They usually start one to two weeks before the period and ease once bleeding begins. Eating too little during the day or sleeping too little can make them stronger. Cutting calories the next day sets up the next craving.",
      "body": [
       [
        "h2",
@@ -2417,6 +2426,7 @@
      "meta_title": "Antojos antes de la regla y en la ovulación: qué ayuda de verdad",
      "description": "Antojos y atracones antes de la regla: cuánto más se come entonces, cuánto duran, qué tienen que ver el SPM y el sueño y qué ayuda. Con fuentes.",
      "lead": "Rara vez son ganas de brócoli. En la semana antes de la regla, el apetito de muchas se inclina hacia lo dulce o lo salado. Y como eso se ve como falta de voluntad, al día siguiente llega la compensación. Justo ahí empieza el problema de verdad.",
+     "kurz": "Los antojos son reales. Según un metaanálisis, en la segunda mitad del ciclo las mujeres comen de media unas 168 kilocalorías más al día. Suelen empezar una o dos semanas antes de la regla y remiten al empezar el sangrado. Comer poco durante el día o dormir poco puede intensificarlos. Recortar calorías al día siguiente prepara el siguiente antojo.",
      "body": [
       [
        "h2",
@@ -2650,6 +2660,7 @@
      "meta_title": "Cycle syncing your workouts: what the 2026 studies really show",
      "description": "“You build more muscle in the follicular phase” – a 2026 randomised trial tested exactly that. The evidence on cycle-based training, with sources.",
      "lead": "Few claims in fitness are repeated as confidently as the idea that your cycle phase dictates how you should train. We looked at what research up to 2026 shows – and rebuilt our own app accordingly.",
+     "kurz": "According to current evidence, it isn't necessary. In a 2026 randomised trial, women gained the same muscle and strength whether their training volume was concentrated in the first or the second half of the cycle. Reviews find no or only small differences in performance across the cycle. In one study, performance was more clearly linked to motivation on the day.",
      "body": [
       [
        "h2",
@@ -2747,6 +2758,7 @@
      "meta_title": "Entrenar según el ciclo: lo que muestran de verdad los estudios de 2026",
      "description": "«En la fase folicular ganas más músculo»: un ensayo aleatorizado de 2026 puso a prueba justo eso. Lo que dicen los estudios sobre el entrenamiento según el ciclo, con fuentes.",
      "lead": "Pocas afirmaciones se repiten en el mundo del fitness con tanta seguridad como la de que la fase del ciclo dicta cómo debes entrenar. Hemos mirado qué muestra la investigación hasta 2026, y hemos rehecho nuestra propia app en consecuencia.",
+     "kurz": "Según los datos actuales, no hace falta. En un ensayo aleatorizado de 2026, las mujeres ganaron la misma masa muscular y fuerza tanto si el volumen de entrenamiento se concentraba en la primera mitad del ciclo como en la segunda. Las revisiones no encuentran diferencias de rendimiento a lo largo del ciclo, o solo pequeñas. En un estudio, el rendimiento se relacionaba más con la motivación de ese día.",
      "body": [
       [
        "h2",
@@ -2942,6 +2954,7 @@
      "meta_title": "How much weight do you gain before your period? Mostly water",
      "description": "Do you gain weight before your period? Studies that measure it find half a kilo at most on average, and it's water. When it peaks and which day is worth weighing on.",
      "lead": "You've been training consistently for weeks and eating as planned. Then, around your period, there's suddenly an extra kilo on the scales. In our experience, that's the moment most people give up. Yet the number says something different from what it seems to say.",
+     "kurz": "Usually it's water, not fat. Around their period, some women retain more water. One study found a difference of just under half a kilo on average, three others found no measurable difference at all. The women were lightest about a week after their period started. If you want to compare, weigh yourself on the same cycle day each time and look at the trend over several cycles.",
      "body": [
       [
        "h2",
@@ -3028,6 +3041,7 @@
      "meta_title": "Subir de peso antes de la regla: agua, no grasa, y qué hay detrás",
      "description": "¿Se sube de peso antes de la regla? Los estudios que lo miden encuentran de media medio kilo como mucho, y es agua. Cuándo llega al máximo y qué día conviene pesarse.",
      "lead": "Llevas semanas entrenando con constancia y comiendo según lo previsto. Y alrededor de la regla la báscula marca de pronto un kilo más. Según nuestra experiencia, es el momento en que la mayoría abandona. Sin embargo, la cifra dice algo distinto de lo que parece.",
+     "kurz": "Casi siempre es agua, no grasa. Alrededor de la regla, algunas mujeres retienen más líquido. Un estudio encontró de media una diferencia de algo menos de medio kilo; otros tres no encontraron ninguna diferencia medible. Las mujeres pesaban menos aproximadamente una semana después del inicio de la regla. Para comparar, pésate siempre el mismo día del ciclo y fíjate en la tendencia de varios ciclos.",
      "body": [
       [
        "h2",
@@ -3190,6 +3204,7 @@
      "meta_title": "Missed period from exercise: why it's a warning sign (RED-S)",
      "description": "A missing period is often mistaken in sport for a sign of good form. What relative energy deficiency means, how to recognise it and when to see a doctor.",
      "lead": "“Since I started training properly I haven't had my period – must be working.” You hear this sentence alarmingly often. It doesn't describe a sign of good form, but one of the first warning signs that the body isn't getting enough energy.",
+     "kurz": "No. If your period stops while you train, it is not a sign of good form but a possible warning sign of low energy availability (RED-S): your body gets less energy than training and basic needs require. Over time, bones, the immune system and training progress itself suffer. If your period has been absent for three months or longer, see a gynaecologist. The first step is a pregnancy test.",
      "body": [
       [
        "h2",
@@ -3257,6 +3272,7 @@
      "meta_title": "Se retira la regla por el deporte: por qué es una señal de alarma (RED-S)",
      "description": "En el deporte, que falte la regla se toma a menudo como señal de buena forma. Qué significa la deficiencia relativa de energía, cómo reconocerla y cuándo ir a la médica.",
      "lead": "«Desde que entreno en serio no me viene la regla; eso es que funciona.» Esta frase se oye con una frecuencia alarmante. No describe una señal de buena forma, sino una de las primeras señales de alarma de que el cuerpo recibe poca energía.",
+     "kurz": "No. Si la regla se retira al entrenar, no es señal de buena forma, sino una posible alarma de falta de energía (RED-S): el cuerpo recibe menos energía de la que necesitan el entrenamiento y el metabolismo basal. Con el tiempo sufren los huesos, el sistema inmunitario y el propio entrenamiento. Si lleva tres meses o más sin venir, consulta en ginecología; primero, una prueba de embarazo.",
      "body": [
       [
        "h2",
@@ -3407,6 +3423,7 @@
      "meta_title": "Normal cycle length and calculating ovulation: what really counts",
      "description": "28 days and ovulation on day 14 – true for very few. What counts as a normal cycle length, why ovulation varies and how to estimate it sensibly.",
      "lead": "Almost every explanation of the cycle starts with 28 days and ovulation on day 14. That's a textbook example, not an average to expect for yourself – and it leads many people to think their own cycle is irregular when it isn't.",
+     "kurz": "Cycles between about 21 and 35 days are considered unremarkable, and variation from month to month is normal. Ovulation is not fixed on day 14. It is better estimated by counting back from the start of the next period, around twelve to fourteen days before it. In a 32-day cycle it is therefore closer to day 18. None of these calculations is suitable as contraception.",
      "body": [
       [
        "h2",
@@ -3481,6 +3498,7 @@
      "meta_title": "Duración normal del ciclo y cálculo de la ovulación: lo que cuenta",
      "description": "28 días y ovulación el día 14: eso solo vale para muy pocas. Qué se considera una duración normal del ciclo, por qué varía la ovulación y cómo estimarla con sentido.",
      "lead": "Casi cualquier explicación del ciclo empieza con 28 días y la ovulación el día 14. Es un ejemplo de libro, no una media que debas esperar en ti, y hace que muchas crean que su ciclo es irregular cuando no lo es.",
+     "kurz": "Los ciclos de unos 21 a 35 días se consideran normales, y que varíen de un mes a otro también. La ovulación no cae siempre el día 14. Se estima mejor contando hacia atrás desde el inicio de la siguiente regla, unos doce a catorce días antes. En un ciclo de 32 días, por tanto, cae más bien hacia el día 18. Ningún cálculo así sirve como anticonceptivo.",
      "body": [
       [
        "h2",
@@ -3670,6 +3688,7 @@
      "meta_title": "Can iron deficiency stop your period? Ferritin explained",
      "description": "Can iron deficiency make your period stop? What the NHS lists as causes, why it's usually the other way round, which blood value counts and why not to take iron on suspicion.",
      "lead": "Tiredness, poorer performance, pale skin: with these signs, people quickly reach for an iron supplement from the chemist. The higher need is real. Reaching for the tub on suspicion is still the wrong order.",
+     "kurz": "Not on suspicion. Menstruating women and athletes need more iron, but ferritin, the storage value, should be measured first. A normal haemoglobin does not rule out a deficiency. In studies of athletes, endurance performance was somewhat worse with ferritin below 40 µg/l. The dose should be set by a doctor, because too much iron is not harmless.",
      "body": [
       [
        "h2",
@@ -3776,6 +3795,7 @@
      "meta_title": "¿La falta de hierro retira la regla? La ferritina, explicada",
      "description": "¿Se retira la regla por falta de hierro? Qué causas cita el NHS, por qué suele ser al revés, qué valor de la analítica cuenta y por qué no tomar hierro por sospecha.",
      "lead": "Cansancio, peor rendimiento, piel pálida: con estas señales se acaba rápido en el suplemento de hierro de la droguería. La mayor necesidad es real. Ir al bote por sospecha sigue siendo el orden equivocado.",
+     "kurz": "No por sospecha. Las mujeres que menstrúan y las deportistas necesitan más hierro, pero primero hay que medir la ferritina, el valor de reserva. Una hemoglobina normal no descarta una carencia. En estudios con deportistas, el rendimiento de resistencia era algo peor con una ferritina por debajo de 40 µg/l. La dosis debe fijarla un médico, porque el exceso de hierro no es inocuo.",
      "body": [
       [
        "h2",
@@ -3972,6 +3992,7 @@
      "meta_title": "Calculating calorie needs for women: formula, limits, cycle",
      "description": "Calculating calorie needs for women: the Mifflin-St Jeor equation step by step, a worked example, how accurate it is and what the cycle changes. With sources.",
      "lead": "Every app gives you a calorie number, and it sounds very precise. In fact it's an estimate with noticeable spread. Knowing that changes how you use it.",
+     "kurz": "It is an estimate, not a measurement. The common Mifflin-St Jeor formula is among the most accurate for women of normal weight. But even the deviation of ±10 per cent considered acceptable amounts to around 200 kcal of daily needs in the worked example. Take the number as a starting point and observe for two to three weeks. In the second half of the cycle, resting metabolism rises only slightly.",
      "body": [
       [
        "h2",
@@ -4049,6 +4070,7 @@
      "meta_title": "Calcular las calorías para mujeres: fórmula, límites, ciclo",
      "description": "Calcular las calorías que necesitan las mujeres: la fórmula de Mifflin-St Jeor paso a paso, un ejemplo, lo precisa que es y qué cambia el ciclo. Con fuentes.",
      "lead": "Todas las apps te dan una cifra de calorías y suena muy exacta. En realidad es una estimación con bastante margen. Saberlo cambia cómo la usas.",
+     "kurz": "Es una estimación, no una medición. La fórmula de Mifflin-St Jeor está entre las más precisas para mujeres con peso normal. Pero incluso la desviación aceptable del ±10 por ciento supone, en el ejemplo, unas 200 kcal al día. Toma la cifra como punto de partida y observa durante dos o tres semanas. En la segunda mitad del ciclo, el metabolismo en reposo sube solo un poco.",
      "body": [
       [
        "h2",
@@ -4234,6 +4256,7 @@
      "meta_title": "Skip snacks, wait 4–5 hours? What studies show",
      "description": "Do meals need breaks in between? What the gut does between two meals, what studies find on the number of meals and on snacking, and when fasting is not a good idea. With sources.",
      "lead": "Three meals and nothing in between: for some people that's a given, for others unthinkable. We suggest trying 4 to 5 hour breaks. Here's what speaks for it, what speaks against it and what studies actually show.",
+     "kurz": "That isn't proven. Studies find hardly any difference in weight and blood values between few and many meals a day, mostly with low certainty. For snacks, one observational study linked the time of day more clearly to blood values than frequency. Four to five hours between three meals is a sensible starting point, not a rule. With disordered eating, fixed breaks are a bad idea.",
      "body": [
       [
        "h2",
@@ -4323,6 +4346,7 @@
      "meta_title": "¿Dejar de picar y esperar 4–5 horas? Qué dicen los estudios",
      "description": "¿Hacen falta pausas entre comidas? Qué hace el intestino entre dos comidas, qué encuentran los estudios sobre el número de comidas y el picoteo, y cuándo ayunar no es buena idea. Con fuentes.",
      "lead": "Tres comidas y nada entre medias: para algunas personas es lo normal, para otras impensable. Proponemos probar pausas de 4 a 5 horas. Aquí está lo que habla a favor, lo que habla en contra y lo que muestran de verdad los estudios.",
+     "kurz": "No está demostrado. Los estudios apenas ven diferencias de peso y valores en sangre entre pocas o muchas comidas al día, casi siempre con poca certeza. En el picoteo, un estudio observacional relacionó más la hora que la frecuencia con los valores en sangre. Cuatro o cinco horas entre tres comidas son un punto de partida razonable, no una regla. Con una conducta alimentaria alterada, no conviene fijar pausas.",
      "body": [
       [
        "h2",
@@ -4501,6 +4525,7 @@
      "meta_title": "Endometriosis: signs, diagnosis and the 2025 guideline",
      "description": "About one in ten women has endometriosis, and diagnosis often takes years. How to recognise it and what the new 2025 guideline changes.",
      "lead": "Severe period pain is seen as normal by many people, including in doctors' surgeries. With endometriosis, that is exactly why diagnosis often takes years. We have put together what is known and what changed in the 2025 guideline.",
+     "kurz": "Because severe period pain is often considered normal, including in doctors' surgeries. According to the WHO, diagnosis takes 4 to 12 years on average. About one in ten women of reproductive age is affected. Surgery is no longer essential for a diagnosis; symptoms and ultrasound can be enough. If painkillers don't help with your period pain, raise it and ask about endometriosis.",
      "body": [
       [
        "h2",
@@ -4581,6 +4606,7 @@
      "meta_title": "Endometriosis: señales, diagnóstico y la guía de 2025",
      "description": "Alrededor de una de cada diez mujeres tiene endometriosis y el diagnóstico suele tardar años. Cómo reconocerla y qué cambia la nueva guía de 2025.",
      "lead": "Muchas personas consideran normal un dolor de regla intenso, también en las consultas médicas. En la endometriosis, esa es precisamente la razón por la que el diagnóstico tarda a menudo años. Hemos reunido lo que se sabe y lo que cambió en la guía de 2025.",
+     "kurz": "Porque el dolor fuerte con la regla suele considerarse normal, también en las consultas médicas. Según la OMS, el diagnóstico tarda de media entre 4 y 12 años. Afecta a aproximadamente una de cada diez mujeres en edad reproductiva. Ya no hace falta operar para diagnosticarla: los síntomas y la ecografía pueden bastar. Si los analgésicos no alivian el dolor de la regla, coméntalo y pregunta por la endometriosis.",
      "body": [
       [
        "h2",
@@ -4744,6 +4770,7 @@
      "meta_title": "Heavy periods: signs, causes and when to see a doctor",
      "description": "Changing every two hours, clots, longer than seven days: how to tell if your period is too heavy, what can be behind it and why iron matters.",
      "lead": "Many people never learn how much bleeding is normal – and then consider normal what isn't. Yet there are clear signs, and the consequences reach beyond the period itself.",
+     "kurz": "According to the NHS, for example, if you need to change a pad or tampon every one to two hours, need two products at once, your period lasts longer than seven days or you pass clots larger than about 2.5 cm. Heavy bleeding is one of the main causes of iron deficiency. Possible causes include bleeding disorders, fibroids or endometriosis, and there are treatments.",
      "body": [
       [
        "h2",
@@ -4817,6 +4844,7 @@
      "meta_title": "Regla abundante: señales, causas y cuándo ir a la médica",
      "description": "Cambiar cada dos horas, coágulos, más de siete días: cómo saber si tu regla es demasiado abundante, qué puede haber detrás y por qué importa el hierro.",
      "lead": "Mucha gente nunca aprende cuánto sangrado es normal, y luego considera normal lo que no lo es. Sin embargo, hay señales claras, y las consecuencias van más allá de la regla.",
+     "kurz": "Según el NHS, por ejemplo, si cambias la compresa o el tampón cada una o dos horas, necesitas dos productos a la vez, la regla dura más de siete días o hay coágulos de más de unos 2,5 cm. Un sangrado abundante es una de las principales causas de falta de hierro. Entre las posibles causas están los trastornos de la coagulación, los miomas o la endometriosis, y hay tratamientos.",
      "body": [
       [
        "h2",
@@ -4966,6 +4994,7 @@
      "meta_title": "PMDD: recognising premenstrual dysphoric disorder",
      "description": "For a small group, mood before the period tips so far that daily life suffers. What PMDD is, how it is diagnosed and what the evidence says about treatment.",
      "lead": "Feeling irritable before your period is familiar to many. For a smaller group, mood in the days before tips so far that relationships, work and daily life suffer. There is a name for this, a diagnosis and treatment.",
+     "kurz": "PMDD is a severe form of premenstrual symptoms. In the days before a period, mood shifts so strongly that daily life, work and relationships suffer; the symptoms are limited to those days. PMDD has been a diagnosis in its own right since 2013 and is confirmed with a symptom diary over two cycles. About 1.6 to 3.2 per cent are affected, depending on the study. It can be treated.",
      "body": [
       [
        "warn",
@@ -5031,6 +5060,7 @@
      "meta_title": "TDPM: reconocer el trastorno disfórico premenstrual",
      "description": "En un grupo pequeño, el ánimo antes de la regla cambia tanto que la vida diaria se resiente. Qué es el TDPM, cómo se diagnostica y qué dicen los estudios sobre el tratamiento.",
      "lead": "Estar irritable antes de la regla es algo que conocen muchas. En un grupo más pequeño, el ánimo de esos días cambia tanto que las relaciones, el trabajo y el día a día se resienten. Tiene nombre, diagnóstico y tratamiento.",
+     "kurz": "El TDPM es una forma grave de síntomas premenstruales. Antes de la regla, el ánimo cambia tanto que se resienten el día a día, el trabajo y las relaciones; los síntomas se limitan a esos días. Es un diagnóstico propio desde 2013 y se confirma con un diario de síntomas de dos ciclos. Afecta a entre un 1,6 y un 3,2 por ciento, según el estudio. Tiene tratamiento.",
      "body": [
       [
        "warn",
@@ -5187,6 +5217,7 @@
      "meta_title": "Perimenopause: signs, duration and why contraception still matters",
      "description": "Menopause doesn't arrive overnight at 50. Which signs are often overlooked, how long symptoms last and why contraception is still relevant.",
      "lead": "Menopause is talked about as if it arrived overnight at 50. In fact the change stretches over years – and many signs aren't recognised for what they are at first.",
+     "kurz": "Your periods change and become more irregular. Hot flushes, night sweats, sleep problems, mood swings, difficulty concentrating or vaginal dryness may come with it. Menopause usually arrives between 45 and 55, and symptoms often last seven to nine years. Pregnancy is still possible, so contraception still matters. Under 45 with these symptoms: talk to a doctor.",
      "body": [
       [
        "h2",
@@ -5267,6 +5298,7 @@
      "meta_title": "Perimenopausia: señales, duración y por qué la anticoncepción sigue importando",
      "description": "La menopausia no llega de golpe a los 50. Qué señales se pasan por alto, cuánto duran los síntomas y por qué la anticoncepción sigue siendo un tema.",
      "lead": "Se habla de la menopausia como si llegara de golpe a los 50. En realidad, el cambio dura años, y muchas señales no se reconocen al principio.",
+     "kurz": "La regla cambia y se vuelve más irregular. Pueden sumarse sofocos, sudores nocturnos, problemas de sueño, cambios de humor, dificultad para concentrarse o sequedad vaginal. La menopausia suele llegar entre los 45 y los 55, y los síntomas duran a menudo de siete a nueve años. Aún es posible quedarse embarazada, así que la anticoncepción sigue importando. Con menos de 45 y estos síntomas: consulta al médico.",
      "body": [
       [
        "h2",
@@ -5407,6 +5439,7 @@
      "meta_title": "Incontinence in sport: the pelvic floor and what is proven to help",
      "description": "A few drops when jumping or lifting: hardly anyone talks about it, including many athletes. How common it is and which training is proven to help.",
      "lead": "A few drops when jumping, coughing or lifting heavy weights – very few people talk about it, including many athletes. Yet it is common, and the first treatment is well researched.",
+     "kurz": "Targeted pelvic floor training. It is considered the first treatment for urinary incontinence and, according to Cochrane reviews, can cure or improve it. Leaking urine when jumping or lifting is common, even among young athletes. In a large analysis it was linked to training volume, not to the type of sport. Mention it to your gynaecologist and ask about supervised training.",
      "body": [
       [
        "h2",
@@ -5456,6 +5489,7 @@
      "meta_title": "Incontinencia en el deporte: el suelo pélvico y lo que ayuda de forma demostrada",
      "description": "Unas gotas al saltar o al levantar peso: casi nadie habla de ello, tampoco muchas deportistas. Qué frecuencia tiene y qué entrenamiento ayuda de forma demostrada.",
      "lead": "Unas gotas al saltar, toser o levantar mucho peso: muy pocas hablan de ello, tampoco muchas deportistas. Sin embargo, es frecuente, y el primer tratamiento está bien estudiado.",
+     "kurz": "Un entrenamiento específico del suelo pélvico. Se considera el primer tratamiento para la incontinencia urinaria y, según revisiones Cochrane, puede curarla o mejorarla. Perder orina al saltar o levantar peso es frecuente, también en deportistas jóvenes. En un gran análisis se relacionaba con la cantidad de entrenamiento, no con el tipo de deporte. Coméntalo en ginecología y pregunta por un entrenamiento guiado.",
      "body": [
       [
        "h2",
@@ -5557,6 +5591,7 @@
      "meta_title": "Pain during sex: possible causes and what is proven to help",
      "description": "Many stay silent about it, out of embarrassment or because they've been told that's just how it is. Common causes, from after childbirth to endometriosis, and what a physiotherapy trial shows.",
      "lead": "People who have pain during sex often stay silent – out of embarrassment or because they've heard that's just how it is. It is indeed common. That doesn't make it normal, and some causes can be treated.",
+     "kurz": "Common, but not normal. Possible causes include the time after giving birth, endometriosis, dryness during menopause, infections, vaginismus or pain at the vaginal entrance. Some causes can be treated, pain at the vaginal entrance for example with physiotherapy. If sex repeatedly hurts, that is reason enough to see a gynaecologist.",
      "body": [
       [
        "h2",
@@ -5597,6 +5632,7 @@
      "meta_title": "Dolor en las relaciones sexuales: posibles causas y lo que ayuda de forma demostrada",
      "description": "Muchas callan por vergüenza o porque les han dicho que es así. Causas frecuentes, del posparto a la endometriosis, y lo que muestra un estudio sobre fisioterapia.",
      "lead": "Quien siente dolor en las relaciones sexuales suele callar, por vergüenza o porque le han dicho que es así. Es frecuente, sí. Pero eso no lo hace normal, y hay causas que se pueden tratar.",
+     "kurz": "Frecuente, pero no normal. Entre las posibles causas están el periodo tras el parto, la endometriosis, la sequedad en la menopausia, las infecciones, el vaginismo o el dolor en la entrada de la vagina. Algunas causas tienen tratamiento; el dolor en la entrada de la vagina, por ejemplo, con fisioterapia. Si las relaciones duelen una y otra vez, es motivo suficiente para ir a ginecología.",
      "body": [
       [
        "h2",
@@ -5708,6 +5744,7 @@
      "meta_title": "Heart attacks in women: recognising the signs, acting faster",
      "description": "Women with a heart attack reach hospital later than men. Which signs women have more often and when to call the emergency number straight away.",
      "lead": "Women with a heart attack reach hospital later than men. One reason: many expect the classic chest pain and overlook the rest.",
+     "kurz": "Chest pain is the most common sign in women too. But women more often than men have pain between the shoulder blades, nausea or vomiting, and shortness of breath. On average, women seek help later. If pain, pressure or tightness in the chest lasts longer than five minutes or symptoms occur at rest, call the emergency number straight away: 112 in Germany and across the EU.",
      "body": [
       [
        "warn",
@@ -5769,6 +5806,7 @@
      "meta_title": "Infarto en mujeres: reconocer las señales y actuar antes",
      "description": "Las mujeres con un infarto llegan al hospital más tarde que los hombres. Qué señales tienen con más frecuencia y cuándo llamar enseguida al número de emergencias.",
      "lead": "Las mujeres con un infarto llegan al hospital más tarde que los hombres. Una razón: muchas esperan el clásico dolor en el pecho y pasan por alto el resto.",
+     "kurz": "También en las mujeres el dolor en el pecho es la señal más frecuente. Pero, más que los hombres, tienen dolor entre los omóplatos, náuseas o vómitos y falta de aire. De media piden ayuda más tarde. Si el dolor, la presión o la opresión en el pecho dura más de cinco minutos o aparece en reposo, llama enseguida al 112, el número de emergencias en toda la UE.",
      "body": [
       [
        "warn",
@@ -5898,6 +5936,7 @@
      "meta_title": "Low ferritin without anaemia: what it means",
      "description": "Low ferritin but a normal blood count? What it means, why it's so common in women and what the studies say about treatment.",
      "lead": "“Your blood count is normal” – and yet the iron stores are empty. This happens because haemoglobin only falls late. Why it is especially common in women and which value shows it.",
+     "kurz": "Yes. The body empties its iron stores first; haemoglobin in the blood count only drops late. Ferritin shows the stores. The point at which a deficiency begins is disputed; one study saw first signs below about 50 µg/l. The most common cause in women is their period, especially a heavy one. Treatment depends on the results, and the dose should be set by a doctor.",
      "body": [
       [
        "h2",
@@ -5955,6 +5994,7 @@
      "meta_title": "Ferritina baja sin anemia: qué significa y qué dicen los estudios",
      "description": "¿Ferritina baja con un análisis de sangre normal? Qué significa, por qué es tan frecuente en mujeres y qué dicen los estudios sobre el tratamiento.",
      "lead": "«El análisis de sangre sale normal» y, aun así, las reservas de hierro están vacías. Ocurre porque la hemoglobina baja tarde. Por qué es tan frecuente en las mujeres y qué valor lo muestra.",
+     "kurz": "Sí. El cuerpo vacía primero sus reservas de hierro; la hemoglobina del análisis baja tarde. Las reservas las muestra la ferritina. A partir de qué valor empieza la carencia es discutido; un estudio vio los primeros signos por debajo de unos 50 µg/l. La causa más frecuente en mujeres es la regla, sobre todo si es abundante. El tratamiento depende de los resultados, y la dosis la fija el médico.",
      "body": [
       [
        "h2",
@@ -6140,6 +6180,7 @@
      "meta_title": "How Rhythmus rates studies: levels, verdicts and sources",
      "description": "What “established”, “small effect” and “not supported” mean in Rhythmus, what we look at in a study, why we don't use impact factors and where our rules reach their limits.",
      "lead": "In Rhythmus, many paragraphs carry a small label. Here we explain what it means, how we choose our sources and what these rules can't do.",
+     "kurz": "We look first for reviews, guidelines and recent randomised trials, and check every statement against the study itself, not against reports about it. In the app, every paragraph that can be rated carries one of three levels: established, small effect or not supported. We look at study type, number of participants, how the cycle phase was determined and agreement between studies. An independent expert review is still outstanding.",
      "updated": [
       "2026-10-05",
       "October 2026"
@@ -6258,6 +6299,7 @@
      "meta_title": "Cómo valora Rhythmus los estudios: niveles, veredictos y fuentes",
      "description": "Qué significan «demostrado», «efecto pequeño» y «sin respaldo» en Rhythmus, en qué nos fijamos en un estudio, por qué no usamos el factor de impacto y dónde llegan nuestras reglas a su límite.",
      "lead": "En Rhythmus, muchos párrafos llevan una pequeña etiqueta. Aquí explicamos qué significa, cómo elegimos las fuentes y qué no pueden hacer estas reglas.",
+     "kurz": "Buscamos primero revisiones, guías y ensayos aleatorizados recientes, y comprobamos cada afirmación en el propio estudio, no en noticias sobre él. En la app, cada párrafo que se puede valorar lleva uno de tres niveles: demostrado, efecto pequeño o sin respaldo. Nos fijamos en el tipo de estudio, el número de participantes, cómo se determinó la fase del ciclo y si los estudios coinciden. Aún falta una revisión profesional independiente.",
      "updated": [
       "2026-10-05",
       "octubre de 2026"
@@ -6457,6 +6499,7 @@
      "meta_title": "Postmenopause: what comes after your last period",
      "description": "When it counts as menopause, what carries on afterwards and which bleeding always needs checking. With sources from the WHO and the NHS.",
      "lead": "Menopause isn't a stretch of time but a point in time: your last period. You can only recognise it looking back. What follows is called postmenopause, and it lasts for the rest of your life.",
+     "kurz": "Menopause is your last period. It counts as having happened when there has been no period for twelve months in a row and no other reason for it, usually between 45 and 55. Postmenopause begins after that. For many, hot flushes ease, while bones, heart and vagina need more attention. Any bleeding after twelve months without a period should be checked by a doctor.",
      "body": [
       [
        "h2",
@@ -6526,6 +6569,7 @@
      "meta_title": "Posmenopausia: qué viene después de la última regla",
      "description": "Cuándo se habla de menopausia, qué sigue después y qué sangrado hay que revisar siempre. Con fuentes de la OMS y el NHS.",
      "lead": "La menopausia no es una etapa, sino un momento: la última regla. Solo se reconoce mirando atrás. Lo que viene después se llama posmenopausia y dura el resto de la vida.",
+     "kurz": "La menopausia es la última regla. Se considera que ha llegado cuando no ha habido regla durante doce meses seguidos sin otro motivo, normalmente entre los 45 y los 55. Después empieza la posmenopausia. En muchas mujeres los sofocos disminuyen, mientras que huesos, corazón y vagina necesitan más atención. Cualquier sangrado tras doce meses sin regla debe valorarlo un médico.",
      "body": [
       [
        "h2",
@@ -6666,6 +6710,7 @@
      "meta_title": "Menopause hormone therapy: benefits, risks, 2026 update",
      "description": "Who usually benefits more than they risk, how large the breast cancer risk is and why patches work differently from tablets.",
      "lead": "Few topics in women's health have gone back and forth so much. After years of uncertainty, the major medical societies now largely agree, though the risks haven't disappeared.",
+     "kurz": "For women under 60 or within ten years of menopause without contraindications, the benefits usually outweigh the risks for bothersome hot flushes, according to the North American Menopause Society. Hormone therapy is the most effective treatment for them. Combined preparations raise the risk of breast cancer slightly and tablets the risk of thrombosis; according to the NHS, patches and gels do not. You decide together with your doctor.",
      "body": [
       [
        "h2",
@@ -6727,6 +6772,7 @@
      "meta_title": "Terapia hormonal en la menopausia: beneficios, riesgos, 2026",
      "description": "A quién suele compensarle, cuánto aumenta el riesgo de cáncer de mama y por qué los parches funcionan distinto que las pastillas.",
      "lead": "Pocos temas de salud femenina han dado tantas vueltas. Tras años de incertidumbre, las grandes sociedades médicas coinciden hoy en gran medida, aunque los riesgos no han desaparecido.",
+     "kurz": "Para mujeres menores de 60 o en los diez años tras la menopausia y sin contraindicaciones, ante sofocos molestos el beneficio suele superar al riesgo, según la North American Menopause Society. Es el tratamiento más eficaz contra ellos. Los preparados combinados aumentan algo el riesgo de cáncer de mama y los comprimidos el de trombosis; los parches y geles, según el NHS, no. Decides con tu médico.",
      "body": [
       [
        "h2",
@@ -6857,6 +6903,7 @@
      "meta_title": "Hot flushes without hormones: what studies show helps",
      "description": "Behavioural therapy, hypnosis, medication: what the Menopause Society recommends. And why exercise, soy and herbal products aren't on the list for hot flushes.",
      "lead": "Not every woman can or wants to take hormones. In 2023 the North American Menopause Society reviewed what helps with hot flushes instead. Some of the results are surprising.",
+     "kurz": "According to the North American Menopause Society (2023), the well-supported options are cognitive behavioural therapy, clinical hypnosis and some prescription medicines such as certain antidepressants, gabapentin and fezolinetant. Herbal remedies, soy, acupuncture, yoga or exercise do not reliably reduce hot flushes according to current evidence. Exercise is still worth it for bones, strength and heart.",
      "body": [
       [
        "h2",
@@ -6917,6 +6964,7 @@
      "meta_title": "Sofocos sin hormonas: qué ayuda según los estudios",
      "description": "Terapia conductual, hipnosis, medicamentos: lo que recomienda la Menopause Society. Y por qué el ejercicio, la soja y los productos de plantas no están en la lista contra los sofocos.",
      "lead": "No todas las mujeres pueden o quieren tomar hormonas. En 2023, la North American Menopause Society revisó qué ayuda entonces contra los sofocos. Algunos resultados sorprenden.",
+     "kurz": "Según la North American Menopause Society (2023), tienen buen respaldo la terapia cognitivo-conductual, la hipnosis clínica y algunos medicamentos con receta, como ciertos antidepresivos, la gabapentina y el fezolinetant. Los remedios a base de plantas, la soja, la acupuntura, el yoga o el ejercicio no reducen los sofocos de forma fiable según los datos actuales. Moverse sigue valiendo la pena por los huesos, la fuerza y el corazón.",
      "body": [
       [
        "h2",
@@ -7048,6 +7096,7 @@
      "meta_title": "Vaginal dryness after menopause: causes and treatment",
      "description": "Dryness, burning, pain during sex, more frequent cystitis: why this often persists after menopause and what studies show helps.",
      "lead": "Everyone knows about hot flushes; hardly anyone talks about vaginal dryness. Yet unlike hot flushes, it usually doesn't go away on its own.",
+     "kurz": "First, water-based lubricants and vaginal moisturisers used regularly, plus fragrance-free washes. If that isn't enough, low-dose oestrogen applied directly in the vagina may be an option, as a medical decision. Unlike hot flushes, the dryness usually doesn't go away on its own. Depending on the study, 13 to 87 per cent of women after menopause have such symptoms.",
      "body": [
       [
        "h2",
@@ -7109,6 +7158,7 @@
      "meta_title": "Sequedad vaginal en la menopausia: causas y tratamiento",
      "description": "Sequedad, escozor, dolor en las relaciones sexuales, más cistitis: por qué suele quedarse tras la menopausia y qué ayuda según los estudios.",
      "lead": "Todo el mundo conoce los sofocos; casi nadie habla de la sequedad vaginal. Y, a diferencia de los sofocos, no suele desaparecer sola.",
+     "kurz": "Primero, lubricantes a base de agua e hidratantes vaginales de uso regular, además de productos de higiene sin perfume. Si no basta, puede plantearse estrógeno en dosis baja aplicado directamente en la vagina, como decisión médica. A diferencia de los sofocos, la sequedad no suele desaparecer sola. Según el estudio, entre el 13 y el 87 por ciento de las mujeres tras la menopausia tienen estas molestias.",
      "body": [
       [
        "h2",
@@ -7236,6 +7286,7 @@
      "meta_title": "Early menopause and premature ovarian insufficiency (POI)",
      "description": "Premature ovarian insufficiency is more common than thought. How it's recognised, why missing hormones should be replaced and what it means for having children.",
      "lead": "Most women reach menopause between 45 and 55. For some, periods stop much earlier, and that's about more than just timing.",
+     "kurz": "Menopause is called early if periods stop before 45, and premature if they stop before 40, known medically as POI. According to the 2024 international guideline, the premature form affects about 3.5 per cent of women. Because bones and heart are then at greater risk, the NHS advises replacing the missing hormones. If you are under 45 and your period has stopped, talk to your gynaecologist.",
      "body": [
       [
        "h2",
@@ -7293,6 +7344,7 @@
      "meta_title": "Menopausia precoz e insuficiencia ovárica prematura (IOP)",
      "description": "La insuficiencia ovárica prematura es más frecuente de lo que se creía. Cómo se reconoce, por qué conviene reponer las hormonas y qué supone para tener hijos.",
      "lead": "La mayoría de las mujeres llega a la menopausia entre los 45 y los 55 años. En algunas, la regla se retira mucho antes, y no es solo una cuestión de calendario.",
+     "kurz": "La menopausia es temprana si la regla se retira antes de los 45, y prematura antes de los 40 (en términos médicos, IOP). Según la guía internacional de 2024, la prematura afecta a un 3,5 por ciento de las mujeres. Como huesos y corazón corren más riesgo, el NHS aconseja reponer las hormonas que faltan. Si tienes menos de 45 y se te ha retirado la regla, consulta en ginecología.",
      "body": [
       [
        "h2",
@@ -7423,6 +7475,7 @@
      "meta_title": "Osteoporosis after menopause: what exercise achieves",
      "description": "Why women lose bone quickly in the first years after menopause, what exercise does about it and why strength training works at 60 just as well as at 30.",
      "lead": "In the first years after menopause, women lose bone mass particularly fast. Exercise counters this, not dramatically, but measurably. And muscles grow at any age.",
+     "kurz": "Yes, measurably, but only to a small extent. In the first years after menopause, women lose bone density quickly. According to a 2025 meta-analysis, training improves it slightly, with strength and endurance training combined doing best. Muscle and strength grow just as well after menopause as before. Enough protein, calcium and vitamin D are part of it too.",
      "body": [
       [
        "h2",
@@ -7484,6 +7537,7 @@
      "meta_title": "Osteoporosis tras la menopausia: qué consigue el ejercicio",
      "description": "Por qué las mujeres pierden hueso rápido en los primeros años tras la menopausia, qué consigue el ejercicio y por qué el entrenamiento de fuerza funciona igual a los 60 que a los 30.",
      "lead": "En los primeros años tras la menopausia, las mujeres pierden masa ósea especialmente rápido. El ejercicio lo frena, no de forma espectacular, pero medible. Y el músculo crece a cualquier edad.",
+     "kurz": "Sí, de forma medible, pero en poca medida. En los primeros años tras la menopausia, las mujeres pierden densidad ósea rápidamente. Según un metaanálisis de 2025, el entrenamiento la mejora ligeramente, y lo que mejor funciona es combinar fuerza y resistencia. Músculo y fuerza aumentan tras la menopausia igual que antes. También cuentan suficiente proteína, calcio y vitamina D.",
      "body": [
       [
        "h2",

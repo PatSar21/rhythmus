@@ -50,11 +50,25 @@ describe("Wissensbereich", () => {
     }
   });
 
-  it("die App zeigt „Kurz gesagt“ in der Sprache der Fassung, sonst den Lead", () => {
+  it("jede Übersetzung hat ein eigenes „Kurz gesagt“ mit 40 bis 70 Wörtern, ohne Markup", () => {
+    for (const a of ARTIKEL) {
+      for (const [lang, f] of Object.entries(a.i18n ?? {})) {
+        expect(f!.kurz, `${a.slug}/${lang}`).toBeDefined();
+        expect(f!.kurz, `${a.slug}/${lang}`).not.toBe(a.kurz);
+        const woerter = f!.kurz!.trim().split(/\s+/).length;
+        expect(woerter, `${a.slug}/${lang}`).toBeGreaterThanOrEqual(40);
+        expect(woerter, `${a.slug}/${lang}`).toBeLessThanOrEqual(70);
+        expect(f!.kurz, `${a.slug}/${lang}`).not.toMatch(/[<&]/);
+      }
+    }
+  });
+
+  it("die App zeigt „Kurz gesagt“ in der Sprache der Fassung", () => {
     const luteal = artikel("lutealphase-was-passiert")!;
     expect(ansicht(luteal, "en").kurz).toMatch(/^The luteal phase is the second half/);
     const pmds = artikel("pmds-mehr-als-pms")!;
-    expect(ansicht(pmds, "en").kurz).toBeUndefined();
+    expect(ansicht(pmds, "en").kurz).toMatch(/^PMDD is a severe form/);
+    expect(ansicht(pmds, "es").kurz).toMatch(/^El TDPM/);
     expect(ansicht(pmds, "de").kurz).toBe(pmds.kurz);
   });
 

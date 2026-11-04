@@ -343,6 +343,8 @@ der Überschrift, in der App in der Karte „Kurz gesagt“ (statt des Leads) un
 
 - Neue Artikel brauchen ein `kurz`, sonst schlägt der Test fehl. Regel: nur
   Aussagen, die im Artikel mit Quelle stehen.
-- Englisch/Spanisch: bisher nur bei der Lutealphase (aus dem früheren Absatz
-  „In short“ / „En pocas palabras“). Fehlt `kurz` in einer Übersetzung, zeigt
-  die App den Lead, die Website keinen Kasten.
+- Englisch/Spanisch: Seit 04.11.2026 hat jede Übersetzung ein eigenes `kurz`
+  (Entwürfe: `seo/kurz-gesagt-entwuerfe-en-es.md`). Der Test verlangt es für jede
+  Übersetzung, ebenfalls mit 40–70 Wörtern. Bei der Lutealphase ist der frühere
+  Absatz „In short“ / „En pocas palabras“ um den Satz zu den Beschwerden ergänzt,
+  passend zur deutschen Fassung.
