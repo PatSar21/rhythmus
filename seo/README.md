@@ -332,3 +332,17 @@ Grundlage ist der Skill `seo-aeo` im Repo `PatSar21/cleandriver`
 - Google zeigt FAQ-Rich-Results seit 2023 nur noch für wenige autoritative
   Seiten (bitte in der aktuellen Google-Doku prüfen). Die Auszeichnung lohnt sich
   trotzdem, weil Antwortmaschinen Frage und Antwort direkt zuordnen können.
+
+## „Kurz gesagt“ (04.11.2026)
+
+Jeder deutsche Artikel hat in `src/content/wissen.json` ein Feld `kurz`: eine
+direkte Antwort mit 40–70 Wörtern. Sie steht auf der Website als Kasten unter
+der Überschrift, in der App in der Karte „Kurz gesagt“ (statt des Leads) und als
+`abstract` im JSON-LD. Entwürfe und Begründung je Artikel stehen in
+`seo/kurz-gesagt-entwuerfe.md`. `src/lib/wissen.test.ts` prüft Länge und Markup.
+
+- Neue Artikel brauchen ein `kurz`, sonst schlägt der Test fehl. Regel: nur
+  Aussagen, die im Artikel mit Quelle stehen.
+- Englisch/Spanisch: bisher nur bei der Lutealphase (aus dem früheren Absatz
+  „In short“ / „En pocas palabras“). Fehlt `kurz` in einer Übersetzung, zeigt
+  die App den Lead, die Website keinen Kasten.

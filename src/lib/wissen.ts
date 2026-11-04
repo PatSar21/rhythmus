@@ -21,6 +21,12 @@ export interface Fassung {
   title: string;
   description: string;
   lead: string;
+  /**
+   * Direkte Antwort in 40–70 Wörtern, steht als „Kurz gesagt“ über dem Artikel
+   * (App und Website) und als `abstract` in den strukturierten Daten. Fehlt sie,
+   * zeigt die App an dieser Stelle den Lead. Seit 04.11.2026.
+   */
+  kurz?: string;
   body: Block[];
   updated?: [string, string];
 }
@@ -95,7 +101,7 @@ export function ansicht(a: Artikel, lang: Language): ArtikelAnsicht {
   const { i18n, ...basis } = a;
   const f = lang === "de" ? undefined : i18n?.[lang];
   if (!f) return { ...basis, uebersetzt: lang === "de" };
-  return { ...basis, title: f.title, description: f.description, lead: f.lead, body: f.body, updated: f.updated, uebersetzt: true };
+  return { ...basis, title: f.title, description: f.description, lead: f.lead, kurz: f.kurz, body: f.body, updated: f.updated, uebersetzt: true };
 }
 
 /** Lesezeit in Minuten bei 200 Woertern pro Minute, mindestens 1. */

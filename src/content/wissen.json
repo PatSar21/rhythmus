@@ -566,6 +566,7 @@
    "meta_title": "Kostenlose Zyklus-App ohne Werbung: woran du sie erkennst",
    "description": "Die meisten Gratis-Zyklus-Apps verdienen an Werbung, Abos oder Daten. Wie diese Modelle funktionieren, wie du sie selbst prüfst und wie Rhythmus finanziert ist.",
    "lead": "Im Store ist fast jede Zyklus-App erst einmal gratis. Trotzdem stehen dahinter Firmen mit Angestellten, Servern und Geldgebern. Das Geld kommt also irgendwoher – und wo es herkommt, entscheidet mit, was aus deinen Eingaben wird.",
+   "kurz": "Fast jede Zyklus-App ist im Store gratis und verdient trotzdem Geld: mit Werbung, mit einer Bezahlschranke vor den nützlichen Funktionen, mit einem Abo nach der Testphase oder mit Daten. Bei Zyklusdaten wiegt das schwerer, denn es sind Gesundheitsdaten. Ob eine App Werbung, Abo oder ein Konto hat und wo deine Daten liegen, kannst du in fünf Minuten selbst prüfen.",
    "sources": [],
    "body": [
     [
@@ -936,6 +937,7 @@
    "meta_title": "Flo Premium & Clue Plus: Was ist gratis, was kostet extra?",
    "description": "Flo und Clue stehen als „Gratis“ im Store und verkaufen trotzdem ein Abo. Welche Funktionen frei sind und welche erst Premium freischaltet, nach den Angaben der Anbieter selbst.",
    "lead": "Flo und Clue sind die beiden bekanntesten Zyklus-Apps, und beide stehen im Store als „Gratis“. Beide verkaufen zusätzlich ein Abonnement. Wir haben nachgesehen, wo genau die Grenze verläuft – anhand dessen, was die Anbieter selbst auflisten.",
+   "kurz": "Bei Flo und Clue ist das Eintragen kostenlos: Periode, Symptome, Kalender und eine Vorhersage. Geld kostet vor allem die Auswertung der eigenen Daten, bei Flo „Zyklustrends“, bei Clue Datenvisualisierung und erweiterte Prognosen. Dazu kommen Inhalte und Partner-Funktionen. So listen es die Anbieter selbst auf, nachgesehen am 7. September 2026. Preise und Umfang können sich seitdem geändert haben.",
    "sources": [],
    "body": [
     [
@@ -1327,6 +1329,7 @@
    "meta_title": "Proteinbedarf für Frauen mit Krafttraining: die Zahlen",
    "description": "1,2 g? 2 g? Was die DGE für alle empfiehlt, was die Fachgesellschaft für Sporternährung für Trainierende nennt und womit Rhythmus rechnet.",
    "lead": "Kaum eine Zahl wird so oft und so unterschiedlich genannt wie der Proteinbedarf. Dabei gibt es dazu ein Positionspapier einer Fachgesellschaft – mit einer Spanne statt einer Zahl, und mit einer Einschränkung, die für Frauen besonders zählt.",
+   "kurz": "Für Menschen, die trainieren, nennt die Fachgesellschaft ISSN 1,4 bis 2,0 Gramm Protein pro Kilogramm Körpergewicht und Tag, bei 65 kg also 91 bis 130 g. Die Forschung dazu stammt überwiegend von Männern, die Spanne ist deshalb eine Orientierung. Mehr als das bringt für den Muskelaufbau keinen belegten Zusatznutzen. Bei Nierenerkrankungen, in der Schwangerschaft und Stillzeit gelten andere Werte.",
    "sources": [
     "jaeger2017",
     "sims2023",
@@ -1564,16 +1567,13 @@
    "meta_title": "Lutealphase: was sie ist, Dauer, Symptome und Ausfluss",
    "description": "Was ist die Lutealphase? Die Zeit vom Eisprung bis zur Periode, meist 12 bis 14 Tage. Typische Symptome, wie sich Ausfluss und Temperatur verändern und was als zu kurz gilt.",
    "lead": "Die Lutealphase ist die Zeit zwischen Eisprung und nächster Periode. Sie ist die Phase, über die am meisten geklagt wird – und zugleich die, auf der jede Zyklusvorhersage aufbaut, auch unsere.",
+   "kurz": "Die Lutealphase ist die zweite Hälfte des Zyklus. Sie beginnt nach dem Eisprung und endet mit dem ersten Tag der nächsten Periode. Im Schnitt dauert sie 12 bis 14 Tage, als normal gelten 10 bis 17. Progesteron steigt an; viele bemerken in dieser Zeit Brustspannen, Blähbauch, Stimmungsschwankungen oder mehr Appetit.",
    "sources": [
     "clevelandLuteal",
     "acogCycle",
     "hackney2025"
    ],
    "body": [
-    [
-     "p",
-     "<strong>Kurz gesagt:</strong> Die Lutealphase ist die zweite Hälfte des Zyklus. Sie beginnt nach dem Eisprung und endet mit dem ersten Tag der nächsten Periode. Im Schnitt dauert sie 12 bis 14 Tage, als normal gelten 10 bis 17."
-    ],
     [
      "h2",
      "Wann sie beginnt und wie lange sie dauert"
@@ -1676,11 +1676,8 @@
      "meta_title": "Luteal phase: what it is, symptoms, discharge and length",
      "description": "What is the luteal phase? The time from ovulation to your period, usually 12 to 14 days. Typical symptoms, how discharge and temperature change and what counts as too short.",
      "lead": "The luteal phase is the time between ovulation and your next period. It's the phase people complain about most – and at the same time the one every cycle prediction is built on, including ours.",
+     "kurz": "The luteal phase is the second half of the cycle. It starts after ovulation and ends on the first day of your next period. On average it lasts 12 to 14 days; 10 to 17 is considered normal.",
      "body": [
-      [
-       "p",
-       "<strong>In short:</strong> The luteal phase is the second half of the cycle. It starts after ovulation and ends on the first day of your next period. On average it lasts 12 to 14 days; 10 to 17 is considered normal."
-      ],
       [
        "h2",
        "When it starts and how long it lasts"
@@ -1786,11 +1783,8 @@
      "meta_title": "Fase lútea: qué es, síntomas, flujo y cuánto dura",
      "description": "¿Qué es la fase lútea? El tiempo entre la ovulación y la regla, normalmente de 12 a 14 días. Síntomas típicos, cómo cambian el flujo y la temperatura y cuándo se considera corta.",
      "lead": "La fase lútea es el tiempo entre la ovulación y la siguiente regla. Es la fase de la que más se habla con queja y, a la vez, aquella sobre la que se construye cualquier predicción del ciclo, también la nuestra.",
+     "kurz": "La fase lútea es la segunda mitad del ciclo. Empieza después de la ovulación y termina el primer día de la siguiente regla. De media dura de 12 a 14 días, y se considera normal de 10 a 17.",
      "body": [
-      [
-       "p",
-       "<strong>En pocas palabras:</strong> la fase lútea es la segunda mitad del ciclo. Empieza después de la ovulación y termina el primer día de la siguiente regla. De media dura de 12 a 14 días, y se considera normal de 10 a 17."
-      ],
       [
        "h2",
        "Cuándo empieza y cuánto dura"
@@ -1902,6 +1896,7 @@
    "meta_title": "Sport während der Periode: was geht und was du anpasst",
    "description": "Pausieren oder weitermachen? Was die Studienlage zur Leistung während der Blutung sagt, wie du sinnvoll anpasst und wann Schmerzen abgeklärt gehören.",
    "lead": "„Während der Periode soll man sich schonen“ steht in der einen Hälfte des Internets, „Sport hilft gegen Krämpfe“ in der anderen. Beides wird als Tatsache erzählt. Wir haben nachgesehen, was sich belegen lässt – und was du daraus für dich machen kannst.",
+   "kurz": "Ja. Es spricht nichts dagegen, während der Periode zu trainieren, und nichts dagegen, an einem Tag mit Krämpfen leichter zu machen. Studien finden für die Blutungstage allenfalls kleine, uneinheitliche Leistungsunterschiede, die Kraft bleibt weitgehend gleich. Entscheide nach dem Tag, nicht nach dem Kalender. Schmerzen, die dich regelmäßig aus dem Alltag werfen, gehören ärztlich abgeklärt.",
    "updated": [
     "2026-09-28",
     "September 2026"
@@ -2162,6 +2157,7 @@
    "meta_title": "Heißhunger & Fressattacken vor der Periode: woher sie kommen",
    "description": "Heißhunger und Fressattacken vor der Periode: wie viel mehr Frauen dann essen, wie lange es dauert, was PMS und Schlaf damit zu tun haben und was hilft. Mit Quellen.",
    "lead": "Es ist selten der Wunsch nach Brokkoli. In der Woche vor der Periode kippt der Appetit bei vielen ins Süße oder Salzige. Und weil das als Willensschwäche gilt, folgt am nächsten Tag das Gegensteuern. Genau da fängt das eigentliche Problem an.",
+   "kurz": "Der Heißhunger ist real. In der zweiten Zyklushälfte essen Frauen laut einer Meta-Analyse im Mittel rund 168 Kilokalorien mehr am Tag. Er beginnt meist ein bis zwei Wochen vor der Periode und lässt mit der Blutung nach. Zu wenig Essen tagsüber oder zu wenig Schlaf können ihn verstärken. Kalorien am nächsten Tag zu streichen baut den nächsten Heißhunger auf.",
    "sources": [
     "tucker2025",
     "millerPmd2026",
@@ -2550,6 +2546,7 @@
     "September 2026"
    ],
    "lead": "Kaum eine Behauptung wird im Fitnessbereich so selbstsicher wiederholt wie die, dass die Zyklusphase vorgibt, wie du trainieren sollst. Wir haben nachgesehen, was die Forschung bis 2026 dazu zeigt – und unsere eigene App danach umgebaut.",
+   "kurz": "Nach heutiger Studienlage ist das nicht nötig. In einer randomisierten Studie von 2026 bauten Frauen gleich viel Muskeln und Kraft auf, egal ob das Trainingsvolumen in der ersten oder der zweiten Zyklushälfte lag. Übersichtsarbeiten finden über den Zyklus keine oder nur kleine Leistungsunterschiede. Deutlicher hing die Leistung in einer Studie mit der Motivation am jeweiligen Tag zusammen.",
    "sources": [
     "dsouza2026",
     "munteanu2026",
@@ -2849,6 +2846,7 @@
    "meta_title": "Vor der Periode zugenommen? Wassereinlagerungen erklärt",
    "description": "Nimmt man vor der Periode zu? Messstudien finden im Schnitt höchstens ein halbes Kilo, und das ist Wasser. Wann es am höchsten ist und an welchem Tag sich das Wiegen lohnt.",
    "lead": "Du trainierst seit Wochen sauber und isst wie geplant. Dann steht rund um die Periode auf einmal ein Kilo mehr auf der Waage. Das ist der Moment, in dem erfahrungsgemäß die meisten aufhören. Dabei sagt die Zahl etwas anderes, als sie zu sagen scheint.",
+   "kurz": "Meist ist es Wasser, kein Fett. Um die Periode halten manche Frauen mehr Wasser zurück. Eine Studie fand im Schnitt knapp ein halbes Kilo Unterschied, drei andere gar keinen messbaren. Am leichtesten waren die Frauen etwa eine Woche nach Periodenbeginn. Wer vergleichen will, wiegt sich am besten immer am selben Zyklustag und schaut auf den Trend über mehrere Zyklen.",
    "sources": [
     "kanellakis2023",
     "rael2021",
@@ -3118,6 +3116,7 @@
    "meta_title": "Keine Periode durch Sport? Warum das ein Warnsignal ist",
    "description": "Periode bleibt aus bei viel Sport: Das wird oft als Zeichen guter Form missverstanden. Was relativer Energiemangel (RED-S) bedeutet, woran du ihn erkennst und wann du zur Ärztin gehst.",
    "lead": "„Seit ich richtig trainiere, habe ich meine Periode nicht mehr – läuft doch.“ Diesen Satz hört man erschreckend oft. Er beschreibt kein Zeichen guter Form, sondern eines der ersten Warnsignale dafür, dass der Körper zu wenig Energie bekommt.",
+   "kurz": "Nein. Bleibt die Periode beim Training aus, ist das kein Zeichen guter Form, sondern ein mögliches Warnsignal für Energiemangel (RED-S): Der Körper bekommt weniger Energie, als Training und Grundumsatz brauchen. Auf Dauer leiden Knochen, Immunsystem und der Trainingserfolg selbst. Bleibt die Periode drei Monate oder länger aus, gehört das in die gynäkologische Praxis. Der erste Schritt ist ein Schwangerschaftstest.",
    "sources": [
     "sims2023",
     "hackney2025",
@@ -3327,6 +3326,7 @@
    "meta_title": "Normale Zykluslänge und Eisprung berechnen: Was wirklich zählt",
    "description": "28 Tage und Eisprung an Tag 14 – das stimmt für die wenigsten. Was als normale Zykluslänge gilt, warum der Eisprung schwankt und wie man ihn sinnvoll schätzt.",
    "lead": "Fast jede Erklärung zum Zyklus beginnt mit 28 Tagen und einem Eisprung an Tag 14. Das ist ein Lehrbuchbeispiel, kein Durchschnitt, den man bei sich erwarten sollte – und es führt dazu, dass viele ihren eigenen Zyklus für unregelmäßig halten, obwohl er es nicht ist.",
+   "kurz": "Zyklen zwischen etwa 21 und 35 Tagen gelten als unauffällig, und Schwankungen von Monat zu Monat sind normal. Der Eisprung liegt nicht fest an Tag 14. Besser schätzt man ihn vom Beginn der nächsten Periode rückwärts, rund 12 bis 14 Tage davor. Bei einem 32-Tage-Zyklus liegt er also eher um Tag 18. Zur Verhütung taugt keine solche Rechnung.",
    "sources": [
     "sohda2017",
     "acogCycle",
@@ -3557,6 +3557,7 @@
    "meta_title": "Eisenmangel und Periode: Bleibt sie davon aus? Ferritin erklärt",
    "description": "Bleibt die Periode wegen Eisenmangel aus? Was der NHS als Ursachen nennt, warum es meist andersherum ist, welcher Blutwert zählt und warum Eisen nicht auf Verdacht.",
    "lead": "Müdigkeit, schlechtere Leistung, blasse Haut: Bei diesen Zeichen landet man schnell beim Eisenpräparat aus der Drogerie. Der erhöhte Bedarf ist real. Der Griff zur Dose auf Verdacht ist trotzdem die falsche Reihenfolge.",
+   "kurz": "Nicht auf Verdacht. Menstruierende Frauen und Sportlerinnen haben einen erhöhten Eisenbedarf, doch zuerst sollte das Ferritin gemessen werden, der Speicherwert. Ein normales Hämoglobin schließt einen Mangel nicht aus. Bei Sportlerinnen war die Ausdauerleistung in Studien unter einem Ferritin von 40 µg/l etwas schlechter. Die Dosis legt die Ärztin fest, denn zu viel Eisen ist nicht harmlos.",
    "sources": [
     "odsIron",
     "pasricha2021",
@@ -3887,6 +3888,7 @@
    "meta_title": "Kalorienbedarf für Frauen berechnen: Formel, Grenzen, Zyklus",
    "description": "Kalorienbedarf für Frauen berechnen: die Mifflin-St-Jeor-Formel Schritt für Schritt, ein Rechenbeispiel, wie genau sie ist und was der Zyklus am Bedarf ändert. Mit Quellen.",
    "lead": "Jede App wirft dir eine Kalorienzahl aus, und sie klingt sehr genau. Tatsächlich ist sie eine Schätzung mit spürbarer Streuung. Wer das weiß, geht anders mit ihr um.",
+   "kurz": "Sie ist eine Schätzung, keine Messung. Die gebräuchliche Formel von Mifflin und St Jeor gehört bei normalgewichtigen Frauen zu den genauesten. Schon die als annehmbar geltende Abweichung von ±10 Prozent sind im Rechenbeispiel aber rund 200 kcal beim Tagesbedarf. Nimm die Zahl als Ausgangspunkt und beobachte zwei bis drei Wochen. In der zweiten Zyklushälfte steigt der Ruheumsatz nur leicht.",
    "sources": [
     "mifflin1990",
     "amarogahete2019",
@@ -4130,6 +4132,7 @@
    "meta_title": "Snacks weglassen, 4–5 Stunden Pause? Was Studien zeigen",
    "description": "Brauchen Mahlzeiten Pausen dazwischen? Was der Darm zwischen zwei Mahlzeiten macht, was Studien zur Zahl der Mahlzeiten und zu Snacks finden und wann Fasten keine gute Idee ist. Mit Quellen.",
    "lead": "Drei Mahlzeiten und dazwischen nichts: Für manche ist das selbstverständlich, für andere undenkbar. Wir schlagen 4 bis 5 Stunden Pause zum Ausprobieren vor. Hier steht, was dafür spricht, was dagegen und was Studien tatsächlich zeigen.",
+   "kurz": "Belegt ist das nicht. Studien finden zwischen wenigen und vielen Mahlzeiten am Tag kaum Unterschiede bei Gewicht und Blutwerten, bei meist geringer Sicherheit. Bei Snacks hing in einer Beobachtungsstudie die Uhrzeit deutlicher mit den Blutwerten zusammen als die Häufigkeit. 4 bis 5 Stunden zwischen drei Mahlzeiten sind ein vernünftiger Ausgangspunkt, keine Regel. Bei gestörtem Essverhalten sind feste Pausen keine gute Idee.",
    "sources": [
     "deloose2012",
     "tack2021",
@@ -4412,6 +4415,7 @@
    "meta_title": "Endometriose: Anzeichen, Diagnose und die Leitlinie 2025",
    "description": "Etwa jede zehnte Frau hat Endometriose, bis zur Diagnose vergehen oft Jahre. Woran du sie erkennst und was die neue Leitlinie von 2025 ändert.",
    "lead": "Starke Regelschmerzen gelten vielen als normal, auch in Arztpraxen. Bei Endometriose ist genau das der Grund, warum die Diagnose oft Jahre dauert. Wir haben zusammengetragen, was bekannt ist und was sich 2025 an der Leitlinie geändert hat.",
+   "kurz": "Weil starke Regelschmerzen oft als normal gelten, auch in Arztpraxen. Laut WHO vergehen bis zur Diagnose im Schnitt 4 bis 12 Jahre. Betroffen ist etwa jede zehnte Frau im gebärfähigen Alter. Eine Operation ist für die Diagnose nicht mehr zwingend, Beschwerden und Ultraschall können reichen. Regelschmerzen, gegen die Schmerzmittel nicht helfen, solltest du ansprechen und nach Endometriose fragen.",
    "sources": [
     "whoEndometriose",
     "burghaus2026",
@@ -4660,6 +4664,7 @@
    "meta_title": "Starke Regelblutung: Anzeichen, Ursachen, wann zur Ärztin",
    "description": "Alle zwei Stunden wechseln, Gerinnsel, länger als sieben Tage: woran du eine zu starke Periode erkennst, was dahinterstecken kann und warum Eisen dabei eine Rolle spielt.",
    "lead": "Wie viel Blutung normal ist, lernen viele nie – und halten dann für normal, was es nicht ist. Dabei gibt es klare Anzeichen, und die Folgen reichen über die Periode hinaus.",
+   "kurz": "Laut NHS zum Beispiel, wenn du Binde oder Tampon alle ein bis zwei Stunden wechseln musst, zwei Produkte gleichzeitig brauchst, die Periode länger als sieben Tage dauert oder Gerinnsel größer als etwa 2,5 cm sind. Eine starke Blutung ist einer der Hauptgründe für Eisenmangel. Mögliche Ursachen sind etwa Gerinnungsstörungen, Myome oder Endometriose, und es gibt Behandlungen.",
    "sources": [
     "nhsHeavyPeriods",
     "munro2023",
@@ -4888,6 +4893,7 @@
    "meta_title": "PMDS: prämenstruelle dysphorische Störung erkennen",
    "description": "Bei einer kleinen Gruppe kippt die Stimmung vor der Periode so stark, dass der Alltag leidet. Was PMDS ist, wie sie festgestellt wird und was die Studienlage zur Behandlung sagt.",
    "lead": "Reizbar vor der Periode, das kennen viele. Bei einer kleineren Gruppe kippt die Stimmung in den Tagen davor so stark, dass Beziehungen, Arbeit und Alltag darunter leiden. Dafür gibt es einen Namen, eine Diagnose und Behandlung.",
+   "kurz": "PMDS ist eine schwere Form prämenstrueller Beschwerden. Die Stimmung kippt in den Tagen vor der Periode so stark, dass Alltag, Arbeit und Beziehungen leiden, und die Beschwerden beschränken sich auf diese Tage. Seit 2013 ist PMDS eine eigene Diagnose, bestätigt wird sie über ein Tagebuch über zwei Zyklen. Je nach Studienart sind etwa 1,6 bis 3,2 Prozent betroffen. Es gibt Behandlung.",
    "sources": [
     "reilly2024",
     "jespersen2024",
@@ -5093,6 +5099,7 @@
    "meta_title": "Perimenopause: Anzeichen, Dauer und warum Verhütung noch zählt",
    "description": "Die Wechseljahre beginnen nicht mit 50 über Nacht. Welche Anzeichen oft übersehen werden, wie lange die Beschwerden dauern und warum Verhütung noch ein Thema ist.",
    "lead": "Über die Wechseljahre wird geredet, als kämen sie mit 50 über Nacht. Tatsächlich zieht sich die Umstellung über Jahre – und viele Anzeichen ordnet man zunächst gar nicht zu.",
+   "kurz": "Die Periode verändert sich und wird unregelmäßiger. Dazu können Hitzewallungen, nächtliches Schwitzen, Schlafprobleme, Stimmungsschwankungen, Konzentrationsprobleme oder Scheidentrockenheit kommen. Die Menopause kommt meist zwischen 45 und 55, die Beschwerden halten oft sieben bis neun Jahre an. Schwanger werden ist noch möglich, Verhütung bleibt also ein Thema. Unter 45 mit solchen Beschwerden: ärztlich nachfragen.",
    "sources": [
     "nhsMenopause",
     "nhsMenopauseSymptome",
@@ -5343,6 +5350,7 @@
    "meta_title": "Inkontinenz beim Sport: Beckenboden und was nachweislich hilft",
    "description": "Ein paar Tropfen beim Springen oder Heben: Darüber spricht kaum jemand, auch viele Sportlerinnen nicht. Wie häufig das ist und welches Training nachweislich hilft.",
    "lead": "Beim Springen, Husten oder schweren Heben ein paar Tropfen – darüber reden die wenigsten, auch viele Sportlerinnen nicht. Dabei ist es häufig, und die erste Behandlung ist gut untersucht.",
+   "kurz": "Gezieltes Beckenbodentraining. Es gilt als erste Behandlung bei Harninkontinenz und kann sie nach Cochrane-Übersichten heilen oder bessern. Urinverlust beim Springen oder Heben ist auch bei jungen Sportlerinnen häufig. In einer großen Auswertung hing er mit der Trainingsmenge zusammen, nicht mit der Sportart. Sprich es in der frauenärztlichen Praxis an und frag nach angeleitetem Training.",
    "sources": [
     "dominguez2026",
     "dumoulin2018",
@@ -5500,6 +5508,7 @@
    "meta_title": "Schmerzen beim Sex: mögliche Ursachen und was nachweislich hilft",
    "description": "Viele schweigen darüber, aus Scham oder weil sie gehört haben, das sei halt so. Häufige Ursachen, von der Zeit nach der Geburt bis zur Endometriose, und was eine Studie zur Physiotherapie zeigt.",
    "lead": "Wer beim Sex Schmerzen hat, schweigt oft – aus Scham oder weil sie gehört hat, das sei eben so. Häufig ist es tatsächlich. Normal ist es deshalb nicht, und es gibt Ursachen, die sich behandeln lassen.",
+   "kurz": "Häufig, aber nicht normal. Mögliche Ursachen sind die Zeit nach einer Geburt, Endometriose, Trockenheit in den Wechseljahren, Infektionen, Vaginismus oder Schmerzen am Scheideneingang. Es gibt Ursachen, die sich behandeln lassen, bei Schmerzen am Scheideneingang etwa mit Physiotherapie. Wenn Sex wiederholt wehtut, ist das ein Grund für einen Termin in der frauenärztlichen Praxis.",
    "sources": [
     "banaei2021",
     "morin2021",
@@ -5631,6 +5640,7 @@
    "meta_title": "Herzinfarkt bei Frauen: Anzeichen erkennen, schneller handeln",
    "description": "Frauen kommen mit einem Herzinfarkt später in die Klinik als Männer. Welche Anzeichen Frauen häufiger haben und wann du sofort die 112 wählst.",
    "lead": "Frauen kommen mit einem Herzinfarkt später in die Klinik als Männer. Ein Grund: Viele erwarten den klassischen Brustschmerz und übersehen den Rest.",
+   "kurz": "Auch bei Frauen ist Brustschmerz das häufigste Anzeichen. Häufiger als Männer haben sie aber Schmerzen zwischen den Schulterblättern, Übelkeit oder Erbrechen und Atemnot. Frauen holen im Schnitt später Hilfe. Halten Schmerzen, Druck oder Enge in der Brust länger als fünf Minuten an oder kommen Beschwerden in Ruhe: sofort 112 wählen.",
    "sources": [
     "vanoosterhout2020",
     "hu2026",
@@ -5823,6 +5833,7 @@
    "meta_title": "Eisenmangel ohne Blutarmut: Ferritin, Ursachen, Behandlung",
    "description": "„Blutbild unauffällig“ – und trotzdem leere Eisenspeicher. Warum das bei Frauen oft vorkommt, welcher Wert es zeigt und was die Studien zur Behandlung sagen.",
    "lead": "„Blutbild ist unauffällig“ – und trotzdem sind die Eisenspeicher leer. Das kommt vor, weil der rote Blutfarbstoff erst spät sinkt. Warum das bei Frauen besonders oft passiert und welcher Wert es zeigt.",
+   "kurz": "Ja. Der Körper leert zuerst seine Eisenspeicher, das Hämoglobin im Blutbild sinkt erst spät. Den Speicher zeigt das Ferritin. Ab welchem Wert ein Mangel beginnt, ist umstritten, eine Studie sah erste Zeichen unter etwa 50 µg/l. Häufigste Ursache bei Frauen ist die Periode, besonders eine starke. Behandelt wird nach Befund, die Dosis legt die Ärztin fest.",
    "updated": [
     "2026-09-28",
     "September 2026"
@@ -6007,6 +6018,7 @@
     "Oktober 2026"
    ],
    "lead": "In Rhythmus steht über vielen Absätzen ein kleines Etikett. Hier erklären wir, was es bedeutet, nach welchen Regeln wir Quellen auswählen und was diese Regeln nicht leisten.",
+   "kurz": "Wir suchen zuerst Übersichtsarbeiten, Leitlinien und neuere randomisierte Studien und prüfen jede Aussage an der Studie selbst, nicht an Berichten darüber. In der App trägt jeder einstufbare Absatz eine von drei Stufen: belegt, kleiner Effekt oder nicht belegt. Wir achten auf Studientyp, Teilnehmerzahl, die Bestimmung der Zyklusphase und Übereinstimmung. Eine unabhängige fachliche Durchsicht steht noch aus.",
    "sources": [
     "button2013",
     "dora",
@@ -6367,6 +6379,7 @@
    "meta_title": "Postmenopause: Was nach der letzten Periode kommt",
    "description": "Ab wann man von Menopause spricht, was danach weitergeht und welche Blutung immer abgeklärt werden sollte. Mit Quellen von WHO und NHS.",
    "lead": "Die Menopause ist kein Zeitraum, sondern ein Zeitpunkt: die letzte Periode. Erkennen lässt er sich erst im Rückblick. Was danach kommt, nennt man Postmenopause, und sie dauert den Rest des Lebens.",
+   "kurz": "Die Menopause ist die letzte Periode. Sie gilt als eingetreten, wenn zwölf Monate in Folge keine Periode kam und es dafür keinen anderen Grund gibt, meist zwischen 45 und 55. Danach beginnt die Postmenopause. Hitzewallungen lassen bei vielen nach, Knochen, Herz und Scheide brauchen mehr Aufmerksamkeit. Jede Blutung nach zwölf Monaten ohne Periode gehört ärztlich abgeklärt.",
    "sources": [
     "whoMenopause",
     "nhsPostmenopausalBleeding",
@@ -6585,6 +6598,7 @@
    "meta_title": "Hormontherapie Wechseljahre: Nutzen, Risiken, Stand 2026",
    "description": "Für wen der Nutzen einer Hormontherapie meist überwiegt, wie groß das Brustkrebsrisiko ist und warum Pflaster anders wirken als Tabletten.",
    "lead": "Kaum ein Thema der Frauengesundheit hat so viel Hin und Her erlebt. Nach Jahren der Verunsicherung sind sich die großen Fachgesellschaften heute weitgehend einig, ohne dass die Risiken verschwunden wären.",
+   "kurz": "Für Frauen unter 60 oder innerhalb von zehn Jahren nach der Menopause ohne Gegenanzeigen überwiegt bei belastenden Hitzewallungen meist der Nutzen, so die North American Menopause Society. Hormontherapie ist die wirksamste Behandlung dagegen. Kombinierte Präparate erhöhen das Brustkrebsrisiko leicht, Tabletten das Thromboserisiko, Pflaster und Gele laut NHS nicht. Die Entscheidung triffst du gemeinsam mit deiner Ärztin.",
    "sources": [
     "nams2022",
     "nhsHrtRisiken",
@@ -6777,6 +6791,7 @@
    "meta_title": "Hitzewallungen ohne Hormone: Was laut Studien hilft",
    "description": "Verhaltenstherapie, Hypnose, Medikamente: was die Menopause Society empfiehlt. Und warum Sport, Soja und Pflanzenpräparate gegen Hitzewallungen nicht dazugehören.",
    "lead": "Nicht jede Frau kann oder will Hormone nehmen. Die North American Menopause Society hat 2023 durchgesehen, was dann gegen Hitzewallungen hilft. Manches Ergebnis überrascht.",
+   "kurz": "Gut belegt sind laut North American Menopause Society (2023) kognitive Verhaltenstherapie, klinische Hypnose und einige verschreibungspflichtige Medikamente wie bestimmte Antidepressiva, Gabapentin und Fezolinetant. Pflanzliche Mittel, Soja, Akupunktur, Yoga oder Sport verringern Hitzewallungen nach heutiger Studienlage nicht verlässlich. Bewegung lohnt sich trotzdem, für Knochen, Kraft und Herz.",
    "sources": [
     "nams2023",
     "nhsMenopauseSelbsthilfe",
@@ -6965,6 +6980,7 @@
    "meta_title": "Scheidentrockenheit Wechseljahre: Ursachen und Behandlung",
    "description": "Trockenheit, Brennen, Schmerzen beim Sex, häufigere Blasenentzündungen: Warum das nach der Menopause oft bleibt und was laut Studien hilft.",
    "lead": "Hitzewallungen kennt jede, über Scheidentrockenheit spricht kaum jemand. Dabei geht sie anders als die Hitzewallungen meist nicht von selbst vorbei.",
+   "kurz": "Zuerst Gleitmittel auf Wasserbasis und regelmäßig angewendete Feuchtigkeitscremes für die Scheide, dazu parfümfreie Waschprodukte. Reicht das nicht, kommt niedrig dosiertes Östrogen direkt in der Scheide infrage, als ärztliche Entscheidung. Anders als Hitzewallungen geht die Trockenheit meist nicht von selbst vorbei. Je nach Studie haben 13 bis 87 Prozent der Frauen nach der Menopause solche Beschwerden.",
    "sources": [
     "mili2021",
     "danan2024",
@@ -7157,6 +7173,7 @@
    "meta_title": "Frühe Menopause und vorzeitige Ovarialinsuffizienz (POI)",
    "description": "Vorzeitige Ovarialinsuffizienz ist häufiger als gedacht. Woran man sie erkennt, warum fehlende Hormone ersetzt werden sollten und was das für Kinderwunsch bedeutet.",
    "lead": "Die meisten Frauen kommen zwischen 45 und 55 in die Menopause. Bei manchen hört die Periode viel früher auf, und das ist mehr als nur eine Frage des Zeitpunkts.",
+   "kurz": "Von früher Menopause spricht man, wenn die Periode vor 45 aufhört, von vorzeitiger vor 40, fachlich POI. Die vorzeitige Form betrifft laut internationaler Leitlinie von 2024 etwa 3,5 Prozent der Frauen. Weil dann Knochen und Herz stärker gefährdet sind, rät der NHS, die fehlenden Hormone zu ersetzen. Bist du unter 45 und deine Periode bleibt aus, sprich mit deiner Frauenärztin.",
    "sources": [
     "panay2024",
     "nhsEarlyMenopause",
@@ -7336,6 +7353,7 @@
    "meta_title": "Osteoporose nach der Menopause: was Training bewirkt",
    "description": "Warum Frauen in den ersten Jahren nach der Menopause schnell Knochen verlieren, was Bewegung dagegen ausrichtet und warum Krafttraining mit 60 genauso wirkt wie mit 30.",
    "lead": "In den ersten Jahren nach der Menopause verlieren Frauen besonders schnell Knochenmasse. Bewegung hält dagegen, nicht spektakulär, aber messbar. Und Muskeln wachsen in jedem Alter.",
+   "kurz": "Ja, messbar, aber in kleinem Umfang. In den ersten Jahren nach der Menopause verlieren Frauen rasch Knochendichte. Training verbessert sie laut einer Meta-Analyse von 2025 leicht, am besten Kraft- und Ausdauertraining zusammen. Muskeln und Kraft wachsen nach der Menopause genauso gut wie davor. Dazu gehören genug Eiweiß, Calcium und Vitamin D.",
    "sources": [
     "nhsOsteoporose",
     "nams2021",

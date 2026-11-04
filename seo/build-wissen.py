@@ -364,6 +364,8 @@ def article_jsonld(art: dict, lang_tag: str = "de-DE", canonical: str = "") -> s
     }
     if art.get("updated"):
         data["dateModified"] = art["updated"][0]
+    if art.get("kurz"):
+        data["abstract"] = html.unescape(re.sub(r"<[^>]+>", "", art["kurz"]))
     zitate = []
     for sid in art.get("sources") or []:
         if sid in SOURCES:
@@ -381,10 +383,34 @@ def article_jsonld(art: dict, lang_tag: str = "de-DE", canonical: str = "") -> s
     return f'<script type="application/ld+json">{roh}</script>'
 
 
+KURZ_LABEL = {"de": "Kurz gesagt", "en": "In short", "es": "En pocas palabras"}
+
+KURZ_CSS = """
+.kurz{margin-top:22px;background:var(--card);border:1px solid var(--line);border-left:4px solid var(--coral);
+      border-radius:14px;padding:16px 20px}
+.kurz-h{font-size:12.5px;font-weight:700;letter-spacing:.6px;text-transform:uppercase;color:var(--coral)}
+.kurz p{margin-top:6px;font-size:16.5px;line-height:1.6;font-weight:500}
+"""
+
+
+def kurz_box(text: str | None, lang: str) -> str:
+    """„Kurz gesagt“ direkt unter der Ueberschrift (seit 04.11.2026).
+
+    Antwortmaschinen zitieren am liebsten eine direkte Antwort am Seitenanfang.
+    Der Text steht in wissen.json im Feld `kurz` und wurde wie der Artikel geprueft;
+    Entwuerfe und Begruendung: seo/kurz-gesagt-entwuerfe.md.
+    """
+    if not text:
+        return ""
+    return (f'<div class="kurz" role="note"><div class="kurz-h">{KURZ_LABEL[lang]}</div>'
+            f'<p>{text}</p></div>')
+
+
 def build_article(art: dict) -> None:
     content = (
         '<div class="kicker">Wissen' + (" · Von euch gefragt" if art.get("gefragt") else "") + '</div>'
         f'<h1>{art["title"]}</h1>'
+        + kurz_box(art.get("kurz"), "de") +
         f'<p class="lead">{art["lead"]}</p>'
         + (f'<p class="stand">Aktualisiert: {art["updated"][1]}</p>' if art.get("updated") else "")
         + sprachzeile(art, "de")
@@ -405,7 +431,7 @@ def build_article(art: dict) -> None:
         og_title=esc(art["title"]),
         og_type="article",
         site=SITE,
-        css=CSS,
+        css=CSS + KURZ_CSS,
         jsonld=article_jsonld(art),
         content=content,
     )
@@ -613,6 +639,7 @@ def build_article_i18n(art: dict, lang: str) -> None:
     content = (
         f'<div class="kicker">{L["kicker"]}' + (f' · {L["gefragt"]}' if art.get("gefragt") else "") + '</div>'
         f'<h1>{f["title"]}</h1>'
+        + kurz_box(f.get("kurz"), lang) +
         f'<p class="lead">{f["lead"]}</p>'
         + (f'<p class="stand">{L["updated"]} {f["updated"][1]}</p>' if f.get("updated") else "")
         + sprachzeile(art, lang)
@@ -625,12 +652,13 @@ def build_article_i18n(art: dict, lang: str) -> None:
     )
     canonical = f"{SITE}{L['base']}{f['slug']}/"
     jsonld = article_jsonld(
-        {**art, "title": f["title"], "description": f["description"], "updated": f.get("updated")},
+        {**art, "title": f["title"], "description": f["description"], "updated": f.get("updated"),
+         "kurz": f.get("kurz")},
         lang_tag=L["html"], canonical=canonical,
     )
     page = shell_fuer(lang).format(
         meta_title=esc(f["meta_title"]), description=esc(f["description"]), canonical=canonical,
-        og_title=esc(f["title"]), og_type="article", site=SITE, css=CSS, jsonld=jsonld, content=content,
+        og_title=esc(f["title"]), og_type="article", site=SITE, css=CSS + KURZ_CSS, jsonld=jsonld, content=content,
     )
     page = page.replace(f'<link rel="canonical" href="{canonical}">', f'<link rel="canonical" href="{canonical}">\n{alternates(art)}')
     ordner = L["out"] / f["slug"]

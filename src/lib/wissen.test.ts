@@ -38,6 +38,26 @@ describe("Wissensbereich", () => {
     expect(artikel("endometriose-symptome-diagnose")?.thema).toBe("koerper");
   });
 
+  it("jeder deutsche Artikel hat ein „Kurz gesagt“ mit 40 bis 70 Wörtern, ohne Markup", () => {
+    // Antwortmaschinen zitieren diesen Kasten oft allein; zu lang wird er
+    // abgeschnitten, zu kurz beantwortet er die Frage nicht (seo/kurz-gesagt-entwuerfe.md).
+    for (const a of ARTIKEL) {
+      expect(a.kurz, a.slug).toBeDefined();
+      const woerter = a.kurz!.trim().split(/\s+/).length;
+      expect(woerter, a.slug).toBeGreaterThanOrEqual(40);
+      expect(woerter, a.slug).toBeLessThanOrEqual(70);
+      expect(a.kurz, a.slug).not.toMatch(/[<&]/);
+    }
+  });
+
+  it("die App zeigt „Kurz gesagt“ in der Sprache der Fassung, sonst den Lead", () => {
+    const luteal = artikel("lutealphase-was-passiert")!;
+    expect(ansicht(luteal, "en").kurz).toMatch(/^The luteal phase is the second half/);
+    const pmds = artikel("pmds-mehr-als-pms")!;
+    expect(ansicht(pmds, "en").kurz).toBeUndefined();
+    expect(ansicht(pmds, "de").kurz).toBe(pmds.kurz);
+  });
+
   it("der PMDS-Artikel nennt die Krisennummern gleich am Anfang", () => {
     const pmds = artikel("pmds-mehr-als-pms")!;
     expect(pmds.body[0][0]).toBe("warn");

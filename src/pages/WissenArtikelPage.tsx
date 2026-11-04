@@ -75,9 +75,10 @@ export default function WissenArtikelPage() {
       {!a.uebersetzt && NUR_DEUTSCH[lang] && <div className="infobox" style={{ marginTop: 0, marginBottom: 14 }}>{NUR_DEUTSCH[lang]}</div>}
       <div className="card kurz-gesagt">
         <div className="card-h">{t("Kurz gesagt", lang)}</div>
-        <p>{a.lead}</p>
+        <p>{a.kurz ?? a.lead}</p>
       </div>
       <div className="card artikel" onClick={klick}>
+        {a.kurz && <p>{a.lead}</p>}
         {a.body.map((b, i) => {
           if (b[0] === "h2") return <h2 key={i} dangerouslySetInnerHTML={{ __html: b[1] }} />;
           if (b[0] === "warn") return <div key={i} className="infobox warn" dangerouslySetInnerHTML={{ __html: b[1] }} />;

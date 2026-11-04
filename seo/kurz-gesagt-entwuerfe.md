@@ -1,6 +1,6 @@
 # „Kurz gesagt“: Entwürfe zum Gegenlesen
 
-**Stand:** 04.11.2026 · **Status:** Entwurf, nicht veröffentlicht · **Sprache:** Deutsch (EN/ES erst nach Freigabe)
+**Stand:** 04.11.2026 · **Status:** freigegeben und eingebaut (Feld `kurz` in `src/content/wissen.json`) · **Sprache:** Deutsch (EN/ES erst nach Freigabe)
 
 ## Wozu
 
