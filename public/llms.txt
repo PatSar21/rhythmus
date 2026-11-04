@@ -15,6 +15,7 @@
 - [Zyklus-App ohne Konto](https://rhythmus.app/zyklus-app-ohne-konto/): wie Rhythmus ohne Konto und Cloud funktioniert
 - [Eisprung berechnen](https://rhythmus.app/eisprung-berechnen/): kostenloser Rechner
 - [Periode berechnen](https://rhythmus.app/periode-berechnen/): kostenloser Rechner
+- [Häufige Fragen](https://rhythmus.app/haeufige-fragen/): Vorhersage, Kalorienziel, Daten, Kosten (auch auf [Englisch](https://rhythmus.app/en/faq/) und [Spanisch](https://rhythmus.app/es/preguntas-frecuentes/))
 
 ## Wissen (Deutsch)
 

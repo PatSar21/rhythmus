@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Frequently asked questions about the Rhythmus cycle app</title>
+<meta name="description" content="Answers about Rhythmus: how reliable is the ovulation estimate, where does the calorie target come from, what happens to my data, is the app free? With sources.">
+<link rel="canonical" href="https://rhythmus.app/en/faq/">
+<link rel="alternate" hreflang="de" href="https://rhythmus.app/haeufige-fragen/">
+<link rel="alternate" hreflang="en" href="https://rhythmus.app/en/faq/">
+<link rel="alternate" hreflang="es" href="https://rhythmus.app/es/preguntas-frecuentes/">
+<link rel="alternate" hreflang="x-default" href="https://rhythmus.app/haeufige-fragen/">
+<meta name="theme-color" content="#faf3ec">
+<link rel="icon" type="image/png" href="/favicon.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="stylesheet" href="/fonts/fonts.css">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Rhythmus">
+<meta property="og:locale" content="en_GB">
+<meta property="og:url" content="https://rhythmus.app/en/faq/">
+<meta property="og:title" content="Frequently asked questions about the Rhythmus cycle app">
+<meta property="og:description" content="Answers about Rhythmus: how reliable is the ovulation estimate, where does the calorie target come from, what happens to my data, is the app free? With sources.">
+<meta property="og:image" content="https://rhythmus.app/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Frequently asked questions about the Rhythmus cycle app">
+<meta name="twitter:description" content="Answers about Rhythmus: how reliable is the ovulation estimate, where does the calorie target come from, what happens to my data, is the app free? With sources.">
+<meta name="twitter:image" content="https://rhythmus.app/og-image.png">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+/* Seit dem 30.09.2026 im Stil der Startseite (.lp in src/index.css): gleiche
+   Farben, Poppins 700, Pillen-Knoepfe mit Verlauf, dunkle Fusszeile. Die
+   Variablennamen sind geblieben, damit MYTHEN_CSS & Co. weiter greifen. Die
+   Startseite ist nur hell, deshalb gibt es hier keinen Dunkelmodus mehr. */
+:root{
+  --bg:#faf3ec; --card:#fff; --ink:#3d2b52; --soft:#6a5a7c;
+  --coral:#c8405f; --orange:#d9603f; --blue:#1a6fc0; --purple:#5e4d72;
+  --line:rgba(61,43,82,.12); --warnbg:rgba(217,96,63,.09);
+  --grad:linear-gradient(135deg,#c8405f,#d9603f);
+  color-scheme:light;
+}
+html{-webkit-text-size-adjust:100%}
+body{background:var(--bg);color:var(--ink);font-family:Poppins,-apple-system,BlinkMacSystemFont,
+     "Segoe UI",sans-serif;line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+.wrap{max-width:720px;margin:0 auto;padding:0 24px}
+.wide{max-width:1100px;margin:0 auto;padding:0 24px}
+.topbar{background:var(--ink);color:#fff;text-align:center;font-size:13px;font-weight:600;
+        padding:9px 24px;letter-spacing:.2px}
+header{position:sticky;top:0;z-index:50;background:rgba(250,243,236,.92);
+       -webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);
+       border-bottom:1px solid rgba(61,43,82,.08)}
+header .wide{display:flex;align-items:center;justify-content:space-between;gap:16px;
+             padding-top:14px;padding-bottom:14px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink)}
+.brand img{height:40px;width:auto}
+.brand span{font-weight:700;font-size:22px}
+.nav-links{display:flex;gap:26px;list-style:none}
+.nav-links a{color:var(--ink);text-decoration:none;font-weight:600;font-size:14.5px;white-space:nowrap}
+.nav-links a:hover,.nav-links a[aria-current]{color:var(--coral)}
+.cta{display:inline-block;background:var(--grad);color:#fff;text-decoration:none;
+     font-weight:700;font-size:14px;padding:10px 22px;border-radius:100px;white-space:nowrap}
+main{padding:48px 0 8px}
+.kicker{display:inline-block;background:rgba(94,77,114,.12);color:var(--purple);
+        font-size:13px;font-weight:700;letter-spacing:.5px;padding:6px 16px;
+        border-radius:100px;margin-bottom:16px}
+h1,h2,h3,h4{font-weight:700}
+h1{font-size:clamp(28px,5.2vw,42px);line-height:1.15;letter-spacing:-.4px}
+.lead{margin-top:18px;font-size:17.5px;color:var(--soft);line-height:1.6}
+.stand{margin-top:8px;font-size:13px;color:var(--soft)}
+article h2{font-size:22px;margin-top:40px;letter-spacing:-.2px}
+article p{margin-top:15px;font-size:16.5px}
+article ul{margin-top:15px;padding-left:20px}
+article li{margin-top:9px;font-size:16.5px}
+article strong{font-weight:600}
+.warn{margin-top:22px;background:var(--warnbg);border-left:3px solid var(--orange);
+      border-radius:0 14px 14px 0;padding:15px 18px;font-size:15.5px}
+.sources{margin-top:46px;border-top:1px solid var(--line);padding-top:26px}
+.sources h2{font-size:13px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;
+            color:var(--soft);margin:0}
+.sources ol{margin-top:14px;padding-left:19px}
+.sources li{margin-top:12px;font-size:13.5px;line-height:1.55;color:var(--soft)}
+.sources a{color:var(--purple)}
+.box{margin-top:40px;background:#fff;border:1px solid var(--line);border-radius:20px;
+     padding:26px 28px;box-shadow:0 4px 16px rgba(61,43,82,.06)}
+.box h2{margin:0;font-size:20px}
+.box p{margin-top:10px;font-size:15.5px;color:var(--soft)}
+.box .cta{margin-top:18px}
+.cards{margin-top:34px;display:grid;gap:16px}
+.card{display:block;background:#fff;border:1px solid rgba(61,43,82,.1);border-radius:20px;
+      padding:24px 26px;text-decoration:none;color:inherit;
+      transition:transform .15s ease,box-shadow .15s ease}
+.card:hover{transform:translateY(-2px);box-shadow:0 10px 28px rgba(61,43,82,.1)}
+.card h2{font-size:19px;line-height:1.3}
+.card p{margin-top:9px;font-size:15px;color:var(--soft)}
+.card .more{margin-top:14px;font-size:15px;font-weight:600;color:var(--coral)}
+.back{display:inline-block;margin-top:44px;font-size:14.5px;font-weight:600;
+      color:var(--coral);text-decoration:none}
+footer{margin-top:64px;background:var(--ink);color:rgba(255,255,255,.6);padding:48px 0 28px}
+.foot-grid{display:flex;justify-content:space-between;align-items:flex-start;
+           flex-wrap:wrap;gap:24px;margin-bottom:32px}
+.foot-logo{display:flex;align-items:center;gap:10px;color:#fff;font-weight:700;font-size:18px}
+.foot-logo img{height:32px;width:auto}
+.foot-cols{display:flex;gap:40px;flex-wrap:wrap}
+.foot-col h4{color:#fff;font-size:13px;margin-bottom:14px;text-transform:uppercase;
+             letter-spacing:.5px}
+.foot-col a{display:block;color:rgba(255,255,255,.6);text-decoration:none;font-size:14px;
+            margin-bottom:10px}
+.foot-col a:hover{color:#fff}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.1);padding-top:24px;font-size:13px;
+             text-align:center;line-height:1.55}
+.foot-bottom p+p{margin-top:6px}
+a{color:var(--coral)}
+@media (max-width:900px){
+  header .wide{flex-wrap:wrap;row-gap:10px}
+  .nav-links{order:3;width:100%;overflow-x:auto;gap:20px;padding-bottom:2px;scrollbar-width:none}
+  .nav-links::-webkit-scrollbar{display:none}
+}
+@media (max-width:640px){
+  .topbar{font-size:12px;padding:8px 16px}
+  header .wide{padding-left:16px;padding-right:16px;padding-top:12px;padding-bottom:12px}
+  .brand img{height:32px}
+  .brand span{font-size:18px}
+  .cta{padding:9px 18px}
+  main{padding-top:36px}
+  .foot-cols{gap:28px}
+}
+
+.faq h2{font-size:20px}
+.faq details{background:var(--card);border:1px solid var(--line);border-radius:16px;
+             padding:16px 20px;margin-top:14px}
+.faq summary{font-weight:700;font-size:16.5px;cursor:pointer;list-style-position:outside}
+.faq details p{margin-top:12px;font-size:16px}
+.how h3{font-size:17px;margin-top:22px}
+.how p{margin-top:8px;font-size:16px}
+</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","url":"https://rhythmus.app/en/faq/","inLanguage":"en","isPartOf":{"@type":"WebSite","@id":"https://rhythmus.app/#website","name":"Rhythmus","url":"https://rhythmus.app"},"publisher":{"@type":"Organization","@id":"https://rhythmus.app/#organization","name":"Rhythmus","url":"https://rhythmus.app"},"mainEntity":[{"@type":"Question","name":"Why does Rhythmus show cycle phases but no training rules?","acceptedAnswer":{"@type":"Answer","text":"Hormones change over the cycle, and many women notice differences in energy, mood or appetite. Whether that leads to rules for everyone is another question – and for training, current research says no (see the next question). So for each phase Rhythmus describes what is known, each time with a rating and a source. What keeps coming back for you personally is shown under “Your pattern” in History once enough cycles are logged. The gentler alternative on low-energy days follows your own check-in, not the phase."}},{"@type":"Question","name":"Is my performance really worse in certain phases?","acceptedAnswer":{"@type":"Answer","text":"On average, hardly. A 2026 randomised trial (D'Souza et al.) compared over three cycles whether it is better to train a lot in the follicular phase and little in the luteal phase: muscle growth and strength increased equally in every version. Another 2026 study (Munteanu et al.) found that cycle phase had little effect on training performance, while motivation on the day did. Reviews that measured hormone levels (Schlie et al. 2025; Britton & Duncan 2026) find small, inconsistent effects in the first days of the period and, in some studies, slightly better coordination around ovulation, with a medium to high risk of bias. That's why Rhythmus gives no training instructions per phase."}},{"@type":"Question","name":"How reliable is the phase and ovulation prediction?","acceptedAnswer":{"@type":"Answer","text":"Rhythmus uses the widely used calendar method: ovulation is anchored 14 days before the next expected period, because the luteal phase (the time between ovulation and the period) is experientially far more constant across cycles than the time before it. This is the same basis other cycle apps use. Worth knowing: this is a calculation, not a measurement, and it is not suitable for contraception. A long-term study from Heidelberg (Malliou-Becher et al. 2026, 1,051 women over twelve cycles each) found that within a year, ovulation shifted by a week or more in over half of the women, and by at least four days in 96%. The more of your own period data you enter, the better the calculation fits your history – but it can never be more precise than that natural variation. With hormonal contraception, an irregular cycle or during perimenopause, the prediction is inherently less reliable."}},{"@type":"Question","name":"Where does my calorie target come from?","acceptedAnswer":{"@type":"Answer","text":"From the Mifflin-St Jeor equation — one of the best-studied estimation formulas for basal metabolic rate, and on average the most accurate in validation studies of healthy adults. The basal rate is scaled by your activity factor (from training days and intensity) and adjusted slightly according to your target weight. Like every formula this is an estimate, not a measurement — with pronounced over- or underweight or particular health conditions, the deviation can be larger."}},{"@type":"Question","name":"Why is only protein given as an individual macronutrient, not carbohydrates or fat?","acceptedAnswer":{"@type":"Answer","text":"Because protein is the nutrient where \"just watch the calories\" most easily falls short. Since version 1.6, Rhythmus uses the reference values of the German Nutrition Society (DGE): 0.8 g per kilogram of body weight, 1.0 g from age 65; with a BMI above 25, it uses the weight that corresponds to a BMI of 25. According to the DGE, recreational exercise doesn't require a higher intake. For regular strength training, the ISSN sports nutrition society puts the need at 1.4 to 2.0 g per kg – that range is shown as a note under the target. Previously Rhythmus used values for competitive athletes (1.7–2.0 g/kg) as the target for everyone. Carbohydrates and fat are not prescribed separately; the recipe ideas are scaled to your calorie target."}},{"@type":"Question","name":"What is the Blueprint-inspired supplement stack about?","acceptedAnswer":{"@type":"Answer","text":"The selection follows the Blueprint protocol by Bryan Johnson — the original founding idea behind Rhythmus — and carries its approach of longevity-oriented supplementation into this app. Rhythmus names no brand, links to no retailer and sells nothing; all you see are active ingredients and amounts. Only what you adopt yourself ends up on your list. Which preparation you take, and where you buy it, is your decision. The amounts are not independently lab-tested — always check the label of your own product before taking anything."}},{"@type":"Question","name":"Is what Rhythmus suggests medical advice?","acceptedAnswer":{"@type":"Answer","text":"No. All information on training, nutrition, calorie and protein targets and supplements is general orientation based on publicly available research — not individual medical, dietary or sports-science advice. With existing conditions, pregnancy, plans to conceive, menopausal symptoms, or before taking new supplements, always discuss it with a doctor, ideally with blood work."}},{"@type":"Question","name":"What happens to my data?","acceptedAnswer":{"@type":"Answer","text":"Your data is private and visible only to you — there is no tracking and no analytics software. Details are in the privacy policy."}},{"@type":"Question","name":"Is Rhythmus free?","acceptedAnswer":{"@type":"Answer","text":"Yes, entirely. Rhythmus is a non-commercial passion project with no payment model and no advertising."}}]}</script>
+</head>
+<body>
+<div class="topbar">This is a passion project, not for sale, and completely free.</div>
+<header><div class="wide">
+  <a class="brand" href="/"><img src="/logo-mark.png" alt=""><span>rhythmus</span></a>
+  <ul class="nav-links"><li><a href="/en/knowledge/">Knowledge</a></li><li><a href="/eisprung-berechnen/">Ovulation calculator</a></li><li><a href="/periode-berechnen/">Period calculator</a></li><li><a href="/zyklus-app-ohne-konto/">No account</a></li><li><a href="/hilfe">Help &amp; FAQ</a></li></ul>
+  <a class="cta" href="/">Open app</a>
+</div></header>
+<main><div class="wrap">
+<div class="kicker">Help</div><h1>Frequently asked questions</h1><p class="lead">How Rhythmus works, why it is built the way it is, and what research it rests on.</p><section class="faq"><details open><summary>Why does Rhythmus show cycle phases but no training rules?</summary><p>Hormones change over the cycle, and many women notice differences in energy, mood or appetite. Whether that leads to rules for everyone is another question – and for training, current research says no (see the next question). So for each phase Rhythmus describes what is known, each time with a rating and a source. What keeps coming back for you personally is shown under “Your pattern” in History once enough cycles are logged. The gentler alternative on low-energy days follows your own check-in, not the phase.</p></details><details open><summary>Is my performance really worse in certain phases?</summary><p>On average, hardly. A 2026 randomised trial (D&#x27;Souza et al.) compared over three cycles whether it is better to train a lot in the follicular phase and little in the luteal phase: muscle growth and strength increased equally in every version. Another 2026 study (Munteanu et al.) found that cycle phase had little effect on training performance, while motivation on the day did. Reviews that measured hormone levels (Schlie et al. 2025; Britton &amp; Duncan 2026) find small, inconsistent effects in the first days of the period and, in some studies, slightly better coordination around ovulation, with a medium to high risk of bias. That&#x27;s why Rhythmus gives no training instructions per phase.</p></details><details open><summary>How reliable is the phase and ovulation prediction?</summary><p>Rhythmus uses the widely used calendar method: ovulation is anchored 14 days before the next expected period, because the luteal phase (the time between ovulation and the period) is experientially far more constant across cycles than the time before it. This is the same basis other cycle apps use. Worth knowing: this is a calculation, not a measurement, and it is not suitable for contraception. A long-term study from Heidelberg (Malliou-Becher et al. 2026, 1,051 women over twelve cycles each) found that within a year, ovulation shifted by a week or more in over half of the women, and by at least four days in 96%. The more of your own period data you enter, the better the calculation fits your history – but it can never be more precise than that natural variation. With hormonal contraception, an irregular cycle or during perimenopause, the prediction is inherently less reliable.</p></details><details open><summary>Where does my calorie target come from?</summary><p>From the Mifflin-St Jeor equation — one of the best-studied estimation formulas for basal metabolic rate, and on average the most accurate in validation studies of healthy adults. The basal rate is scaled by your activity factor (from training days and intensity) and adjusted slightly according to your target weight. Like every formula this is an estimate, not a measurement — with pronounced over- or underweight or particular health conditions, the deviation can be larger.</p></details><details open><summary>Why is only protein given as an individual macronutrient, not carbohydrates or fat?</summary><p>Because protein is the nutrient where &quot;just watch the calories&quot; most easily falls short. Since version 1.6, Rhythmus uses the reference values of the German Nutrition Society (DGE): 0.8 g per kilogram of body weight, 1.0 g from age 65; with a BMI above 25, it uses the weight that corresponds to a BMI of 25. According to the DGE, recreational exercise doesn&#x27;t require a higher intake. For regular strength training, the ISSN sports nutrition society puts the need at 1.4 to 2.0 g per kg – that range is shown as a note under the target. Previously Rhythmus used values for competitive athletes (1.7–2.0 g/kg) as the target for everyone. Carbohydrates and fat are not prescribed separately; the recipe ideas are scaled to your calorie target.</p></details><details open><summary>What is the Blueprint-inspired supplement stack about?</summary><p>The selection follows the Blueprint protocol by Bryan Johnson — the original founding idea behind Rhythmus — and carries its approach of longevity-oriented supplementation into this app. Rhythmus names no brand, links to no retailer and sells nothing; all you see are active ingredients and amounts. Only what you adopt yourself ends up on your list. Which preparation you take, and where you buy it, is your decision. The amounts are not independently lab-tested — always check the label of your own product before taking anything.</p></details><details open><summary>Is what Rhythmus suggests medical advice?</summary><p>No. All information on training, nutrition, calorie and protein targets and supplements is general orientation based on publicly available research — not individual medical, dietary or sports-science advice. With existing conditions, pregnancy, plans to conceive, menopausal symptoms, or before taking new supplements, always discuss it with a doctor, ideally with blood work.</p></details><details open><summary>What happens to my data?</summary><p>Your data is private and visible only to you — there is no tracking and no analytics software. Details are in the <a href="/datenschutz">privacy policy</a>.</p></details><details open><summary>Is Rhythmus free?</summary><p>Yes, entirely. Rhythmus is a non-commercial passion project with no payment model and no advertising.</p></details></section><section class="how"><h2 style="margin-top:44px">How it works</h2><h3>Logging your period</h3><p>On the Today or Cycle page: tap &quot;Log your period&quot; when your period begins, and &quot;Period ended today&quot; when it is over. Past entries can be added or corrected in the calendar. Once at least two period starts are recorded, Rhythmus calculates your average cycle length and period duration from your own history — the values in the settings are only the starting point until there is enough data.</p><h3>Energy check-in</h3><p>Note daily on the Today page how you feel (low / okay / good). If you feel low on a training day, Rhythmus automatically suggests a gentler alternative — you can still show the planned workout at any time.</p><h3>Logging workouts</h3><p>Enter weight and reps per set for each exercise — on the Today page for that day&#x27;s workout, or on the Training page for any weekday. Entries can be tapped and removed again. On the Training page every weekday can also be renamed and filled with your own exercises (&quot;Edit exercises&quot;) — for example if you prefer swimming or football over strength training.</p><h3>Nutrition &amp; your own recipes</h3><p>The Nutrition page suggests three recipe ideas matched to your current phase, scaled to your calorie target. They are suggestions, not instructions: spices, salt and oil are deliberately missing from the ingredient lists, and you can swap and add whatever you like. Via &quot;+ Add favourite dish&quot; you save your own recipes, which stay visible regardless of phase and season. The &quot;Shopping&quot; tab holds a shopping list assembled automatically from the ingredients of your daily suggestions — your own items can be added manually and ticked off individually.</p><h3>Supplements</h3><p>At the top it explains why a blood test comes before any supplement. Below that is your list: it starts empty and holds only what you add yourself or adopt from the Blueprint protocol. There you tick off what you have taken and can change dose and note. Further down, the entries of the protocol are listed for reference — brand-neutral, with no product names and no links to a retailer. Nothing on this page follows your cycle phase automatically.</p><h3>Symptoms</h3><p>In the &quot;Symptoms&quot; tab on the Cycle page you can tick daily what you notice (headache, fatigue, cramps, cravings, good mood) — independent of the energy check-in and entirely optional.</p><h3>Reminders, language &amp; appearance</h3><p>The settings let you choose what Rhythmus should remind you of on the home screen (energy check-in, training day, supplements), switch between German, English and Spanish as well as light and dark, and maintain your body and training data.</p><h3>Installing the app on your phone</h3><p>Rhythmus can be installed like a native app: in the browser menu choose &quot;Add to Home Screen&quot; (iPhone) or &quot;Install app&quot; (Android). Rhythmus then starts straight from the home screen, with its own icon.</p></section><p style="margin-top:30px">Questions, bugs or wishes? Write to us: <a href="mailto:contact@rhythmus.app">contact@rhythmus.app</a> · <a href="/hilfe">Help inside the app</a></p><div class="box"><h2>Open Rhythmus</h2><p>Cycle, training and nutrition in one app. Free, no ads, no account – your data stays on your device.</p><a class="cta" href="/">Get started</a></div><a class="back" href="/en/knowledge/">← Knowledge articles</a>
+</div></main>
+<footer><div class="wide">
+  <div class="foot-grid">
+    <div class="foot-logo"><img src="/logo-mark.png" alt=""><span>rhythmus</span></div>
+    <div class="foot-cols"><div class="foot-col"><h4>Product</h4><a href="/">Home</a></div><div class="foot-col"><h4>Help</h4><a href="/en/knowledge/">Knowledge</a><a href="/eisprung-berechnen/">Ovulation calculator</a><a href="/periode-berechnen/">Period calculator</a><a href="/zyklus-app-ohne-konto/">No account</a><a href="/presse/">Press</a><a href="/hilfe">Help &amp; FAQ</a><a href="mailto:contact@rhythmus.app">Contact</a></div><div class="foot-col"><h4>Legal</h4><a href="/datenschutz">Privacy policy (German)</a><a href="/impressum">Legal notice (German)</a></div></div>
+  </div>
+  <div class="foot-bottom"><p>© 2026 rhythmus. Rhythmus is free and ad-free. The content on this page does not replace medical advice.</p></div>
+</div></footer>
+</body>
+</html>

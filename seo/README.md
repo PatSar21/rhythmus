@@ -309,12 +309,26 @@ Grundlage ist der Skill `seo-aeo` im Repo `PatSar21/cleandriver`
    `kurz` je Artikel in `wissen.json`, das als Kasten über dem Lead erscheint.
    Die Texte sind Gesundheitsaussagen und sollten deshalb wie die Artikel
    selbst gegengelesen werden.
-2. **Hilfe/FAQ als statische Seite.** `/hilfe` gibt es nur als React-Route. Ein
-   Crawler ohne JavaScript sieht dort nur die Ersatz-Startseite. Eine statische
-   FAQ-Seite (z. B. `/haeufige-fragen/`) aus `src/lib/helpContent.ts` mit
-   `FAQPage`-Auszeichnung würde genau die Fragen beantworten, die Leute KI-Assistenten stellen.
+2. ~~Hilfe/FAQ als statische Seite~~ – erledigt am 04.11.2026, siehe unten.
 3. **Bing Webmaster Tools** zusätzlich zur Search Console einrichten. Copilot
    stützt sich auf den Bing-Index.
 4. **Messen:** monatlich dieselben Fragen in ChatGPT, Perplexity, Google und
    Copilot stellen und notieren, ob Rhythmus genannt oder zitiert wird
    (Vorlage: `rhythmus.md` im Skill).
+
+## Statische FAQ-Seiten (04.11.2026)
+
+`/hilfe` ist eine React-Route. Crawler ohne JavaScript sahen dort keine Frage.
+`seo/build-faq.py` baut daraus drei statische Seiten mit `FAQPage`-Auszeichnung:
+`/haeufige-fragen/`, `/en/faq/`, `/es/preguntas-frecuentes/`.
+
+- **Einzige Quelle ist `src/lib/helpContent.ts`.** Das Skript liest die Datei
+  per Node (ab 22.6, `--experimental-strip-types`). Nach jeder Änderung an der
+  Hilfe: `python3 seo/build-faq.py`, dann `npm run build`.
+- `src/lib/faqSeiten.test.ts` schlägt fehl, wenn eine Frage aus der App auf der
+  statischen Seite fehlt oder abweicht.
+- Eingetragen in Sitemap, `public/_redirects`, `llms.txt`, im Crawler-Ersatz von
+  `index.html` und in beiden Service-Worker-Ausnahmen (`vite.config.ts`).
+- Google zeigt FAQ-Rich-Results seit 2023 nur noch für wenige autoritative
+  Seiten (bitte in der aktuellen Google-Doku prüfen). Die Auszeichnung lohnt sich
+  trotzdem, weil Antwortmaschinen Frage und Antwort direkt zuordnen können.

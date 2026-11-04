@@ -1115,6 +1115,8 @@ def build_llms() -> None:
         f"- [Zyklus-App ohne Konto]({SITE}/zyklus-app-ohne-konto/): wie Rhythmus ohne Konto und Cloud funktioniert",
         f"- [Eisprung berechnen]({SITE}/eisprung-berechnen/): kostenloser Rechner",
         f"- [Periode berechnen]({SITE}/periode-berechnen/): kostenloser Rechner",
+        f"- [Häufige Fragen]({SITE}/haeufige-fragen/): Vorhersage, Kalorienziel, Daten, Kosten "
+        f"(auch auf [Englisch]({SITE}/en/faq/) und [Spanisch]({SITE}/es/preguntas-frecuentes/))",
         "",
         "## Wissen (Deutsch)",
         "",

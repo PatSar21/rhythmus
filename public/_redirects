@@ -20,6 +20,9 @@
 /eisprung-berechnen      /eisprung-berechnen/index.html      200
 /periode-berechnen       /periode-berechnen/index.html       200
 /presse                  /presse/index.html                  200
+/haeufige-fragen         /haeufige-fragen/index.html         200
+/en/faq                  /en/faq/index.html                  200
+/es/preguntas-frecuentes /es/preguntas-frecuentes/index.html 200
 
 # App-Routen (src/App.tsx) einzeln statt "/*": Bis 22.10.2026 bekam jede
 # erfundene Adresse 200 und die App-Huelle, das wertet Google als Soft-404.
