@@ -59,3 +59,26 @@ Ebenfalls ausgenommen sind die Zwischenschritte der Instagram-Erzeugung
 (`instagram/src/*.html`, die Reels und der kompilierte Encoder). Sie tragen
 Schriften und Bilder als base64 in sich und entstehen bei jedem Lauf von
 `build.py` neu. Die fertigen PNGs bleiben im Repository.
+
+## Web-Deploy (rhythmus.app)
+
+Seit 04.11.2026 über die Netlify-Kommandozeile. Ein „Deploy“ im Netlify-Dashboard
+ohne neuen Upload veröffentlicht nur den zuletzt hochgeladenen Stand noch einmal
+(Meldung „All files already uploaded by a previous deploy“).
+
+Der Deploy-Ordner braucht neben `dist/` auch `netlify.toml` (Header, Weiterleitungen),
+`netlify/functions/` und die Dateien, die die Functions importieren. Nur `dist/`
+hochzuladen würde die Functions und die Sicherheits-Header verlieren.
+
+```bash
+npm run check
+rm -rf ../rhythmus-v2-dist && mkdir -p ../rhythmus-v2-dist/netlify ../rhythmus-v2-dist/src/lib
+cp -r dist netlify.toml ../rhythmus-v2-dist/ && cp -r netlify/functions ../rhythmus-v2-dist/netlify/
+cp netlify/package.json ../rhythmus-v2-dist/package.json
+cp src/lib/monatsExperiment.ts src/lib/sources.ts src/lib/types.ts ../rhythmus-v2-dist/src/lib/
+cd ../rhythmus-v2-dist && npm install
+npx -y netlify-cli deploy --prod --dir dist --functions netlify/functions --site 9c93b40d-7e2a-4df5-9ef8-1a8e9355d910
+```
+
+Erfolg erkennt man im Netlify-Deploy an „… new files uploaded“, „1 header rule
+processed“ und „2 functions deployed“.
