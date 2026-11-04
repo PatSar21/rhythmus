@@ -334,21 +334,51 @@ def render_sources(ids) -> str:
     )
 
 
-def article_jsonld(art: dict) -> str:
-    """Schema.org-Auszeichnung. Google versteht daraus, dass es ein Artikel ist."""
-    data = (
-        '{"@context":"https://schema.org","@type":"Article",'
-        f'"headline":"{esc(art["title"])}",'
-        f'"description":"{esc(art["description"])}",'
-        f'"inLanguage":"de-DE",'
-        f'"mainEntityOfPage":"{SITE}/wissen/{art["slug"]}/",'
-        f'"image":"{SITE}/og-image.png",'
-        + (f'"dateModified":"{art["updated"][0]}",' if art.get("updated") else "")
-        +
-        '"publisher":{"@type":"Organization","name":"Rhythmus",'
-        f'"url":"{SITE}"}}}}'
-    )
-    return f'<script type="application/ld+json">{data}</script>'
+def article_jsonld(art: dict, lang_tag: str = "de-DE", canonical: str = "") -> str:
+    """Schema.org-Auszeichnung fuer Suchmaschinen und Antwortmaschinen (KI-Suche).
+
+    Seit 04.11.2026 per json.dumps statt String-Bau: Anfuehrungszeichen in Titeln
+    koennen das JSON nicht mehr zerbrechen, und Text steht als Text drin statt
+    als HTML-Entity. Neu: citation (die Quellenliste, maschinenlesbar),
+    isPartOf, author und isAccessibleForFree.
+
+    Bewusst NICHT gesetzt: reviewedBy / lastReviewed. Erst eintragen, wenn eine
+    Fachperson einen Artikel geprueft hat und unter dem Artikel genannt werden
+    moechte (siehe /wissen/fachliche-durchsicht/).
+    """
+    canonical = canonical or f"{SITE}/wissen/{art['slug']}/"
+    org = {"@type": "Organization", "@id": f"{SITE}/#organization", "name": "Rhythmus", "url": SITE}
+    data = {
+        "@context": "https://schema.org",
+        "@type": "Article",
+        "headline": re.sub(r"<[^>]+>", "", art["title"]),
+        "description": re.sub(r"<[^>]+>", "", art["description"]),
+        "inLanguage": lang_tag,
+        "mainEntityOfPage": canonical,
+        "url": canonical,
+        "image": f"{SITE}/og-image.png",
+        "isAccessibleForFree": True,
+        "isPartOf": {"@type": "WebSite", "@id": f"{SITE}/#website", "name": "Rhythmus", "url": SITE},
+        "author": org,
+        "publisher": org,
+    }
+    if art.get("updated"):
+        data["dateModified"] = art["updated"][0]
+    zitate = []
+    for sid in art.get("sources") or []:
+        if sid in SOURCES:
+            authors, title, publisher, url = SOURCES[sid]
+            zitate.append({
+                "@type": "CreativeWork",
+                "name": re.sub(r"<[^>]+>", "", title),
+                "author": re.sub(r"<[^>]+>", "", authors),
+                "publisher": re.sub(r"<[^>]+>", "", publisher),
+                "url": url,
+            })
+    if zitate:
+        data["citation"] = zitate
+    roh = json.dumps(data, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
+    return f'<script type="application/ld+json">{roh}</script>'
 
 
 def build_article(art: dict) -> None:
@@ -594,9 +624,10 @@ def build_article_i18n(art: dict, lang: str) -> None:
         f'<a class="back" href="{L["base"]}">{L["back"]}</a>'
     )
     canonical = f"{SITE}{L['base']}{f['slug']}/"
-    jsonld = article_jsonld({**art, "title": f["title"], "description": f["description"], "updated": f.get("updated")})
-    jsonld = jsonld.replace('"inLanguage":"de-DE"', f'"inLanguage":"{L["html"]}"').replace(
-        f'"mainEntityOfPage":"{SITE}/wissen/{art["slug"]}/"', f'"mainEntityOfPage":"{canonical}"')
+    jsonld = article_jsonld(
+        {**art, "title": f["title"], "description": f["description"], "updated": f.get("updated")},
+        lang_tag=L["html"], canonical=canonical,
+    )
     page = shell_fuer(lang).format(
         meta_title=esc(f["meta_title"]), description=esc(f["description"]), canonical=canonical,
         og_title=esc(f["title"]), og_type="article", site=SITE, css=CSS, jsonld=jsonld, content=content,
@@ -1052,7 +1083,69 @@ def build_durchsicht(lang: str) -> None:
     (D["out"] / "index.html").write_text(page, encoding="utf-8")
 
 
+def build_llms() -> None:
+    """public/llms.txt: Kurzbeschreibung + wichtigste Adressen fuer Sprachmodelle.
+
+    Seit 04.11.2026. llms.txt ist ein Community-Vorschlag (llmstxt.org), kein
+    Standard; ob die grossen Antwortmaschinen die Datei lesen, ist nicht belegt.
+    Sie kostet nichts und wird hier aus denselben Daten gebaut wie die Artikel,
+    damit sie nie veraltet. Nur Aussagen, die auch auf der Website stehen.
+    """
+    def plain(t: str) -> str:
+        return html.unescape(re.sub(r"<[^>]+>", "", t)).strip()
+
+    zeilen = [
+        "# Rhythmus",
+        "",
+        "> Kostenlose Zyklus-App für Frauen: Zyklus, Kalender, Ernährung und Training an einem Ort. "
+        "Ohne Konto, ohne Werbung, die Einträge bleiben auf dem eigenen Gerät. "
+        "Für iOS, Android und im Browser.",
+        "",
+        "- Rhythmus ist ein unverkäufliches Liebhaberprojekt: kein Abo, keine In-App-Käufe, kein Verkauf von Daten.",
+        "- Rhythmus ist kein Medizinprodukt und stellt keine Diagnosen. Die Inhalte ersetzen keine ärztliche Beratung.",
+        "- Die Artikel im Wissensbereich nennen ihre Quellen. Ärztinnen, Ärzte und Hebammen sind eingeladen, "
+        f"sie fachlich durchzusehen ({SITE}/wissen/fachliche-durchsicht/).",
+        "- Sprachen: Deutsch, Englisch, Spanisch.",
+        "",
+        "## App",
+        "",
+        f"- [Rhythmus im Browser]({SITE}/): Startseite und Web-App",
+        "- [App Store](https://apps.apple.com/de/app/rhythmus-zyklus-training/id6804829452)",
+        "- [Google Play](https://play.google.com/store/apps/details?id=de.arhythmus.app)",
+        f"- [Zyklus-App ohne Konto]({SITE}/zyklus-app-ohne-konto/): wie Rhythmus ohne Konto und Cloud funktioniert",
+        f"- [Eisprung berechnen]({SITE}/eisprung-berechnen/): kostenloser Rechner",
+        f"- [Periode berechnen]({SITE}/periode-berechnen/): kostenloser Rechner",
+        "",
+        "## Wissen (Deutsch)",
+        "",
+        f"- [Übersicht]({SITE}/wissen/)",
+        f"- [Mythen-Check]({SITE}/wissen/mythen-check/)",
+        f"- [Was wir geändert haben]({SITE}/wissen/aenderungen/): Korrekturen mit Begründung",
+    ]
+    for a in ARTICLES:
+        zeilen.append(f"- [{plain(a['title'])}]({SITE}/wissen/{a['slug']}/): {plain(a['description'])}")
+    zeilen += [
+        "",
+        "## Other languages",
+        "",
+        f"- [Knowledge (English)]({SITE}/en/knowledge/)",
+        f"- [Conocimiento (Español)]({SITE}/es/conocimiento/)",
+        "",
+        "## Optional",
+        "",
+        f"- [Hilfe und häufige Fragen]({SITE}/hilfe)",
+        f"- [Presse]({SITE}/presse/)",
+        f"- [Datenschutzerklärung]({SITE}/datenschutz)",
+        f"- [Impressum]({SITE}/impressum)",
+        "",
+    ]
+    ziel = HERE.parent / "public" / "llms.txt"
+    ziel.write_text("\n".join(zeilen), encoding="utf-8")
+    print(ziel)
+
+
 def main() -> None:
+    build_llms()
     build_overview()
     for lang in DURCHSICHT_SEITE:
         build_durchsicht(lang)

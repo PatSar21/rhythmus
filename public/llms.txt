@@ -1,0 +1,63 @@
+# Rhythmus
+
+> Kostenlose Zyklus-App für Frauen: Zyklus, Kalender, Ernährung und Training an einem Ort. Ohne Konto, ohne Werbung, die Einträge bleiben auf dem eigenen Gerät. Für iOS, Android und im Browser.
+
+- Rhythmus ist ein unverkäufliches Liebhaberprojekt: kein Abo, keine In-App-Käufe, kein Verkauf von Daten.
+- Rhythmus ist kein Medizinprodukt und stellt keine Diagnosen. Die Inhalte ersetzen keine ärztliche Beratung.
+- Die Artikel im Wissensbereich nennen ihre Quellen. Ärztinnen, Ärzte und Hebammen sind eingeladen, sie fachlich durchzusehen (https://rhythmus.app/wissen/fachliche-durchsicht/).
+- Sprachen: Deutsch, Englisch, Spanisch.
+
+## App
+
+- [Rhythmus im Browser](https://rhythmus.app/): Startseite und Web-App
+- [App Store](https://apps.apple.com/de/app/rhythmus-zyklus-training/id6804829452)
+- [Google Play](https://play.google.com/store/apps/details?id=de.arhythmus.app)
+- [Zyklus-App ohne Konto](https://rhythmus.app/zyklus-app-ohne-konto/): wie Rhythmus ohne Konto und Cloud funktioniert
+- [Eisprung berechnen](https://rhythmus.app/eisprung-berechnen/): kostenloser Rechner
+- [Periode berechnen](https://rhythmus.app/periode-berechnen/): kostenloser Rechner
+
+## Wissen (Deutsch)
+
+- [Übersicht](https://rhythmus.app/wissen/)
+- [Mythen-Check](https://rhythmus.app/wissen/mythen-check/)
+- [Was wir geändert haben](https://rhythmus.app/wissen/aenderungen/): Korrekturen mit Begründung
+- [Was eine „kostenlose“ Zyklus-App wirklich kostet](https://rhythmus.app/wissen/kostenlose-zyklus-app-ohne-werbung/): Die meisten Gratis-Zyklus-Apps verdienen an Werbung, Abos oder Daten. Wie diese Modelle funktionieren, wie du sie selbst prüfst und wie Rhythmus finanziert ist.
+- [Was Flo Premium und Clue Plus freischalten](https://rhythmus.app/wissen/flo-premium-clue-plus-was-kostet-geld/): Flo und Clue stehen als „Gratis“ im Store und verkaufen trotzdem ein Abo. Welche Funktionen frei sind und welche erst Premium freischaltet, nach den Angaben der Anbieter selbst.
+- [Wie viel Protein brauchst du, wenn du trainierst?](https://rhythmus.app/wissen/protein-bedarf-frauen-krafttraining/): 1,2 g? 2 g? Was die DGE für alle empfiehlt, was die Fachgesellschaft für Sporternährung für Trainierende nennt und womit Rhythmus rechnet.
+- [Die Lutealphase: die zwei Wochen vor der Periode](https://rhythmus.app/wissen/lutealphase-was-passiert/): Was ist die Lutealphase? Die Zeit vom Eisprung bis zur Periode, meist 12 bis 14 Tage. Typische Symptome, wie sich Ausfluss und Temperatur verändern und was als zu kurz gilt.
+- [Training während der Periode: was geht und was du anpassen darfst](https://rhythmus.app/wissen/training-waehrend-der-periode/): Pausieren oder weitermachen? Was die Studienlage zur Leistung während der Blutung sagt, wie du sinnvoll anpasst und wann Schmerzen abgeklärt gehören.
+- [Heißhunger im Zyklus: vor der Periode, um den Eisprung, währenddessen](https://rhythmus.app/wissen/heisshunger-vor-der-periode/): Heißhunger und Fressattacken vor der Periode: wie viel mehr Frauen dann essen, wie lange es dauert, was PMS und Schlaf damit zu tun haben und was hilft. Mit Quellen.
+- [Zyklusbasiertes Training: Was davon wirklich belegt ist](https://rhythmus.app/wissen/zyklusbasiertes-training-evidenz/): „In der Follikelphase baust du mehr Muskeln auf“ – eine randomisierte Studie von 2026 hat genau das getestet. Die Studienlage zum zyklusbasierten Training, mit Quellen.
+- [Vor der Periode zugenommen? Meistens ist es Wasser](https://rhythmus.app/wissen/wassereinlagerungen-vor-der-periode/): Nimmt man vor der Periode zu? Messstudien finden im Schnitt höchstens ein halbes Kilo, und das ist Wasser. Wann es am höchsten ist und an welchem Tag sich das Wiegen lohnt.
+- [Wenn die Periode ausbleibt, ist das kein Erfolg](https://rhythmus.app/wissen/periode-bleibt-aus-sport/): Periode bleibt aus bei viel Sport: Das wird oft als Zeichen guter Form missverstanden. Was relativer Energiemangel (RED-S) bedeutet, woran du ihn erkennst und wann du zur Ärztin gehst.
+- [Wie lang ist ein normaler Zyklus – und wann ist der Eisprung?](https://rhythmus.app/wissen/wie-lang-ist-ein-normaler-zyklus/): 28 Tage und Eisprung an Tag 14 – das stimmt für die wenigsten. Was als normale Zykluslänge gilt, warum der Eisprung schwankt und wie man ihn sinnvoll schätzt.
+- [Eisen, Periode und Sport: erst messen, dann schlucken](https://rhythmus.app/wissen/eisen-periode-sport/): Bleibt die Periode wegen Eisenmangel aus? Was der NHS als Ursachen nennt, warum es meist andersherum ist, welcher Blutwert zählt und warum Eisen nicht auf Verdacht.
+- [Kalorienbedarf berechnen: Was die Zahl kann und was nicht](https://rhythmus.app/wissen/kalorienbedarf-frauen-berechnen/): Kalorienbedarf für Frauen berechnen: die Mifflin-St-Jeor-Formel Schritt für Schritt, ein Rechenbeispiel, wie genau sie ist und was der Zyklus am Bedarf ändert. Mit Quellen.
+- [Essenspausen und Snacks: was im Körper passiert und was belegt ist](https://rhythmus.app/wissen/essenspausen-snacks/): Brauchen Mahlzeiten Pausen dazwischen? Was der Darm zwischen zwei Mahlzeiten macht, was Studien zur Zahl der Mahlzeiten und zu Snacks finden und wann Fasten keine gute Idee ist. Mit Quellen.
+- [Endometriose: Warum die Diagnose so lange dauert](https://rhythmus.app/wissen/endometriose-symptome-diagnose/): Etwa jede zehnte Frau hat Endometriose, bis zur Diagnose vergehen oft Jahre. Woran du sie erkennst und was die neue Leitlinie von 2025 ändert.
+- [Starke Regelblutung: Wann ist es zu viel?](https://rhythmus.app/wissen/starke-regelblutung-wann-zu-viel/): Alle zwei Stunden wechseln, Gerinnsel, länger als sieben Tage: woran du eine zu starke Periode erkennst, was dahinterstecken kann und warum Eisen dabei eine Rolle spielt.
+- [PMDS: Wenn es mehr ist als PMS](https://rhythmus.app/wissen/pmds-mehr-als-pms/): Bei einer kleinen Gruppe kippt die Stimmung vor der Periode so stark, dass der Alltag leidet. Was PMDS ist, wie sie festgestellt wird und was die Studienlage zur Behandlung sagt.
+- [Perimenopause: Die Jahre, über die kaum jemand spricht](https://rhythmus.app/wissen/perimenopause-anzeichen/): Die Wechseljahre beginnen nicht mit 50 über Nacht. Welche Anzeichen oft übersehen werden, wie lange die Beschwerden dauern und warum Verhütung noch ein Thema ist.
+- [Beckenboden: Inkontinenz ist häufig – und gut behandelbar](https://rhythmus.app/wissen/beckenboden-inkontinenz-sport/): Ein paar Tropfen beim Springen oder Heben: Darüber spricht kaum jemand, auch viele Sportlerinnen nicht. Wie häufig das ist und welches Training nachweislich hilft.
+- [Schmerzen beim Sex: häufig, aber nicht normal](https://rhythmus.app/wissen/schmerzen-beim-sex/): Viele schweigen darüber, aus Scham oder weil sie gehört haben, das sei halt so. Häufige Ursachen, von der Zeit nach der Geburt bis zur Endometriose, und was eine Studie zur Physiotherapie zeigt.
+- [Herzinfarkt bei Frauen: Die Anzeichen sind nicht „atypisch“](https://rhythmus.app/wissen/herzinfarkt-frauen-anzeichen/): Frauen kommen mit einem Herzinfarkt später in die Klinik als Männer. Welche Anzeichen Frauen häufiger haben und wann du sofort die 112 wählst.
+- [Eisenmangel ohne Blutarmut: Wenn das Blutbild normal ist](https://rhythmus.app/wissen/eisenmangel-ohne-blutarmut/): „Blutbild unauffällig“ – und trotzdem leere Eisenspeicher. Warum das bei Frauen oft vorkommt, welcher Wert es zeigt und was die Studien zur Behandlung sagen.
+- [Wie wir Studien bewerten](https://rhythmus.app/wissen/wie-wir-studien-bewerten/): Was „belegt“, „kleiner Effekt“ und „nicht belegt“ in Rhythmus bedeuten, worauf wir bei einer Studie achten, warum wir keine Impact-Faktoren nutzen und wo unsere Regeln an Grenzen stoßen.
+- [Nach der letzten Periode: Menopause und Postmenopause](https://rhythmus.app/wissen/nach-der-menopause/): Ab wann man von Menopause spricht, was danach weitergeht und welche Blutung immer abgeklärt werden sollte. Mit Quellen von WHO und NHS.
+- [Hormontherapie in den Wechseljahren: Was heute als belegt gilt](https://rhythmus.app/wissen/hormontherapie-wechseljahre/): Für wen der Nutzen einer Hormontherapie meist überwiegt, wie groß das Brustkrebsrisiko ist und warum Pflaster anders wirken als Tabletten.
+- [Hitzewallungen ohne Hormone: Was belegt ist und was nicht](https://rhythmus.app/wissen/hitzewallungen-ohne-hormone/): Verhaltenstherapie, Hypnose, Medikamente: was die Menopause Society empfiehlt. Und warum Sport, Soja und Pflanzenpräparate gegen Hitzewallungen nicht dazugehören.
+- [Scheidentrockenheit nach der Menopause: häufig, selten besprochen](https://rhythmus.app/wissen/scheidentrockenheit-wechseljahre/): Trockenheit, Brennen, Schmerzen beim Sex, häufigere Blasenentzündungen: Warum das nach der Menopause oft bleibt und was laut Studien hilft.
+- [Frühe Menopause: Wenn die Periode vor 40 oder 45 aufhört](https://rhythmus.app/wissen/fruehe-menopause-poi/): Vorzeitige Ovarialinsuffizienz ist häufiger als gedacht. Woran man sie erkennt, warum fehlende Hormone ersetzt werden sollten und was das für Kinderwunsch bedeutet.
+- [Knochen und Krafttraining nach der Menopause](https://rhythmus.app/wissen/knochen-krafttraining-menopause/): Warum Frauen in den ersten Jahren nach der Menopause schnell Knochen verlieren, was Bewegung dagegen ausrichtet und warum Krafttraining mit 60 genauso wirkt wie mit 30.
+
+## Other languages
+
+- [Knowledge (English)](https://rhythmus.app/en/knowledge/)
+- [Conocimiento (Español)](https://rhythmus.app/es/conocimiento/)
+
+## Optional
+
+- [Hilfe und häufige Fragen](https://rhythmus.app/hilfe)
+- [Presse](https://rhythmus.app/presse/)
+- [Datenschutzerklärung](https://rhythmus.app/datenschutz)
+- [Impressum](https://rhythmus.app/impressum)

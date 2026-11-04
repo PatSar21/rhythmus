@@ -277,3 +277,44 @@ Netlify für einen direkten Aufruf (Lesezeichen, geteilter Link) die
 Fehlerseite. Innerhalb der App merkt man davon nichts, weil der Router ohne
 Serveranfrage navigiert. Live geprüft: App-Routen mit und ohne Schrägstrich
 200, Dateien (robots, sitemap, sw.js, Verifizierung) 200, `/gibtsnicht` 404.
+
+## KI-Suche / AEO (04.11.2026)
+
+Ziel: Antwortmaschinen (ChatGPT-Suche, Perplexity, Google AI Overviews, Copilot,
+Claude) sollen Rhythmus verstehen und die Wissensartikel als Quelle zitieren.
+Grundlage ist der Skill `seo-aeo` im Repo `PatSar21/cleandriver`
+(`.claude/skills/seo-aeo/`).
+
+| Was | Wo |
+|---|---|
+| `llms.txt`: Kurzbeschreibung und alle wichtigen Adressen | `public/llms.txt`, gebaut von `build_llms()` in `seo/build-wissen.py` |
+| Startseite: `WebSite`, `Organization` (mit App-Store- und Play-Link in `sameAs`), `SoftwareApplication` | `index.html` (`<head>`, von Hand gepflegt) |
+| Artikel: zusätzlich `citation` (die Quellenliste), `isPartOf`, `author`, `isAccessibleForFree`, `url` | `article_jsonld()` in `seo/build-wissen.py` |
+
+- `llms.txt` ist ein Community-Vorschlag (llmstxt.org), kein Standard. Ob die
+  großen Anbieter die Datei auswerten, ist nicht belegt.
+- Das Artikel-JSON-LD entsteht jetzt per `json.dumps`. Vorher wurde es per
+  String gebaut und enthielt HTML-Entities (`&amp;`) statt Text.
+- `reviewedBy`/`lastReviewed` werden **nicht** gesetzt, solange keine Fachperson
+  einen Artikel geprüft hat und genannt werden möchte.
+- `robots.txt` erlaubt allen Crawlern alles. Damit sind auch die KI-Such-Crawler
+  (z. B. `OAI-SearchBot`, `PerplexityBot`, `Claude-SearchBot`) zugelassen. Es ist
+  keine Änderung nötig.
+
+### Noch offen (Vorschläge, nicht umgesetzt)
+
+1. **„Kurz gesagt“ am Artikelanfang.** Die Leads sind erzählend („Es ist selten
+   der Wunsch nach Brokkoli …“). Antwortmaschinen zitieren am liebsten eine
+   direkte Antwort in den ersten 40–60 Wörtern. Vorschlag: ein optionales Feld
+   `kurz` je Artikel in `wissen.json`, das als Kasten über dem Lead erscheint.
+   Die Texte sind Gesundheitsaussagen und sollten deshalb wie die Artikel
+   selbst gegengelesen werden.
+2. **Hilfe/FAQ als statische Seite.** `/hilfe` gibt es nur als React-Route. Ein
+   Crawler ohne JavaScript sieht dort nur die Ersatz-Startseite. Eine statische
+   FAQ-Seite (z. B. `/haeufige-fragen/`) aus `src/lib/helpContent.ts` mit
+   `FAQPage`-Auszeichnung würde genau die Fragen beantworten, die Leute KI-Assistenten stellen.
+3. **Bing Webmaster Tools** zusätzlich zur Search Console einrichten. Copilot
+   stützt sich auf den Bing-Index.
+4. **Messen:** monatlich dieselben Fragen in ChatGPT, Perplexity, Google und
+   Copilot stellen und notieren, ob Rhythmus genannt oder zitiert wird
+   (Vorlage: `rhythmus.md` im Skill).
