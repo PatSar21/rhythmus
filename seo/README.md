@@ -370,3 +370,13 @@ Viele davon waren intern kaum verlinkt.
 Was Technik nicht löst: Die Artikel haben keine benannte fachliche Prüfung
 (`reviewedBy` bewusst nicht gesetzt). Bei Wechseljahre/Hormontherapie ist das
 vermutlich der größere Hebel für die Indexierung, belegt ist das nicht.
+
+## Hub-Seite „Wechseljahre“ (04.11.2026)
+
+`/wissen/wechseljahre/`, `/en/knowledge/menopause/`, `/es/conocimiento/menopausia/`
+(`build_wechseljahre()` in `seo/build-wissen.py`). Bündelt alle Artikel mit
+`thema: "lebensphasen"` in drei Gruppen (`HUB_GRUPPEN`). Kommt ein neuer
+Lebensphasen-Artikel dazu, bricht der Build ab, bis er dort einsortiert ist.
+Die Seite macht keine eigenen Fachaussagen, Titel und Beschreibungen kommen aus
+`wissen.json`. Verlinkt aus `/wissen/#lebensphasen` und aus „Mehr zum Thema“
+jedes Lebensphasen-Artikels; JSON-LD `CollectionPage`; in Sitemap und `llms.txt`.

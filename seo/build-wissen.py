@@ -118,7 +118,9 @@ article strong{font-weight:600}
 .card p{margin-top:9px;font-size:15px;color:var(--soft)}
 .card .more{margin-top:14px;font-size:15px;font-weight:600;color:var(--coral)}
 .thema-h{margin-top:46px;font-size:21px;font-weight:600;scroll-margin-top:120px}
-.thema-h + .cards{margin-top:18px}
+.thema-h + .cards,.thema-mehr + .cards{margin-top:18px}
+.thema-mehr{margin-top:8px;font-size:15px}
+.thema-mehr a{color:var(--coral);font-weight:600}
 .verwandt{margin-top:46px;border-top:1px solid var(--line);padding-top:26px}
 .verwandt h2{font-size:13px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;
              color:var(--soft);margin:0}
@@ -456,6 +458,9 @@ def verwandte(art: dict, lang: str) -> str:
     if andere:
         teile.append(f'<h2>{VERWANDT_H[lang].format(THEMA_LABEL[lang][art["thema"]])}</h2><ul>'
                      + "".join(f'<li><a href="{u}">{t}</a></li>' for u, t in andere) + "</ul>")
+    if art["thema"] == HUB_THEMA:
+        H = WECHSELJAHRE_SEITE[lang]
+        teile.append(f'<p class="methodik"><a href="{H["pfad"]}">{H["link"]}</a></p>')
     methodik = _NACH_SLUG.get(METHODIK_SLUG)
     if methodik and art["slug"] != METHODIK_SLUG and _fassung(methodik, lang):
         teile.append('<p class="methodik">' + METHODIK_SATZ[lang].format(*_fassung(methodik, lang)) + "</p>")
@@ -468,7 +473,9 @@ def karten_nach_thema(arts: list, lang: str, karte) -> str:
     for thema in THEMEN_REIHENFOLGE:
         liste = [a for a in arts if a["thema"] == thema]
         if liste:
-            bloecke.append(f'<h2 class="thema-h" id="{thema}">{THEMA_LABEL[lang][thema]}</h2>'
+            hub = (f'<p class="thema-mehr"><a href="{WECHSELJAHRE_SEITE[lang]["pfad"]}">'
+                   f'{WECHSELJAHRE_SEITE[lang]["link"]}</a></p>' if thema == HUB_THEMA else "")
+            bloecke.append(f'<h2 class="thema-h" id="{thema}">{THEMA_LABEL[lang][thema]}</h2>{hub}'
                            f'<div class="cards">{"".join(karte(a) for a in liste)}</div>')
     return "".join(bloecke)
 
@@ -1176,6 +1183,106 @@ def build_durchsicht(lang: str) -> None:
     (D["out"] / "index.html").write_text(page, encoding="utf-8")
 
 
+# ------------------------------------------------- Hub "Wechseljahre" ----
+# Seit dem 04.11.2026: eine Seite, die alle Artikel des Themas "lebensphasen"
+# in Lesereihenfolge buendelt (DE/EN/ES, hreflang). Anlass: Die Wechseljahre-
+# Artikel standen in der Search Console auf "Gecrawlt - zurzeit nicht
+# indexiert". Die Seite macht keine eigenen Fachaussagen; Titel und
+# Beschreibungen kommen aus wissen.json, damit nichts doppelt gepflegt wird.
+HUB_THEMA = "lebensphasen"
+HUB_GRUPPEN = [
+    ("uebergang", ["perimenopause-anzeichen", "fruehe-menopause-poi"]),
+    ("beschwerden", ["hitzewallungen-ohne-hormone", "hormontherapie-wechseljahre", "scheidentrockenheit-wechseljahre"]),
+    ("danach", ["nach-der-menopause", "knochen-krafttraining-menopause"]),
+]
+WECHSELJAHRE_SEITE = {
+    "de": {
+        "pfad": "/wissen/wechseljahre/", "out": OUT / "wechseljahre", "kicker": "Wissen · Überblick",
+        "title": "Wechseljahre: alle Beiträge im Überblick",
+        "meta": "Wechseljahre – alle Beiträge im Überblick | Rhythmus",
+        "desc": "Perimenopause, frühe Menopause, Hitzewallungen, Hormontherapie, Scheidentrockenheit und Knochen: "
+                "alle Rhythmus-Artikel zu den Wechseljahren, jeweils mit Quellen.",
+        "lead": "Hier stehen alle unsere Beiträge zu Perimenopause, Menopause und der Zeit danach, in einer "
+                "sinnvollen Lesereihenfolge. Jeder Artikel nennt seine Quellen. Keiner ersetzt eine ärztliche Beratung.",
+        "gruppen": {"uebergang": "Der Übergang", "beschwerden": "Beschwerden und Behandlung", "danach": "Nach der Menopause"},
+        "more": "Weiterlesen →", "back": "← Alle Beiträge", "uebersicht": "/wissen/",
+        "link": "Wechseljahre: alle Beiträge im Überblick →",
+    },
+    "en": {
+        "pfad": "/en/knowledge/menopause/", "out": HERE.parent / "public" / "en" / "knowledge" / "menopause",
+        "kicker": "Knowledge · Overview",
+        "title": "Menopause: all articles at a glance",
+        "meta": "Menopause – all articles at a glance | Rhythmus",
+        "desc": "Perimenopause, early menopause, hot flushes, hormone therapy, vaginal dryness and bones: "
+                "all Rhythmus articles on menopause, each with its sources.",
+        "lead": "All our articles on perimenopause, menopause and the years after, in a sensible reading order. "
+                "Every article cites its sources. None of them replaces medical advice.",
+        "gruppen": {"uebergang": "The transition", "beschwerden": "Symptoms and treatment", "danach": "After menopause"},
+        "more": "Read more →", "back": "← All articles", "uebersicht": "/en/knowledge/",
+        "link": "Menopause: all articles at a glance →",
+    },
+    "es": {
+        "pfad": "/es/conocimiento/menopausia/", "out": HERE.parent / "public" / "es" / "conocimiento" / "menopausia",
+        "kicker": "Conocimiento · Resumen",
+        "title": "Menopausia: todos los artículos de un vistazo",
+        "meta": "Menopausia – todos los artículos de un vistazo | Rhythmus",
+        "desc": "Perimenopausia, menopausia precoz, sofocos, terapia hormonal, sequedad vaginal y huesos: "
+                "todos los artículos de Rhythmus sobre la menopausia, cada uno con sus fuentes.",
+        "lead": "Aquí están todos nuestros artículos sobre la perimenopausia, la menopausia y los años posteriores, "
+                "en un orden de lectura lógico. Cada artículo cita sus fuentes. Ninguno sustituye el consejo médico.",
+        "gruppen": {"uebergang": "La transición", "beschwerden": "Síntomas y tratamiento", "danach": "Después de la menopausia"},
+        "more": "Leer más →", "back": "← Todos los artículos", "uebersicht": "/es/conocimiento/",
+        "link": "Menopausia: todos los artículos de un vistazo →",
+    },
+}
+
+
+def build_wechseljahre(lang: str) -> None:
+    H = WECHSELJAHRE_SEITE[lang]
+    im_hub = [s for _, slugs in HUB_GRUPPEN for s in slugs]
+    rest = [a["slug"] for a in ARTICLES if a["thema"] == HUB_THEMA and a["slug"] not in im_hub]
+    assert not rest, f"Lebensphasen-Artikel fehlen im Hub: {rest}"
+    bloecke, teile_ld = [], []
+    for gid, slugs in HUB_GRUPPEN:
+        karten = []
+        for slug in slugs:
+            art = _NACH_SLUG[slug]
+            url, titel = _fassung(art, lang)
+            beschr = art["description"] if lang == "de" else art["i18n"][lang]["description"]
+            karten.append(f'<a class="card" href="{url}"><h2>{titel}</h2><p>{beschr}</p>'
+                          f'<div class="more">{H["more"]}</div></a>')
+            teile_ld.append({"@type": "WebPage", "name": re.sub(r"<[^>]+>", "", titel), "url": f"{SITE}{url}"})
+        bloecke.append(f'<h2 class="thema-h">{H["gruppen"][gid]}</h2><div class="cards">{"".join(karten)}</div>')
+    methodik = _NACH_SLUG.get(METHODIK_SLUG)
+    methodik_satz = ('<p class="stand" style="margin-top:36px">' + METHODIK_SATZ[lang].format(*_fassung(methodik, lang))
+                     + "</p>") if methodik else ""
+    zeile = " · ".join(f'<a href="{X["pfad"]}" hreflang="{l}" lang="{l}">{SPRACHNAME[l]}</a>'
+                       for l, X in WECHSELJAHRE_SEITE.items() if l != lang)
+    L = SPRACHEN.get(lang)
+    box = (f'<div class="box"><h2>{L["try_h"]}</h2><p>{L["try_p"]}</p><a class="cta" href="/">{L["open"]}</a></div>' if L else
+           '<div class="box"><h2>Rhythmus ausprobieren</h2><p>Zyklus, Training und Ernährung in einer App. Kostenlos, '
+           'werbefrei, ohne Konto – deine Daten bleiben auf deinem Gerät.</p><a class="cta" href="/">Jetzt öffnen</a></div>')
+    content = (
+        f'<div class="kicker">{H["kicker"]}</div><h1>{H["title"]}</h1><p class="lead">{H["lead"]}</p>'
+        f'<p class="stand">{AUCH_AUF[lang]} {zeile}</p>'
+        + "".join(bloecke) + methodik_satz + durchsicht_hinweis(lang) + box
+        + f'<a class="back" href="{H["uebersicht"]}">{H["back"]}</a>'
+    )
+    canonical = f"{SITE}{H['pfad']}"
+    ld = {"@context": "https://schema.org", "@type": "CollectionPage", "name": H["title"], "description": H["desc"],
+          "url": canonical, "inLanguage": {"de": "de-DE", "en": "en", "es": "es"}[lang],
+          "isPartOf": {"@type": "WebSite", "name": "Rhythmus", "url": f"{SITE}/"}, "hasPart": teile_ld}
+    jsonld = '<script type="application/ld+json">' + json.dumps(ld, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/") + "</script>"
+    shell = SHELL if lang == "de" else shell_fuer(lang)
+    alt = "\n".join([f'<link rel="alternate" hreflang="{l}" href="{SITE}{X["pfad"]}">' for l, X in WECHSELJAHRE_SEITE.items()]
+                    + [f'<link rel="alternate" hreflang="x-default" href="{SITE}{WECHSELJAHRE_SEITE["de"]["pfad"]}">'])
+    page = shell.format(meta_title=esc(H["meta"]), description=esc(H["desc"]), canonical=canonical, og_title=esc(H["title"]),
+                        og_type="website", site=SITE, css=CSS, jsonld=jsonld, content=content)
+    page = page.replace(f'<link rel="canonical" href="{canonical}">', f'<link rel="canonical" href="{canonical}">\n{alt}')
+    H["out"].mkdir(parents=True, exist_ok=True)
+    (H["out"] / "index.html").write_text(page, encoding="utf-8")
+
+
 def build_llms() -> None:
     """public/llms.txt: Kurzbeschreibung + wichtigste Adressen fuer Sprachmodelle.
 
@@ -1214,6 +1321,7 @@ def build_llms() -> None:
         "## Wissen (Deutsch)",
         "",
         f"- [Übersicht]({SITE}/wissen/)",
+        f"- [Wechseljahre: alle Beiträge im Überblick]({SITE}/wissen/wechseljahre/)",
         f"- [Mythen-Check]({SITE}/wissen/mythen-check/)",
         f"- [Was wir geändert haben]({SITE}/wissen/aenderungen/): Korrekturen mit Begründung",
     ]
@@ -1248,6 +1356,9 @@ def main() -> None:
     for art in ARTICLES:
         build_article(art)
     print(f"{OUT}/index.html")
+    for lang in WECHSELJAHRE_SEITE:
+        build_wechseljahre(lang)
+        print(f"{WECHSELJAHRE_SEITE[lang]['out']}/index.html")
     for lang in MYTHEN_SEITE:
         build_mythen(lang)
         print(f"{MYTHEN_SEITE[lang]['out']}/index.html")
