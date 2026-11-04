@@ -3,7 +3,7 @@ Betreff: GDPR information request: access logs and IP addresses of visitors to r
 
 Hello Netlify privacy team,
 
-we operate the site rhythmus.app (Netlify account: [Konto-E-Mail oder Team-Name], plan: [Tarif]) as a static website and web app. It is a free cycle-tracking app. All user entries stay on the user's device, so the only personal data that reaches us or our host is the data created when a page is requested.
+we operate the site rhythmus.app (Netlify account: patrick.sarpen21@gmail.com, team: CleanDriver) as a static website and web app. It is a free cycle-tracking app. All user entries stay on the user's device, so the only personal data that reaches us or our host is the data created when a page is requested.
 
 We are the controller under the GDPR and Netlify acts as our processor. To describe this correctly in our privacy policy, we need the following information in writing:
 
