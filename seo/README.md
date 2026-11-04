@@ -348,3 +348,25 @@ der Überschrift, in der App in der Karte „Kurz gesagt“ (statt des Leads) un
   Übersetzung, ebenfalls mit 40–70 Wörtern. Bei der Lutealphase ist der frühere
   Absatz „In short“ / „En pocas palabras“ um den Satz zu den Beschwerden ergänzt,
   passend zur deutschen Fassung.
+
+## Querverweise und Themen-Übersicht (04.11.2026)
+
+Anlass: In der Search Console standen 19 Seiten auf „Gecrawlt – zurzeit nicht
+indexiert“, fast alle aus dem Thema „Lebensphasen“ (Wechseljahre), in DE/EN/ES.
+Viele davon waren intern kaum verlinkt.
+
+- Jeder Artikel endet jetzt mit „Mehr zum Thema …“ (alle anderen Artikel des
+  Themas) und einem Link auf „Wie wir Studien bewerten“ (`verwandte()` in
+  `seo/build-wissen.py`).
+- `/wissen/`, `/en/knowledge/` und `/es/conocimiento/` sind nach Thema gegliedert,
+  mit Ankern (`/wissen/#lebensphasen`). Die Themennamen stehen doppelt: in
+  `src/lib/wissen.ts` und in `seo/build-wissen.py`.
+- `python3 seo/check-indexierung.py` prüft offline Sitemap, Canonical, hreflang
+  (gegenseitig, x-default) und interne Links ohne „/“ am Ende. Nach jedem
+  `build-wissen.py` laufen lassen.
+- Keine eigene Weiterleitung „ohne /“ → „mit /“: Netlify macht das selbst
+  (live geprüft: genau ein 301, dann 200).
+
+Was Technik nicht löst: Die Artikel haben keine benannte fachliche Prüfung
+(`reviewedBy` bewusst nicht gesetzt). Bei Wechseljahre/Hormontherapie ist das
+vermutlich der größere Hebel für die Indexierung, belegt ist das nicht.

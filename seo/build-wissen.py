@@ -117,6 +117,15 @@ article strong{font-weight:600}
 .card h2{font-size:19px;line-height:1.3}
 .card p{margin-top:9px;font-size:15px;color:var(--soft)}
 .card .more{margin-top:14px;font-size:15px;font-weight:600;color:var(--coral)}
+.thema-h{margin-top:46px;font-size:21px;font-weight:600;scroll-margin-top:120px}
+.thema-h + .cards{margin-top:18px}
+.verwandt{margin-top:46px;border-top:1px solid var(--line);padding-top:26px}
+.verwandt h2{font-size:13px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;
+             color:var(--soft);margin:0}
+.verwandt ul{margin-top:12px;padding-left:19px}
+.verwandt li{margin-top:9px;font-size:15.5px}
+.verwandt a{color:var(--purple)}
+.verwandt .methodik{margin-top:16px;font-size:14px;color:var(--soft)}
 .back{display:inline-block;margin-top:44px;font-size:14.5px;font-weight:600;
       color:var(--coral);text-decoration:none}
 footer{margin-top:64px;background:var(--ink);color:rgba(255,255,255,.6);padding:48px 0 28px}
@@ -406,6 +415,64 @@ def kurz_box(text: str | None, lang: str) -> str:
             f'<p>{text}</p></div>')
 
 
+# --------------------------------------------- Themen und Querverweise ----
+# Seit dem 04.11.2026: Jeder Artikel verlinkt am Ende die anderen Artikel
+# seines Themas und die Methodik-Seite; die Uebersichten sind nach Thema
+# gegliedert. Anlass: 19 Seiten "Gecrawlt - zurzeit nicht indexiert" in der
+# Search Console, fast alle aus "Lebensphasen", die vorher kaum intern
+# verlinkt waren. Reihenfolge und Namen wie THEMEN_REIHENFOLGE/THEMA_LABEL in
+# src/lib/wissen.ts -- wer dort etwas aendert, muss es hier mitziehen.
+THEMEN_REIHENFOLGE = ["koerper", "zyklus", "lebensphasen", "training", "rhythmus"]
+THEMA_LABEL = {
+    "de": {"koerper": "Körper & Gesundheit", "zyklus": "Zyklus & Periode", "lebensphasen": "Lebensphasen",
+           "training": "Training & Ernährung", "rhythmus": "Über Zyklus-Apps"},
+    "en": {"koerper": "Body & health", "zyklus": "Cycle & period", "lebensphasen": "Life stages",
+           "training": "Training & nutrition", "rhythmus": "About cycle apps"},
+    "es": {"koerper": "Cuerpo y salud", "zyklus": "Ciclo y regla", "lebensphasen": "Etapas vitales",
+           "training": "Entrenamiento y alimentación", "rhythmus": "Sobre apps de ciclo"},
+}
+VERWANDT_H = {"de": "Mehr zum Thema {}", "en": "More on {}", "es": "Más sobre {}"}
+METHODIK_SLUG = "wie-wir-studien-bewerten"
+METHODIK_SATZ = {
+    "de": 'Wie wir Studien auswählen und gewichten, steht unter <a href="{}">{}</a>.',
+    "en": 'How we choose and weigh studies is explained in <a href="{}">{}</a>.',
+    "es": 'Cómo elegimos y valoramos los estudios lo explicamos en <a href="{}">{}</a>.',
+}
+
+
+def _fassung(art: dict, lang: str) -> tuple[str, str] | None:
+    """(URL, Titel) eines Artikels in einer Sprache, None wenn es ihn dort nicht gibt."""
+    if lang == "de":
+        return f"/wissen/{art['slug']}/", art["title"]
+    f = art.get("i18n", {}).get(lang)
+    return (f"{SPRACHEN[lang]['base']}{f['slug']}/", f["title"]) if f else None
+
+
+def verwandte(art: dict, lang: str) -> str:
+    """Links auf die anderen Artikel desselben Themas plus die Methodik-Seite."""
+    andere = [_fassung(a, lang) for a in ARTICLES if a["thema"] == art["thema"] and a["slug"] != art["slug"]]
+    andere = [x for x in andere if x]
+    teile = []
+    if andere:
+        teile.append(f'<h2>{VERWANDT_H[lang].format(THEMA_LABEL[lang][art["thema"]])}</h2><ul>'
+                     + "".join(f'<li><a href="{u}">{t}</a></li>' for u, t in andere) + "</ul>")
+    methodik = _NACH_SLUG.get(METHODIK_SLUG)
+    if methodik and art["slug"] != METHODIK_SLUG and _fassung(methodik, lang):
+        teile.append('<p class="methodik">' + METHODIK_SATZ[lang].format(*_fassung(methodik, lang)) + "</p>")
+    return f'<nav class="verwandt">{"".join(teile)}</nav>' if teile else ""
+
+
+def karten_nach_thema(arts: list, lang: str, karte) -> str:
+    """Artikel-Karten je Thema unter einer eigenen Ueberschrift mit Anker (#lebensphasen usw.)."""
+    bloecke = []
+    for thema in THEMEN_REIHENFOLGE:
+        liste = [a for a in arts if a["thema"] == thema]
+        if liste:
+            bloecke.append(f'<h2 class="thema-h" id="{thema}">{THEMA_LABEL[lang][thema]}</h2>'
+                           f'<div class="cards">{"".join(karte(a) for a in liste)}</div>')
+    return "".join(bloecke)
+
+
 def build_article(art: dict) -> None:
     content = (
         '<div class="kicker">Wissen' + (" · Von euch gefragt" if art.get("gefragt") else "") + '</div>'
@@ -417,6 +484,7 @@ def build_article(art: dict) -> None:
         +
         f'<article>{render_body(art["body"])}</article>'
         f'{render_sources(art["sources"])}'
+        + verwandte(art, "de")
         + durchsicht_hinweis("de") +
         '<div class="box"><h2>Rhythmus ausprobieren</h2>'
         "<p>Zyklus, Training und Ernährung in einer App. Kostenlos, werbefrei, ohne Konto – "
@@ -444,15 +512,13 @@ def build_article(art: dict) -> None:
 
 
 def build_overview() -> None:
-    cards = "".join(
+    cards = karten_nach_thema(ARTICLES, "de", lambda a: (
         f'<a class="card" href="/wissen/{a["slug"]}/"><h2>{a["title"]}</h2>'
-        f'<p>{a["description"]}</p><div class="more">Weiterlesen →</div></a>'
-        for a in ARTICLES
-    )
+        f'<p>{a["description"]}</p><div class="more">Weiterlesen →</div></a>'))
     content = (
         f'<div class="kicker">Rhythmus</div><h1>{OVERVIEW["title"]}</h1>'
         f'<p class="lead">{OVERVIEW["lead"]}</p>'
-        f'<div class="cards">{mythen_karte("de")}{aenderungen_karte("de")}{cards}</div>'
+        f'<div class="cards">{mythen_karte("de")}{aenderungen_karte("de")}</div>{cards}'
         '<p style="margin-top:30px">Einige Artikel gibt es auch auf Englisch und Spanisch: '
         '<a href="/en/knowledge/" hreflang="en" lang="en">English</a> · '
         '<a href="/es/conocimiento/" hreflang="es" lang="es">Español</a></p>'
@@ -645,6 +711,7 @@ def build_article_i18n(art: dict, lang: str) -> None:
         + sprachzeile(art, lang)
         + f'<article>{body}</article>'
         + render_sources_i18n(art["sources"], lang)
+        + verwandte(art, lang)
         + durchsicht_hinweis(lang)
         + f'<div class="box"><h2>{L["try_h"]}</h2><p>{L["try_p"]}</p>'
         f'<a class="cta" href="/">{L["open"]}</a></div>'
@@ -669,15 +736,13 @@ def build_article_i18n(art: dict, lang: str) -> None:
 def build_overview_i18n(lang: str) -> None:
     L = SPRACHEN[lang]
     liste = [a for a in ARTICLES if lang in a.get("i18n", {})]
-    cards = "".join(
+    cards = karten_nach_thema(liste, lang, lambda a: (
         f'<a class="card" href="{L["base"]}{a["i18n"][lang]["slug"]}/"><h2>{a["i18n"][lang]["title"]}</h2>'
-        f'<p>{a["i18n"][lang]["description"]}</p><div class="more">{L["more"]}</div></a>'
-        for a in liste
-    )
+        f'<p>{a["i18n"][lang]["description"]}</p><div class="more">{L["more"]}</div></a>'))
     content = (
         f'<div class="kicker">Rhythmus</div><h1>{L["ov_title"]}</h1>'
         f'<p class="lead">{L["ov_lead"]}</p>'
-        f'<div class="cards">{mythen_karte(lang)}{aenderungen_karte(lang)}{cards}</div>'
+        f'<div class="cards">{mythen_karte(lang)}{aenderungen_karte(lang)}</div>{cards}'
         # Der Verweis aufs Deutsche nur, solange dort noch Artikel ohne Übersetzung stehen.
         + (f'<p style="margin-top:36px">{L["german"]} <a href="/wissen/">{L["german_link"]}</a></p>'
            if len(liste) < len(ARTICLES) else "")
