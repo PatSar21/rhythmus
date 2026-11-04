@@ -1,0 +1,78 @@
+================================================================================
+APP STORE — Version 1.8.4 (Build 42)                   Stand: 04.11.2026
+================================================================================
+
+BUILD
+  IPA:     ~/Desktop/Rhythmus-1.8.4-build42.ipa   (15.751.080 Bytes)
+  Archiv:  Xcode → Window → Organizer → „Rhythmus 1.8.4 (42)“
+           → Distribute App → App Store Connect → Upload
+           (oder die IPA mit Transporter hochladen)
+  Signatur: Apple Distribution: Patrick Sarpen (QGN239VM76)
+  Web-Bundle: index-AN42HkxA.js, identisch mit Android
+
+LAGE BEI APPLE
+  live        1.8.3 (seit 23.10.2026, App-Store-Abfrage am 04.11.2026)
+  neu         1.8.4 – der Text beschreibt nur, was nach 1.8.3 kam
+
+  Neue Version 1.8.4 anlegen, Build 42 zuweisen UND „Zur Prüfung einreichen“.
+
+DATENSCHUTZ-ANGABEN  Nichts Neues wird übertragen. Essenspause und Satzpause
+  speichern nur auf dem Gerät. Die Satzpause plant eine lokale Mitteilung und
+  fragt dafür beim ersten Start nach der Erlaubnis.
+
+BEDIENUNGSHILFEN  (App Store Connect → App-Informationen → Bedienungshilfen)
+  Mit 1.8.4 ehrlich ankreuzbar, jeweils für iPhone:
+    [x] Dunkle Benutzeroberfläche
+    [x] Größerer Text            (folgt der Systemschrift bis 200 %, geprüft)
+    [x] Ausreichender Kontrast   (WCAG AA, axe-Prüfung auf 25 Bildschirmen)
+    [x] Reduzierte Bewegung      (folgt der Systemeinstellung)
+  NICHT ankreuzen, solange es keinen echten Durchlauf am Gerät gab:
+    [ ] VoiceOver   [ ] Sprachsteuerung
+  Nicht zutreffend (kein Video, kein Ton als Inhalt): Untertitel, Audiodeskription
+  Vorher am iPhone prüfen: Einstellungen → Anzeige & Textgröße → Größerer Text
+  hochziehen, App öffnen, Texte werden größer und nichts wird abgeschnitten.
+
+================================================================================
+NEUERUNGEN — Feld „Neuerungen in dieser Version“
+Gezählt: de 466, en 439, es 488 Zeichen.
+================================================================================
+
+--- Deutsch ---
+
+Neu unter „Ernährung“: die Essenspause. Ein Timer zählt ab deiner letzten Mahlzeit hoch, ohne Ziel und ohne Serie, und bleibt aus, bis du ihn einschaltest. Dazu ein Artikel, was Studien zu Essenspausen und Snacks zeigen.
+
+Neu im Training: ein Countdown für die Pause zwischen den Sätzen, mit Ton am Ende und einer Mitteilung, wenn die App im Hintergrund ist.
+
+Rhythmus folgt jetzt der Schriftgröße deines Geräts bis 200 %, mit kräftigeren Kontrasten im hellen Modus.
+
+
+--- Englisch (UK/US) ---
+
+New under “Nutrition”: the meal break. A timer counts up from your last meal, with no goal and no streak, and stays off until you turn it on. Plus an article on what studies show about meal breaks and snacks.
+
+New in training: a countdown for the rest between sets, with a tone at the end and a notification when the app is in the background.
+
+Rhythmus now follows your device's text size up to 200 %, with stronger contrast in light mode.
+
+
+--- Spanisch ---
+
+Nuevo en «Alimentación»: la pausa entre comidas. Un temporizador cuenta desde tu última comida, sin objetivo ni rachas, y está apagado hasta que lo activas. Además, un artículo sobre lo que dicen los estudios de las pausas y el picoteo.
+
+Nuevo en el entrenamiento: una cuenta atrás para el descanso entre series, con un tono al final y un aviso si la app está en segundo plano.
+
+Rhythmus sigue ahora el tamaño de letra de tu dispositivo hasta el 200 %, con más contraste en el modo claro.
+
+================================================================================
+WERBETEXT — max. 170 Zeichen, ohne neue Prüfung änderbar
+Gezählt: de 131, en 118, es 133 Zeichen.
+================================================================================
+
+--- Deutsch ---
+Neu: Essenspause als Timer ohne Ziel, Countdown zwischen den Sätzen und Schrift bis 200 %. Deine Einträge bleiben auf deinem Gerät.
+
+--- Englisch ---
+New: a meal-break timer with no goal, a countdown between sets and text up to 200 %. Your entries stay on your device.
+
+--- Spanisch ---
+Nuevo: pausa entre comidas sin objetivo, cuenta atrás entre series y texto hasta el 200 %. Tus registros se quedan en tu dispositivo.

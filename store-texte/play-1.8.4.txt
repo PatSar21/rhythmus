@@ -1,0 +1,52 @@
+================================================================================
+PLAY STORE — Version 1.8.4 (versionCode 54)            Stand: 04.11.2026
+================================================================================
+
+BUNDLE
+  Datei:       ~/Desktop/Rhythmus-1.8.4-code54.aab   (16.638.099 Bytes)
+  Version:     versionName 1.8.4, versionCode 54
+  Signatur:    mit android/rhythmus-upload.jks
+  Web-Bundle:  index-AN42HkxA.js, identisch mit iOS
+
+LAGE BEI PLAY (öffentliche Store-Seite am 04.11.2026)
+  live        1.8.3 (code 53)
+  Vor dem Hochladen im App-Bundle-Explorer prüfen, dass 54 noch frei ist.
+  Der Text beschreibt nur, was nach 1.8.3 kam.
+
+DATENSICHERHEIT  Nichts Neues wird übertragen. Essenspause und Satzpause
+  speichern nur auf dem Gerät; das Formular „Datensicherheit“ bleibt wie es ist.
+
+RELEASENAME  (max. 50 Zeichen, 48 gezählt)
+
+  1.8.4 (54) Essenspause, Satzpause, große Schrift
+
+================================================================================
+VERSIONSHINWEISE — max. 500 Zeichen je Sprache
+Gezählt am 04.11.2026: de-DE 426, en-US 400, es-ES 454 Zeichen.
+================================================================================
+
+--- de-DE ---
+
+Neu unter „Ernährung“: die Essenspause. Ein Timer zählt ab deiner letzten Mahlzeit hoch, ohne Ziel und ohne Serie, und bleibt aus, bis du ihn einschaltest. Dazu ein Artikel, was Studien zu Essenspausen und Snacks zeigen.
+
+Neu im Training: ein Countdown für die Pause zwischen den Sätzen, mit Ton und Vibration am Ende.
+
+Rhythmus folgt jetzt der Schriftgröße deines Geräts bis 200 %, mit kräftigeren Kontrasten im hellen Modus.
+
+
+--- en-US ---
+
+New under “Nutrition”: the meal break. A timer counts up from your last meal, with no goal and no streak, and stays off until you turn it on. Plus an article on what studies show about meal breaks and snacks.
+
+New in training: a countdown for the rest between sets, with a tone and vibration at the end.
+
+Rhythmus now follows your device's text size up to 200 %, with stronger contrast in light mode.
+
+
+--- es-ES ---
+
+Nuevo en «Alimentación»: la pausa entre comidas. Un temporizador cuenta desde tu última comida, sin objetivo ni rachas, y está apagado hasta que lo activas. Además, un artículo sobre lo que dicen los estudios de las pausas y el picoteo.
+
+Nuevo en el entrenamiento: una cuenta atrás para el descanso entre series, con tono y vibración al final.
+
+Rhythmus sigue ahora el tamaño de letra de tu dispositivo hasta el 200 %, con más contraste en el modo claro.
