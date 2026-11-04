@@ -1,0 +1,24 @@
+An: privacy@netlify.com
+Betreff: GDPR information request: access logs and IP addresses of visitors to rhythmus.app
+
+Hello Netlify privacy team,
+
+we operate the site rhythmus.app (Netlify account: [Konto-E-Mail oder Team-Name], plan: [Tarif]) as a static website and web app. It is a free cycle-tracking app. All user entries stay on the user's device, so the only personal data that reaches us or our host is the data created when a page is requested.
+
+We are the controller under the GDPR and Netlify acts as our processor. To describe this correctly in our privacy policy, we need the following information in writing:
+
+1. Which data does Netlify store when a visitor requests a page of our site (for example IP address, timestamp, requested path, user agent, referrer, country)?
+2. Is the IP address stored in full or shortened/anonymised?
+3. How long are these access logs kept, and where are they stored (region)?
+4. Can the retention period be shortened, or IP storage be switched off or anonymised for our site, and on which plan?
+5. Do you use the data for anything other than delivering the site and operating the service (security, abuse prevention, analytics, product improvement)? If yes, for what and for how long?
+6. Which sub-processors have access to these logs?
+7. Please confirm the current version of the Data Processing Agreement that applies to our account and the transfer mechanism for data going to the USA (EU-US Data Privacy Framework certification or Standard Contractual Clauses).
+8. How can we, or a visitor, request access to or deletion of the log entries belonging to one IP address?
+
+We will publish the answers in our privacy policy, so a reply in a form we can quote would help.
+
+Thank you and kind regards
+Patrick Sarpen
+Sülzhaynerstr. 5-9, 12059 Berlin
+contact@rhythmus.app

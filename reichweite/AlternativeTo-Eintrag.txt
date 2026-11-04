@@ -1,0 +1,45 @@
+ALTERNATIVETO-EINTRAG FÜR RHYTHMUS (Stand 28.10.2026)
+Anlegen unter https://alternativeto.net (oben „Sign In“, dann „Add new app“).
+Konto und Anmeldung macht das Team selbst. Danach kann Claude die Felder ausfüllen.
+
+--------------------------------------------------------------------------------
+Name
+Rhythmus
+
+Website
+https://rhythmus.app
+
+Short description (max. ~120 Zeichen)
+Free cycle tracker with no account, no ads and no trackers. All data stays on your device.
+
+Description
+Rhythmus is a free period and cycle tracker that works without an account. All entries stay on your device; there is no server for user data. Exodus Privacy found 0 trackers in the Android app, and a page inside the app shows everything it stores, word for word, plus a log of every network request since launch.
+
+Features: period and cycle tracking with a forecast shown as a range from your own cycles, daily check-in for energy and symptoms, training and nutrition, a mode for people without a period (menopause), and 27 articles on women's health, each with sources. Available in German, English and Spanish.
+
+No ads, no subscription, no in-app purchases. Not open source.
+
+License / Cost
+Free · Proprietary
+
+Platforms
+iPhone · Android · Web (Online)
+
+Category
+Health & Fitness
+
+Tags
+period-tracker · menstrual-cycle · privacy · no-account · ad-free · offline
+
+Links
+App Store: https://apps.apple.com/de/app/rhythmus-zyklus-training/id6804829452
+Google Play: https://play.google.com/store/apps/details?id=de.arhythmus.app
+Exodus Privacy: https://reports.exodus-privacy.eu.org/de/reports/de.arhythmus.app/latest/
+Privacy policy: https://rhythmus.app/datenschutz
+
+Als Alternative vorschlagen zu (nur Zyklus-Apps, nach dem Anlegen auf deren Seite „Suggest alternative“)
+Flo Period & Ovulation Tracker · Clue · Drip · Euki · Periodical
+
+Bilder
+Logo: rhythmus-v2/public/presse/rhythmus-app-symbol-512.png
+Screenshots: rhythmus-v2/public/presse/screenshot-zyklus.png, screenshot-wissen.png

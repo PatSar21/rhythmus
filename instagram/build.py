@@ -220,9 +220,9 @@ TILES = [
               <div class="feat"><div class="d" style="background:var(--orange)"></div>Energie-Check-in</div>
               <div class="feat"><div class="d" style="background:var(--blue)"></div>Trainingsplan</div>
               <div class="feat"><div class="d" style="background:var(--purple)"></div>Symptomtagebuch</div>
-              <div class="feat"><div class="d" style="background:var(--coral)"></div>Mahlzeiten</div>
-              <div class="feat"><div class="d" style="background:var(--orange)"></div>Einkaufsliste</div>
-              <div class="feat"><div class="d" style="background:var(--blue)"></div>Supplemente</div>
+              <div class="feat"><div class="d" style="background:var(--coral)"></div>Mahlzeiten &amp; Einkauf</div>
+              <div class="feat"><div class="d" style="background:var(--orange)"></div>Wissen mit Quellen</div>
+              <div class="feat"><div class="d" style="background:var(--blue)"></div>Zyklusbericht als PDF</div>
               <div class="feat"><div class="d" style="background:var(--purple)"></div>Datensicherung</div>
             </div>
           </div>
@@ -338,9 +338,10 @@ CAROUSELS = [
               <div class="body">
                 <div class="eyebrow">Was wir daraus machen</div>
                 <div class="h2">Deine Phase erklärt<br>den Plan.</div>
-                <div class="lead">Rhythmus fragt jeden Tag, wie es dir geht, und passt
-                   die Belastung daran an. Deine Phase steht daneben und erklärt,
-                   warum sich eine Woche anders anfühlt als die davor.</div>
+                <div class="lead">Rhythmus fragt jeden Tag, wie es dir geht, und sagt
+                   dir, wenn deine Energie mehrere Tage niedrig war. Ändern tust
+                   du den Plan selbst. Deine Phase steht daneben und erklärt, was
+                   dort bekannt ist.</div>
               </div>
               <div class="foot">belastung nach befinden</div>
             </div>
@@ -941,7 +942,7 @@ CAROUSELS = [
             <div class="pad">{HEAD}
               <div class="body">
                 <div class="eyebrow">Neu in der App</div>
-                <div class="h2">20 Artikel. Auch über<br>das Unausgesprochene.</div>
+                <div class="h2">22 Artikel. Auch über<br>das Unausgesprochene.</div>
                 <div class="list">
                   <div class="li"><div class="d" style="background:var(--coral)"></div>
                     Endometriose · PMDS · Perimenopause</div>
@@ -981,6 +982,94 @@ CAROUSELS = [
                 <h1>Und der Rest<br>bleibt, wie er war.</h1>
                 <div class="lead">Kostenlos. Werbefrei. Kein Konto. Deine Einträge
                    bleiben auf deinem Gerät. Daran ändert sich nichts.</div>
+              </div>
+              <div class="foot" style="font-size:34px;letter-spacing:.04em;text-transform:none">
+                rhythmus.app</div>
+            </div>
+          </div>"""),
+    ]),
+
+    # ---- K9: „Was wir über dich wissen" ------------------------------------
+    # Aus 1.8.0, Punkt 4 des USP-Plans. Alles hier ist am 01.10.2026 im Code
+    # nachgelesen: src/lib/netzprotokoll.ts (Kopfkommentar nennt die Grenzen
+    # selbst), src/lib/datenInventar.ts, src/pages/DatenPage.tsx.
+    # „Wir übertragen nichts" steht in jeder App. Das Besondere ist, dass man
+    # es hier nachsehen kann -- und dass die Seite auch sagt, was sie NICHT sieht.
+    ("k9-datenseite", [
+
+        ("k9-01-hook", f"""
+          <div class="tile">{wave_svg(1080, 1350, 7, ".16", y=1210, amp=46)}
+            <div class="pad">{HEAD}
+              <div class="body">
+                <div class="eyebrow">Neu in der App</div>
+                <h1>„Wir speichern<br>nichts“ kann<br><span class="soft">jeder sagen.</span></h1>
+                <p>Bei uns kannst du es nachsehen.</p>
+              </div>
+              <div class="foot">5 slides · wisch weiter →</div>
+            </div>
+          </div>"""),
+
+        ("k9-02-inventar", f"""
+          <div class="tile" style="background:var(--sand)">
+            <div class="count">2/5</div>
+            <div class="pad">{HEAD}
+              <div class="body">
+                <div class="eyebrow">Erstens</div>
+                <div class="h2">Jeder Eintrag,<br>im Klartext.</div>
+                <div class="lead">Eine Seite listet alles auf, was Rhythmus auf
+                   deinem Gerät abgelegt hat. Nicht als Fachbegriff, sondern so,
+                   dass man es lesen kann. Was wir selbst nicht zuordnen können,
+                   steht trotzdem da, unter seinem technischen Namen.</div>
+              </div>
+              <div class="foot">profil → was wir über dich wissen</div>
+            </div>
+          </div>"""),
+
+        ("k9-03-protokoll", f"""
+          <div class="tile dark">
+            <div class="count">3/5</div>
+            <div class="pad">{HEAD}
+              <div class="body">
+                <div class="eyebrow">Zweitens</div>
+                <div class="h2">Ein Protokoll<br>jeder Verbindung.</div>
+                <div class="lead">Es startet vor dem ersten Bildschirm und
+                   schreibt mit, welche Anfrage die App stellt, wohin und ob
+                   Inhalt dabei war. Du siehst es live, während du die App
+                   benutzt.</div>
+              </div>
+              <div class="foot">der inhalt selbst wird nicht gespeichert</div>
+            </div>
+          </div>"""),
+
+        ("k9-04-grenzen", f"""
+          <div class="tile">
+            <div class="count">4/5</div>
+            <div class="pad">{HEAD}
+              <div class="body">
+                <div class="eyebrow">Und drittens</div>
+                <div class="h2">Was das Protokoll<br>nicht sieht.</div>
+                <div class="list">
+                  <div class="li"><div class="d" style="background:var(--coral)"></div>
+                    Update-Abfragen der App an Apple und Google</div>
+                  <div class="li"><div class="d" style="background:var(--orange)"></div>
+                    Abrufe durch den Service Worker</div>
+                  <div class="li"><div class="d" style="background:var(--blue)"></div>
+                    Unser Hoster sieht beim Laden IP und Zeitpunkt</div>
+                </div>
+                <div class="flagbox">Das steht so auf derselben Seite. Eine
+                   Übersicht, die ihre eigenen Lücken verschweigt, wäre keine.</div>
+              </div>
+            </div>
+          </div>"""),
+
+        ("k9-05-abbinder", f"""
+          <div class="tile grad">{wave_svg(1080, 1350, 8, ".34", y=1175, amp=50)}
+            <div class="count">5/5</div>
+            <div class="pad">{HEAD}
+              <div class="body">
+                <h1>Nachsehen schlägt<br>vertrauen.</h1>
+                <div class="lead">Profil → Was wir über dich wissen.
+                   In der App und im Browser.</div>
               </div>
               <div class="foot" style="font-size:34px;letter-spacing:.04em;text-transform:none">
                 rhythmus.app</div>

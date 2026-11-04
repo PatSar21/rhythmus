@@ -62,3 +62,4 @@ store-screenshots/_play.html
 
 # Python-Zwischendateien (seo/build-faq.py importiert build-wissen.py)
 __pycache__/
+instagram/reels/frames/
