@@ -8,9 +8,8 @@ BUILD
   Archiv, IPA und Groesse: noch offen, nach dem Archivieren eintragen.
 
 LAGE BEI APPLE
-  Der Text beschreibt nur, was nach 1.8.4 kam. Vor dem Einreichen pruefen,
-  dass 1.8.4 im App Store live ist. Falls nicht, gehoert der Inhalt von
-  neuerungen-1.8.4-apple.txt mit in diesen Text.
+  live        1.8.4 (laut Patrick am 06.11.2026)
+  neu         1.8.5 – der Text beschreibt nur, was nach 1.8.4 kam
 
   Neue Version 1.8.5 anlegen, Build 43 zuweisen UND „Zur Pruefung einreichen“.
 

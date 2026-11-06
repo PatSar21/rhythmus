@@ -10,9 +10,8 @@ BUNDLE
   Datei und Groesse: noch offen, nach dem Bauen eintragen.
 
 LAGE BEI PLAY
-  Der Text beschreibt nur, was nach 1.8.4 kam. Vor dem Hochladen pruefen,
-  dass 1.8.4 (code 54) bei Play live ist. Falls nicht, gehoert der Inhalt
-  von play-1.8.4.txt mit hinein (Grenze 500 Zeichen beachten).
+  live        1.8.4 (code 54, laut Patrick am 06.11.2026)
+  Der Text beschreibt nur, was nach 1.8.4 kam.
   Im App-Bundle-Explorer pruefen, dass 55 noch frei ist.
 
 DATENSICHERHEIT  Nichts Neues wird uebertragen; das Formular
