@@ -31,6 +31,9 @@
 # Play Console.
 
 set -euo pipefail
+# Kein stiller Abbruch: Am 06.11.2026 endete der Lauf nach „EXPORT SUCCEEDED“
+# ohne jede Meldung (SIGPIPE aus `codesign | grep -m1` unter pipefail).
+trap 'echo "ABBRUCH: unerwarteter Fehler in Zeile $LINENO (scripts/store-builds.sh)." >&2' ERR
 
 cd "$(dirname "$0")/.."
 WURZEL="$(pwd)"
@@ -137,7 +140,10 @@ if [ "$ZIEL_ANDROID" = 1 ]; then
   # Englisch erzwingen: Auf einem deutschen System schreibt jarsigner
   # „jar verifiziert.“ statt „jar verified.“ (am 06.11.2026 so abgebrochen,
   # obwohl das Bundle signiert war).
-  if ! "$JAVA_HOME/bin/jarsigner" -J-Duser.language=en -J-Duser.country=US -verify "$AAB_QUELLE" | grep -q "jar verified"; then
+  # Ausgabe erst einsammeln, dann pruefen: `| grep -q` beendet sich beim ersten
+  # Treffer, und unter pipefail zaehlt der SIGPIPE des Schreibers als Fehler.
+  JS_AUSGABE=$("$JAVA_HOME/bin/jarsigner" -J-Duser.language=en -J-Duser.country=US -verify "$AAB_QUELLE" 2>&1) || true
+  if ! grep -q "jar verified" <<<"$JS_AUSGABE"; then
     echo "ABBRUCH: Das Bundle ist nicht signiert. keystore.properties pruefen."
     exit 1
   fi
@@ -166,7 +172,8 @@ if [ "$ZIEL_IOS" = 1 ]; then
   mkdir -p "$ARBEIT/pruef"
   (cd "$ARBEIT/pruef" && unzip -q "$IPA_QUELLE")
   APP="$ARBEIT/pruef/Payload/App.app"
-  SIGNATUR=$(codesign -dvv "$APP" 2>&1 | grep -m1 "^Authority=" | cut -d= -f2-)
+  CS_AUSGABE=$(codesign -dvv "$APP" 2>&1) || true
+  SIGNATUR=$(awk '/^Authority=/ { sub(/^Authority=/, ""); print; exit }' <<<"$CS_AUSGABE")
   case "$SIGNATUR" in
     "Apple Distribution:"*) echo "Signatur: $SIGNATUR" ;;
     *) echo "ABBRUCH: Signatur ist \"$SIGNATUR\", erwartet Apple Distribution."; exit 1 ;;
