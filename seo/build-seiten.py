@@ -496,10 +496,11 @@ PRESSE_VOR = """
 """
 
 PRESSE_BODY = [
-    ("h2", "Rhythmus in zwei Sätzen"),
-    ("p", "Rhythmus ist eine kostenlose App für Zyklus, Training und Ernährung, ohne Konto, ohne "
-          "Werbung und ohne Tracker. Sie beschreibt, was die Forschung zu jeder Zyklusphase weiß, "
-          "jeweils mit Quelle, und verspricht nichts, was sich nicht belegen lässt."),
+    # Kurzbeschreibung wie in seo/entitaet.md: überall derselbe Wortlaut
+    ("h2", "Rhythmus in Kürze"),
+    ("p", "Rhythmus ist eine kostenlose Zyklus-App mit Periodenkalender, Ernährungs- und Trainingsplan. "
+          "Zu jeder Zyklusphase steht, was die Forschung weiß, mit Quelle. Ohne Konto und ohne Werbung, "
+          "die Einträge bleiben auf dem eigenen Gerät."),
     ("h2", "Was Rhythmus anders macht"),
     ("ul", ["<strong>Daten bleiben auf dem Gerät.</strong> Es gibt keinen Server für Nutzerdaten. "
             "Eine Seite in der App zeigt alles, was gespeichert ist, und jeden Netzwerkzugriff. "

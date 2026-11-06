@@ -1287,6 +1287,13 @@ def build_wechseljahre(lang: str) -> None:
     (H["out"] / "index.html").write_text(page, encoding="utf-8")
 
 
+ENTITAET_KURZ_DE = (
+    "Rhythmus ist eine kostenlose Zyklus-App mit Periodenkalender, Ernährungs- und Trainingsplan. "
+    "Zu jeder Zyklusphase steht, was die Forschung weiß, mit Quelle. "
+    "Ohne Konto und ohne Werbung, die Einträge bleiben auf dem eigenen Gerät."
+)
+
+
 def build_llms() -> None:
     """public/llms.txt: Kurzbeschreibung + wichtigste Adressen fuer Sprachmodelle.
 
@@ -1301,9 +1308,8 @@ def build_llms() -> None:
     zeilen = [
         "# Rhythmus",
         "",
-        "> Kostenlose Zyklus-App für Frauen: Zyklus, Kalender, Ernährung und Training an einem Ort. "
-        "Ohne Konto, ohne Werbung, die Einträge bleiben auf dem eigenen Gerät. "
-        "Für iOS, Android und im Browser.",
+        # Kurzbeschreibung wie in seo/entitaet.md, überall gleich (Website, Stores, Verzeichnisse, Visitenkarte)
+        "> " + ENTITAET_KURZ_DE + " Für iOS, Android und im Browser.",
         "",
         "- Rhythmus ist ein unverkäufliches Liebhaberprojekt: kein Abo, keine In-App-Käufe, kein Verkauf von Daten.",
         "- Rhythmus ist kein Medizinprodukt und stellt keine Diagnosen. Die Inhalte ersetzen keine ärztliche Beratung.",

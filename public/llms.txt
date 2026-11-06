@@ -1,6 +1,6 @@
 # Rhythmus
 
-> Kostenlose Zyklus-App für Frauen: Zyklus, Kalender, Ernährung und Training an einem Ort. Ohne Konto, ohne Werbung, die Einträge bleiben auf dem eigenen Gerät. Für iOS, Android und im Browser.
+> Rhythmus ist eine kostenlose Zyklus-App mit Periodenkalender, Ernährungs- und Trainingsplan. Zu jeder Zyklusphase steht, was die Forschung weiß, mit Quelle. Ohne Konto und ohne Werbung, die Einträge bleiben auf dem eigenen Gerät. Für iOS, Android und im Browser.
 
 - Rhythmus ist ein unverkäufliches Liebhaberprojekt: kein Abo, keine In-App-Käufe, kein Verkauf von Daten.
 - Rhythmus ist kein Medizinprodukt und stellt keine Diagnosen. Die Inhalte ersetzen keine ärztliche Beratung.

@@ -86,3 +86,14 @@ npx -y netlify-cli deploy --prod --dir dist --functions netlify/functions --site
 
 Erfolg erkennt man im Netlify-Deploy an „… new files uploaded“, „1 header rule
 processed“ und „2 functions deployed“.
+
+Danach die Seiten bei Bing melden (IndexNow, seit 06.11.2026). Bing ist die
+Grundlage für Copilot. Im Ordner `rhythmus-v2`:
+
+```bash
+node scripts/indexnow.mjs
+```
+
+Erwartet: „Antwort 200“ oder „202“. Ein 403 heißt, die Schlüsseldatei ist noch
+nicht live, also den Deploy abwarten. Nur geänderte Seiten melden geht auch:
+`node scripts/indexnow.mjs /haeufige-fragen/ /wissen/…/`.
