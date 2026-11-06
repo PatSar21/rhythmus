@@ -2055,6 +2055,8 @@ const DE_EN: Record<string, string> = {
   "Neu starten": "Restart",
   "Im App Store öffnen": "Open in the App Store",
   "Version": "Version",
+  "Rhythmus wurde mit Unterstützung von künstlicher Intelligenz entwickelt.":
+    "Rhythmus was developed with the help of artificial intelligence.",
 
   // Navigation, Wochen-Tab und Rezeptseite, 22.09.2026.
   "Alles zu dieser Phase ansehen →": "See everything about this phase →",
@@ -4703,6 +4705,8 @@ const DE_ES: Record<string, string> = {
   "Neu starten": "Reiniciar",
   "Im App Store öffnen": "Abrir en la App Store",
   "Version": "Versión",
+  "Rhythmus wurde mit Unterstützung von künstlicher Intelligenz entwickelt.":
+    "Rhythmus se ha desarrollado con ayuda de inteligencia artificial.",
 
   // Navigation, Wochen-Tab und Rezeptseite, 22.09.2026.
   "Alles zu dieser Phase ansehen →": "Ver todo sobre esta fase →",

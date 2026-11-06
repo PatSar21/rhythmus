@@ -473,6 +473,8 @@ export default function Landing({
         </div>
         <div className="footer-bottom">
           © {new Date().getFullYear()} rhythmus. {t("Dein Zyklus. Dein Rhythmus.", lang)}
+          <br />
+          {t("Rhythmus wurde mit Unterstützung von künstlicher Intelligenz entwickelt.", lang)}
         </div>
       </footer>
     </div>

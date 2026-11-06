@@ -708,6 +708,10 @@ export default function SettingsPage() {
             )}
           </div>
           <div className="shelp" style={{ marginTop: 8 }}>{t("Öffnet die Store-Seite. Bewertungen helfen anderen, die App zu finden.", lang)}</div>
+          {/* Transparenzhinweis: die App ist mit KI-Unterstuetzung entstanden. */}
+          <div className="shelp" style={{ textAlign: "center", paddingTop: 16 }}>
+            {t("Rhythmus wurde mit Unterstützung von künstlicher Intelligenz entwickelt.", lang)}
+          </div>
           {/* Ohne diese Zeile liess sich bei einer Fehlermeldung nicht feststellen,
               welcher Stand gemeint war. */}
           {fassung && (
