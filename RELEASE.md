@@ -31,6 +31,17 @@ bash scripts/release.sh 1.1.0 # dasselbe, zusätzlich Version setzen
 
 ## Was du selbst machst
 
+**Seit 06.11.2026 gibt es dafür ein Skript**, das beide Store-Dateien baut,
+signiert und prüft (nur auf dem Mac):
+
+```bash
+bash scripts/store-builds.sh                # IPA und AAB auf den Schreibtisch
+bash scripts/store-builds.sh ios --upload   # iOS zusätzlich direkt an App Store Connect
+```
+
+Das iOS-Archiv landet außerdem im Xcode-Organizer, von dort geht „Distribute
+App“ wie gewohnt. Einreichen bleibt Handarbeit (siehe unten).
+
 Archivieren und hochladen. Das braucht Xcode beziehungsweise Android Studio,
 deine Signatur und deine Store-Zugänge; das Skript druckt die Schritte am Ende
 noch einmal aus.
