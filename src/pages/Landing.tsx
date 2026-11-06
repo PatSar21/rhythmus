@@ -82,7 +82,7 @@ export default function Landing({
         {t("Dies ist ein unverkäufliches Liebhaberprojekt und komplett kostenfrei.", lang)}
       </div>
 
-      <nav>
+      <nav className={lang === "es" ? "nav-stacked" : undefined}>
         <div className="wrap">
           <div className="logo">
             <img src="/logo-mark.png" alt="" />

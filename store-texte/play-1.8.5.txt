@@ -1,0 +1,41 @@
+================================================================================
+PLAY STORE — Version 1.8.5 (versionCode 55)            Stand: 06.11.2026
+================================================================================
+
+BUNDLE
+  Vorbereitet mit scripts/release.sh 1.8.5 am 06.11.2026 (Commit 4e9ccfc).
+  Version:     versionName 1.8.5, versionCode 55
+  Signatur:    mit android/rhythmus-upload.jks
+  Web-Bundle:  index-BhyXW4sy.js, identisch mit iOS
+  Datei und Groesse: noch offen, nach dem Bauen eintragen.
+
+LAGE BEI PLAY
+  live        1.8.4 (code 54, laut Patrick am 06.11.2026)
+  Der Text beschreibt nur, was nach 1.8.4 kam.
+  Im App-Bundle-Explorer pruefen, dass 55 noch frei ist.
+
+DATENSICHERHEIT  Nichts Neues wird uebertragen; das Formular
+  „Datensicherheit“ bleibt wie es ist.
+
+RELEASENAME  (max. 50 Zeichen, 21 gezählt)
+
+  1.8.5 (55) KI-Hinweis
+
+================================================================================
+VERSIONSHINWEISE — max. 500 Zeichen je Sprache
+Gezählt am 06.11.2026: de-DE 225, en-US 198, es-ES 207 Zeichen.
+================================================================================
+
+--- de-DE ---
+
+Mehr Offenheit: Unter „Einstellungen“ → „Über Rhythmus“ steht jetzt, dass Rhythmus mit Unterstützung von künstlicher Intelligenz entwickelt wurde. Derselbe Hinweis steht auch unter jedem Artikel auf rhythmus.app.
+
+
+--- en-US ---
+
+More transparency: “Settings” → “About Rhythmus” now states that Rhythmus was developed with the help of artificial intelligence. The same note appears below every article on rhythmus.app.
+
+
+--- es-ES ---
+
+Más transparencia: en «Ajustes» → «Sobre Rhythmus» ahora se indica que Rhythmus se ha desarrollado con ayuda de inteligencia artificial. La misma nota aparece debajo de cada artículo en rhythmus.app.

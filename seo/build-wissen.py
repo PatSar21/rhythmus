@@ -1313,6 +1313,7 @@ def build_llms() -> None:
         "",
         "- Rhythmus ist ein unverkäufliches Liebhaberprojekt: kein Abo, keine In-App-Käufe, kein Verkauf von Daten.",
         "- Rhythmus ist kein Medizinprodukt und stellt keine Diagnosen. Die Inhalte ersetzen keine ärztliche Beratung.",
+        "- Rhythmus wurde mit Unterstützung von künstlicher Intelligenz erstellt. Das gilt für die App und für die Seiten auf rhythmus.app.",
         "- Die Artikel im Wissensbereich nennen ihre Quellen. Ärztinnen, Ärzte und Hebammen sind eingeladen, "
         f"sie fachlich durchzusehen ({SITE}/wissen/fachliche-durchsicht/).",
         "- Sprachen: Deutsch, Englisch, Spanisch.",

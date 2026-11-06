@@ -1713,11 +1713,13 @@ h2.sec {
   display: flex;
   align-items: center;
   gap: 10px;
+  flex-shrink: 0;
 }
 .lp .logo img {
   height: 40px;
 }
 .lp .logo span {
+  white-space: nowrap;
   font-weight: 700;
   font-size: 1.375rem;
   color: var(--lp-dark);
@@ -1743,6 +1745,7 @@ h2.sec {
   display: flex;
   align-items: center;
   gap: 12px;
+  flex-shrink: 0;
 }
 .lp .nav-lang {
   display: flex;
@@ -2322,9 +2325,28 @@ h2.sec {
   margin: 0 auto;
 }
 
-@media (max-width: 1240px) {
-  /* Die Menuepunkte rutschen in eine zweite, seitlich wischbare Zeile, statt
-     zu verschwinden: Wissen und Rechner sollen auch am Handy erreichbar sein. */
+/* Die Menuepunkte rutschen in eine zweite, seitlich wischbare Zeile, statt
+   zu verschwinden: Wissen und Rechner sollen auch am Handy erreichbar sein.
+   Auf Spanisch sind die Menuepunkte so lang, dass sie selbst bei voller Breite
+   (max. 1280 px) nicht neben Logo und Buttons passen; dort gilt die
+   zweizeilige Leiste immer (Klasse nav-stacked aus Landing.tsx). Vorher wurde
+   die Wortmarke dabei Buchstabe fuer Buchstabe untereinander gequetscht. */
+.lp nav.nav-stacked .wrap {
+  flex-wrap: wrap;
+  row-gap: 10px;
+}
+.lp nav.nav-stacked .nav-links {
+  order: 3;
+  width: 100%;
+  overflow-x: auto;
+  gap: 20px;
+  padding-bottom: 2px;
+  scrollbar-width: none;
+}
+.lp nav.nav-stacked .nav-links::-webkit-scrollbar {
+  display: none;
+}
+@media (max-width: 1320px) {
   .lp nav .wrap {
     flex-wrap: wrap;
     row-gap: 10px;
