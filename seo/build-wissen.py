@@ -180,6 +180,7 @@ HUELLE = {
             ("Rechtliches", [("/datenschutz", "Datenschutzerklärung"), ("/impressum", "Impressum")]),
         ],
         "fine": "Rhythmus ist kostenlos und werbefrei. Die Inhalte auf dieser Seite ersetzen keine ärztliche Beratung.",
+        "ki": "Rhythmus und diese Seite wurden mit Unterstützung von künstlicher Intelligenz erstellt.",
     },
     "en": {
         "topbar": "This is a passion project, not for sale, and completely free.",
@@ -196,6 +197,7 @@ HUELLE = {
             ("Legal", [("/datenschutz", "Privacy policy (German)"), ("/impressum", "Legal notice (German)")]),
         ],
         "fine": "Rhythmus is free and ad-free. The content on this page does not replace medical advice.",
+        "ki": "Rhythmus and this page were created with the help of artificial intelligence.",
     },
     "es": {
         "topbar": "Este es un proyecto personal, no está a la venta y es completamente gratuito.",
@@ -213,6 +215,7 @@ HUELLE = {
                        ("/impressum", "Aviso legal (en alemán)")]),
         ],
         "fine": "Rhythmus es gratuito y sin publicidad. El contenido de esta página no sustituye el consejo médico.",
+        "ki": "Rhythmus y esta página se han creado con ayuda de inteligencia artificial.",
     },
 }
 
@@ -240,7 +243,8 @@ def huelle(lang: str) -> tuple[str, str]:
         '    <div class="foot-logo"><img src="/logo-mark.png" alt=""><span>rhythmus</span></div>\n'
         f'    <div class="foot-cols">{spalten}</div>\n'
         '  </div>\n'
-        f'  <div class="foot-bottom"><p>© {datetime.date.today().year} rhythmus. {H["fine"]}</p></div>\n'
+        f'  <div class="foot-bottom"><p>© {datetime.date.today().year} rhythmus. {H["fine"]}</p>'
+        f'<p>{H["ki"]}</p></div>\n'
         '</div></footer>'
     )
     return kopf, fuss
