@@ -66,9 +66,13 @@ Seit 04.11.2026 über die Netlify-Kommandozeile. Ein „Deploy“ im Netlify-Das
 ohne neuen Upload veröffentlicht nur den zuletzt hochgeladenen Stand noch einmal
 (Meldung „All files already uploaded by a previous deploy“).
 
-Der Deploy-Ordner braucht neben `dist/` auch `netlify.toml` (Header, Weiterleitungen),
+Der Deploy-Ordner braucht neben `dist/` auch `netlify.toml` (Weiterleitungen),
 `netlify/functions/` und die Dateien, die die Functions importieren. Nur `dist/`
-hochzuladen würde die Functions und die Sicherheits-Header verlieren.
+hochzuladen würde die Functions verlieren.
+
+Die Sicherheits-Header stehen seit 06.11.2026 in `public/_headers` und kommen per
+Vite als `dist/_headers` mit. Vorher standen sie in `netlify.toml`; beim Deploy über
+die Netlify-Verbindung von Claude wurden sie dort nicht angewendet.
 
 ```bash
 npm run check
