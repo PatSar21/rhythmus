@@ -134,14 +134,17 @@ if [ "$ZIEL_ANDROID" = 1 ]; then
   AAB_QUELLE="android/app/build/outputs/bundle/release/app-release.aab"
   [ -f "$AAB_QUELLE" ] || { echo "ABBRUCH: $AAB_QUELLE wurde nicht erzeugt."; exit 1; }
   # Ohne gueltige Signatur lehnt Play das Bundle ab. Lieber hier merken.
-  if ! "$JAVA_HOME/bin/jarsigner" -verify "$AAB_QUELLE" | grep -q "jar verified"; then
+  # Englisch erzwingen: Auf einem deutschen System schreibt jarsigner
+  # „jar verifiziert.“ statt „jar verified.“ (am 06.11.2026 so abgebrochen,
+  # obwohl das Bundle signiert war).
+  if ! "$JAVA_HOME/bin/jarsigner" -J-Duser.language=en -J-Duser.country=US -verify "$AAB_QUELLE" | grep -q "jar verified"; then
     echo "ABBRUCH: Das Bundle ist nicht signiert. keystore.properties pruefen."
     exit 1
   fi
   AAB_ZIEL="$HOME/Desktop/Rhythmus-$VERSION-code$ANDROID_CODE.aab"
   cp "$AAB_QUELLE" "$AAB_ZIEL"
   echo "Signiert und kopiert: $AAB_ZIEL"
-  "$JAVA_HOME/bin/keytool" -printcert -jarfile "$AAB_ZIEL" | grep -m1 "Owner:" || true
+  "$JAVA_HOME/bin/keytool" -J-Duser.language=en -J-Duser.country=US -printcert -jarfile "$AAB_ZIEL" | grep -m1 "Owner:" || true
   echo
 fi
 
