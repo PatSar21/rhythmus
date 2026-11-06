@@ -1333,6 +1333,7 @@ def build_llms() -> None:
         f"- [Übersicht]({SITE}/wissen/)",
         f"- [Wechseljahre: alle Beiträge im Überblick]({SITE}/wissen/wechseljahre/)",
         f"- [Mythen-Check]({SITE}/wissen/mythen-check/)",
+        f"- [Monats-Experimente]({SITE}/monats-experimente/): Selbstversuche der Nutzerinnen, Methode und anonyme Ergebnisse",
         f"- [Was wir geändert haben]({SITE}/wissen/aenderungen/): Korrekturen mit Begründung",
     ]
     for a in ARTICLES:

@@ -23,6 +23,9 @@
 /haeufige-fragen         /haeufige-fragen/index.html         200
 /en/faq                  /en/faq/index.html                  200
 /es/preguntas-frecuentes /es/preguntas-frecuentes/index.html 200
+/monats-experimente      /monats-experimente/index.html      200
+/en/monthly-experiments  /en/monthly-experiments/index.html  200
+/es/experimentos-del-mes /es/experimentos-del-mes/index.html 200
 
 # App-Routen (src/App.tsx) einzeln statt "/*": Bis 22.10.2026 bekam jede
 # erfundene Adresse 200 und die App-Huelle, das wertet Google als Soft-404.

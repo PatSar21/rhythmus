@@ -22,6 +22,7 @@
 - [Übersicht](https://rhythmus.app/wissen/)
 - [Wechseljahre: alle Beiträge im Überblick](https://rhythmus.app/wissen/wechseljahre/)
 - [Mythen-Check](https://rhythmus.app/wissen/mythen-check/)
+- [Monats-Experimente](https://rhythmus.app/monats-experimente/): Selbstversuche der Nutzerinnen, Methode und anonyme Ergebnisse
 - [Was wir geändert haben](https://rhythmus.app/wissen/aenderungen/): Korrekturen mit Begründung
 - [Was eine „kostenlose“ Zyklus-App wirklich kostet](https://rhythmus.app/wissen/kostenlose-zyklus-app-ohne-werbung/): Die meisten Gratis-Zyklus-Apps verdienen an Werbung, Abos oder Daten. Wie diese Modelle funktionieren, wie du sie selbst prüfst und wie Rhythmus finanziert ist.
 - [Was Flo Premium und Clue Plus freischalten](https://rhythmus.app/wissen/flo-premium-clue-plus-was-kostet-geld/): Flo und Clue stehen als „Gratis“ im Store und verkaufen trotzdem ein Abo. Welche Funktionen frei sind und welche erst Premium freischaltet, nach den Angaben der Anbieter selbst.

@@ -160,7 +160,8 @@ export default function PrivacyPage() {
           Zugriffsdaten aus Abschnitt 4; zum Schutz vor massenhaften Abgaben zählt Netlify Abrufe kurzzeitig je
           IP-Adresse, ohne dass der Anbieter diese erhält. Die gespeicherte Angabe lässt sich keiner Person zuordnen,
           auch nicht vom Anbieter, und kann deshalb nachträglich weder herausgegeben noch einzeln gelöscht werden.
-          „Gesamtbild ansehen“ ruft nur die Summe ab, angezeigt erst ab 30 Abgaben. Der Anbieter
+          „Gesamtbild ansehen“ ruft nur die Summe ab, angezeigt erst ab 30 Abgaben. Dieselbe Summe veröffentlicht der
+          Anbieter nach Ende eines Experiments auf rhythmus.app unter „Monats-Experimente“, ebenfalls erst ab 30 Abgaben. Der Anbieter
           kann über einen geschützten Zugang dieselbe Zählung auch darunter einsehen, etwa um zu sehen, ob ein
           Experiment überhaupt angenommen wird; weitere Daten liegen auch dort nicht vor. Die Einträge werden spätestens
           zwei Jahre nach Ende des jeweiligen Experiments gelöscht.
