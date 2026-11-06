@@ -88,6 +88,10 @@ Eine Zeile pro Frage und Plattform, also 100 Zeilen je Durchlauf. Am einfachsten
 - Fehlerzahl: Antworten mit falschen Aussagen über Rhythmus
 - Getrennt nach App-Fragen (1–7, 18, 20) und Wissensfragen (8–17, 19)
 
+- **Quellen-Lücke:** Welche fremden Domains (Reddit, Vergleichsseiten, Verzeichnisse, Wikipedia) werden bei unseren Fragen zitiert? Daraus entsteht die Liste für Präsenz außerhalb der Website (GEO, siehe `seo/README.md`).
+
+**Offizielle Berichte dazu:** Search Console (Leistung, Bericht zu generativer KI, sofern freigeschaltet) und Bing Webmaster Tools, Bericht „AI Performance“ (Zitate und Beispiel-Suchanfragen aus Copilot). Beide einmal pro Durchlauf ansehen und die Zahlen ins Protokoll übernehmen.
+
 **Zum Vergleich:** Referrer-Besuche von `chatgpt.com`, `perplexity.ai`, `copilot.microsoft.com` u. a. sind im Netlify-Protokoll unter „Referrers“ zu sehen. Ich kann sie bei Bedarf über die Netlify-Verbindung abfragen. Wie lange Netlify die Daten aufbewahrt, hängt vom Tarif ab.
 
 ## Fragen ändern

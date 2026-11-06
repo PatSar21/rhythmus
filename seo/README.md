@@ -291,8 +291,10 @@ Grundlage ist der Skill `seo-aeo` im Repo `PatSar21/cleandriver`
 | Startseite: `WebSite`, `Organization` (mit App-Store- und Play-Link in `sameAs`), `SoftwareApplication` | `index.html` (`<head>`, von Hand gepflegt) |
 | Artikel: zusätzlich `citation` (die Quellenliste), `isPartOf`, `author`, `isAccessibleForFree`, `url` | `article_jsonld()` in `seo/build-wissen.py` |
 
-- `llms.txt` ist ein Community-Vorschlag (llmstxt.org), kein Standard. Ob die
-  großen Anbieter die Datei auswerten, ist nicht belegt.
+- `llms.txt` ist ein Community-Vorschlag (llmstxt.org), kein Standard. **Google
+  nutzt sie laut eigener Aussage nicht** (Leitfaden zu generativen KI-Funktionen,
+  Mai/Juni 2026: weder Vor- noch Nachteil). Für andere Dienste bleibt sie, weil sie
+  automatisch aus `wissen.json` entsteht und nichts kostet.
 - Das Artikel-JSON-LD entsteht jetzt per `json.dumps`. Vorher wurde es per
   String gebaut und enthielt HTML-Entities (`&amp;`) statt Text.
 - `reviewedBy`/`lastReviewed` werden **nicht** gesetzt, solange keine Fachperson
@@ -380,3 +382,27 @@ Lebensphasen-Artikel dazu, bricht der Build ab, bis er dort einsortiert ist.
 Die Seite macht keine eigenen Fachaussagen, Titel und Beschreibungen kommen aus
 `wissen.json`. Verlinkt aus `/wissen/#lebensphasen` und aus „Mehr zum Thema“
 jedes Lebensphasen-Artikels; JSON-LD `CollectionPage`; in Sitemap und `llms.txt`.
+
+## GEO: als Quelle in KI-Antworten (06.11.2026)
+
+Ausführlich im Skill `seo-aeo` im Repo `PatSar21/cleandriver`
+(`.claude/skills/seo-aeo/geo.md` und `rhythmus.md`, Abschnitt „GEO-Plan“).
+Kurzfassung für dieses Repo:
+
+- **Google** (Leitfaden „Optimizing your website for generative AI features“,
+  Mai 2026): AEO/GEO ist „immer noch SEO“. Stärkster Hebel sind eigenständige,
+  hilfreiche Inhalte. Spezielles KI-Markup, `llms.txt` und Zerhacken in Häppchen
+  sind für Googles KI-Funktionen nicht nötig. Die „Kurz gesagt“-Kästen bleiben,
+  weil sie Menschen und anderen Antwortmaschinen helfen.
+- **Studienlage:** Belegte Aussagen mit Quellen und Zahlen erhöhten im GEO-Paper
+  (Aggarwal et al., KDD 2024) die Sichtbarkeit in generierten Antworten, allerdings
+  in kontrollierten Experimenten. Die Wissensartikel erfüllen das bereits.
+- **Nächster großer Hebel, eigene Daten:** Die anonymen Ergebnisse der
+  Monats-Experimente (`src/lib/monatsExperiment.ts`, ab `MINDESTZAHL` Abgaben)
+  ließen sich als statische Seite je Experiment veröffentlichen, mit Methode und
+  dem Hinweis, dass es keine Studie ist. Vorher Datenschutzerklärung Abschnitt 4a
+  prüfen. **Noch nicht umgesetzt, Entscheidung offen.**
+- **Entität:** Eine Kurzbeschreibung festlegen und auf Website, in den Stores, auf
+  AlternativeTo, der Presseseite und der Visitenkarte gleich verwenden.
+- **Messung:** `seo/aeo-messung.md`, dazu die Berichte von Search Console
+  (generative KI) und Bing Webmaster Tools („AI Performance“).
