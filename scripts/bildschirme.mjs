@@ -216,7 +216,7 @@ try {
   await c.senden("Page.enable");
   await c.senden("Runtime.enable");
   // CSP=1: sammelt jede Verletzung der Content-Security-Policy (z. B. gegen den
-  // CSP-Testserver mit den Headern aus netlify.toml).
+  // CSP-Testserver mit den Headern aus public/_headers).
   if (process.env.CSP)
     await c.senden("Page.addScriptToEvaluateOnNewDocument", {
       source: `window.__csp=[];document.addEventListener("securitypolicyviolation",e=>window.__csp.push(e.violatedDirective+" "+(e.blockedURI||"inline")+" "+(e.sourceFile||"")+":"+e.lineNumber))`,

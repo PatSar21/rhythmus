@@ -55,16 +55,9 @@
   to = "/404.html"
   status = 404
 
-# Sicherheits-Header (seit 28.10.2026). Die CSP erlaubt nur eigene Dateien:
-# keine fremden Skripte, Schriften oder Verbindungen. Die drei Inline-Skripte
-# (Farbschema in index.html, die beiden Rechner) sind per Hash freigegeben;
-# aendert sich eines, schlaegt src/lib/csp.test.ts fehl und nennt den neuen Hash.
-# 'unsafe-inline' bei style-src braucht es fuer style-Attribute und <style>.
-# Gilt nur fuers Web: Die Store-Apps laden ihre Dateien nicht ueber Netlify.
-[[headers]]
-  for = "/*"
-  [headers.values]
-    Content-Security-Policy = "default-src 'self'; script-src 'self' 'sha256-CvXaWuf701b6saekM9lzlEZvBdcxW4KZebgoHN+55dU=' 'sha256-W9PKV+aPh8TUCgGXyqxUOmZmfcEmDZcWg+Cb6r3bHZE=' 'sha256-lWNaqQpqe0On+Q2sbRYZ7fMKuilYIuhcPT6S4IOds8U='; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self' data:; connect-src 'self' data: blob:; worker-src 'self'; manifest-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'; upgrade-insecure-requests"
-    X-Content-Type-Options = "nosniff"
-    Referrer-Policy = "strict-origin-when-cross-origin"
-    Permissions-Policy = "camera=(), microphone=(), geolocation=(), payment=(), usb=(), interest-cohort=()"
+# Sicherheits-Header: stehen seit 06.11.2026 in public/_headers (landet per
+# Vite in dist/). Grund: Beim Deploy ueber die Netlify-Verbindung von Claude
+# wurden die [[headers]] aus dieser Datei nicht angewendet, die Seite lief
+# ohne CSP. Eine _headers-Datei im Veroeffentlichungsordner greift bei jedem
+# Deploy-Weg. Hier bitte keine [[headers]] mehr eintragen, sonst gibt es zwei
+# Quellen, die auseinanderlaufen koennen.
