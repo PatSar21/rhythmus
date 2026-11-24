@@ -18,7 +18,7 @@ import { join, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
 
 const HOST = "rhythmus.app";
-const SCHLUESSEL = "3a00deb8905686990a6f3faa10e9e3b2";
+const SCHLUESSEL = "6ff38242728f3a4995e4aa0e63783a3b";
 const wurzel = join(dirname(fileURLToPath(import.meta.url)), "..");
 
 const pfade = process.argv.slice(2);
