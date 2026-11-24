@@ -8,6 +8,7 @@ import { exodusUrl } from "../lib/exodus";
 import { APP_STORE_URL, PLAY_URL } from "../lib/rate";
 import type { Language } from "../lib/types";
 import { Icon, type IconName } from "../components/icons";
+import "./landing-redesign.css";
 
 /**
  * Landing Page – Aufbau und Stil 1:1 aus dem Design-Projekt („Landing Page.html").
@@ -77,7 +78,7 @@ export default function Landing({
   }
 
   return (
-    <div className="lp">
+    <div className="lp lp-v2">
       <div className="topbar">
         {t("Dies ist ein unverkäufliches Liebhaberprojekt und komplett kostenfrei.", lang)}
       </div>

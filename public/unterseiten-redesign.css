@@ -1,0 +1,136 @@
+/* =========================================================================
+   Unterseiten — Redesign 11/2026, passend zur Startseite (landing-redesign.css).
+   Wird auf allen statischen Seiten (Wissen, Rechner, FAQ, Presse, 404, EN/ES)
+   NACH dem eingebetteten <style> geladen und überstimmt es dadurch bei
+   gleicher Spezifität. Texte und Aufbau der Seiten bleiben unverändert.
+
+   Rückbau: die Zeile
+     <link rel="stylesheet" href="/unterseiten-redesign.css">
+   aus den Seiten entfernen (oder diese Datei leeren).
+   ========================================================================= */
+
+:root {
+  --serif: "Fraunces", Georgia, "Times New Roman", serif;
+  --bg: #f8f1e9;
+  --paper: #fffaf5;
+  --night: #2c1f3c;
+  --line: rgba(61, 43, 82, .12);
+  --line-hi: rgba(61, 43, 82, .24);
+}
+
+body { background: var(--bg); }
+
+/* ---------- Kopf ---------- */
+.topbar { background: var(--night); font-weight: 500; letter-spacing: .02em; }
+header { background: rgba(248, 241, 233, .86); border-bottom: 1px solid var(--line); }
+.brand span { font-family: var(--serif); font-weight: 600; font-size: 24px; letter-spacing: -.02em; }
+.nav-links a { position: relative; font-weight: 500; }
+.nav-links a::after {
+  content: ""; position: absolute; left: 0; right: 0; bottom: -4px; height: 1.5px;
+  background: var(--coral); transform: scaleX(0); transform-origin: right;
+  transition: transform .3s cubic-bezier(.2, .7, .3, 1);
+}
+.nav-links a:hover::after, .nav-links a[aria-current]::after { transform: scaleX(1); transform-origin: left; }
+.nav-links a:hover, .nav-links a[aria-current] { color: var(--ink); }
+.cta { background: var(--ink); transition: background .2s ease, transform .15s ease; }
+.cta:hover { background: var(--coral); transform: translateY(-1px); }
+
+/* ---------- Überschriften & Einstieg ---------- */
+main { padding-top: clamp(40px, 7vw, 88px); }
+.kicker {
+  background: none; padding: 0 0 0 18px; position: relative; border-radius: 0;
+  color: var(--coral); font-size: 12px; letter-spacing: .14em; text-transform: uppercase;
+  margin-bottom: 20px;
+}
+.kicker::before {
+  content: ""; position: absolute; left: 0; top: 50%; width: 8px; height: 8px; margin-top: -4px;
+  border-radius: 50%; background: currentColor;
+}
+h1 {
+  font-family: var(--serif); font-weight: 500;
+  font-size: clamp(36px, 6.4vw, 60px); line-height: 1.02; letter-spacing: -.035em;
+  text-wrap: balance;
+}
+.lead { font-size: clamp(17px, 1.6vw, 19.5px); line-height: 1.6; margin-top: 22px; }
+.stand { margin-top: 14px; padding-top: 14px; border-top: 1px solid var(--line); }
+
+/* ---------- Artikeltext ---------- */
+article h2 {
+  font-family: var(--serif); font-weight: 500;
+  font-size: clamp(24px, 2.6vw, 30px); line-height: 1.15; letter-spacing: -.02em;
+  margin-top: 52px;
+}
+article h3 { font-weight: 600; }
+article p, article li { font-size: 17px; line-height: 1.7; }
+article a { color: var(--coral); text-underline-offset: 3px; }
+
+/* Kurz gesagt: als ruhiger Zitatblock */
+.kurz {
+  background: none; border: 0; border-top: 1px solid var(--ink); border-bottom: 1px solid var(--line);
+  border-radius: 0; padding: 22px 0; margin-top: 32px;
+}
+.kurz-h { font-size: 12px; letter-spacing: .14em; }
+.kurz p { font-family: var(--serif); font-weight: 400; font-size: clamp(19px, 2vw, 23px); line-height: 1.45; letter-spacing: -.01em; margin-top: 10px; }
+
+.warn { background: #fdf1dc; border-left: 0; border-radius: 16px; padding: 18px 22px; }
+
+/* ---------- Kästen & Karten ---------- */
+.box {
+  background: var(--night); color: #fff; border: 0; border-radius: 24px;
+  padding: clamp(24px, 4vw, 36px); box-shadow: none;
+}
+.box h2 { font-family: var(--serif); font-weight: 500; font-size: clamp(22px, 2.6vw, 28px); color: #fff; margin: 0; }
+.box p { color: rgba(255, 255, 255, .74); }
+.box a:not(.cta) { color: #f5b8c8; }
+.box .cta { background: #fff; color: var(--ink); }
+.box .cta:hover { background: var(--coral); color: #fff; }
+
+.cards { gap: 0; border-top: 1px solid var(--ink); }
+.card {
+  background: none; border: 0; border-bottom: 1px solid var(--line); border-radius: 0;
+  padding: 24px 0; box-shadow: none; transform: none;
+  transition: padding .3s cubic-bezier(.2, .7, .3, 1), background .3s ease;
+}
+.card:hover { transform: none; box-shadow: none; padding-left: 14px; background: rgba(255, 255, 255, .55); }
+.card h2 { font-family: var(--serif); font-weight: 500; font-size: clamp(21px, 2.2vw, 25px); line-height: 1.2; letter-spacing: -.015em; }
+.card .more { color: var(--coral); }
+.thema-h { font-family: var(--serif); font-weight: 500; font-size: clamp(26px, 3vw, 34px); letter-spacing: -.02em; margin-top: 64px; }
+
+/* Mythen-Check & Änderungen */
+.mythos { background: var(--paper); border-radius: 22px; padding: 24px 26px; }
+.mythos h2 { font-family: var(--serif); font-weight: 500; font-size: 21px; letter-spacing: -.01em; margin-top: 12px; }
+.urteil { border-radius: 999px; padding: 5px 12px; }
+
+/* Rechner */
+.rechner { background: var(--paper); border-radius: 24px; padding: clamp(22px, 4vw, 32px); }
+.feld label { font-weight: 600; }
+.feld input {
+  background: transparent; border: 0; border-bottom: 1.5px solid var(--line-hi); border-radius: 0;
+  padding: 10px 0; font-size: 18px;
+}
+.feld input:focus { outline: none; border-bottom-color: var(--coral); }
+.rechner button { background: var(--ink); font-weight: 600; transition: background .2s ease; }
+.rechner button:hover { background: var(--coral); }
+.erg { background: var(--paper); border-radius: 20px; padding: 20px 22px; }
+.erg .val { font-family: var(--serif); font-weight: 500; font-size: 26px; letter-spacing: -.01em; }
+
+/* FAQ */
+.faq h2 { font-family: var(--serif); font-weight: 500; font-size: clamp(24px, 2.6vw, 30px); }
+.faq details { background: none; border: 0; border-bottom: 1px solid var(--line); border-radius: 0; padding: 18px 0; margin-top: 0; }
+.faq details:first-of-type { border-top: 1px solid var(--ink); margin-top: 16px; }
+.faq summary { font-weight: 600; }
+
+/* Presse */
+.fakten div { background: var(--paper); border-radius: 20px; }
+.fakten b { font-family: var(--serif); font-weight: 500; font-size: 24px; }
+.bilder img { background: var(--paper); }
+
+/* Quellen & Verwandtes */
+.sources, .verwandt { border-top: 1px solid var(--ink); }
+.sources h2, .verwandt h2 { color: var(--coral); letter-spacing: .14em; }
+.back { color: var(--ink); border-bottom: 1px solid currentColor; padding-bottom: 2px; }
+.back:hover { color: var(--coral); }
+
+/* ---------- Fußzeile ---------- */
+footer { background: var(--night); padding-top: 64px; }
+.foot-logo { font-family: var(--serif); font-weight: 600; font-size: 22px; }
